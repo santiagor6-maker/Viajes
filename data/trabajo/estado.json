@@ -1,8 +1,8 @@
 {
   "pausado": false,
   "subregion": "centroeuropa",
-  "paso": "cobertura",
-  "ronda": 1,
+  "paso": "huecos",
+  "ronda": 3,
   "orden_subregiones": [
     "iberica-italia",
     "francia-alpes",
@@ -239,6 +239,12 @@
       "subregion": "centroeuropa",
       "paso": "cobertura",
       "resultado": "Se retoma a pedido del usuario tras la pausa del 2026-11-03; se relanza evaluador-cobertura."
+    },
+    {
+      "fecha": "2026-12-01",
+      "subregion": "centroeuropa",
+      "paso": "cobertura",
+      "resultado": "Los 6 países cumplen el mínimo. 1 lugar nuevo (hu-szeged), 5 correcciones de puntaje (de-rugen, hu-sopron x2, hu-fertod, cz-terezin), fuente propia para pl-pieniny, Krkonoše checo reorientado, regiones Franconia y Recodo del Danubio. 10 búsquedas."
     }
   ],
   "ronda_revisor": 0,

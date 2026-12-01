@@ -2,7 +2,226 @@
   "agente": "evaluador-cobertura",
   "subregion": "centroeuropa",
   "ronda": 1,
-  "fecha": "2026-11-03",
-  "estado": "borrador: en curso",
-  "paises": []
+  "fecha": "2026-12-01",
+  "nota_general": "Los 6 países superan el mínimo de 10 (DE 43, PL 24, CZ 25, SK 19, HU 20, SI 16). Ninguno pasa del 40 % en el área de la capital: el máximo es SI, con 38 % (6/16), y le sigue HU con 30 % (6/20). Todos tienen 5 o 6 categorías. DE tiene 43 lugares, por encima de 20–30; no se pide recortar porque el mapa muestra solo los destacados. Se pide 1 lugar nuevo (hu-szeged, prioridad media), 5 correcciones de puntaje (DE 1, HU 3, CZ 1), 2 ajustes de región (Franconia en DE y Recodo del Danubio en HU) y 2 arreglos de duplicados transfronterizos (Karkonosze/Krkonoše y la fuente compartida de Pieniny). Simulé los destacados con la lógica de construir-app.mjs y estos cambios. DE: entran Rügen, Rothenburg y Bamberg; salen Heidelberg, Leipzig y Lübeck, que siguen en «Ver más» con 4,2. HU: entran Sopron y Szeged; salen Visegrád y Aggtelek. PL, CZ, SK y SI no cambian. 10 WebSearch usadas.",
+  "paises": [
+    {
+      "pais_iso": "DE",
+      "total": 43,
+      "cumple": false,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 43, por encima del objetivo de 20–30; no se pide recortar ni añadir. El área de Berlín (≤ 50 km) tiene 2/43 = 5 % (Berlín y Potsdam). Hay 6 categorías. Los 16 estados tienen al menos 1 lugar, salvo Sarre, que no tiene un imprescindible. Destacados actuales (15): Berlín, Colonia, Dresde, Múnich, Berchtesgaden, Neuschwanstein, Hamburgo, Potsdam, Weimar, Selva Negra, Valle del Rin, Valle del Mosela, Heidelberg, Leipzig y Lübeck. Problemas: (1) Baviera es una sola región con 9 lugares: Múnich, Berchtesgaden y Neuschwanstein llenan su tope de 3, y quedan fuera Rothenburg (4,4, guías 5), Bamberg (4,6), Garmisch (4,5), Núremberg y Wurzburgo (4,2). Rothenburg es probablemente el pueblo más citado de Alemania en las guías, y su ausencia no es representativa. Franconia es una región histórica y turística reconocida (la Ruta Romántica y la Franconia vinícola). Propongo separarla, igual que Escocia se partió en britanicas-nordicos (ver ajustes_region). (2) Rügen tiene guías 3, pero Fodor's tiene sección propia «Rügen Island» con 11 sitios. Con LP y Rough Guides suma 3 guías, así que le toca 4. Con ambos cambios, los destacados son Berlín, Colonia, Dresde, Múnich, Berchtesgaden, Neuschwanstein, Hamburgo, Bamberg, Potsdam, Weimar, Rügen, Rothenburg, Selva Negra, Valle del Rin y Valle del Mosela. Quedan repartidos así: norte (Hamburgo, Rügen), este (Berlín, Potsdam, Dresde, Weimar), oeste (Colonia, Rin, Mosela) y sur (Múnich, Alpes, Neuschwanstein, Selva Negra, Franconia). Salen Heidelberg, Leipzig y Lübeck (4,2), que siguen en «Ver más». Es un corte por cupo, no un problema de calibración. Mecklemburgo-Pomerania Occidental, hoy sin destacado, gana Rügen. Duplicados: la Suiza Sajona (DE) y la Suiza Checa (CZ) están a 17 km y son el mismo macizo de arenisca, pero son dos parques nacionales con bases distintas (Bastei/Rathen frente a Pravčická brána/Hřensko). Se aceptan. No hay imprescindibles que falten: Baden-Baden, Görlitz y Wartburg serían buenos, pero no hacen falta para el mapa.",
+      "huecos": [
+        {
+          "tipo": "puntaje",
+          "id": "de-rugen",
+          "criterio": "guias",
+          "valor_actual": 3,
+          "valor_propuesto": 4,
+          "agente": "guias-expertas",
+          "pedido": "de-rugen: guias 3 → 4. Hoy cita Lonely Planet (2 artículos) y Rough Guides. Fodor's tiene sección propia de la isla, con 11 sitios y una reseña de Sassnitz y del Königsstuhl: https://www.fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/places/rugen-island (también en cdn.fodors.com/.../rugen-island/things-to-do/sights). Lonely Planet tiene además ficha del Nationalpark-Zentrum Königsstuhl (lonelyplanet.com/germany/jasmund-national-park/attractions/nationalpark-zentrum-konigsstuhl/a/poi-sig/1207480/1320753). Son 3 guías que lo destacan. Hay que citar la de Fodor's y la ficha LP."
+        },
+        {
+          "tipo": "region",
+          "agente": "curador",
+          "pedido": "Separar Franconia de Baviera con curador-ajustes.json → lugares.<id>.region: de-bamberg, de-rothenburg-ob-der-tauber, de-nuremberg y de-wurzburg pasan a 'Franconia (Baviera)'. El nombre que cuenta tiene que quedar fuera de los paréntesis. Múnich, Berchtesgaden, Neuschwanstein, Garmisch, Ratisbona y el Bosque Bávaro se quedan en 'Baviera'. Efecto: entran Bamberg y Rothenburg en destacados (ver ajustes_region)."
+        }
+      ]
+    },
+    {
+      "pais_iso": "PL",
+      "total": 24,
+      "cumple": false,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 24 (grande; supera el mínimo, no se piden lugares para sumar). El área de Varsovia tiene 1/24 = 4 %. Hay 6 categorías. Las regiones están bien cubiertas: Pomerania y el Báltico, Pequeña Polonia y los Tatras, Silesia, Masuria, Podlaquia, Lublin, Gran Polonia y Subcarpacia. Los destacados (15) son los esperables y están bien repartidos: Malbork, Cracovia (con Wieliczka), Gdańsk, Varsovia, Auschwitz, Zakopane, Breslavia, Słowiński, Białowieża, Toruń, Masuria, Poznań, Karkonosze, Bieszczady y Zamość. Pomerania y Pequeña Polonia llenan su tope de 3 con lugares de 4,5 o más, y no queda fuera ningún lugar de 4,0 o más. Sin lugares nuevos: Kazimierz Dolny sería un buen añadido, pero no es imprescindible para el mapa. Duplicados transfronterizos: (1) Karkonosze (PL) y Krkonoše (CZ) están a 5 km y las dos fichas apuntan al Śnieżka/Sněžka (el pedido va en CZ); (2) los dos Pieniny (PL y SK) están a 2 km, en orillas opuestas de la misma garganta del Dunajec, y citan la misma ficha de Lonely Planet (ver hueco). Zakopane y los Altos Tatras eslovacos (27 km) son vertientes con bases distintas; se aceptan.",
+      "huecos": [
+        {
+          "tipo": "fuente_duplicada",
+          "id": "pl-pieniny",
+          "agente": "guias-expertas",
+          "pedido": "pl-pieniny y sk-pieniny citan la misma ficha de Lonely Planet (POI 1609355, 'Pieniny National Park'). Un mismo POI no puede sostener el puntaje de guías de los dos. En la búsqueda, el texto de esa ficha nombra como puntos de partida pueblos eslovacos (Lesnica, Spišská Stará Ves, Červený Kláštor), así que parece de la guía de Eslovaquia. Verificar a qué país pertenece el POI y buscar para pl-pieniny una fuente propia de la vertiente polaca: LP Poland (Szczawnica, Trzy Korony, Niedzica), Rough Guides Poland o Frommer's. No bajar guías 2 sin buscar antes. Si no aparece ninguna, explicarlo en la ficha. De paso, sustituir la copia nonprod/imagizer por la URL canónica, como ya pedía el curador. Para que no se vean dos pines del mismo descenso, el por_que de PL debe centrarse en lo polaco (balsas de Sromowce Kąty a Szczawnica, 18 km; Trzy Korony; castillos de Niedzica y Czorsztyn) y el de SK en Červený Kláštor y el sendero Prielom Dunajca. Hoy ya es así en buena parte."
+        }
+      ]
+    },
+    {
+      "pais_iso": "CZ",
+      "total": 25,
+      "cumple": false,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 25 (mediano). El área de Praga tiene 2/25 = 8 % (Praga y Karlštejn); Terezín queda a 51 km y Kutná Hora a 62. Hay 5 categorías (falta playa, lógico en un país sin costa). Bohemia central, del sur, del oeste y del norte, Moravia del sur y Moravia central tienen lugares. Destacados (10): Kutná Hora, Praga, Český Krumlov, Olomouc, Brno, Karlštejn, Karlovy Vary, Mikulov, Telč y Suiza Checa. Son buenos y están repartidos. Lednice-Valtice (4,0, guías 4) queda fuera por el tope de 2 de Moravia del Sur, empatado en todo con Mikulov (4,0, guías 4), a 12 km. El empate lo decide el orden del archivo. Cualquiera de los dos representa bien la región vinícola, así que no pido cambio. Plzeň (3,8) queda fuera por cupo, lo que es razonable. No falta ningún imprescindible: Mariánské Lázně puede ir en el por_que de Karlovy Vary (Balnearios de Europa, UNESCO 2021). Český ráj tiene guías 0. Lo busqué en LP y en Rough Guides y no salió ninguna ficha citable, así que no propongo cambio. Duplicado: ver el hueco de Krkonoše.",
+      "huecos": [
+        {
+          "tipo": "duplicado",
+          "id": "cz-krkonose-snezka",
+          "agente": "naturaleza",
+          "pedido": "cz-krkonose-snezka y pl-karkonosze están a 5 km y ambos apuntan al mismo pico: la ficha checa tiene las coordenadas en la cima del Sněžka (50.736, 15.740), y la polaca está en Karpacz y también sube al Śnieżka. Además, la ficha checa pone primero en adrenalina_cerca la Karpacz Ski Arena, que está en Polonia. Pido reorientar la ficha checa a la vertiente checa. Base y coordenadas en Pec pod Sněžkou (aprox. 50.692, 15.733) o en Špindlerův Mlýn (aprox. 50.726, 15.609). Contenido: Obří důl, el nacimiento del Elba (Labská louka), el teleférico de Pec al Sněžka y las cascadas del Labe y del Pančava. Ordenar adrenalina_cerca empezando por Špindlerův Mlýn. Nombre sugerido: 'Krkonoše (Špindlerův Mlýn, Pec pod Sněžkou y el Sněžka)'. No cambia puntajes."
+        },
+        {
+          "tipo": "puntaje",
+          "id": "cz-terezin",
+          "criterio": "cultura",
+          "valor_actual": 3,
+          "valor_propuesto": 4,
+          "agente": "cultura-historia",
+          "pedido": "cz-terezin: cultura 3 → 4. Terezín es el principal lugar de memoria del Holocausto en Chequia: la Pequeña Fortaleza (prisión de la Gestapo), el Museo del Gueto, los barracones de Magdeburgo y el crematorio, además de la ciudad-fortaleza josefina del siglo XVIII. Es monumento cultural nacional. Auschwitz tiene c5 y Třebíč c4, así que c3 se queda corto. Efecto: global 2,8 → 3,2. No cambia los destacados, pero lo saca de la cola de «Ver más»."
+        }
+      ]
+    },
+    {
+      "pais_iso": "SK",
+      "total": 19,
+      "cumple": true,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 19 (mediano). El área de Bratislava tiene 2/19 = 11 % (Bratislava y la Ruta del Vino de los Pequeños Cárpatos). Hay 5 categorías. Los 8 krajs tienen lugar, y el este (Tatras, Spiš, Šariš, Zemplín), el centro (Fatra, Orava, Banská Štiavnica) y el oeste (Bratislava, Trenčín, Piešťany) están cubiertos. Destacados (10): Altos Tatras, Bratislava, Spiš y Levoča, Košice, Banská Štiavnica, Paraíso Eslovaco, Castillo de Orava, Demänová, Trenčín y Bojnice. Los dos últimos tienen globales bajos (2,9 y 2,8) y entran por delante de Bardejov, Vlkolínec, Pieniny y el Tokaj eslovaco (3,1), porque estos chocan con los topes de 2 de Prešov, Žilina y Košice. Aun así, el resultado está bien repartido. Bojnice es el castillo más visitado del país, y Trenčín es Capital Europea de la Cultura en 2026, así que los acepto. Duplicados: el Tokaj eslovaco (a 40 km del húngaro) son pueblos distintos (Malá Tŕňa, Viničky) y se acepta. Ždiar (Tatras Belianske) está a 15 km de los Altos Tatras, pero es un pueblo goral con su propio valle, así que también se acepta. Lo de la ficha LP compartida de Pieniny está pedido en PL. No falta ningún imprescindible. Sin huecos.",
+      "huecos": []
+    },
+    {
+      "pais_iso": "HU",
+      "total": 20,
+      "cumple": false,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 20 (mediano). El área de Budapest (≤ 50 km) tiene 6/20 = 30 %: Budapest, Szentendre (19 km), Visegrád (32), Esztergom (40), Gödöllő (26) y Hungaroring (18). Cumple, pero es el país con más peso de la capital después de SI. Hay 6 categorías. Destacados actuales (10): Budapest, Eger, Szentendre, Balaton, Pécs, Tokaj, Esztergom, Visegrád, Hortobágy y Aggtelek. Problemas: (1) 4 de los 10 destacados están en Budapest y el Recodo del Danubio. Szentendre, Visegrád y Esztergom están a 15–18 km entre sí y no chocan con el tope porque caen en dos condados (Pest y Komárom-Esztergom). (2) Hungría occidental no tiene ningún destacado: Sopron tiene guías 3, pero su Torre del Fuego es «Top Choice» de Lonely Planet y «Fodor's Choice», y además la cita Rough Guides, así que le toca 4. Con c3 y solo la etiqueta 'ciudad' se queda corta (ver correcciones). (3) La Gran Llanura del Sur no tiene ninguna ciudad; solo está Kiskunság (2,6). Szeged, tercera ciudad del país, tiene ficha en Lonely Planet (Iglesia Votiva, Nueva Sinagoga, Palacio Reök) y guía en Frommer's. Se pide como lugar nuevo, con prioridad media. Con el Recodo del Danubio como región (tope 2), Sopron corregido y Szeged, los destacados quedan así: Budapest, Eger, Szentendre, Balaton, Pécs, Tokaj, Esztergom, Sopron, Szeged y Hortobágy. Salen Visegrád (4,0) y Aggtelek (3,5). Si Szeged no se crea o puntúa menos de 3,5, entra Aggtelek en su lugar. El reparto queda: capital y Recodo (3), norte (Eger, Tokaj), este (Hortobágy), sur (Pécs, Szeged) y oeste (Balaton, Sopron). Fertőd tiene guías 0, pero Fodor's tiene reseña del palacio Esterházy (ver correcciones).",
+      "huecos": [
+        {
+          "tipo": "lugar_nuevo",
+          "id": "hu-szeged",
+          "nombre": "Szeged",
+          "region": "Csongrád-Csanád",
+          "agente": "cultura-historia",
+          "agentes": [
+            "cultura-historia",
+            "gastronomia-vino",
+            "guias-expertas",
+            "logistica-temporada"
+          ],
+          "prioridad": "media",
+          "pedido": "Falta la tercera ciudad de Hungría y la única gran ciudad de la Gran Llanura del Sur, que hoy solo tiene la puszta de Kiskunság (2,6). Ficha con la Iglesia Votiva y la plaza Dóm tér (órgano de más de 9.000 tubos, subida a la torre), la Nueva Sinagoga de Lipót Baumhorn (1903), que Lonely Planet llama la más bella de Hungría, y el Palacio Reök. La ciudad se reconstruyó en estilo modernista y ecléctico tras la riada de 1879. En verano, el festival al aire libre de Dóm tér. En el por_que, el Parque del Patrimonio Nacional de Ópusztaszer (panorama Feszty, a unos 30 km). Gastronomía: halászlé de Szeged (sopa de pescado del Tisza), salami Pick con su museo y pimentón de Szeged. Fuentes de guías encontradas: Lonely Planet (https://www.lonelyplanet.com/hungary/southeastern-hungary/szeged/attractions y la ficha de la Iglesia Votiva) y Frommer's (https://www.frommers.com/destinations/szeged/). Tren directo desde Budapest-Nyugati (≈ 2 h 20). Coordenadas aprox. 46.253, 20.148 (Dóm tér)."
+        },
+        {
+          "tipo": "puntaje",
+          "id": "hu-sopron",
+          "criterio": "guias",
+          "valor_actual": 3,
+          "valor_propuesto": 4,
+          "agente": "guias-expertas",
+          "pedido": "hu-sopron: guias 3 → 4. Hoy cita Rough Guides y Lonely Planet. La Torre del Fuego (Tűztorony) es «Top Choice» de Lonely Planet (lonelyplanet.com/points-of-interest/firewatch-tower/488176) y «Fodor's Choice» (https://www.fodors.com/world/europe/hungary/places/sopron/things-to-do/sights). Son 3 guías que la destacan. Hay que citar la de Fodor's y la ficha LP."
+        },
+        {
+          "tipo": "puntaje",
+          "id": "hu-sopron",
+          "criterio": "cultura",
+          "valor_actual": 3,
+          "valor_propuesto": 4,
+          "agente": "cultura-historia",
+          "pedido": "hu-sopron: cultura 3 → 4. Es uno de los cascos medievales mejor conservados de Europa central: la Torre del Fuego sobre la puerta romana, restos del foro de Scarbantia en la Ruta del Ámbar, la Iglesia de la Cabra (gótica), la Sinagoga Vieja (s. XIV, de las pocas medievales que quedan en Europa) y el paseo de la muralla. Hollókő y Pannonhalma tienen c4 con un perfil parecido. Hoy solo lleva la etiqueta 'ciudad'; con c4 suma 'cultura'."
+        },
+        {
+          "tipo": "puntaje",
+          "id": "hu-fertod",
+          "criterio": "guias",
+          "valor_actual": 0,
+          "valor_propuesto": 2,
+          "agente": "guias-expertas",
+          "pedido": "hu-fertod: guias 0 → 2. Fodor's tiene reseña del palacio Esterházy-kastély de Fertőd, lo llama el Versalles húngaro y destaca el fresco del salón de banquetes, la biblioteca y los conciertos del festival Haydn: https://www.fodors.com/world/europe/austria/vienna-woods-lake-neusiedler-and-the-danube-river/things-to-do/sights/reviews/esterhazy-kastely-314152480 (está en la sección de Austria, lago Neusiedl). No encontré ficha de Lonely Planet."
+        },
+        {
+          "tipo": "region",
+          "agente": "curador",
+          "pedido": "Agrupar el Recodo del Danubio con curador-ajustes.json → lugares.<id>.region: hu-szentendre y hu-visegrad pasan a 'Recodo del Danubio (Pest)' y hu-esztergom a 'Recodo del Danubio (Komárom-Esztergom)'. Es la región turística oficial (Dunakanyar), y los tres lugares están a 15–18 km entre sí. Gödöllő y Hungaroring se quedan en 'Pest'. Efecto: el tope de 2 deja fuera a Visegrád (4,0) y libera un destacado para Sopron, Hortobágy o Aggtelek (ver ajustes_region)."
+        }
+      ]
+    },
+    {
+      "pais_iso": "SI",
+      "total": 16,
+      "cumple": true,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 16 (pequeño, cupo 7). El área de Liubliana (≤ 50 km en línea recta) tiene 6/16 = 38 %: Liubliana, Postojna (38 km), Idrija (37), Logarska dolina (39), Bled (47) y Vipava (48). Cumple, pero está al límite. Es inevitable en un país de 20.000 km² con la capital en el centro. Si en el futuro se añaden lugares, que no sean de esa zona. Hay 6 categorías. Gorenjska, Goriška, el Karst y la costa, Notranjska, Štajerska (Maribor, Ptuj) y Savinjska tienen lugares. Destacados (7): Škocjan, Bled, Triglav y Vršič, Postojna, Liubliana, Soča y Bovec, y Piran. Son los imprescindibles del país. Quedan fuera Bohinj (4,5, por el tope de Gorenjska) y Maribor (3,8, por cupo), así que Eslovenia oriental no tiene destacado. Con un cupo de 7 es razonable. Duplicado leve: Kranjska Gora está a 7 km del pin del Triglav, que está en el paso de Vršič. Son un pueblo de esquí y un parque nacional, así que se acepta, pero conviene que el por_que del Triglav se centre en el Vršič, el valle de Trenta y el valle de Vrata, y deje Jasna y Planica a Kranjska Gora. No falta ningún imprescindible. Sin huecos.",
+      "huecos": []
+    }
+  ],
+  "correcciones_puntaje": [
+    {
+      "id": "de-rugen",
+      "criterio": "guias",
+      "valor_actual": 3,
+      "valor_propuesto": 4,
+      "agente": "guias-expertas",
+      "motivo": "Tres guías la destacan: Lonely Planet (2 artículos ya citados y la ficha del Königsstuhl), Rough Guides y Fodor's, que tiene sección propia «Rügen Island» con 11 sitios (fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/places/rugen-island). Hoy no cita Fodor's.",
+      "efecto_destacados": "global 4,1 → 4,5. Entra en destacados, y Mecklemburgo-Pomerania Occidental gana su primer destacado. Sale Lübeck (4,2); con el ajuste de Franconia salen también Heidelberg y Leipzig."
+    },
+    {
+      "id": "hu-sopron",
+      "criterio": "guias",
+      "valor_actual": 3,
+      "valor_propuesto": 4,
+      "agente": "guias-expertas",
+      "motivo": "La Torre del Fuego es «Top Choice» de Lonely Planet (POI 488176) y «Fodor's Choice» (fodors.com/world/europe/hungary/places/sopron/things-to-do/sights), y Rough Guides ya está citada. Son 3 guías que la destacan.",
+      "efecto_destacados": "Junto con cultura 4: global 3,2 → 4,0. Entra en destacados, y Hungría occidental gana su primer destacado."
+    },
+    {
+      "id": "hu-sopron",
+      "criterio": "cultura",
+      "valor_actual": 3,
+      "valor_propuesto": 4,
+      "agente": "cultura-historia",
+      "motivo": "Casco medieval casi intacto: Torre del Fuego sobre puerta romana, foro de Scarbantia, Iglesia de la Cabra y Sinagoga Vieja del s. XIV. Hollókő y Pannonhalma tienen c4 con un perfil parecido. Hoy solo lleva la etiqueta 'ciudad'.",
+      "efecto_destacados": "Con guías 4: global 4,0 (con guías 4 y c3 sería 3,6). Suma la etiqueta 'cultura'."
+    },
+    {
+      "id": "hu-fertod",
+      "criterio": "guias",
+      "valor_actual": 0,
+      "valor_propuesto": 2,
+      "agente": "guias-expertas",
+      "motivo": "Fodor's tiene reseña del Esterházy-kastély de Fertőd (en su sección de Austria, Lake Neusiedl): fodors.com/.../reviews/esterhazy-kastely-314152480. Es una guía, así que le toca 2.",
+      "efecto_destacados": "global 2,2 → 3,1. No cambia los destacados."
+    },
+    {
+      "id": "cz-terezin",
+      "criterio": "cultura",
+      "valor_actual": 3,
+      "valor_propuesto": 4,
+      "agente": "cultura-historia",
+      "motivo": "Es el principal lugar de memoria del Holocausto en Chequia: Pequeña Fortaleza, Museo del Gueto, barracones de Magdeburgo y la ciudad-fortaleza josefina. Es monumento cultural nacional. Auschwitz tiene c5 y Třebíč c4.",
+      "efecto_destacados": "global 2,8 → 3,2. No cambia los destacados."
+    }
+  ],
+  "ajustes_region": {
+    "nota": "Para curador-ajustes.json → lugares.<id>.region. construir-app.mjs agrupa por el texto que queda fuera de los paréntesis y antes de ' / '. Los dos ajustes siguen el precedente de Escocia y Leinster en britanicas-nordicos: una región administrativa (o un par de condados) que concentra demasiados imprescindibles cercanos.",
+    "lugares": {
+      "de-bamberg": "Franconia (Baviera)",
+      "de-rothenburg-ob-der-tauber": "Franconia (Baviera)",
+      "de-nuremberg": "Franconia (Baviera)",
+      "de-wurzburg": "Franconia (Baviera)",
+      "hu-szentendre": "Recodo del Danubio (Pest)",
+      "hu-visegrad": "Recodo del Danubio (Pest)",
+      "hu-esztergom": "Recodo del Danubio (Komárom-Esztergom)"
+    },
+    "efecto": {
+      "DE": "Baviera (Múnich, Berchtesgaden, Neuschwanstein) deja de bloquear a Franconia. Entran Bamberg (4,6) y Rothenburg (4,4). Con Rügen en guías 4, los destacados quedan: Berlín, Colonia, Dresde, Múnich, Berchtesgaden, Neuschwanstein, Hamburgo, Bamberg, Potsdam, Weimar, Rügen, Rothenburg, Selva Negra, Valle del Rin y Valle del Mosela. Salen Heidelberg, Leipzig y Lübeck (4,2). Núremberg y Wurzburgo (4,2) siguen fuera, como tercer lugar de Franconia.",
+      "HU": "El Recodo del Danubio pasa a tener tope 2 (Szentendre 4,6 y Esztergom 4,2), y sale Visegrád (4,0). Con Sopron corregido y Szeged: Budapest, Eger, Szentendre, Balaton, Pécs, Tokaj, Esztergom, Sopron, Szeged y Hortobágy. Sin Szeged, entra Aggtelek en su lugar."
+    }
+  },
+  "busquedas": {
+    "usadas": 10,
+    "detalle": [
+      "Szeged en Lonely Planet: hay página de atracciones y fichas (Iglesia Votiva, Nueva Sinagoga, Palacio Reök).",
+      "Szeged en Fodor's: no hay página propia (solo una mención); sí la hay en Frommer's (destination guide).",
+      "Fertőd en Lonely Planet: no salió. Sí hay reseña de Fodor's del Esterházy-kastély.",
+      "Červený Kláštor en Lonely Planet: solo aparece el POI 1609355 (Pieniny National Park), que nombra los pueblos eslovacos como puntos de partida.",
+      "Rügen en Rick Steves: no salió nada.",
+      "Rügen en Fodor's: sección propia 'Rügen Island' con 11 sitios y reseña de Sassnitz. También salió la ficha LP del Königsstuhl.",
+      "Český ráj en Lonely Planet: no salió ninguna ficha.",
+      "Sopron en Fodor's: la Torre del Fuego es Fodor's Choice y también Top Choice de LP.",
+      "Český ráj en Rough Guides: no salió ninguna ficha. No se propone cambio de guías.",
+      "Pieniny polaco en Lonely Planet (Szczawnica): no salió ninguna ficha. El pedido de verificar la fuente queda para guias-expertas."
+    ]
+  }
 }

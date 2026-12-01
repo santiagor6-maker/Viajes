@@ -392,6 +392,32 @@
     },
     "de-muritz": {
       "nombre": "Parque Nacional de Müritz"
+    },
+    "de-bamberg": {
+      "region": "Franconia (Baviera)"
+    },
+    "de-rothenburg-ob-der-tauber": {
+      "region": "Franconia (Baviera)"
+    },
+    "de-nuremberg": {
+      "region": "Franconia (Baviera)"
+    },
+    "de-wurzburg": {
+      "region": "Franconia (Baviera)"
+    },
+    "hu-szentendre": {
+      "region": "Recodo del Danubio (Pest)"
+    },
+    "hu-visegrad": {
+      "region": "Recodo del Danubio (Pest)"
+    },
+    "hu-esztergom": {
+      "region": "Recodo del Danubio (Komárom-Esztergom)"
+    },
+    "cz-krkonose-snezka": {
+      "nombre": "Krkonoše (Špindlerův Mlýn, Pec pod Sněžkou y el Sněžka)",
+      "lat": 50.692,
+      "lng": 15.733
     }
   },
   "playa": [
@@ -618,7 +644,8 @@
       "categorias": "ciudad para hu-szentendre, hu-visegrad y sk-zdiar (solo quedaban como adrenalina). playa para hu-balaton (destino de baño, como at-worthersee). hu-kiskunsag no tiene temático ≥ 3.5 ni es ciudad: el script usará naturaleza (3) como último recurso y avisará; es lo correcto para un parque. hu-hungaroring y cz-aqualand-moravia quedan solo como adrenalina (no son pueblos). Prueba en seco (copia en el scratchpad): el script avisa también de cz-terezin, sk-castillo-orava, sk-bojnice y hu-godollo (monumentos, cultura 3) y de hu-bukk-lillafured (naturaleza 3); se dejan con su temático máximo porque no son ciudades ni playas. Resultado en seco del grupo b: 80 lugares (CZ 25, HU 20, SK 19, SI 16), 2 fusiones, descartados cz-podyji y si-cerknica.",
       "coordenadas": "Revisadas las 81 coordenadas del grupo b y las de hu-kiskunsag: todas coherentes con el nombre; no hacen falta correcciones.",
       "por_que": "80 textos: los 79 lugares que quedan del volcado tras las 2 fusiones más hu-kiskunsag. No se escriben para cz-podyji ni si-cerknica (descartados)."
-    }
+    },
+    "cobertura": "Tras evaluador-cobertura: Franconia separada de Baviera (Bamberg, Rothenburg, Núremberg, Wurzburgo); Recodo del Danubio separado de Pest (Szentendre, Visegrád, Esztergom); Krkonoše reorientado a la vertiente checa con base en Pec pod Sněžkou para no duplicar el pin polaco del Śnieżka."
   },
   "paises": [
     "CZ",
