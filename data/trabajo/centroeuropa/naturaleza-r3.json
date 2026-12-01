@@ -2,10 +2,36 @@
   "agente": "naturaleza",
   "subregion": "centroeuropa",
   "ronda": 3,
-  "estado": "en_curso",
-  "notas": "Ronda de huecos. Borrador inicial; pendiente de búsquedas.",
+  "estado": "completo",
+  "notas": "Ronda de huecos. (1) cz-krkonose-snezka: justificación, actividad y fuentes reorientadas a la vertiente checa (Pec pod Sněžkou, Obří důl, teleférico al Sněžka, Labská louka y nacimiento del Elba, cascadas del Labe y del Pančava, Špindlerův Mlýn) para no duplicar pl-karkonosze (Karpacz). Se mantiene el 4: es el parque nacional más antiguo del país (1963) y reserva de la biosfera UNESCO (1992), comparable a Šumava (4); no se sube a 5 para no desalinearlo de la vertiente polaca. Se añade por_que_sugerido. Se conserva la fuente KRNAP de la ronda 1. Las alturas de las cascadas varían según la fuente (Pančava: 148 m según el ayuntamiento de Špindlerův Mlýn y hasta ~250 m en otras; Labský vodopád: 30–45 m); se usan las del ayuntamiento. (2) hu-szeged: 2. Ciudad sobre el Tisza; lo natural es el lago salado de Fehér-tó, al norte de la ciudad, dentro del Parque Nacional de Kiskunság, con migración de grullas y gansos. Es secundario frente a lo urbano. No se puede abrir visitczechia.com con WebFetch (dominio fuera de la red permitida); se cita solo con URLs salidas en las búsquedas. Búsquedas usadas (5 de 10): 'krnap.cz Obří důl Labská louka pramen Labe Labský vodopád Pančava'; 'visitczechia Krkonoše Elbe spring Pančava waterfall Špindlerův Mlýn'; 'lanová dráha Pec pod Sněžkou Růžová hora Sněžka cable car official'; 'visitczechia Krkonoše National Park oldest national park 1963 Obří důl Giant's valley Sněžka highest peak'; 'Szeged Fehér-tó Kiskunság National Park birdwatching Tisza'.",
   "puntajes": [
-    { "id": "cz-krkonose-snezka", "puntaje": 4, "unesco": false, "justificacion": "Parque nacional más antiguo de Chequia (1963), con tundra ártico-alpina en las crestas, circos glaciares y el Sněžka (1.603 m), techo del país.", "actividad": "Subida al Sněžka desde Pec pod Sněžkou por el Obří důl o en teleférico", "fuentes": [ { "guia": "Krkonošský národní park (KRNAP, oficial)", "url": "https://www.krnap.cz/media/cygprjwv/kouzlo_krkonos_en_2020_w.pdf" } ] },
-    { "id": "hu-szeged", "puntaje": 1, "unesco": false, "justificacion": "Ciudad en la llanura, en la confluencia del Tisza y el Maros; la naturaleza es secundaria.", "actividad": "Paseo por la ribera del Tisza", "fuentes": [] }
+    {
+      "id": "cz-krkonose-snezka",
+      "puntaje": 4,
+      "unesco": false,
+      "justificacion": "Vertiente checa del Krkonoše, el parque nacional más antiguo de Chequia (1963) y reserva de la biosfera UNESCO desde 1992, con tundra ártico-alpina en las crestas. Sobre Pec pod Sněžkou se abre el Obří důl, valle glaciar en artesa con morrenas que el propio KRNAP presenta como el de mayor valor natural del país. Desde allí sube el teleférico de dos tramos (Pec, Růžová hora y Sněžka, unos 15 min) al Sněžka (1.603 m), techo de Chequia. Al oeste, sobre Špindlerův Mlýn, la meseta de Labská louka guarda el nacimiento simbólico del Elba. Desde allí el río cae al valle glaciar de Labský důl por la cascada del Labe (unos 35 m), y al lado se despeña la del Pančava, la más alta del país (148 m en varios saltos). El Pančava está en la zona de máxima protección y solo se ve desde el sendero.",
+      "actividad": "Desde Pec pod Sněžkou: subida al Sněžka por el Obří důl y bajada en el teleférico (o al revés). Desde Špindlerův Mlýn: ruta al nacimiento del Elba por Horní Mísečky y Vrbatova bouda (unos 9 km, señales roja y amarilla), con vuelta por las cascadas del Pančava y del Labe y el Labský důl, o subida en el telesilla del Medvědín para acortar",
+      "por_que_sugerido": "Es la cara checa de los Montes de los Gigantes: el valle glaciar del Obří důl y el teleférico de Pec pod Sněžkou llevan al Sněžka, el techo del país. Desde Špindlerův Mlýn se camina por las crestas hasta el nacimiento del Elba, en la meseta de Labská louka, y se baja junto a las cascadas del Pančava, la más alta de Chequia, y del Labe.",
+      "fuentes": [
+        { "guia": "Krkonošský národní park (KRNAP, oficial)", "url": "https://www.krnap.cz/media/swmho2jy/krnap_7-divu_aj_web.pdf" },
+        { "guia": "Krkonošský národní park (KRNAP, oficial)", "url": "https://www.krnap.cz/media/cygprjwv/kouzlo_krkonos_en_2020_w.pdf" },
+        { "guia": "VisitCzechia (CzechTourism, oficial)", "url": "https://www.visitczechia.com/en-US/Things-to-Do/Places/Nature/Protected-Areas-and-National-Parks/c-krkonose-national-park" },
+        { "guia": "Lanová dráha Sněžka (operador oficial del teleférico)", "url": "https://www.snezkalanovka.cz/en/cableway/" },
+        { "guia": "Ayuntamiento de Špindlerův Mlýn (oficial)", "url": "https://www.mestospindleruvmlyn.cz/en/pancavsky-a-labsky-vodopad" },
+        { "guia": "Ayuntamiento de Špindlerův Mlýn (oficial)", "url": "https://mestospindleruvmlyn.cz/en/hrebenova-tura-spindleruv-mlyn-medvedin-pramen-labe-labsky-dul" },
+        { "guia": "Kudy z nudy (CzechTourism, oficial)", "url": "https://www.kudyznudy.cz/aktivity/naucna-stezka-prameny-labe" }
+      ]
+    },
+    {
+      "id": "hu-szeged",
+      "puntaje": 2,
+      "unesco": false,
+      "justificacion": "Ciudad de la Gran Llanura, junto a la confluencia del Tisza y el Maros; su entorno es urbano y llano. Lo natural destacable está al norte de la ciudad, en el lago salado de Fehér-tó. Pertenece al Parque Nacional de Kiskunság, está en el área de aves del Bajo Tisza y se llena de grullas, gansos y cercetas en la migración. Es un complemento a la visita, no el motivo del viaje.",
+      "actividad": "Paseo por la ribera del Tisza; visita guiada al Fehér-tó en otoño para ver el vuelo nocturno de las grullas",
+      "fuentes": [
+        { "guia": "Szeged Tourism (turismo oficial)", "url": "https://szegedtourism.hu/en/feher-to-2/" },
+        { "guia": "BirdLife International", "url": "https://datazone.birdlife.org/site/factsheet/lower-tisza-valley-iba-hungary" }
+      ]
+    }
   ]
 }

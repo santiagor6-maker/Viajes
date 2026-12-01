@@ -1,0 +1,26 @@
+{
+  "agente": "adrenalina",
+  "subregion": "centroeuropa",
+  "ronda": 3,
+  "estado": "en_curso",
+  "notas": "Ronda de huecos. Borrador inicial; pendiente de búsquedas.",
+  "busquedas_usadas": 0,
+  "puntajes": [
+    {
+      "id": "cz-krkonose-snezka",
+      "puntaje": 4,
+      "justificacion": "Borrador: Špindlerův Mlýn (esquí y bobová dráha) a unos 10 km de Pec pod Sněžkou; Karpacz Ski Arena (PL) a 8 km.",
+      "actividades": [
+        { "nombre": "Skiareál Špindlerův Mlýn (Medvědín y Svatý Petr)", "tipo": "esqui", "km": 10, "lat": 50.7270, "lng": 15.6100, "temporada": "dic–abr", "url": "https://www.skiareal.cz/en/ski-resort", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Bobová dráha Špindlerův Mlýn (1400 m)", "tipo": "alpine_coaster", "km": 10, "lat": 50.7290, "lng": 15.6000, "temporada": "todo el año", "url": "https://www.kudyznudy.cz/aktivity/bobova-draha-happyworld-spindleruv-mlyn", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Karpacz Ski Arena (telesilla Zbyszek al Kopa)", "tipo": "esqui", "km": 8, "lat": 50.7600, "lng": 15.7380, "temporada": "dic–mar (según nieve)", "url": "https://karpaczskiarena.pl/routes-and-lifts/?lang=en", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "hu-szeged",
+      "puntaje": 1,
+      "justificacion": "Borrador: pendiente de búsquedas.",
+      "actividades": []
+    }
+  ]
+}
