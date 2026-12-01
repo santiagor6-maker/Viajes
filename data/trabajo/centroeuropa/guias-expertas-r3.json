@@ -2,7 +2,75 @@
   "agente": "guias-expertas",
   "subregion": "centroeuropa",
   "ronda": 3,
-  "estado": "en_progreso",
-  "notas": "Ronda de huecos: de-rugen, hu-sopron, hu-fertod, pl-pieniny y hu-szeged. En curso.",
-  "puntajes": []
+  "estado": "completo",
+  "notas": "Ronda de huecos: 4 correcciones de puntaje de guías (de-rugen, hu-sopron, hu-fertod, pl-pieniny) y puntaje de guías del lugar nuevo hu-szeged, que no crea guias-expertas, así que no hay 'nuevos'. Se usa la escala oficial. Usé 23 de las 25 WebSearch. Todas las URL salieron en resultados de WebSearch. WebFetch no resuelve www.fodors.com ni www.lonelyplanet.com, así que no pude abrir las fichas. Para Rügen, la sección de Fodor's solo salió en los subdominios cdn.fodors.com y fodors.fodors.com. Son del propio Fodor's, no copias nonprod ni imagizer, y se citan tal cual porque la URL www no apareció en mis resultados. No se citan nonprod.lonelyplanet.com, imagizer, Expedia, Wanderlog, komoot ni foros. POI 1609355 de Lonely Planet (Pieniny National Park): la copia imagizer que sale en la búsqueda tiene la ruta /slovakia/east-slovakia/attractions/pieniny-national-park/a/poi-sig/1609355/360694, y el texto habla del Červený Kláštor 'on the Slovak side'. Es, por tanto, de la guía de Eslovaquia. Lo conserva sk-pieniny (con la URL canónica https://www.lonelyplanet.com/points-of-interest/pieniny-national-park/1609355) y deja de citarse en pl-pieniny. Búsquedas: (1) Fodor's Rügen Königsstuhl; (2) LP Nationalpark-Zentrum Königsstuhl; (3) Fodor's Choice Sopron Tűztorony; (4) LP Sopron Firewatch Tower Top Choice; (5) Fodor's Esterházy-kastély Fertőd; (6) LP Esterházy Palace Fertőd: solo sale Schloss Esterházy de Eisenstadt, en Austria, que no cuenta; (7) Rough Guides Fertőd: nada; (8) LP northwestern-hungary Fertőd: nada; (9) LP POI 1609355; (10) LP Szczawnica Dunajec: nada; (11) Rough Guides Pieniny Trzy Korony: nada; (12) Frommer's Dunajec Niedzica: nada; (13) LP Poland Dunajec: nada; (14) roughguides.com Pieniny: nada; (15) LP day trips from Kraków Dunajec: nada; (16) Frommer's Zakopane Dunajec: nada; (17) LP Niedzica Castle: fichas de la guía de Polonia (Niedzica, Czorsztyn, Granero); (18) LP Szczawnica Carpathian: artículo de LP sobre los Cárpatos polacos y página de atracciones de los Cárpatos; (19) LP Szeged Votive Church; (20) Frommer's Szeged; (21) Rough Guides Szeged Great Plain; (22) LP best places Hungary Szeged; (23) Rough Guides Rügen. Fodor's Szeged: no hay reseña de Fodor's. Fodor's no tiene guía editorial de Polonia (ver guias-expertas-a). Fodor's Rügen www: solo salieron los subdominios cdn y fodors.fodors.com.",
+  "puntajes": [
+    {
+      "id": "de-rugen",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Rough Guides"],
+      "justificacion": "Tres guías la destacan. Lonely Planet elige Jasmund como el mejor parque nacional de Alemania para aventuras costeras y pone Rügen entre sus 10 mejores cosas del norte de Alemania. Además le dedica una página de destino y una ficha del Nationalpark-Zentrum Königsstuhl, que es la entrada al parque. Fodor's tiene una sección propia, «Rügen Island», con 11 sitios: el Königsstuhl con el skywalk a 42 m, el centro de visitantes del parque, Binz como mayor balneario de la costa este, Sassnitz y el cabo Arkona. También tiene reseñas propias de Sassnitz y Kap Arkona. Rough Guides la cubre en su guía de Mecklemburgo-Pomerania Occidental y llama al Königsstuhl la parte más célebre de los acantilados de Jasmund. No llega a 5: no la encontré en listas nacionales de imprescindibles ni en Rick Steves, y no tiene ★★★ Michelin.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-national-parks-germany" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/the-10-best-things-to-do-in-northern-germany" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/germany/jasmund-national-park/attractions/nationalpark-zentrum-konigsstuhl/a/poi-sig/1207480/1320753" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/germany/mecklenburg-western-pomerania/rugen-island" },
+        { "guia": "Fodor's", "url": "https://cdn.fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/places/rugen-island/things-to-do/sights" },
+        { "guia": "Fodor's", "url": "https://cdn.fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/places/rugen-island" },
+        { "guia": "Fodor's", "url": "https://fodors.fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/things-to-do/sights/reviews/sassnitz-454949" },
+        { "guia": "Fodor's", "url": "https://fodors.fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/things-to-do/sights/reviews/kap-arkona-455721" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/germany/mecklenburg-western-pomerania/" }
+      ]
+    },
+    {
+      "id": "hu-sopron",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Rough Guides"],
+      "justificacion": "Tres guías la destacan. Lonely Planet marca la Torre del Fuego (Tűztorony) como «Top Choice»: 60 m, 116 escalones de caracol, vistas sobre la Ciudad Interior y, en el sótano, restos de la Vía del Ámbar y de la puerta romana. Además dedica a Sopron una página de destino y otra de atracciones imprescindibles. Fodor's pone la Torre del Fuego como «Fodor's Choice» en sus 8 mejores sitios de Sopron. Rough Guides destaca en su guía de Hungría Occidental el trazado medieval intacto y sus 240 edificios protegidos. No llega a 5 porque no tiene ★★★ Michelin y no encontré una cuarta guía.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/firewatch-tower/488176" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/northwestern-hungary/sopron/attractions/firewatch-tower/a/poi-sig/488176/359543" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/northwestern-hungary/sopron" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/northwestern-hungary/sopron/attractions" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/hungary/places/sopron/things-to-do/sights" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/hungary/western-hungary/" }
+      ]
+    },
+    {
+      "id": "hu-fertod",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Fodor's"],
+      "justificacion": "Fodor's tiene una reseña propia del Esterházy-kastély de Fertőd, en su sección de Austria (bosques de Viena y lago Neusiedl). Lo sitúa a unos 30 minutos al este de Sopron y lo llama el «Versalles húngaro», un palacio barroco y rococó amarillo. Destaca la sala de conciertos de tres pisos, con los conciertos del Festival Internacional Haydn en verano, y los jardines a la francesa. Además advierte que no hay que confundirlo con el Schloss Esterházy de Eisenstadt. Busqué Lonely Planet en dos búsquedas y solo salió la ficha «Top Choice» del Schloss Esterházy de Eisenstadt (Austria), que es otro palacio y no cuenta. Rough Guides no dio ninguna ficha. Es una guía, así que le toca 2.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/austria/vienna-woods-lake-neusiedler-and-the-danube-river/things-to-do/sights/reviews/esterhazy-kastely-314152480" }
+      ]
+    },
+    {
+      "id": "pl-pieniny",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Ya no se cita el POI 1609355 de Lonely Planet (Pieniny National Park). La copia que sale en la búsqueda lo cuelga de /slovakia/east-slovakia/, y su texto habla del Červený Kláštor «on the Slovak side», así que es de la guía de Eslovaquia y se queda en sk-pieniny. Para la vertiente polaca, la guía de Polonia de Lonely Planet tiene fichas propias en Niedzica, en su capítulo de los Cárpatos. Una es el castillo de Niedzica (Zamek Dunajec), la fortaleza de la antigua frontera aduanera húngara sobre el lago Czorsztyn, con su sección etnográfica del Spisz en el granero del siglo XVIII. Otra son las ruinas del castillo de Czorsztyn, en la orilla opuesta, con su exposición sobre los Pieniny y el ferry entre las dos orillas. Además, su artículo sobre actividades de montaña en los Cárpatos polacos recomienda las balsas por el Dunajec como plan de verano y destaca los balnearios de montaña como Szczawnica. Busqué Rough Guides (2 búsquedas), Frommer's (2) y artículos de Lonely Planet sobre el Dunajec y las excursiones desde Cracovia (3), y no salió ninguna página editorial sobre el descenso polaco de Sromowce Kąty a Szczawnica ni sobre las Trzy Korony. Fodor's no tiene guía editorial de Polonia. Se mantiene en 2 (una guía) con fuentes propias.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/poland/niedzica/attractions/niedzica-castle-museum/a/poi-sig/1421299/360307" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/poland/niedzica/attractions/czorsztyn-castle/a/poi-sig/1549189/360307" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/polands-playground-high-altitude-activities-in-the-carpathian-mountains" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/poland/the-carpathian-mountains/attractions" }
+      ]
+    },
+    {
+      "id": "hu-szeged",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's"],
+      "justificacion": "Tres guías le dedican contenido propio. Lonely Planet tiene una página de atracciones imprescindibles de Szeged y fichas de la Iglesia Votiva (órgano de 9.040 tubos, cúpula con frescos y subida de 287 escalones a una de las torres desde el centro de exposiciones). También tiene fichas de la Nueva Sinagoga de Lipót Baumhorn (1903), a la que llama la sinagoga más bella de Hungría, de la torre románica de San Demetrio y de la iglesia ortodoxa serbia, con un iconostasio de 70 iconos. Rough Guides la llama la ciudad más sofisticada de la Gran Llanura, a orillas del Tisza, reconstruida en estilo modernista tras la riada de 1879, y tiene ficha de su Gran Sinagoga. Frommer's le dedica una guía de destino (historia, cómo llegar en tren desde Budapest-Nyugati y qué ver) y una reseña de la Iglesia Votiva («la Madonna del abrigo de piel»). No encontré reseñas de Fodor's ni de Rick Steves. No llega a 5 porque no la encontré en listas nacionales de imprescindibles.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/southeastern-hungary/szeged/attractions" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/southeastern-hungary/szeged/attractions/votive-church/a/poi-sig/489632/359549" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/southeastern-hungary/szeged/attractions/new-synagogue/a/poi-sig/489618/359549" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/hungary/great-plain/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/hungary/great-plain/szeged/great-synagogue" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/szeged/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/szeged/attractions/votive-church/" }
+      ]
+    }
+  ]
 }
