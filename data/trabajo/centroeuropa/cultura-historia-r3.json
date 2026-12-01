@@ -1,0 +1,11 @@
+{
+  "agente": "cultura-historia",
+  "subregion": "centroeuropa",
+  "ronda": 3,
+  "estado": "parcial",
+  "notas": "Borrador inicial; búsquedas en curso.",
+  "puntajes": [
+    { "id": "cz-terezin", "puntaje": 3, "unesco": false, "justificacion": "Fortaleza del siglo XVIII convertida por los nazis en gueto y campo de tránsito: el Museo del Gueto, con los dibujos y poemas de los niños, la exposición sobre los transportes, la Pequeña Fortaleza, prisión de la Gestapo, y el crematorio con el cementerio forman el memorial creado en 1947.", "fuentes": [{ "guia": "Memorial de Terezín", "url": "https://www.pamatnik-terezin.cz/ghetto-museum" }, { "guia": "Memorial de Terezín", "url": "https://www.pamatnik-terezin.cz/small-fortress" }] },
+    { "id": "hu-sopron", "puntaje": 3, "unesco": false, "justificacion": "Una de las siete ciudades reales libres de la Hungría medieval: casi todo el casco antiguo está protegido y la Torre del Fuego (58 m) se alza sobre los restos de la muralla romana.", "fuentes": [{ "guia": "Visit Hungary", "url": "https://visithungary.com/trip/sopron-region-for-seniors---2-day" }] }
+  ]
+}
