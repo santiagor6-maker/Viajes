@@ -1,0 +1,53 @@
+{
+  "agente": "logistica-temporada",
+  "subregion": "centroeuropa",
+  "ronda": 3,
+  "estado": "completo",
+  "fecha_consulta": "2026-12-01",
+  "busquedas_usadas": 8,
+  "notas": "Ronda de huecos. (1) Logística del lugar nuevo hu-szeged, pedido en cobertura.json y pendientes-huecos.json. (2) Acceso de cz-krkonose-snezka rehecho para la base checa (Špindlerův Mlýn y Pec pod Sněžkou), como pide el hueco de duplicado de cobertura.json. El puntaje sigue en 3 porque no hay motivo para cambiarlo: se llega en bus o en tren más bus, y el teleférico depende del viento y para por mantenimiento. cobertura.json no pide correcciones de puntaje de logística. Los avisos de país (CZ y HU) son los de logistica-temporada-b.json; no se volvieron a buscar en esta ronda. Búsquedas usadas (8): 'krkonose snezka'; 'lanová dráha Sněžka Pec pod Sněžkou provoz jízdní řád'; 'Špindlerův Mlýn doprava autobus Praha Vrchlabí jak se dostat'; 'Pec pod Sněžkou doprava autobus Trutnov Praha jak se k nám dostanete'; 'pecpodsnezkou.cz doprava autobusem vlakem Trutnov'; 'MÁV Budapest-Nyugati Szeged InterCity menetidő'; 'Szeged tourism how to get to Szeged train Budapest Nyugati hours'; 'Szegedi Szabadtéri Játékok Dóm tér 2026 évad július augusztus'. Para el bus Trutnov-Pec y para el directo Praga-Pec solo salieron revendedores (Omio, GetByBus, Busbud), que no se citan. Para la duración Budapest-Szeged solo salieron revendedores y avisos de MÁV, que confirman el Napfény IC pero no el horario. El dominio mavcsoport.hu no resuelve desde esta sesión y no se pudo abrir.",
+  "avisos_pais": [
+    { "pais_iso": "CZ", "emisor": "EE. UU.", "nivel": "Level 1 - Exercise normal precautions (8-ene-2026)", "url": "https://travel.state.gov/en/international-travel/travel-advisories/czechia.html" },
+    { "pais_iso": "CZ", "emisor": "Canadá", "nivel": "Take normal security precautions; neumáticos de invierno obligatorios del 1 de noviembre al 31 de marzo", "url": "https://travel.gc.ca/destinations/czechia" },
+    { "pais_iso": "HU", "emisor": "EE. UU.", "nivel": "Level 1 - Exercise normal precautions (15-abr-2026); carteristas y tirones en Budapest", "url": "https://travel.state.gov/en/international-travel/travel-advisories/hungary.html" },
+    { "pais_iso": "HU", "emisor": "Canadá", "nivel": "Take normal security precautions; cobros abusivos en bares y restaurantes de zonas turísticas", "url": "https://travel.gc.ca/destinations/hungary?pubDate=20250529" }
+  ],
+  "puntajes": [
+    {
+      "id": "hu-szeged",
+      "puntaje": 5,
+      "mejor_epoca": [4, 5, 6, 7, 8, 9, 10],
+      "dias_sugeridos": 2,
+      "costo": "$",
+      "temporada": "Ciudad visitable todo el año. El festival al aire libre de Dóm tér (Szegedi Szabadtéri Játékok) es en verano: en 2026 fue del 4 de julio al 22 de agosto, con musicales, ópera y danza ante la Iglesia Votiva. Julio y agosto son muy calurosos.",
+      "acceso": "Tren directo Napfény InterCity de MÁV desde Budapest-Nyugati (unas 2 h 20, con salidas frecuentes durante el día); Dóm tér y el centro, a pie o en tranvía desde la estación; Ópusztaszer (unos 30 km), en coche o bus regional.",
+      "alerta": "El Napfény IC Budapest-Szeged sufre a veces retrasos de 25 a 60 min por incidencias en la vía: consultar MÁVINFORM el día del viaje. Las entradas del festival de Dóm tér tienen precio dinámico y suben cerca de la fecha.",
+      "justificacion": "Tercera ciudad de Hungría, con tren InterCity directo desde la capital, centro compacto y aviso de nivel 1. Es fácil y accesible todo el año. El verano es temporada alta por el festival y el calor aprieta, pero eso no limita el acceso. La duración de unas 2 h 20 es la del pedido de cobertura: los avisos de MÁV confirman el servicio directo, no el horario exacto.",
+      "fuentes": [
+        { "guia": "MÁV (MÁVINFORM, aviso sobre el Napfény IC Budapest-Szeged)", "url": "https://www.mavcsoport.hu/mavinform/egy-esti-napfeny-ic-menetideje-nott-0" },
+        { "guia": "Szeged Tourism (turismo oficial, Dawn of Heroes, apertura del festival de Dóm tér en 2026)", "url": "https://szegedtourism.hu/en/esemeny/dawn-of-heroes/" },
+        { "guia": "Szeged Tourism (turismo oficial, Wicked en Dóm tér, agosto de 2026)", "url": "https://szegedtourism.hu/?p=627466" },
+        { "guia": "Departamento de Estado EE. UU.", "url": "https://travel.state.gov/en/international-travel/travel-advisories/hungary.html" }
+      ]
+    },
+    {
+      "id": "cz-krkonose-snezka",
+      "puntaje": 3,
+      "mejor_epoca": [1, 2, 3, 6, 7, 8, 9],
+      "dias_sugeridos": 2,
+      "costo": "$$",
+      "temporada": "Esquí de diciembre a marzo en Špindlerův Mlýn y Pec pod Sněžkou; senderismo (Obří důl, nacimiento del Elba) de junio a septiembre. El teleférico al Sněžka funciona todo el año, pero se detiene con viento de más de 60 km/h y tiene paradas de mantenimiento en primavera y otoño (en 2026, del 2 de noviembre al 18 de diciembre).",
+      "acceso": "A Špindlerův Mlýn, bus de larga distancia 405 desde Praha-Černý Most por Jičín, Jilemnice y Vrchlabí (reforzado todo el año desde el 16 de enero de 2026), o tren a Vrchlabí y bus (13 km). A Pec pod Sněžkou, tren o bus a Trutnov y bus local. Desde Pec, teleférico de dos tramos al Sněžka por Růžová hora (unos 15 min), o subida a pie por el Obří důl.",
+      "alerta": "Viento fuerte frecuente en la cumbre: el tramo alto del teleférico se para sin previo aviso. El billete solo vale el día de compra. Neumáticos de invierno obligatorios del 1 de noviembre al 31 de marzo. En el parque nacional no se puede salir de los senderos señalizados.",
+      "justificacion": "Sin cambio de puntaje (3). Las dos bases checas tienen bus desde Praga o tren con trasbordo a bus, sin estación propia. El acceso a la cumbre depende del teleférico, sujeto al viento y a paradas de mantenimiento: hace falta planificar. El enlace en bus Trutnov-Pec solo apareció en revendedores, así que conviene confirmarlo en IDOS.",
+      "fuentes": [
+        { "guia": "PID (transporte integrado de Praga y Bohemia Central, línea 405 a Vrchlabí y Špindlerův Mlýn)", "url": "https://pid.cz/autobusova-linka-405-posili-spoje-do-bran-ceskeho-raje-a-krkonos/" },
+        { "guia": "Ayuntamiento de Špindlerův Mlýn (transporte)", "url": "https://www.mestospindleruvmlyn.cz/en/doprava" },
+        { "guia": "Lanová dráha Sněžka (operador del teleférico, tarifas y condiciones 2026)", "url": "https://www.snezkalanovka.cz/soubory/2026/2026_cenik.pdf" },
+        { "guia": "Kudy z nudy (CzechTourism, mantenimiento de otoño de los teleféricos de Krkonoše)", "url": "https://www.kudyznudy.cz/aktuality/krkonosske-lanovky-jezdi-v-omezenem-rezimu-ceka" },
+        { "guia": "VisitCzechia (CzechTourism, ruta Sněžka-Obří důl)", "url": "https://www.visitczechia.com/es-ES/Things-to-Do/Places/Summer-Sports/Hiking-and-Nordic-Walking/s-krkonose-snezka-obri-dul-walk" },
+        { "guia": "Gobierno de Canadá (neumáticos de invierno)", "url": "https://travel.gc.ca/destinations/czechia" }
+      ]
+    }
+  ]
+}
