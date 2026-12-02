@@ -3,14 +3,203 @@
  "grupo": "b",
  "ronda": 1,
  "fecha": "2026-12-02",
- "estado": "borrador",
- "alcance": "CZ (25 lugares), SK (18), HU (21) y SI (17): 81 lugares en data/lugares/europa.json. Revisión en curso.",
- "agentes": {},
- "paises": {},
- "busquedas_usadas": 23,
- "notas_borrador": [
-  "Verificadas (WebSearch): LP best-places Czechia (Olomouc 6, Kutná Hora 7, Mikulov 8), RG best-things CZ, LP best-places Hungary (Budapest, Danube Bend, Eger, Hollókő, Tokaj, Great Plain), LP best-places Slovakia (8, abril 2026), RG best-things Slovenia (Škocjan, Ptuj, Bled, Ljubljana, Piran, Vršič; Jasna no confirmado), Fodor's Choice Olomouc, Time Out Izola, Fodor's Fertőd, Michelin CZ 2025, Michelin SI 2026 (Franko 3, Milka 2), Michelin HU 2025.",
-  "No confirmadas: Rick Steves monday-night-travel/hungary (usar /europe/hungary/itinerary); NatGeo alternative winter (no menciona Tatras en el extracto); Time Out Ljubljana es premio de Creative Tourism Network; visithungary fr seniors no es acceso; ZSSK TEŽ URL.",
-  "Faltan en adrenalina: Hajdúszoboszló Aquapark (hungarospa.hu/en/aquapark, 15 toboganes, ~24 km de Hortobágy); Istralandia (istralandia.com, ~20 km de Piran/Izola, ~44 km de Škocjan); Aquapark Olomouc (aqua-olomouc.cz, en la ciudad); Salamandra Resort (slovakia.travel/en/salamandra-resort, 9-12 km de Banská Štiavnica)."
- ]
+ "estado": "completo",
+ "alcance": "CZ (25 lugares), SK (18), HU (21) y SI (17): 81 lugares en data/lugares/europa.json y sus destacados en app/europa.json. Archivos revisados, solo con ids cz-/sk-/hu-/si-: guias-expertas-b y -r3; cultura-historia-b, -r2 y -r3; naturaleza-b, -r2 y -r3; gastronomia-vino-b, -r2 y -r3; adrenalina-b, -r2 y -r3; logistica-temporada-b y -r3; curador.json, curador-ajustes.json (notas grupo_b, fusiones, guías de lugares nuevos, regiones) y cobertura.json. DE y PL los revisa el grupo a.",
+ "nota_alcance": "WebFetch no se usó: muchos dominios no están permitidos en esta sesión. Una URL cuenta como verificada si una WebSearch devolvió esa página o la misma ruta, y el extracto respalda el dato. Si la página aparece pero el extracto no menciona el lugar, figura como 'no confirmada' y no como inventada. Se usaron 37 de las 40 búsquedas.",
+ "metodo": "Con scripts se comprobó: (1) la fórmula global y el nivel de los 81 lugares, sin errores; (2) que cada puntaje final coincide con la última ronda del agente o con el ajuste del curador; solo difieren cz-ceske-budejovice naturaleza 2 (agente 1; viene de la fusión con Hluboká, correcto) y hu-fertod guías 2 (curador 0, r3 lo subió a 2 por pedido de cobertura, correcto); (3) los km de todas las entradas de adrenalina_cerca frente a las coordenadas: coinciden (±5 km) y ninguna pasa de 60 km; (4) el tope de 2 de adrenalina en monumentos: se cumple en Kutná Hora, Karlštejn, Terezín, Litomyšl, Kroměříž, Třebíč, Lednice-Valtice, Gödöllő, Pannonhalma, Fertőd, Spiš, Orava y Bojnice. Coordenadas revisadas a mano: cz-ceske-svycarsko (Pravčická brána), cz-krkonose-snezka (Pec pod Sněžkou), cz-moravsky-kras, cz-adrspach-teplice, cz-zatec, si-triglav-vrsic (paso de Vršič), si-soca-bovec, si-logarska-dolina, hu-balaton (Tihany), hu-aggtelek (Baradla), hu-hortobagy, hu-tokaj, hu-villany, sk-altos-tatras (Starý Smokovec), sk-pieniny (Červený Kláštor), sk-slovensky-raj (Podlesok), sk-poloniny (Nová Sedlica) y sk-mala-fatra. Todas son correctas. cz-sumava (48.975, 13.79) cae junto a Lenora, lejos de lo que describe el por_que (Vydra, Černé jezero), y sk-tokaj y si-ptuj usan 2 decimales. Datos de la ronda de huecos: el Museo del Salami Pick no aparece como visitable en hu-szeged (gastronomía r3 lo da por cerrado y el por_que no lo cita), y cz-krkonose-snezka ya está en la vertiente checa (Pec, Špindlerův Mlýn, Obří důl, actividades checas), sin duplicar pl-karkonosze.",
+ "criterio_fuentes_compartidas": "Igual que en britanicas-nordicos, una URL de otro agente vale solo si la página respalda el dato concreto de ese campo. En este grupo se reutilizan pocas URL entre agentes. Los casos dudosos son estos: naturaleza-b citó en r1 artículos de guías (NatGeo, Rough Guides, Lonely Planet, Frommer's) y la r2 los cambió por la web del parque casi en todos los lugares, menos en si-kranjska-gora (solo Rough Guides) y hu-visegrad (solo Fodor's). logistica-temporada cita para el acceso de sk-tokaj y sk-piestany el artículo de Lonely Planet que guias-expertas usa como guía, y para si-izola el artículo de Time Out. Ninguno de los tres trata el acceso.",
+ "verificacion_urls": {
+  "guias-expertas": {
+   "comprobadas": 15,
+   "verificadas": 11,
+   "no_confirmadas": [
+    "https://www.ricksteves.com/travel-tips/travel-classes/monday-night-travel/hungary (no aparece en la búsqueda; es la fuente de Rick Steves de hu-eger, hu-szentendre, hu-balaton y hu-pecs. Sí existen https://www.ricksteves.com/europe/hungary/itinerary, que nombra Eger, Pécs, Szentendre y Sopron, y el artículo 'Enchanting Eger')",
+    "https://www.nationalgeographic.com/travel/article/alternative-winter-experiences-in-europe-ice-climbing-camping (existe, pero el extracto habla de escalada en hielo en Italia y acampada en Finlandia y no menciona los Tatras; es la cuarta guía de sk-altos-tatras)",
+    "https://www.timeout.com/news/the-underrated-capital-named-europes-best-creative-city-destination-for-2026-031726 (existe, pero informa del premio del Creative Tourism Network, no es una recomendación de Time Out; mismo caso que Riga en britanicas-nordicos)",
+    "https://www.frommers.com/destinations/slovenia/suggested-itineraries/ (existe; el extracto no muestra Škocjan ni Postojna)"
+   ],
+   "nota": "Verificadas: LP best-places-to-visit-in-czechia (Olomouc 6.º, Kutná Hora 7.º, Mikulov 8.º), RG best-things-to-do-in-the-czech-republic (Pilsner Urquell, Šumava), LP best-places-to-visit-in-hungary (Budapest, Recodo del Danubio, Eger, Hollókő, Tokaj, Gran Llanura con Hortobágy), LP best-places-to-visit-in-slovakia (8 lugares, 14/04/2026; Ždiar dentro de la entrada de los Altos Tatras), RG best-things-to-do-in-slovenia (Škocjan, Ptuj, Bled, Liubliana, Piran, Vršič; el lago Jasna no sale en el extracto), LP best-places-to-visit-in-slovenia (Bovec, Maribor, Piran, Liubliana, Bled; Goriška Brda y Bohinj no salen en el extracto), Fodor's Olomouc (la Columna de la Trinidad es Fodor's Choice), Time Out Izola (el destino más infravalorado de Europa), la reseña de Fodor's del Esterházy-kastély de Fertőd (en la sección de Austria), la página de Fodor's del Recodo del Danubio (basílica de Esztergom, Visegrád) y el episodio de Rick Steves 'The Best of Slovenia' (Liubliana, Bled, Alpes Julianos, Soča, Piran; Predjama no figura en las descripciones). Además, LP top-things-to-do-in-czechia incluye la visita a Pilsner Urquell, que guias-expertas no cita para cz-plzen."
+  },
+  "cultura-historia": {
+   "comprobadas": 2,
+   "verificadas": 2,
+   "nota": "Verificadas: slovenia.info/en/things-to-do/culture/iconic-attractions (nombra Predjama y Ptuj; en el extracto en inglés no salen el castillo de Bled ni Piran) y los datos de Terezín. El Museo del Gueto cierra desde el 2/11/2026 por una reforma de más de dos años; mientras tanto, la historia del gueto se muestra en los barracones de Magdeburgo (ČTK, ČT24, expats.cz). Las 9 URL de UNESCO que no son la ficha del sitio se identifican por su ruta, sin búsqueda."
+  },
+  "naturaleza": {
+   "comprobadas": 2,
+   "verificadas": 2,
+   "nota": "Verificados: el cierre de la Gabrielina stezka en České Švýcarsko (npcs.cz/en/bezpecnost la da como cerrada, con la Mlýnská cesta como alternativa), coherente con lo que dicen naturaleza y el por_que, y la Edmundova soutěska. Las fuentes de la r2 son, en su mayoría, webs de parque o de turismo oficial (tnp.si, krnap.cz, npslovenskyraj.sopsr.sk, hnp.hu, anp.hu)."
+  },
+  "gastronomia-vino": {
+   "comprobadas": 3,
+   "verificadas": 3,
+   "nota": "Verificadas: guía Michelin de Chequia (presentada el 11/12/2025): Papilio con dos estrellas, Field y La Degustation mantienen la suya, y LEVITATE, ESSENS (Hlohovec) y Entrée (Olomouc) son nuevas con una. Guía Michelin de Eslovenia 2026 (junio de 2026): Hiša Franko mantiene tres estrellas y Milka dos (slovenia.info, gov.si, hisafranko.com). Guía Michelin de Hungría 2025: Stand con dos estrellas y 42 (Esztergom) con una. La guía húngara 2026 no ha salido."
+  },
+  "adrenalina": {
+   "comprobadas": 10,
+   "verificadas": 3,
+   "nota": "Verificados: rcdb.com/13221.htm (Alpesibob de Visegrád, 570 m), el cierre de la vertiente eslovena del Kanin en 2025/26, que la r2 usa bien para no acreditarlo, y el premio World Ski Awards del Krvavec (rtc-krvavec.si, STA). Las otras búsquedas buscaron actividades que faltan a 60 km o menos. Hay 4 con web oficial o de turismo oficial: Hungarospa Aquapark de Hajdúszoboszló (hungarospa.hu/en/aquapark/, 15 toboganes gigantes y zona Extreme con plataformas de 16-20 m, a unos 24 km de hu-hortobagy), Aquapark Istralandia en Brtonigla, Croacia (istralandia.com, istra.hr; a unos 20 km de si-piran y si-izola y a unos 44 km de si-skocjan), el Aquapark Olomouc, en la propia ciudad (aqua-olomouc.cz, tourism.olomouc.eu, con un tobogán exterior de 123 m y un Black Hole), y Salamandra Resort en Hodruša-Hámre (slovakia.travel/en/salamandra-resort, a 9-12 km de sk-banska-stiavnica). También salieron la pista de trineo de Bachledka en Ždiar (bachledka.skiperformance.com), que falta en sk-zdiar aunque no cambia el puntaje, la bobová dráha del Kamzík en Bratislava y el Aquathermal Senec, estos dos sin web oficial en los resultados."
+  },
+  "logistica-temporada": {
+   "comprobadas": 4,
+   "verificadas": 2,
+   "no_confirmadas": [
+    "https://visithungary.com/fr/categorie/idees-de-programmes-pour-les-seniors-des-loisirs-actifs-a-la-detente (no aparece; las páginas equivalentes de visithungary.com son itinerarios para mayores, sin datos de acceso. Es la única fuente de acceso de hu-pecs, hu-sopron, hu-villany, hu-heviz y hu-fertod)",
+    "https://www.zssk.sk/en/tatra-electric-railway-tez-and-cog-railway-oz-2/ (no aparece; sí aparece https://www.strbskepleso.sk/how-to-get-here/train)"
+   ],
+   "nota": "Verificados: el precio de 49,90 € de la entrada combinada de Postojna y Predjama en la página oficial 'Two Adventures' (es el precio rebajado; el normal es 58,90 €) y el cierre del Museo del Gueto de Terezín desde el 2/11/2026 durante más de dos años. La página oficial de entradas de Postojna avisa además de obras en el castillo de Predjama a finales de noviembre de 2026."
+  },
+  "curador": {
+   "comprobadas": 3,
+   "verificadas": 2,
+   "nota": "Verificado: no hay página de Lonely Planet del Český ráj en los resultados, lo que confirma el 0 de cz-cesky-raj. Lonely Planet sí tiene una sección de destino del Parque Nacional Malá Fatra: la ficha de la estatua de Jánošík está en https://www.lonelyplanet.com/slovakia/central-slovakia/mala-fatra-national-park/attractions/juraj-janosik-statue/a/poi-sig/1253199/360692, así que el 0 de sk-mala-fatra, puesto tras una sola búsqueda, no se sostiene. El por_que de cz-terezin presenta como visitable el Museo del Gueto, cerrado desde el 2/11/2026 durante más de dos años."
+  }
+ },
+ "agentes": {
+  "guias-expertas": {
+   "nota": 8.5,
+   "desglose": {
+    "fuentes": 1.5,
+    "exactitud": 2.0,
+    "criterio": 1.5,
+    "coherencia": 1.5,
+    "descripcion": 2.0
+   },
+   "aprobado": false,
+   "comentarios": [
+    "Fuente no confirmada: https://www.ricksteves.com/travel-tips/travel-classes/monday-night-travel/hungary no aparece. Es la prueba de Rick Steves en hu-eger, hu-szentendre, hu-balaton y hu-pecs. Sustitúyela por https://www.ricksteves.com/europe/hungary/itinerary, que nombra Eger, Pécs, Szentendre y Sopron, o por el artículo 'Enchanting Eger'. Con esa página, hu-sopron suma Rick Steves a LP, Fodor's y Rough Guides: comprueba si llega a 5 (top pick en 4 guías).",
+    "sk-altos-tatras (5): el artículo de National Geographic 'alternative winter experiences in Europe' existe, pero el extracto habla de Italia y Finlandia y no de los Tatras. Confirma que los nombra o cita otra guía (Fodor's, Bradt o Time Out). Si no hay cuarta guía, baja a 4.",
+    "Páginas regionales contadas para varios lugares: el mismo apartado 'Danube Bend' de la lista de LP y https://www.frommers.com/destinations/danube-bend/ cuentan a la vez para hu-szentendre (5), hu-visegrad (4) y hu-esztergom (4). Cita la página de cada lugar, que existe: https://www.lonelyplanet.com/hungary/the-danube-bend/esztergom, https://www.lonelyplanet.com/hungary/the-danube-bend/szentendre y https://www.fodors.com/world/europe/hungary/the-danube-bend/places/visegrad.",
+    "si-ljubljana: la URL de Time Out informa del premio del Creative Tourism Network, no es una recomendación de Time Out (es el mismo caso que Riga en britanicas-nordicos). No la cuentes. El 5 se mantiene con LP, Rick Steves, Rough Guides y NatGeo. si-postojna-predjama: las descripciones del episodio 'The Best of Slovenia' (Liubliana, Bled, Alpes Julianos, Soča, Piran) no incluyen Predjama. Cita la página de Rick Steves que trate Predjama o quítala de la justificación.",
+    "Puntaje bajo sin buscar: cz-plzen tiene 3 (Rough Guides y Fodor's Choice), pero https://www.lonelyplanet.com/articles/top-things-to-do-in-czechia incluye la visita a Pilsner Urquell. Con tres guías le corresponde 4: el global pasa de 3,8 a 4,2 y entra en los destacados de CZ en lugar de cz-ceske-svycarsko.",
+    "Datos que el extracto no confirma: el lago Jasna en la lista de Rough Guides, que es la única guía de si-kranjska-gora, y Goriška Brda y Bohinj en la lista de LP de Eslovenia, que son la única guía de si-goriska-brda y una de las cuatro de si-bohinj. Confírmalos.",
+    "Coordenadas: cz-sumava (48.975, 13.79) cae junto a Lenora, a más de 40 km de Černé jezero y del valle del Vydra que describe el por_que. Usa el centro de visitantes de Kvilda (49.019, 13.580) o Modrava. sk-tokaj (48.42, 21.7) y si-ptuj (46.42, 15.87) usan 2 decimales: usa Malá Tŕňa (48.4296, 21.6745) y la plaza de Ptuj (46.4199, 15.8701)."
+   ]
+  },
+  "cultura-historia": {
+   "nota": 8.0,
+   "desglose": {
+    "fuentes": 1.0,
+    "exactitud": 2.0,
+    "criterio": 1.5,
+    "coherencia": 1.5,
+    "descripcion": 2.0
+   },
+   "aprobado": false,
+   "comentarios": [
+    "La lección pide la ficha UNESCO del sitio. Cambia cz-praga (documents/132901 → https://whc.unesco.org/en/list/616), cz-brno (uploads/nominations/1052.pdf → /en/list/1052), cz-litomysl (uploads/nominations/901.pdf → /en/list/901), cz-kromeriz (/en/list/860/video → /en/list/860), cz-zatec (decisions/8404 → /en/list/1558), hu-budapest (document/134931 → /en/list/400), hu-tokaj (/en/soc/1986, informe de conservación → /en/list/1063), si-ljubljana (decisions/7964 y document/205702 → /en/list/1643) y sk-bardejov (document/154728 y documents/148067 → /en/list/973).",
+    "Puntajes de 3 o más con folletos o listas genéricas en lugar de la web del monumento o del turismo oficial del lugar. hu-eger (4) cita un PDF de visithungary: usa el castillo de Eger (egrivar.hu). hu-esztergom (4) y hu-szentendre (3) citan el mismo PDF de visithungary: usa la basílica (bazilika-esztergom.hu) y el Skanzen (skanzen.hu). sk-castillo-orava (3) y sk-bojnice (3) citan la lista '10 best places' de slovakia.travel: usa oravskemuzeum.sk y bojnicecastle.sk, que ya cita logística. si-bled (3), si-postojna-predjama (3) y si-piran (3) citan la página 'iconic attractions' de slovenia.info, que en el extracto solo nombra Predjama y Ptuj: usa blejski-grad.si, postojnska-jama.eu/en/predjama-castle y portoroz.si. si-soca-bovec (3) cita la página de la región: usa la del Museo de Kobarid (kobariski-muzej.si).",
+    "Coherencia: las aldeas UNESCO tienen 4 de forma automática. sk-vlkolinec (unas 45 casas de troncos, solo exteriores) tiene c4, igual que sk-bratislava (catedral de coronación, castillo, Devín), y hu-holloko tiene c4, por encima de hu-szentendre (3, con el Skanzen, las iglesias serbias y los museos) y de hu-visegrad (3, con el palacio real y la ciudadela). Deja Vlkolínec y Hollókő en 3, o sube Szentendre con fuente. Revisa también cz-zatec (4, paisaje del lúpulo) frente a Brno y Olomouc (4).",
+    "cz-terezin (r3): la justificación del 4 se apoya en el Museo del Gueto, cerrado desde el 2/11/2026 durante más de dos años. Di que la historia del gueto se muestra mientras tanto en los barracones de Magdeburgo, que ya citas, para que el 4 no dependa de un museo cerrado."
+   ]
+  },
+  "naturaleza": {
+   "nota": 9.0,
+   "desglose": {
+    "fuentes": 1.5,
+    "exactitud": 2.0,
+    "criterio": 2.0,
+    "coherencia": 1.5,
+    "descripcion": 2.0
+   },
+   "aprobado": false,
+   "comentarios": [
+    "Quedan tres puntajes de 3 o más sin la web del parque o del turismo oficial (lección de iberica-italia). si-kranjska-gora (4) solo cita Rough Guides: usa tnp.si o kranjska-gora.si (Zelenci, Planica, Jasna). hu-visegrad (3) solo cita Fodor's: usa la web del Parque Nacional Duna-Ipoly (dinpi.hu) o visithungary. sk-mala-fatra (4) cita slovensko.sk, el portal de trámites del Estado: usa npmalafatra.sopsr.sk o slovakia.travel.",
+    "Coherencia entre países: Eslovenia tiene cinco n5 (Škocjan, Bled, Triglav, Bohinj y Soča) frente a uno en Eslovaquia (Tatras), uno en Chequia (České Švýcarsko) y uno en Hungría (Aggtelek). si-bled (n5) es un lago turístico urbanizado. Su 5 viene de Vintgar y del borde del Triglav, que ya tiene n5 propio. Baja Bled a 4 o explica por qué está al nivel de los Tatras. Revisa también hu-aggtelek (5) frente a si-postojna-predjama (4) y cz-moravsky-kras (4): si el 5 es por ser sitio natural UNESCO, dilo en la justificación.",
+    "Mejoras menores: hu-balaton (4) cita visithungary y el Consejo de Europa. Añade el Parque Nacional de las Tierras Altas del Balaton (bfnp.hu), y para cz-sumava usa npsumava.cz en lugar de visitczechia."
+   ]
+  },
+  "gastronomia-vino": {
+   "nota": 9.0,
+   "desglose": {
+    "fuentes": 1.5,
+    "exactitud": 2.0,
+    "criterio": 1.5,
+    "coherencia": 2.0,
+    "descripcion": 2.0
+   },
+   "aprobado": false,
+   "comentarios": [
+    "cz-mikulov (4) cita https://en.wikipedia.org/wiki/Mikulovsk%C3%A1_wine. Wikipedia no vale como fuente: cita el Fondo del Vino (vinazmoravy.cz) o la subregión de Mikulov en la web del turismo de Mikulov.",
+    "Regiones vinícolas de 4 sin consejo regulador ni turismo oficial (lección de britanicas-nordicos con Hardanger). si-goriska-brda cita Decanter y un artículo de LP: usa brda.si o la denominación Goriška Brda. si-vipava cita Decanter, LP y la nota de prensa del premio de sumiller: usa vipavskadolina.si o la denominación Vipavska dolina.",
+    "si-skocjan (3) cita un artículo de In Your Pocket sobre la Primorska. Cita el registro de la UE (eAmbrosia) del teran PTP o del kraški pršut, o el turismo del Karst (visitkras.info).",
+    "Fuentes de 2025 que la guía de 2026 ya confirma: Hiša Franko (si-soca-bovec, 5) y Milka (si-kranjska-gora, 4) mantienen tres y dos estrellas en la guía de Eslovenia 2026 (junio de 2026). Actualiza las justificaciones y las URL a la edición de 2026: hisafranko.com/en/news/221 y el comunicado 38597 de slovenia.info."
+   ]
+  },
+  "adrenalina": {
+   "nota": 7.5,
+   "desglose": {
+    "fuentes": 1.5,
+    "exactitud": 2.0,
+    "criterio": 1.0,
+    "coherencia": 1.5,
+    "descripcion": 1.5
+   },
+   "aprobado": false,
+   "comentarios": [
+    "Actividades a 60 km o menos que faltan, todas con web oficial o de turismo oficial. (1) Hungarospa Aquapark, en Hajdúszoboszló, con 15 toboganes gigantes y la zona Extreme con plataformas de 16-20 m (https://hungarospa.hu/en/aquapark/), a unos 24 km: hu-hortobagy pasa de 1 a 3 (tope de parque). (2) Aquapark Istralandia, en Brtonigla, Croacia (https://istralandia.com, https://www.istra.hr/index.php/de/erlebnisse/meer-und-sonne/wasserparks/aquapark-istralandia), a unos 20 km: si-piran y si-izola pasan de 1 a 3, y si-skocjan, a unos 44 km, pasa de 1 a 2 o 3 según el tope que apliques a cuevas. Izola sube de global 2,3 a 2,8. (3) Aquapark Olomouc, en la propia ciudad, con un tobogán exterior de 123 m y un Black Hole (https://tourism.olomouc.eu/en/mista/aquapark-olomouc/): cz-olomouc pasa de 1 a 2 como mínimo, como Szeged con Aquapolis. (4) Salamandra Resort, estación de esquí en Hodruša-Hámre, a 9-12 km (https://slovakia.travel/en/salamandra-resort): sk-banska-stiavnica pasa de 1 a 3.",
+    "La lección dice que no se baja un puntaje sin buscar: 4 de 4 búsquedas encontraron actividades donde la justificación decía 'No se identificaron'. Vuelve a buscar en cz-plzen, cz-telc, sk-bardejov, sk-bojnice, sk-trencin, sk-piestany, hu-aggtelek y si-postojna-predjama. En sk-malokarpatska (1), la bobová dráha del Kamzík, en Bratislava, queda a unos 17 km de Pezinok (rcdb y panorama.sk; busca la web del operador) y el Aquathermal Senec a unos 15 km. Añade además la pista de trineo de Bachledka (https://bachledka.skiperformance.com/en/product/tickets/bobsleigh-track/5709/34694) en adrenalina_cerca de sk-zdiar.",
+    "Fuentes débiles: Tatranská Lomnica, Jasná y Tatralandia se acreditan con PDF de notas de prensa de 2014 y 2015 de old.tmr.sk, en unos 10 lugares de SK (sk-altos-tatras, sk-demanovska, sk-vlkolinec, sk-castillo-orava, sk-mala-fatra, sk-zdiar, sk-pieniny, sk-slovensky-raj, sk-spis-levoca). Es el mismo caso que el PDF de SkiStar en britanicas-nordicos. Cita jasna.sk, vt.sk (Tatranská Lomnica) y tatralandia.sk.",
+    "Coherencia: hu-heviz tiene 2 con un alpine coaster a 36 km, mientras hu-balaton (19-33 km), hu-holloko (31 km) y hu-villany (31 km) tienen 3 con un coaster a distancia parecida. Sube Hévíz a 3 o explica la diferencia. sk-vlkolinec tiene 4, una aldea museo que se visita por fuera, mientras hu-holloko, otra aldea UNESCO, tiene 3: aplica el mismo tope.",
+    "Notas internas en las justificaciones: 'con tope de 2' y 'con tope de 3' (r2 de cz-litomysl, cz-terezin, cz-adrspach-teplice, cz-cesky-raj, cz-ceske-svycarsko, hu-fertod, sk-spis-levoca, sk-castillo-orava, sk-pieniny, sk-mala-fatra, sk-slovensky-raj, si-triglav-vrsic y si-logarska-dolina) y 'No se identificaron ... con web oficial'. Pásalas a notas: la justificación debe describir la oferta."
+   ]
+  },
+  "logistica-temporada": {
+   "nota": 7.5,
+   "desglose": {
+    "fuentes": 1.0,
+    "exactitud": 1.5,
+    "criterio": 1.0,
+    "coherencia": 2.0,
+    "descripcion": 2.0
+   },
+   "aprobado": false,
+   "comentarios": [
+    "25 lugares citan para el acceso una página de turismo genérica, una guía o un aviso de viaje, y no el operador ni la página del lugar (lección de francia-alpes; mismo caso que se-oland en britanicas-nordicos). HU (11 de 21): hu-pecs, hu-sopron, hu-villany, hu-heviz y hu-fertod citan una categoría de visithungary sobre programas para mayores que no aparece y no trata el acceso. hu-pannonhalma cita la categoría '5 days trips'. hu-eger, hu-tokaj, hu-holloko, hu-bukk-lillafured y hu-godollo citan folletos PDF de visithungary, y Gödöllő además Time Out. Cita MÁV (mavcsoport.hu o elvira.mav-start.hu), GYSEV para Sopron, Volánbusz para Pannonhalma, Hollókő y Hévíz, BKV para el HÉV H8 a Gödöllő y el tren forestal de Lillafüred (lillafuredisiklo.hu). SK (10 de 18): sk-bratislava, sk-kosice, sk-piestany y sk-malokarpatska citan '10 tips for a city break' de slovakia.travel. sk-banska-stiavnica, sk-bardejov y sk-vlkolinec citan la página general de UNESCO de slovakia.travel, sk-trencin la de 'royal towns', sk-tokaj el artículo de LP y sk-poloniny solo avisos de viaje (gov.uk y travel.gc.ca). Cita ZSSK (zssk.sk) o cp.sk, bts.aero para el aeropuerto de Bratislava y los autobuses regionales (SAD Prešov, Arriva). CZ: cz-telc, cz-zatec y cz-litomysl citan la página general de UNESCO de visitczechia o czechtourism, que no trata el acceso: cita ČD o IDOS (idos.cz). SI: si-izola cita el artículo de Time Out: cita Arriva o izola.si.",
+    "Exactitud y vigencia: cz-terezin tiene la alerta 'El Museo del Gueto cierra desde el 2 de noviembre de 2026'. Ya está cerrado y lo estará más de dos años: añade la duración y que la historia del gueto se ve en los barracones de Magdeburgo. hu-hungaroring tiene la alerta 'Gran Premio de F1 (24-26 de julio de 2026)', que ya pasó: pon la fecha de 2027 o una fórmula general (último fin de semana de julio). si-postojna-predjama: la página oficial de entradas avisa de obras en el castillo de Predjama a finales de noviembre de 2026. Confirma si siguen y añádelo a la alerta. Los 49,90 € de la entrada combinada son el precio rebajado; el normal es 58,90 €.",
+    "sk-altos-tatras cita https://www.zssk.sk/en/tatra-electric-railway-tez-and-cog-railway-oz-2/, que no aparece en la búsqueda. Confírmala o cita https://www.strbskepleso.sk/how-to-get-here/train y el horario de ZSSK de las líneas 182, 183 y 184."
+   ]
+  },
+  "curador": {
+   "nota": 8.5,
+   "desglose": {
+    "fuentes": 2.0,
+    "exactitud": 1.5,
+    "criterio": 1.5,
+    "coherencia": 1.5,
+    "descripcion": 2.0
+   },
+   "aprobado": false,
+   "comentarios": [
+    "sk-mala-fatra quedó en guías 0 tras una sola búsqueda, pero Lonely Planet tiene sección de destino del Parque Nacional Malá Fatra, con fichas como https://www.lonelyplanet.com/slovakia/central-slovakia/mala-fatra-national-park/attractions/juraj-janosik-statue/a/poi-sig/1253199/360692. Busca la página del parque y sube a 2: el global pasa de 2,3 a 3,1 (muy recomendado).",
+    "cz-terezin: el por_que publicado presenta el Museo del Gueto, 'con los dibujos y poemas de los niños', como parte de la visita, y el museo está cerrado desde el 2/11/2026 durante más de dos años. Reescríbelo con la muestra temporal de los barracones de Magdeburgo y deja el cierre al final. si-vipava: el por_que afirma que 'Lonely Planet lo puso entre los diez mejores destinos de Europa en 2018', y tu propia nota dice que solo consta por notas de prensa de slovenia.info. Cita la fuente de LP o quita la frase. hu-hungaroring: la fecha del GP de 2026 ya pasó (ver logística).",
+    "Destacados de SK: con el tope de 2 por región, Prešov, Košice y Žilina se llenan, y los dos últimos puestos son sk-trencin (2,9) y sk-bojnice (2,8), los dos de Trenčín y de nivel 'si hay tiempo'. Fuera quedan sk-bardejov, sk-pieniny, sk-vlkolinec, sk-tokaj y sk-zdiar (3,1). Cumple la regla, pero el reparto es malo. Cobertura dijo 'SK no cambia' y no lo vio. Propón un ajuste de región como el del Recodo del Danubio: por ejemplo, separar los Tatras (Altos Tatras y Ždiar) del resto de Prešov o Liptov del resto de Žilina.",
+    "Destacados de CZ: cz-mikulov y cz-lednice-valtice, a 12 km, empatan a 4,0 y en guías (4). Entra Mikulov y queda fuera el paisaje UNESCO de Lednice-Valtice (c4 frente a c3). Si el desempate es arbitrario, conviene que entre Lednice-Valtice o que se explique. Con cz-plzen en guías 4 (ver guias-expertas), Plzeň entra en el lugar de cz-ceske-svycarsko."
+   ]
+  }
+ },
+ "paises": {
+  "CZ": {
+   "nota": 8.5,
+   "revision_pendiente": false,
+   "detalle": "Guías 9.0 (Plzeň en 3 sin buscar, coordenadas de Šumava), cultura 7.5 (5 URL de UNESCO que no son la ficha, Žatec en 4 automático, Terezín con el museo cerrado), naturaleza 9.5, gastronomía 9.0 (Mikulov con Wikipedia), adrenalina 8.0 (falta el Aquapark Olomouc, notas de 'tope'), logística 8.0 (Telč, Žatec y Litomyšl sin fuente de acceso, alerta de Terezín incompleta) y curador 8.5 (por_que de Terezín, desempate Mikulov y Lednice-Valtice)."
+  },
+  "SK": {
+   "nota": 8.1,
+   "revision_pendiente": false,
+   "detalle": "Guías 8.5 (la cuarta guía de los Tatras sin confirmar, 2 decimales en Tokaj), cultura 8.0 (Bardejov sin la ficha UNESCO, Orava y Bojnice con una lista genérica, Vlkolínec c4 igual que Bratislava), naturaleza 9.0 (Malá Fatra con slovensko.sk), gastronomía 9.5, adrenalina 7.0 (PDF de prensa de 2014-2015 de TMR en 9 lugares, falta Salamandra en Banská Štiavnica, Vlkolínec con 4), logística 6.5 (10 de 18 lugares sin operador; Poloniny solo con avisos) y curador 8.0 (Malá Fatra en guías 0, destacados con Trenčín y Bojnice)."
+  },
+  "HU": {
+   "nota": 8.1,
+   "revision_pendiente": false,
+   "detalle": "Guías 8.0 (URL de Rick Steves sin confirmar en 4 lugares; páginas del Recodo del Danubio contadas tres veces), cultura 7.5 (Budapest y Tokaj sin la ficha UNESCO, folletos PDF para Eger, Esztergom y Szentendre, Hollókő por encima de Szentendre), naturaleza 9.0 (Visegrád solo con Fodor's), gastronomía 9.5 (Szeged bien corregido, sin el museo Pick), adrenalina 7.5 (falta el Aquapark de Hajdúszoboszló en Hortobágy, Hévíz incoherente), logística 6.5 (11 de 21 lugares con páginas de visithungary que no tratan el acceso; GP de 2026 ya pasado) y curador 9.0."
+  },
+  "SI": {
+   "nota": 8.3,
+   "revision_pendiente": false,
+   "detalle": "Guías 8.5 (Time Out de Liubliana es un premio de terceros, Predjama no figura en el episodio de Rick Steves, Jasna y Brda sin confirmar), cultura 8.0 (Liubliana sin la ficha UNESCO; Bled, Postojna, Piran y Soča con páginas genéricas), naturaleza 8.5 (cinco n5, Bled; Kranjska Gora solo con Rough Guides), gastronomía 8.0 (Brda y Vipava con Decanter, Škocjan con In Your Pocket, fuentes Michelin de 2025), adrenalina 7.5 (falta Istralandia en Piran, Izola y Škocjan), logística 8.5 (Izola con Time Out, obras en Predjama) y curador 9.0 (la frase de LP 2018 en Vipava)."
+  }
+ },
+ "cobertura": "No se califica (no es uno de los 7 agentes), pero se revisó cobertura.json. Los pedidos del grupo b se aplicaron: hu-szeged nuevo (4,2), hu-sopron con guías 4 y cultura 4, hu-fertod con guías 2, cz-terezin con cultura 4 y la región Recodo del Danubio para Szentendre, Visegrád y Esztergom. El reparto de destacados en HU queda bien (Budapest, norte, sur, oeste y este). Fallo: cobertura dijo que SK no cambia y no vio que el tope por región deja como destacados dos lugares de 'si hay tiempo' de Trenčín (2,9 y 2,8) por delante de cinco lugares de 3,1 (ver curador). En SI, los 7 destacados son del oeste: cumple la regla, porque Maribor (3,8) es el octavo por puntaje.",
+ "busquedas_usadas": 37
 }

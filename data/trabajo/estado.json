@@ -1,8 +1,8 @@
 {
   "pausado": false,
   "subregion": "centroeuropa",
-  "paso": "revisor",
-  "ronda": 1,
+  "paso": "correcciones",
+  "ronda": 4,
   "orden_subregiones": [
     "iberica-italia",
     "francia-alpes",
@@ -257,6 +257,12 @@
       "subregion": "centroeuropa",
       "paso": "revisor",
       "resultado": "Respaldo: la cadena se cortó tras el curador; se lanza revisor r1 (grupos a y b). La publicación de la versión con Szeged quedó sin aprobar y sigue pendiente."
+    },
+    {
+      "fecha": "2026-12-02",
+      "subregion": "centroeuropa",
+      "paso": "revisor",
+      "resultado": "Revisor r1: ningún agente llega a 9,5 (guías 7/8,5; cultura 9/8; naturaleza 9/9; gastronomía 7,5/9; adrenalina 8/7,5; logística 8,5/7,5; curador 7/8,5). Países: DE 7,7, PL 8,3, CZ 8,5, SK 8,1, HU 8,1, SI 8,3. Se lanza fix1 de los 6 especialistas."
     }
   ],
   "ronda_revisor": 0,

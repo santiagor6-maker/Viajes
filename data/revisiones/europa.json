@@ -2028,6 +2028,304 @@
           "correcciones_posteriores": "Tras esta ronda el orquestador corrigió curar.mjs para que un especialista no borre una URL que guías-expertas cita como prueba de su puntaje (31 lugares del grupo b la habían perdido; también Venecia y Marsaxlokk), y en curador-ajustes (notas.ronda5) actualizó Calanais, Windsor (Legoland) y Liverpool (sin la URL de Avanti, 2 h 30). El resto queda como revisión pendiente."
         }
       ]
+    },
+    "centroeuropa": {
+      "rondas": [
+        {
+          "ronda": 1,
+          "fecha": "2026-12-02",
+          "agentes": {
+            "guias-expertas": {
+              "grupo_a": {
+                "nota": 7,
+                "desglose": {
+                  "fuentes": 1,
+                  "exactitud": 1.5,
+                  "criterio": 1.5,
+                  "coherencia": 1.5,
+                  "descripcion": 1.5
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "Alcance: guias-expertas-a.json (47 candidatos: DE 30, PL 17) y guias-expertas-r3.json (de-rugen y pl-pieniny). Se buscaron 9 URLs y se confirmaron 5: lonelyplanet.com/articles/best-places-to-visit-in-poland; lonelyplanet.com/articles/top-10-things-to-do-in-poland (Malbork como el mayor edificio de ladrillo del mundo y Zamość como obra maestra italianizante); roughguides.com/articles/germany-things-not-to-miss/ (Neuschwanstein); nationalgeographic.com/travel/article/best-of-the-world-2027 (la Triciudad está en la lista, con artículo propio en /travel/best-of-the-world-2027/article/gdansk-gdynia-sopot-poland); y el especial de Rick Steves sobre Polonia, que recorre Toruń y Malbork. No se confirmaron 3: (a) fodors.com/…/experiences/news/photos/ultimate-things-to-do-in-germany, en 2 búsquedas; solo sale la sección «25 Ultimate Experiences» del libro Fodor's Essential Germany; (b) la ruta ricksteves.com/watch-read-listen/read/travel-news/march-2025/poland-special; salen ricksteves.com/tv-programmers/poland y /travel-tips/travel-classes/monday-night-travel/poland-special; (c) la ruta roughguides.com/destinations/europe/germany/things-not-to-miss/, que citas en 6 lugares; solo sale la versión /articles/germany-things-not-to-miss/, y el fragmento no nombra el Zwinger.",
+                  "La URL de Fodor's «ultimate things to do» sostiene 7 lugares: de-rothenburg-ob-der-tauber, de-nuremberg, de-berchtesgaden, de-heidelberg, de-selva-negra, de-weimar y la Bóveda Verde de de-dresden. En de-nuremberg, de-heidelberg y de-weimar es una de las 3 guías del 4. Cita la URL exacta del artículo o una ficha Fodor's Choice de cada lugar (fodors.com/world/europe/germany/things-to-do/sights marca, por ejemplo, la muralla de Rothenburg). Si no la encuentras, recalcula sin ella. En pl-auschwitz-birkenau, pl-malbork y pl-torun cambia el enlace de Rick Steves por ricksteves.com/tv-programmers/poland o por la página del programa. En pl-malbork, añade lonelyplanet.com/articles/top-10-things-to-do-in-poland: es un top pick propio de LP y vale más que «su entrada de Gdańsk».",
+                  "Error de dato en las notas: «No se encontró ninguna ficha de ViaMichelin con ‘Worth the trip’ para Alemania». Sanssouci (viamichelin.com/maps/tourist-attractions/poi/potsdam-14469-58dacc993bbc) y el parque de Sanssouci tienen «Worth the trip». El tesoro de la catedral de Aquisgrán (viamichelin.pl/maps/tourist-attractions/poi/aachen-52062-b2828796111e) también lo tiene; la catedral, «Well worth the diversion». Con ★★★ + top pick en otra guía, de-potsdam pasa de 4 a 5 (global 4,6 → 5,0), y de-aquisgran de 3 a 4 o 5 (global 3,8 → 4,2-4,6). Busca ★★★ en ViaMichelin para el resto de los 4 alemanes con monumento de primera, como la Residencia de Wurzburgo, la catedral de Bamberg, el Holstentor y la Porta Nigra.",
+                  "Coherencia: de-rothenburg-ob-der-tauber tiene 5 con una ruta en coche de LP como cuarta guía, mientras de-potsdam (★★★ sin contar) tiene 4 y de-trier tiene 3 con una ficha Fodor's Choice. Aplica un mismo criterio a rutas e itinerarios. Además, en de-lubeck tú mismo dices que LP y Frommer's son «ficha de destino, no top pick»: con dos top picks (Rough Guides y Fodor's Choice) le corresponde 3, salvo que encuentres la ★★★ del Holstentor o de Santa María.",
+                  "Texto: quita las notas de proceso de las justificaciones. Por ejemplo, en de-rugen «No llega a 5: no la encontré en listas nacionales de imprescindibles ni en Rick Steves», y en pl-pieniny (r3) casi toda la justificación cuenta las búsquedas. Eso va en notas. En pl-pieniny, la justificación debe describir lo que dicen las fichas de Niedzica y Czorsztyn."
+                ]
+              },
+              "grupo_b": {
+                "nota": 8.5,
+                "desglose": {
+                  "fuentes": 1.5,
+                  "exactitud": 2,
+                  "criterio": 1.5,
+                  "coherencia": 1.5,
+                  "descripcion": 2
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "Fuente no confirmada: https://www.ricksteves.com/travel-tips/travel-classes/monday-night-travel/hungary no aparece. Es la prueba de Rick Steves en hu-eger, hu-szentendre, hu-balaton y hu-pecs. Sustitúyela por https://www.ricksteves.com/europe/hungary/itinerary, que nombra Eger, Pécs, Szentendre y Sopron, o por el artículo 'Enchanting Eger'. Con esa página, hu-sopron suma Rick Steves a LP, Fodor's y Rough Guides: comprueba si llega a 5 (top pick en 4 guías).",
+                  "sk-altos-tatras (5): el artículo de National Geographic 'alternative winter experiences in Europe' existe, pero el extracto habla de Italia y Finlandia y no de los Tatras. Confirma que los nombra o cita otra guía (Fodor's, Bradt o Time Out). Si no hay cuarta guía, baja a 4.",
+                  "Páginas regionales contadas para varios lugares: el mismo apartado 'Danube Bend' de la lista de LP y https://www.frommers.com/destinations/danube-bend/ cuentan a la vez para hu-szentendre (5), hu-visegrad (4) y hu-esztergom (4). Cita la página de cada lugar, que existe: https://www.lonelyplanet.com/hungary/the-danube-bend/esztergom, https://www.lonelyplanet.com/hungary/the-danube-bend/szentendre y https://www.fodors.com/world/europe/hungary/the-danube-bend/places/visegrad.",
+                  "si-ljubljana: la URL de Time Out informa del premio del Creative Tourism Network, no es una recomendación de Time Out (es el mismo caso que Riga en britanicas-nordicos). No la cuentes. El 5 se mantiene con LP, Rick Steves, Rough Guides y NatGeo. si-postojna-predjama: las descripciones del episodio 'The Best of Slovenia' (Liubliana, Bled, Alpes Julianos, Soča, Piran) no incluyen Predjama. Cita la página de Rick Steves que trate Predjama o quítala de la justificación.",
+                  "Puntaje bajo sin buscar: cz-plzen tiene 3 (Rough Guides y Fodor's Choice), pero https://www.lonelyplanet.com/articles/top-things-to-do-in-czechia incluye la visita a Pilsner Urquell. Con tres guías le corresponde 4: el global pasa de 3,8 a 4,2 y entra en los destacados de CZ en lugar de cz-ceske-svycarsko.",
+                  "Datos que el extracto no confirma: el lago Jasna en la lista de Rough Guides, que es la única guía de si-kranjska-gora, y Goriška Brda y Bohinj en la lista de LP de Eslovenia, que son la única guía de si-goriska-brda y una de las cuatro de si-bohinj. Confírmalos.",
+                  "Coordenadas: cz-sumava (48.975, 13.79) cae junto a Lenora, a más de 40 km de Černé jezero y del valle del Vydra que describe el por_que. Usa el centro de visitantes de Kvilda (49.019, 13.580) o Modrava. sk-tokaj (48.42, 21.7) y si-ptuj (46.42, 15.87) usan 2 decimales: usa Malá Tŕňa (48.4296, 21.6745) y la plaza de Ptuj (46.4199, 15.8701)."
+                ]
+              }
+            },
+            "cultura-historia": {
+              "grupo_a": {
+                "nota": 9,
+                "desglose": {
+                  "fuentes": 1.5,
+                  "exactitud": 2,
+                  "criterio": 2,
+                  "coherencia": 1.5,
+                  "descripcion": 2
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "Alcance: cultura-historia-a.json (47 puntajes y 6 nuevos de DE/PL) y -r2.json (24 de grupo a); -r3 no toca DE ni PL. Lo bueno: los Patrimonios Mundiales citan UNESCO, los demás citan germany.travel u oficinas de turismo, y los datos se confirmaron. Gdynia se inscribió el 27 de julio de 2026 (whc.unesco.org/en/list/1715, confirmada). Los palacios de Luis II se inscribieron en julio de 2025 (whc.unesco.org/fr/decisions/8958, confirmada). En r2 se corrigieron los 4 puntajes que en r1 no tenían fuente (Auschwitz, Varsovia, Berchtesgaden y Selva Negra). Se buscaron 3 URLs y se confirmaron las 3; la tercera, la del bien 623 de Goslar, se comenta abajo.",
+                  "Fuentes que no son la ficha del bien. de-goslar cita la evaluación del órgano consultivo (whc.unesco.org/archive/advisory_body_evaluation/623ter.pdf), cuando existe whc.unesco.org/en/list/623 (confirmada). Cita la ficha y añade la web del Rammelsberg o de la Kaiserpfalz para la visita guiada. Cambia también documentos sueltos por la ficha del bien: de-neuschwanstein (documents/219717 → whc.unesco.org/en/list/1726), de-lago-constanza (document/217536 → /en/list/974), de-lubeck (document/153083 → /en/list/272), de-colonia (document/153122 → /en/list/292), pl-torun (document/154401 → /en/list/835) y de-weimar y de-dessau (document/159771 → /en/list/729).",
+                  "Coherencia. de-phantasialand tiene cultura 3 por los palacios de Brühl, a 2 km, pero de-colonia no los cuenta y el lugar es un parque temático. O el lugar pasa a ser «Brühl: Phantasialand y palacios de Augustusburg» (decisión del curador), o la cultura de Phantasialand baja a 1 y los palacios quedan como mención. de-trier (9 monumentos romanos Patrimonio Mundial, «la Roma del Norte») tiene 4, por debajo de de-bamberg y de-weimar (5) y igual que de-rothenburg-ob-der-tauber (4, sin UNESCO). Sube Trier a 5 o justifica la diferencia con Bamberg."
+                ]
+              },
+              "grupo_b": {
+                "nota": 8,
+                "desglose": {
+                  "fuentes": 1,
+                  "exactitud": 2,
+                  "criterio": 1.5,
+                  "coherencia": 1.5,
+                  "descripcion": 2
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "La lección pide la ficha UNESCO del sitio. Cambia cz-praga (documents/132901 → https://whc.unesco.org/en/list/616), cz-brno (uploads/nominations/1052.pdf → /en/list/1052), cz-litomysl (uploads/nominations/901.pdf → /en/list/901), cz-kromeriz (/en/list/860/video → /en/list/860), cz-zatec (decisions/8404 → /en/list/1558), hu-budapest (document/134931 → /en/list/400), hu-tokaj (/en/soc/1986, informe de conservación → /en/list/1063), si-ljubljana (decisions/7964 y document/205702 → /en/list/1643) y sk-bardejov (document/154728 y documents/148067 → /en/list/973).",
+                  "Puntajes de 3 o más con folletos o listas genéricas en lugar de la web del monumento o del turismo oficial del lugar. hu-eger (4) cita un PDF de visithungary: usa el castillo de Eger (egrivar.hu). hu-esztergom (4) y hu-szentendre (3) citan el mismo PDF de visithungary: usa la basílica (bazilika-esztergom.hu) y el Skanzen (skanzen.hu). sk-castillo-orava (3) y sk-bojnice (3) citan la lista '10 best places' de slovakia.travel: usa oravskemuzeum.sk y bojnicecastle.sk, que ya cita logística. si-bled (3), si-postojna-predjama (3) y si-piran (3) citan la página 'iconic attractions' de slovenia.info, que en el extracto solo nombra Predjama y Ptuj: usa blejski-grad.si, postojnska-jama.eu/en/predjama-castle y portoroz.si. si-soca-bovec (3) cita la página de la región: usa la del Museo de Kobarid (kobariski-muzej.si).",
+                  "Coherencia: las aldeas UNESCO tienen 4 de forma automática. sk-vlkolinec (unas 45 casas de troncos, solo exteriores) tiene c4, igual que sk-bratislava (catedral de coronación, castillo, Devín), y hu-holloko tiene c4, por encima de hu-szentendre (3, con el Skanzen, las iglesias serbias y los museos) y de hu-visegrad (3, con el palacio real y la ciudadela). Deja Vlkolínec y Hollókő en 3, o sube Szentendre con fuente. Revisa también cz-zatec (4, paisaje del lúpulo) frente a Brno y Olomouc (4).",
+                  "cz-terezin (r3): la justificación del 4 se apoya en el Museo del Gueto, cerrado desde el 2/11/2026 durante más de dos años. Di que la historia del gueto se muestra mientras tanto en los barracones de Magdeburgo, que ya citas, para que el 4 no dependa de un museo cerrado."
+                ]
+              }
+            },
+            "naturaleza": {
+              "grupo_a": {
+                "nota": 9,
+                "desglose": {
+                  "fuentes": 1.5,
+                  "exactitud": 2,
+                  "criterio": 2,
+                  "coherencia": 2,
+                  "descripcion": 1.5
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "Alcance: naturaleza-a.json (47 puntajes y 8 nuevos), -r2.json (15 de grupo a, incluida la subida de de-neuschwanstein a 3); -r3 no toca DE ni PL. Lo bueno: casi todo se cita con webs de parques nacionales (bdpn.gov.pl, pngs.gov.pl, mueritz-nationalpark.de, nationalpark-bayerischer-wald), con datos concretos y correctos, como el Brocken (1141 m), la Bastei (194 m sobre el Elba), Morskie Oko y la duna de Łącka. La escala es coherente entre parques (Berchtesgaden, Garmisch, Rügen, Suiza Sajona, Tatras, Słowiński y Białowieża en 5; Selva Negra, Harz, Bosque Bávaro, Karkonosze y Bieszczady en 4). Se buscaron 3 URLs: nationalpark-hainich.de/en/national-park/unesco-world-heritage-site.html, confirmada; la ficha de Morskie Oko de zakopane.pl, confirmada en su versión inglesa; y spn.gov.pl (Stara Łeba–Wydma Łącka), que no apareció, aunque el trazado lo confirma el listado de senderos de Smołdzino.",
+                  "Fuentes débiles en puntajes de 4: pl-pieniny cita solo la portada del archivo del parque (archiwum.pieninypn.pl/). Cita la ficha de las Trzy Korony o del desfiladero del Dunajec en pieninypn.pl. pl-lagos-masurianos cita un artículo general de verano de poland.travel; cita mazury.travel o la ficha regional de la Ruta de los Grandes Lagos.",
+                  "Texto: en de-valle-del-rin, «Es Patrimonio Mundial como paisaje cultural, así que no se marca como natural» es una nota interna (es la misma lección que en britanicas-nordicos). Va en notas."
+                ]
+              },
+              "grupo_b": {
+                "nota": 9,
+                "desglose": {
+                  "fuentes": 1.5,
+                  "exactitud": 2,
+                  "criterio": 2,
+                  "coherencia": 1.5,
+                  "descripcion": 2
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "Quedan tres puntajes de 3 o más sin la web del parque o del turismo oficial (lección de iberica-italia). si-kranjska-gora (4) solo cita Rough Guides: usa tnp.si o kranjska-gora.si (Zelenci, Planica, Jasna). hu-visegrad (3) solo cita Fodor's: usa la web del Parque Nacional Duna-Ipoly (dinpi.hu) o visithungary. sk-mala-fatra (4) cita slovensko.sk, el portal de trámites del Estado: usa npmalafatra.sopsr.sk o slovakia.travel.",
+                  "Coherencia entre países: Eslovenia tiene cinco n5 (Škocjan, Bled, Triglav, Bohinj y Soča) frente a uno en Eslovaquia (Tatras), uno en Chequia (České Švýcarsko) y uno en Hungría (Aggtelek). si-bled (n5) es un lago turístico urbanizado. Su 5 viene de Vintgar y del borde del Triglav, que ya tiene n5 propio. Baja Bled a 4 o explica por qué está al nivel de los Tatras. Revisa también hu-aggtelek (5) frente a si-postojna-predjama (4) y cz-moravsky-kras (4): si el 5 es por ser sitio natural UNESCO, dilo en la justificación.",
+                  "Mejoras menores: hu-balaton (4) cita visithungary y el Consejo de Europa. Añade el Parque Nacional de las Tierras Altas del Balaton (bfnp.hu), y para cz-sumava usa npsumava.cz en lugar de visitczechia."
+                ]
+              }
+            },
+            "gastronomia-vino": {
+              "grupo_a": {
+                "nota": 7.5,
+                "desglose": {
+                  "fuentes": 1.5,
+                  "exactitud": 1.5,
+                  "criterio": 2,
+                  "coherencia": 1,
+                  "descripcion": 1.5
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "Alcance: gastronomia-vino-a.json (47 puntajes y 3 nuevos) y -r2.json (27 de grupo a); -r3 no toca DE ni PL. Lo bueno: fichas de la Guía Michelin, IGP y DOP de la UE (Lebkuchen, Stollen, Schinken, oscypek, rogal) y webs de bodegas. Se buscaron 3 URLs y se confirmaron las 3: la lista de estrellas de Polonia 2026 (guide.michelin.com/pl/en/article/michelin-guide-ceremony/the-full-list-of-michelin-star-restaurants-in-poland; Bottiglieria 1881 sigue con dos y BABA gana la primera), la tercera estrella de L.A. Jordan en junio de 2026 (tageskarte.io, 12 triestrellados en Alemania) y las tres estrellas de la Schwarzwaldstube.",
+                  "Incoherencia grave en la escala de alta cocina. de-deidesheim tiene 5 con un solo triestrellado (L.A. Jordan), pero de-munich tiene 4 con JAN, de Jan Hartwig, triestrellado desde 2023 y confirmado en 2026 (guide.michelin.com/de/de/bayern/mnchen/restaurant/jan-1204321), y con un segundo tres estrellas en la ciudad según la prensa de la guía 2026. Tu justificación solo nombra Tantris (dos estrellas). de-berlin (Rutz, tres estrellas, y unos 20 estrellados) tiene 4. de-hamburgo (The Table, tres estrellas) tiene 4. Y de-baiersbronn tenía 4 con la Schwarzwaldstube, sin contar el Restaurant Bareiss, que también mantiene tres estrellas en 2026. Fija una regla única (por ejemplo: un tres estrellas en el lugar o a menos de 15 km = 5) y aplícala: Múnich, Berlín y Hamburgo a 5, o Deidesheim a 4. La Selva Negra, que absorbió Baiersbronn, debe subir a 5 si se mantiene la regla.",
+                  "Faltan datos de la propia guía 2026. Muga (Poznań) y Giewont (Kościelisko, a unos 4 km de Zakopane; guide.michelin.com/pl/en/malopolskie/koscielisko_2378757/restaurant/giewont) figuran con estrella. Confirma que la mantienen en 2026 y úsalos en pl-poznan y pl-zakopane-tatras, como hiciste con Arco en pl-gdansk.",
+                  "Fuentes débiles: en de-colonia y de-frankfurt, la IGP se cita con copias de reglamentos en legislation.gov.uk; usa eur-lex.europa.eu o el registro eAmbrosia. de-frankfurt cita además una noticia de familie.journal-frankfurt.de. de-bamberg cita la noticia de infranken.de sobre National Geographic; usa la ficha de Schlenkerla o el turismo de Bamberg. de-lago-constanza cita vol.at; cita la ficha Michelin de Ophelia. de-europa-park cita hogapage.de; cita la ficha Michelin de Ammolite.",
+                  "Texto: las coletillas «Algo de interés.», «Poca oferta.» y «Poco interés gastronómico» aparecen en 27 justificaciones de DE/PL (de-neuschwanstein, de-garmisch-zugspitze, de-rugen, pl-malbork, pl-zamosc, de-harz, pl-wolin, entre otras). Es la misma lección que en britanicas-nordicos: sustitúyelas por el producto o el dato concreto, o deja solo la frase descriptiva."
+                ]
+              },
+              "grupo_b": {
+                "nota": 9,
+                "desglose": {
+                  "fuentes": 1.5,
+                  "exactitud": 2,
+                  "criterio": 1.5,
+                  "coherencia": 2,
+                  "descripcion": 2
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "cz-mikulov (4) cita https://en.wikipedia.org/wiki/Mikulovsk%C3%A1_wine. Wikipedia no vale como fuente: cita el Fondo del Vino (vinazmoravy.cz) o la subregión de Mikulov en la web del turismo de Mikulov.",
+                  "Regiones vinícolas de 4 sin consejo regulador ni turismo oficial (lección de britanicas-nordicos con Hardanger). si-goriska-brda cita Decanter y un artículo de LP: usa brda.si o la denominación Goriška Brda. si-vipava cita Decanter, LP y la nota de prensa del premio de sumiller: usa vipavskadolina.si o la denominación Vipavska dolina.",
+                  "si-skocjan (3) cita un artículo de In Your Pocket sobre la Primorska. Cita el registro de la UE (eAmbrosia) del teran PTP o del kraški pršut, o el turismo del Karst (visitkras.info).",
+                  "Fuentes de 2025 que la guía de 2026 ya confirma: Hiša Franko (si-soca-bovec, 5) y Milka (si-kranjska-gora, 4) mantienen tres y dos estrellas en la guía de Eslovenia 2026 (junio de 2026). Actualiza las justificaciones y las URL a la edición de 2026: hisafranko.com/en/news/221 y el comunicado 38597 de slovenia.info."
+                ]
+              }
+            },
+            "adrenalina": {
+              "grupo_a": {
+                "nota": 8,
+                "desglose": {
+                  "fuentes": 1.5,
+                  "exactitud": 2,
+                  "criterio": 1.5,
+                  "coherencia": 1.5,
+                  "descripcion": 1.5
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "Alcance: adrenalina-a.json (47 puntajes y 5 nuevos) y -r2.json (27 de grupo a); -r3 no toca DE ni PL. Todas las distancias coinciden con las coordenadas y ninguna pasa de 60 km. El tope de 2 en monumentos se aplica bien (Neuschwanstein, Auschwitz, Zollverein, Świdnica). Se buscaron 2 URLs y se confirmaron las 2: harzdrenalin.de/en/ (Megazipline, GigaSwing, Titan RT) y la página de la Eisbachwelle en muenchen.de; el ayuntamiento volvió a permitir el surf el 8 de mayo de 2026, como dices en r2.",
+                  "Regla de 60 km: lugares en 1 o en tope que tienen oferta oficial a mano. de-berlin (1, «sin parques ni operadores a 60 km»): Tropical Islands, el gran parque acuático cubierto, está a unos 58 km (tropical-islands.de/en/water-park-berlin). Con tu escala le corresponde 2 (borde del radio), y Varsovia tiene 3 con Suntago. de-harz (3, «parque que se recorre a pie, con tope de 3»): el tope no aplica, porque a unos 8 km del Brocken está la estación de esquí del Wurmberg, con el bikepark de Braunlage (en.braunlage.de/poi/skiing-area-wurmberg, en.harzinfo.de/poi/bikepark-braunlage). Súbelo a 4. de-zollverein: «no se verificó la web oficial» de Movie Park Germany, a 16 km. La web sale en la primera búsqueda (movieparkgermany.de/en/erlebnisse/attraktionen/star-trek-operation-enterprise). Lístalo; el puntaje sigue en 2 por el tope. de-wurzburg y de-rothenburg-ob-der-tauber (1): el Freizeit-Land Geiselwind queda a unos 37 y 48 km. Busca su web oficial y, si la confirmas, ponlos en 2.",
+                  "Coherencia: de-quedlinburg tiene 4 por Harzdrenalin a 18 km, pero de-harz tiene 3 con la misma actividad a 20 km. Con el Wurmberg, el Harz debe quedar en 4 o más. de-munich (4) se apoya en la Eisbachwelle, que el ayuntamiento reabrió solo para surfistas con experiencia, y en el Eiskanal de Augsburgo, a 54 km, en el borde del radio. Para un viajero corriente eso es un 3, como Dresde. Bájalo a 3 o cita una actividad de primer nivel a 30 km o menos.",
+                  "Fuentes desfasadas: en pl-zakopane-tatras y pl-pieniny, Tatranská Lomnica, Tatralandia y Jasná se citan con notas de prensa en PDF de 2014 y 2015 de old.tmr.sk. Cita las webs actuales (vt.sk o tatry.sk, tatralandia.sk, jasna.sk). El Eiskanal de Augsburgo se cita con un folleto de 2023. El Großer Arber se cita con una página de accesibilidad de bavaria.travel; cita arber.de. de-sylt cita la página de un evento (surf cups); cita una escuela de kitesurf o de surf de Westerland.",
+                  "Texto: frases como «Parque nacional que se recorre a pie, con tope de 3» (de-harz, pl-pieniny, pl-gory-stolowe), «Iglesia de madera, con tope de 2» (pl-swidnica) o «no se verificó su web oficial, así que no se lista» (de-zollverein) explican la regla o el proceso. Van en notas; la justificación describe la oferta."
+                ]
+              },
+              "grupo_b": {
+                "nota": 7.5,
+                "desglose": {
+                  "fuentes": 1.5,
+                  "exactitud": 2,
+                  "criterio": 1,
+                  "coherencia": 1.5,
+                  "descripcion": 1.5
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "Actividades a 60 km o menos que faltan, todas con web oficial o de turismo oficial. (1) Hungarospa Aquapark, en Hajdúszoboszló, con 15 toboganes gigantes y la zona Extreme con plataformas de 16-20 m (https://hungarospa.hu/en/aquapark/), a unos 24 km: hu-hortobagy pasa de 1 a 3 (tope de parque). (2) Aquapark Istralandia, en Brtonigla, Croacia (https://istralandia.com, https://www.istra.hr/index.php/de/erlebnisse/meer-und-sonne/wasserparks/aquapark-istralandia), a unos 20 km: si-piran y si-izola pasan de 1 a 3, y si-skocjan, a unos 44 km, pasa de 1 a 2 o 3 según el tope que apliques a cuevas. Izola sube de global 2,3 a 2,8. (3) Aquapark Olomouc, en la propia ciudad, con un tobogán exterior de 123 m y un Black Hole (https://tourism.olomouc.eu/en/mista/aquapark-olomouc/): cz-olomouc pasa de 1 a 2 como mínimo, como Szeged con Aquapolis. (4) Salamandra Resort, estación de esquí en Hodruša-Hámre, a 9-12 km (https://slovakia.travel/en/salamandra-resort): sk-banska-stiavnica pasa de 1 a 3.",
+                  "La lección dice que no se baja un puntaje sin buscar: 4 de 4 búsquedas encontraron actividades donde la justificación decía 'No se identificaron'. Vuelve a buscar en cz-plzen, cz-telc, sk-bardejov, sk-bojnice, sk-trencin, sk-piestany, hu-aggtelek y si-postojna-predjama. En sk-malokarpatska (1), la bobová dráha del Kamzík, en Bratislava, queda a unos 17 km de Pezinok (rcdb y panorama.sk; busca la web del operador) y el Aquathermal Senec a unos 15 km. Añade además la pista de trineo de Bachledka (https://bachledka.skiperformance.com/en/product/tickets/bobsleigh-track/5709/34694) en adrenalina_cerca de sk-zdiar.",
+                  "Fuentes débiles: Tatranská Lomnica, Jasná y Tatralandia se acreditan con PDF de notas de prensa de 2014 y 2015 de old.tmr.sk, en unos 10 lugares de SK (sk-altos-tatras, sk-demanovska, sk-vlkolinec, sk-castillo-orava, sk-mala-fatra, sk-zdiar, sk-pieniny, sk-slovensky-raj, sk-spis-levoca). Es el mismo caso que el PDF de SkiStar en britanicas-nordicos. Cita jasna.sk, vt.sk (Tatranská Lomnica) y tatralandia.sk.",
+                  "Coherencia: hu-heviz tiene 2 con un alpine coaster a 36 km, mientras hu-balaton (19-33 km), hu-holloko (31 km) y hu-villany (31 km) tienen 3 con un coaster a distancia parecida. Sube Hévíz a 3 o explica la diferencia. sk-vlkolinec tiene 4, una aldea museo que se visita por fuera, mientras hu-holloko, otra aldea UNESCO, tiene 3: aplica el mismo tope.",
+                  "Notas internas en las justificaciones: 'con tope de 2' y 'con tope de 3' (r2 de cz-litomysl, cz-terezin, cz-adrspach-teplice, cz-cesky-raj, cz-ceske-svycarsko, hu-fertod, sk-spis-levoca, sk-castillo-orava, sk-pieniny, sk-mala-fatra, sk-slovensky-raj, si-triglav-vrsic y si-logarska-dolina) y 'No se identificaron ... con web oficial'. Pásalas a notas: la justificación debe describir la oferta."
+                ]
+              }
+            },
+            "logistica-temporada": {
+              "grupo_a": {
+                "nota": 8.5,
+                "desglose": {
+                  "fuentes": 1,
+                  "exactitud": 2,
+                  "criterio": 1.5,
+                  "coherencia": 2,
+                  "descripcion": 2
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "Alcance: logistica-temporada-a.json (69 entradas de DE/PL y 6 avisos de país); -r3 no toca DE ni PL. Lo bueno: todos los campos completos; avisos de EE. UU., Reino Unido y Canadá por país; alertas útiles y concretas (entradas con franja horaria de Neuschwanstein, pases nominativos de Auschwitz, e-billetes de aparcamiento de Morskie Oko, seguros de alquiler en el Nürburgring, frontera con Bielorrusia en Białowieża); meses sensatos (Zakopane y Karkonosze con enero y febrero por el esquí). Se buscaron 4 URLs y se confirmaron 3: zamek.malbork.pl/en/opening-hours/ (temporada hasta el 25.04.2027 y última entrada de la ruta histórica a las 12:45, como dice el lugar), tpn.pl/zwiedzaj/e-bilety y la nota de PKP Intercity del horario 2026/2027. No apareció el horario de invierno 2026-2027 de HSB (solo el de 2025/2026). La tarifa de ida y vuelta al Brocken (65 €) sí coincide.",
+                  "Fuentes que no respaldan el acceso que citan. bahn.de/strecke/berlin se cita para de-rugen, de-potsdam y de-dessau. bahn.de/strecke/hamburg se cita para de-stralsund, de-lubeck y de-bremen; /strecke/heidelberg para de-deidesheim; /strecke/koeln para de-aquisgran; la conexión München–Nürnberg para de-regensburg; y el horario de HSB para el tren regional de de-goslar y de-quedlinburg. Cita la página de DB o del operador regional del tramo concreto, o la página «Anreise» del turismo oficial: ruegen.de, potsdam.de, luebeck-tourismus.de, bremen.eu, deutsche-weinstrasse.de, aachen-tourismus.de, regensburg.de y goslar.de.",
+                  "En PL, la nota de prensa nacional de PKP Intercity sostiene sola el acceso de pl-torun, pl-lublin, pl-zamosc, pl-wolin, pl-lagos-masurianos, pl-zielona-gora y pl-karkonosze. PKP publica una nota por voivodato (confirmada): rozklad-jazdy-2026/2027-dla-wojewodztwa-kujawsko-pomorskiego, -lubelskiego, -zachodniopomorskiego y -dolnoslaskiego. Cita la que corresponda y, para el tramo final, el turismo oficial: el bus a Karpacz (karpacz.pl), el bus o tren de Lublin a Zamość y los barcos de Żegluga Mazurska. pl-biebrza solo cita el FCDO: añade la página de acceso del parque (biebrza.org.pl). pl-peninsula-de-hel cita el horario 2025/2026; cámbialo por el de Pomerania 2026/2027."
+                ]
+              },
+              "grupo_b": {
+                "nota": 7.5,
+                "desglose": {
+                  "fuentes": 1,
+                  "exactitud": 1.5,
+                  "criterio": 1,
+                  "coherencia": 2,
+                  "descripcion": 2
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "25 lugares citan para el acceso una página de turismo genérica, una guía o un aviso de viaje, y no el operador ni la página del lugar (lección de francia-alpes; mismo caso que se-oland en britanicas-nordicos). HU (11 de 21): hu-pecs, hu-sopron, hu-villany, hu-heviz y hu-fertod citan una categoría de visithungary sobre programas para mayores que no aparece y no trata el acceso. hu-pannonhalma cita la categoría '5 days trips'. hu-eger, hu-tokaj, hu-holloko, hu-bukk-lillafured y hu-godollo citan folletos PDF de visithungary, y Gödöllő además Time Out. Cita MÁV (mavcsoport.hu o elvira.mav-start.hu), GYSEV para Sopron, Volánbusz para Pannonhalma, Hollókő y Hévíz, BKV para el HÉV H8 a Gödöllő y el tren forestal de Lillafüred (lillafuredisiklo.hu). SK (10 de 18): sk-bratislava, sk-kosice, sk-piestany y sk-malokarpatska citan '10 tips for a city break' de slovakia.travel. sk-banska-stiavnica, sk-bardejov y sk-vlkolinec citan la página general de UNESCO de slovakia.travel, sk-trencin la de 'royal towns', sk-tokaj el artículo de LP y sk-poloniny solo avisos de viaje (gov.uk y travel.gc.ca). Cita ZSSK (zssk.sk) o cp.sk, bts.aero para el aeropuerto de Bratislava y los autobuses regionales (SAD Prešov, Arriva). CZ: cz-telc, cz-zatec y cz-litomysl citan la página general de UNESCO de visitczechia o czechtourism, que no trata el acceso: cita ČD o IDOS (idos.cz). SI: si-izola cita el artículo de Time Out: cita Arriva o izola.si.",
+                  "Exactitud y vigencia: cz-terezin tiene la alerta 'El Museo del Gueto cierra desde el 2 de noviembre de 2026'. Ya está cerrado y lo estará más de dos años: añade la duración y que la historia del gueto se ve en los barracones de Magdeburgo. hu-hungaroring tiene la alerta 'Gran Premio de F1 (24-26 de julio de 2026)', que ya pasó: pon la fecha de 2027 o una fórmula general (último fin de semana de julio). si-postojna-predjama: la página oficial de entradas avisa de obras en el castillo de Predjama a finales de noviembre de 2026. Confirma si siguen y añádelo a la alerta. Los 49,90 € de la entrada combinada son el precio rebajado; el normal es 58,90 €.",
+                  "sk-altos-tatras cita https://www.zssk.sk/en/tatra-electric-railway-tez-and-cog-railway-oz-2/, que no aparece en la búsqueda. Confírmala o cita https://www.strbskepleso.sk/how-to-get-here/train y el horario de ZSSK de las líneas 182, 183 y 184."
+                ]
+              }
+            },
+            "curador": {
+              "grupo_a": {
+                "nota": 7,
+                "desglose": {
+                  "fuentes": 1.5,
+                  "exactitud": 1,
+                  "criterio": 1.5,
+                  "coherencia": 1.5,
+                  "descripcion": 1.5
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "Alcance: los 67 lugares de DE y PL en data/lugares/europa.json, curador.json, curador-ajustes.json (grupo_a, guías de los nuevos y por_que) y los destacados de app/europa.json. La fórmula global y el nivel son correctos en los 67. Lo bueno: no se usaron foros, revendedores ni nonprod.lonelyplanet.com; se confirmaron Dessau en Best in Travel 2027 de Lonely Planet (tageskarte.io y Euronews) y la página de Frommer's de Deidesheim (frommers.com/destinations/worms/driving-tours/, que la llama la mejor base para catar vino); la fusión de Baiersbronn con la Selva Negra está bien justificada.",
+                  "Guías en 0 o 2 sin agotar una búsqueda sencilla. de-goslar se quedó en 0 «tras 3 búsquedas (LP, Fodor's, Rick Steves)», pero Frommer's tiene frommers.com/destinations/goslar/things-to-do/ (confirmada): 2, con global 2,4 → 3,2. de-bremen tiene 2 (solo Fodor's), pero Frommer's tiene frommers.com/destinations/bremen/attractions/overview (confirmada): 3, con global 3,4 → 3,8. de-deidesheim tiene 2 (Frommer's), pero Fodor's tiene «Driving the German Wine Road» (fodors.fodors.com/world/europe/germany/the-pfalz-and-rhine-terrace/experiences/driving-the-german-wine-road-110698930): si nombra Deidesheim, 3, con global 3,7 → 4,1. pl-wolin cita la URL canónica con la etiqueta «copia en CDN de la ficha»: corrige la etiqueta.",
+                  "Coordenadas: en notas dices «Coordenadas de DE y PL revisadas: coherentes con el nombre; no hizo falta corregir ninguna», pero 18 lugares tienen 2 o 3 decimales. En DE: de-berlin (52.52, 13.405), de-valle-del-rin (lng 7.714), de-heidelberg (lng 8.71), de-suiza-sajona (50.962, 14.073), de-europa-park (48.266, 7.722), de-hainich (51.079, 10.504), de-phantasialand (50.799, 6.879), de-goslar (lat 51.906) y de-heide-park (53.025, 9.87). En PL: pl-slowinski (54.742, 17.483), pl-bialowieza (lat 52.7), pl-torun (53.01, 18.605), pl-lagos-masurianos (53.803, 21.57), pl-karkonosze (50.777, 15.748), pl-bieszczady (49.105, 22.65), pl-lublin (51.248, 22.568), pl-biebrza (53.48, 22.646) y pl-energylandia (49.999, 19.412). Corrígelas con 4 decimales al re-curar (Bastei, Thiemsburg, duna de Łącka, Mikołajki, Ustrzyki Górne, Osowiec...).",
+                  "Errores en por_que. pl-zielona-gora: «la región vinícola más septentrional de Europa» es falso. Hay viñedos comerciales más al norte en Inglaterra, Dinamarca, Suecia y en el norte de la propia Polonia. Quítalo o di «la principal región vinícola de Polonia». de-deidesheim: «la primera ruta enológica oficial del mundo (1935)» no está respaldado por ninguna fuente citada; escribe «la ruta del vino más antigua de Alemania (1935)» o cita la fuente. de-munich: «se surfea la ola de la Eisbachwelle» debe decir que el surf se reabrió en mayo de 2026 solo para surfistas con experiencia; para el resto es para mirar.",
+                  "Coherencia heredada que el curador debe resolver al re-curar: de-selva-negra, que absorbió Baiersbronn, conserva gastronomía 4 aunque reúne dos triestrellados (Schwarzwaldstube y Bareiss), mientras de-deidesheim tiene 5 con uno. Aplica la regla que fije gastronomia-vino; con 5, el global de la Selva Negra pasa de 4,4 a unos 4,9. de-phantasialand mantiene cultura 3 por los palacios de Brühl sin fusionarlos: o se fusionan en el lugar (2 km, menos de 15) o se quita esa cultura.",
+                  "Destacados. PL está bien repartido. En DE, el ajuste de Franconia sigue el precedente de Escocia y Leinster y cumple el tope, pero Baviera queda con 5 de 15 destacados (Múnich, Berchtesgaden, Neuschwanstein, Bamberg y Rothenburg), mientras Lübeck, Leipzig y Heidelberg (4,2) quedan fuera y Renania-Palatinado mete su segundo lugar (Valle del Mosela, 4,3). Tras los cambios de guías (de-potsdam 5,0 y de-aquisgran 4,2-4,6), vuelve a simular los destacados. Si Aquisgrán entra, comprueba que el reparto no dependa solo del corte entre 4,2 y 4,3."
+                ]
+              },
+              "grupo_b": {
+                "nota": 8.5,
+                "desglose": {
+                  "fuentes": 2,
+                  "exactitud": 1.5,
+                  "criterio": 1.5,
+                  "coherencia": 1.5,
+                  "descripcion": 2
+                },
+                "aprobado": false,
+                "comentarios": [
+                  "sk-mala-fatra quedó en guías 0 tras una sola búsqueda, pero Lonely Planet tiene sección de destino del Parque Nacional Malá Fatra, con fichas como https://www.lonelyplanet.com/slovakia/central-slovakia/mala-fatra-national-park/attractions/juraj-janosik-statue/a/poi-sig/1253199/360692. Busca la página del parque y sube a 2: el global pasa de 2,3 a 3,1 (muy recomendado).",
+                  "cz-terezin: el por_que publicado presenta el Museo del Gueto, 'con los dibujos y poemas de los niños', como parte de la visita, y el museo está cerrado desde el 2/11/2026 durante más de dos años. Reescríbelo con la muestra temporal de los barracones de Magdeburgo y deja el cierre al final. si-vipava: el por_que afirma que 'Lonely Planet lo puso entre los diez mejores destinos de Europa en 2018', y tu propia nota dice que solo consta por notas de prensa de slovenia.info. Cita la fuente de LP o quita la frase. hu-hungaroring: la fecha del GP de 2026 ya pasó (ver logística).",
+                  "Destacados de SK: con el tope de 2 por región, Prešov, Košice y Žilina se llenan, y los dos últimos puestos son sk-trencin (2,9) y sk-bojnice (2,8), los dos de Trenčín y de nivel 'si hay tiempo'. Fuera quedan sk-bardejov, sk-pieniny, sk-vlkolinec, sk-tokaj y sk-zdiar (3,1). Cumple la regla, pero el reparto es malo. Cobertura dijo 'SK no cambia' y no lo vio. Propón un ajuste de región como el del Recodo del Danubio: por ejemplo, separar los Tatras (Altos Tatras y Ždiar) del resto de Prešov o Liptov del resto de Žilina.",
+                  "Destacados de CZ: cz-mikulov y cz-lednice-valtice, a 12 km, empatan a 4,0 y en guías (4). Entra Mikulov y queda fuera el paisaje UNESCO de Lednice-Valtice (c4 frente a c3). Si el desempate es arbitrario, conviene que entre Lednice-Valtice o que se explique. Con cz-plzen en guías 4 (ver guias-expertas), Plzeň entra en el lugar de cz-ceske-svycarsko."
+                ]
+              }
+            }
+          },
+          "paises": {
+            "DE": {
+              "nota": 7.7,
+              "revision_pendiente": false,
+              "comentario": "Promedio de los 7 agentes: 8,0. Baja porque DE concentra los fallos de más peso. Guías: ViaMichelin se declaró sin ★★★ en Alemania y Sanssouci y el tesoro de Aquisgrán las tienen (Potsdam y Aquisgrán infravalorados); Goslar en 0 y Bremen en 2 con Frommer's a una búsqueda; la URL de Fodor's «ultimate things to do», que sostiene 7 lugares, no apareció. Gastronomía: Deidesheim en 5 con un triestrellado frente a Múnich (JAN), Berlín (Rutz), Hamburgo (The Table) y la Selva Negra (Schwarzwaldstube y Bareiss) en 4. Adrenalina: Berlín en 1 con Tropical Islands a 58 km; el Harz con el tope de 3 mal aplicado (Wurmberg a 8 km) y por debajo de Quedlinburg; Múnich en 4 con la Eisbachwelle, que es solo para surfistas con experiencia. Logística: 11 accesos citados con páginas de DB de otra ciudad. Además, 9 lugares con coordenadas de 2 o 3 decimales."
+            },
+            "PL": {
+              "nota": 8.3,
+              "revision_pendiente": false,
+              "comentario": "Cultura, naturaleza y guías, sólidas y bien confirmadas: Gdynia es Patrimonio Mundial (2026), la Triciudad está en Best of the World 2027 de National Geographic y la lista Michelin 2026 coincide con lo citado. Destacados bien repartidos. Restan el dato falso de Zielona Góra («la región vinícola más septentrional de Europa»); 7 accesos apoyados solo en la nota nacional de PKP Intercity y Biebrza solo con el FCDO; las estaciones eslovacas de Zakopane y Pieniny citadas con notas de prensa de 2014-2015; Giewont (estrella Michelin, a 4 km de Zakopane) y Muga (Poznań) sin contar; la URL de Rick Steves de Malbork, Toruń y Auschwitz sin confirmar; y 9 lugares con coordenadas de 2 o 3 decimales."
+            },
+            "CZ": {
+              "nota": 8.5,
+              "revision_pendiente": false,
+              "detalle": "Guías 9.0 (Plzeň en 3 sin buscar, coordenadas de Šumava), cultura 7.5 (5 URL de UNESCO que no son la ficha, Žatec en 4 automático, Terezín con el museo cerrado), naturaleza 9.5, gastronomía 9.0 (Mikulov con Wikipedia), adrenalina 8.0 (falta el Aquapark Olomouc, notas de 'tope'), logística 8.0 (Telč, Žatec y Litomyšl sin fuente de acceso, alerta de Terezín incompleta) y curador 8.5 (por_que de Terezín, desempate Mikulov y Lednice-Valtice)."
+            },
+            "SK": {
+              "nota": 8.1,
+              "revision_pendiente": false,
+              "detalle": "Guías 8.5 (la cuarta guía de los Tatras sin confirmar, 2 decimales en Tokaj), cultura 8.0 (Bardejov sin la ficha UNESCO, Orava y Bojnice con una lista genérica, Vlkolínec c4 igual que Bratislava), naturaleza 9.0 (Malá Fatra con slovensko.sk), gastronomía 9.5, adrenalina 7.0 (PDF de prensa de 2014-2015 de TMR en 9 lugares, falta Salamandra en Banská Štiavnica, Vlkolínec con 4), logística 6.5 (10 de 18 lugares sin operador; Poloniny solo con avisos) y curador 8.0 (Malá Fatra en guías 0, destacados con Trenčín y Bojnice)."
+            },
+            "HU": {
+              "nota": 8.1,
+              "revision_pendiente": false,
+              "detalle": "Guías 8.0 (URL de Rick Steves sin confirmar en 4 lugares; páginas del Recodo del Danubio contadas tres veces), cultura 7.5 (Budapest y Tokaj sin la ficha UNESCO, folletos PDF para Eger, Esztergom y Szentendre, Hollókő por encima de Szentendre), naturaleza 9.0 (Visegrád solo con Fodor's), gastronomía 9.5 (Szeged bien corregido, sin el museo Pick), adrenalina 7.5 (falta el Aquapark de Hajdúszoboszló en Hortobágy, Hévíz incoherente), logística 6.5 (11 de 21 lugares con páginas de visithungary que no tratan el acceso; GP de 2026 ya pasado) y curador 9.0."
+            },
+            "SI": {
+              "nota": 8.3,
+              "revision_pendiente": false,
+              "detalle": "Guías 8.5 (Time Out de Liubliana es un premio de terceros, Predjama no figura en el episodio de Rick Steves, Jasna y Brda sin confirmar), cultura 8.0 (Liubliana sin la ficha UNESCO; Bled, Postojna, Piran y Soča con páginas genéricas), naturaleza 8.5 (cinco n5, Bled; Kranjska Gora solo con Rough Guides), gastronomía 8.0 (Brda y Vipava con Decanter, Škocjan con In Your Pocket, fuentes Michelin de 2025), adrenalina 7.5 (falta Istralandia en Piran, Izola y Škocjan), logística 8.5 (Izola con Time Out, obras en Predjama) y curador 9.0 (la frase de LP 2018 en Vipava)."
+            }
+          }
+        }
+      ]
     }
   }
 }
