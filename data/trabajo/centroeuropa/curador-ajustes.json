@@ -424,6 +424,72 @@
     },
     "sk-zdiar": {
       "region": "Tatras (Prešovský kraj)"
+    },
+    "de-dessau": {
+      "acceso": "Tren regional desde Leipzig o Magdeburgo, o el RE7 desde Berlín (por Wannsee y Bad Belzig), a Dessau Hauptbahnhof; bus 10 (Bauhaus-Bus) entre los edificios de la Bauhaus; a Wörlitz (unos 15 km), bus regional desde la plaza de la estación, bici o, en temporada, el tren turístico Dessau-Wörlitzer Eisenbahn."
+    },
+    "de-berlin": {
+      "lat": 52.5163,
+      "lng": 13.3777
+    },
+    "de-valle-del-rin": {
+      "lat": 50.1394,
+      "lng": 7.729
+    },
+    "de-heidelberg": {
+      "lat": 49.4106,
+      "lng": 8.7153
+    },
+    "de-suiza-sajona": {
+      "lat": 50.962,
+      "lng": 14.0733
+    },
+    "de-phantasialand": {
+      "lat": 50.7989,
+      "lng": 6.8789
+    },
+    "de-goslar": {
+      "lat": 51.9059,
+      "lng": 10.4291
+    },
+    "pl-torun": {
+      "lat": 53.0103,
+      "lng": 18.6046
+    },
+    "pl-lagos-masurianos": {
+      "lat": 53.8027,
+      "lng": 21.5714
+    },
+    "pl-bieszczady": {
+      "lat": 49.1053,
+      "lng": 22.6497
+    },
+    "pl-lublin": {
+      "lat": 51.2478,
+      "lng": 22.5681
+    },
+    "pl-bialowieza": {
+      "lat": 52.7008,
+      "lng": 23.8661
+    },
+    "si-triglav-vrsic": {
+      "region": "Alpes Julianos (Gorenjska)"
+    },
+    "si-bohinj": {
+      "region": "Alpes Julianos (Gorenjska)"
+    },
+    "cz-sumava": {
+      "actividades": [
+        {
+          "nombre": "Skiareál Zadov–Churáňov",
+          "tipo": "esqui",
+          "lat": 49.07,
+          "lng": 13.615,
+          "temporada": "dic–mar (según nieve)",
+          "url": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/ski-areals/s-ski-resort-zadov",
+          "_ronda": 5
+        }
+      ]
     }
   },
   "playa": [
@@ -456,13 +522,13 @@
     "de-goslar": "Ciudad imperial con el palacio de los emperadores salios y un casco de casas de entramado, unida a la mina de Rammelsberg, explotada sin pausa desde el siglo XI hasta 1988; las dos son Patrimonio Mundial junto al sistema hidráulico del Alto Harz. La mina se visita con guía, a 1,5 km del centro. Es la cuna histórica de la cerveza Gose, y el tren de vapor del Brocken sale de Wernigerode, a unos 30 km.",
     "de-hainich": "Uno de los mayores hayedos continuos de Alemania, dejado a su evolución natural y Patrimonio Mundial dentro de los Hayedos Primarios de Europa. El camino por las copas de la Thiemsburg permite ver el bosque desde arriba; se llena de flores en abril y mayo y se tiñe de color en octubre. Se llega en bus desde Eisenach o Gotha, y el castillo de Wartburg queda cerca, en Eisenach.",
     "de-hamburgo": "La Speicherstadt, con sus almacenes de ladrillo sobre islas del Elba, y el Chilehaus son Patrimonio Mundial; junto a ellos se alza la Elbphilharmonie, y la ciudad suma la Kunsthalle y el museo de la emigración BallinStadt. El domingo temprano abre el Fischmarkt, y The Table tiene tres estrellas Michelin. Los ferris del puerto se usan con el billete del transporte público.",
-    "de-harz": "El parque nacional cubre bosques de abeto y hayedos del Harz hasta el Brocken (1141 m), el monte de la Noche de Walpurgis del Fausto, al que sube todo el año un tren de vapor de vía estrecha desde Wernigerode. En la cumbre hay un jardín botánico con más de 1500 especies de montaña. A 20 km, en la presa del Rappbode, Harzdrenalin tiene una tirolesa doble y un péndulo de unos 70 m.",
+    "de-harz": "El parque nacional cubre bosques de abeto y hayedos del Harz hasta el Brocken (1141 m), el monte de la Noche de Walpurgis del Fausto, al que sube todo el año un tren de vapor de vía estrecha desde Wernigerode. En la cumbre hay un jardín botánico con más de 1500 especies de montaña. A 8 km del Brocken, el Wurmberg de Braunlage tiene estación de esquí y bikepark, y a 20 km, en la presa del Rappbode, Harzdrenalin tiene una tirolesa doble y un péndulo de unos 70 m.",
     "de-heide-park": "El mayor parque de atracciones del norte de Alemania, en el brezal de Luneburgo, con siete grandes montañas rusas; Colossos, de madera, alcanza 60 m y 110 km/h. Está junto a la A7, a una hora de Hamburgo y de Hannover, y abre de finales de marzo a finales de octubre, con temporada de Halloween.",
     "de-heidelberg": "El castillo en ruinas sobre el Neckar, símbolo del Romanticismo alemán, guarda la galería de los príncipes electores y el gran tonel de vino; abajo están el puente Viejo y la universidad más antigua de Alemania (1386). Al castillo se sube en funicular, y al otro lado del río el Philosophenweg ofrece la mejor vista. Desde Fráncfort se llega en una hora de tren.",
     "de-lago-constanza": "En la orilla alemana del lago se reúnen la isla monástica de Reichenau, Patrimonio Mundial por sus pinturas murales anteriores al año 1000, el castillo viejo de Meersburg, los palafitos de Unteruhldingen y el casco insular de Lindau. Hay viñedos sobre el agua, felchen del lago y varios restaurantes con estrella, como Ophelia (dos estrellas) en Constanza. De abril a octubre, los barcos de línea unen los pueblos; el ferri Constanza–Meersburg funciona todo el año.",
     "de-leipzig": "La ciudad de Bach, cantor y enterrado en la iglesia de Santo Tomás, y de las manifestaciones de 1989 que salieron de la Nikolaikirche; suma el monumento a la Batalla de las Naciones, el museo de la Stasi y la antigua hilandería Baumwollspinnerei, hoy llena de galerías. Se prueba la Gose, cerveza local recuperada, y la Leipziger Lerche, pastelito de mazapán. Berlín queda a algo más de una hora en ICE.",
     "de-lubeck": "La antigua capital de la Liga Hanseática, Patrimonio Mundial, conserva la puerta de Holsten, Santa María, modelo del gótico de ladrillo del Báltico, y el Museo Europeo de la Hansa. Es la capital del mazapán con indicación protegida, y Niederegger lo vende frente al ayuntamiento desde 1806. Está a 45 minutos en tren de Hamburgo, y el Hansa-Park, con una de las montañas rusas más altas de Europa, queda a 24 km.",
-    "de-munich": "Las tres Pinakotheken, la Residencia de los Wittelsbach, el palacio de Nymphenburg y el Deutsches Museum la ponen entre las grandes ciudades de museos de Europa. Es también la ciudad del Viktualienmarkt, los biergarten y el Oktoberfest, con alta cocina como Tantris. En el Englischer Garten, la ola de la Eisbachwelle reabrió en mayo de 2026 solo para surfistas con experiencia; para el resto es un espectáculo para mirar, y los Alpes quedan a menos de una hora.",
+    "de-munich": "Las tres Pinakotheken, la Residencia de los Wittelsbach, el palacio de Nymphenburg y el Deutsches Museum la ponen entre las grandes ciudades de museos de Europa. Es también la ciudad del Viktualienmarkt, los biergarten y el Oktoberfest, con alta cocina de tres estrellas Michelin en JAN y Tohru in der Schreiberei. En el Englischer Garten, la ola de la Eisbachwelle reabrió en mayo de 2026 solo para surfistas con experiencia; para el resto es un espectáculo para mirar, y los Alpes quedan a menos de una hora.",
     "de-muritz": "Parque nacional de lagos, turberas y bosques en la región de los lagos de Mecklemburgo, con dos áreas: la del lago Müritz, junto a Waren, y la de Serrahn, cuyos hayedos sin intervención son Patrimonio Mundial desde 2011. Se recorre a pie, en bici o en canoa, con águilas pescadoras en verano y cientos de grullas en el Rederangsee en otoño. Hay IC desde Berlín a Waren y bus del parque de abril a octubre.",
     "de-neuschwanstein": "El castillo de cuento que Luis II mandó levantar entre 1869 y 1886, con la Sala de los Cantores inspirada en Wagner, es Patrimonio Mundial desde 2025; al lado están Hohenschwangau y los lagos Alpsee y Schwansee. El puente de María sobre la garganta del Pöllat da la vista clásica, aunque en invierno puede cerrarse por hielo. Las entradas son por franja horaria y en verano se agotan: hay que reservar con semanas de antelación.",
     "de-nurburgring": "El «Infierno Verde» de la Eifel, circuito de 1927, es de los pocos del mundo donde cualquiera con carné y coche o moto matriculados puede rodar: en las Touristenfahrten, de marzo a noviembre, la vuelta a la Nordschleife cuesta 30 € entre semana y 35 € el fin de semana. Hace falta coche, y muchos seguros de alquiler excluyen la pista. El valle del Ahr, con sus pinot noir, queda a unos 20 km.",
@@ -473,7 +539,7 @@
     "de-regensburg": "Casco medieval casi intacto a orillas del Danubio, Patrimonio Mundial, con torres de patricios, la catedral gótica de San Pedro y el Puente de Piedra del siglo XII. Junto al puente, la Historische Wurstkuchl asa salchichas desde hace siglos, y la ciudad tiene tres restaurantes con estrella, entre ellos Aska, la primera barra de sushi con estrella de Alemania. En barco se llega al desfiladero del Danubio en Weltenburg.",
     "de-rothenburg-ob-der-tauber": "Pueblo amurallado casi intacto sobre el valle del Tauber: se recorre el adarve entre torres, se fotografía el Plönlein y se visita el Museo del Crimen Medieval. De noche, el vigilante nocturno guía el paseo por el casco, y los Schneeballen son el dulce local. En verano se llena de grupos de la Ruta Romántica, así que conviene dormir dentro.",
     "de-rugen": "La mayor isla de Alemania reúne los acantilados de creta blanca y los hayedos del Parque Nacional de Jasmund, Patrimonio Mundial, con el Königsstuhl y su pasarela sobre el borde, y balnearios de playa como Binz. El Hochuferweg de Sassnitz al Königsstuhl sigue el filo de los acantilados; no hay que bajar al pie de las paredes por los desprendimientos. Suma Kap Arkona, la ciudad clasicista de Putbus y el complejo nazi de Prora.",
-    "de-selva-negra": "Bosques de abeto, lagos glaciares como el Titisee y las cascadas de Triberg, la cuna de los relojes de cuco; el museo al aire libre Vogtsbauernhof muestra granjas de hasta 1599. Al norte, junto al Parque Nacional de la Selva Negra, Baiersbronn es destino de alta cocina con la Schwarzwaldstube, tres estrellas Michelin desde los años noventa; por toda la región se prueban el jamón ahumado y la tarta Selva Negra. La tarjeta KONUS da tren y bus gratis a los huéspedes.",
+    "de-selva-negra": "Bosques de abeto, lagos glaciares como el Titisee y las cascadas de Triberg, la cuna de los relojes de cuco; el museo al aire libre Vogtsbauernhof muestra granjas de hasta 1599. Al norte, junto al Parque Nacional de la Selva Negra, Baiersbronn es destino de alta cocina con la Schwarzwaldstube, tres estrellas Michelin casi sin interrupción desde los años noventa, y el Bareiss, también con tres; por toda la región se prueban el jamón ahumado y la tarta Selva Negra. La tarjeta KONUS da tren y bus gratis a los huéspedes.",
     "de-stralsund": "Casco hanseático sobre una isla, sin cambios de trazado desde el siglo XIII y Patrimonio Mundial junto con Wismar: ayuntamiento con fachada de ladrillo, iglesias de San Nicolás y Santa María y huellas del periodo sueco. El Ozeaneum y el casco se recorren a pie desde la estación. Es la puerta de entrada a Rügen y a las lagunas del Parque Nacional de Vorpommersche Boddenlandschaft.",
     "de-suiza-sajona": "Torres, mesetas y gargantas de arenisca sobre el Elba: el puente de la Bastei, 194 m sobre el río, es la vista más famosa, y el Malerweg sigue en ocho etapas el camino de los pintores románticos. Es una de las cunas de la escalada libre, con escuelas que ofrecen salidas guiadas, y la fortaleza de Königstein domina el río. Se llega en S-Bahn desde Dresde; tras las tormentas hay cierres puntuales, así que conviene revisar los avisos del parque.",
     "de-sylt": "Isla de dunas y playas del mar del Norte rodeada por el Watt del Parque Nacional del Mar de Frisia, Patrimonio Mundial, con el acantilado del Morsum-Kliff y casas frisonas de techo de paja en Keitum. En Westerland se celebran Copas del Mundo de windsurf y kitesurf, y en List se cultiva la Sylter Royal, la única ostra de Alemania. Se llega en tren por el dique Hindenburgdamm; julio y agosto son caros y concurridos.",
@@ -519,7 +585,7 @@
     "cz-zatec": "Patrimonio Mundial desde 2023 como paisaje del lúpulo de Saaz, la variedad de la pilsner checa: la plaza y el ayuntamiento, el barrio de Praga con secaderos y chimeneas de sulfurado y los campos de lúpulo de alrededor. El Templo del Lúpulo y la Cerveza tiene mirador y un pequeño reloj astronómico, y el museo del lúpulo ocupa un almacén del siglo XIX. Mejor de junio a septiembre, con las pérgolas cargadas y la cosecha a finales de verano.",
     "sk-malokarpatska": "La principal región vinícola de Eslovaquia empieza a las puertas de Bratislava: Svätý Jur, Pezinok y Modra, antiguas ciudades reales con bodegas históricas, y decenas de pueblos hasta Trnava. En noviembre, en el día de bodegas abiertas, más de un centenar de productores sirven frankovka modrá y rizling vlašský, y Modra conserva su mayólica. Hay tren a Svätý Jur y Pezinok en 20-30 minutos.",
     "hu-villany": "La referencia del vino tinto húngaro, en el extremo sur del país: cabernet franc y coupages bordeleses en la primera ruta del vino oficial de Hungría (1994). Las bodegas están muy juntas y se recorren a pie, como la hilera de bodegas de tres niveles de Villánykövesd, y en octubre hay festival del vino tinto. El castillo de Siklós queda a pocos kilómetros y Pécs, a una hora en tren.",
-    "si-vipava": "Valle vinícola entre la meseta del Nanos y el bosque de Trnovo, con bodegas familiares de uvas autóctonas como la pinela y la zelen. Las rutas en bici enlazan bodegas, el pueblo fortificado de Vipavski Križ y la mansión de Zemono. La bora puede soplar tan fuerte que corta el paso a vehículos altos.",
+    "si-vipava": "Valle vinícola entre la meseta del Nanos y el bosque de Trnovo, con bodegas familiares de uvas autóctonas como la pinela y la zelen. Entre las bodegas quedan el pueblo fortificado de Vipavski Križ y la mansión de Zemono. La bora puede soplar tan fuerte que corta el paso a vehículos altos.",
     "cz-adrspach-teplice": "La mayor ciudad de roca de Chequia: torres de arenisca, gargantas estrechas y un lago en una antigua cantera de arena, junto a la frontera polaca. El circuito de Adršpach con el lago Pískovna lleva unas 3 horas y puede seguir por la garganta del Lobo hasta las rocas de Teplice. En temporada conviene comprar en línea la entrada con plaza de aparcamiento.",
     "cz-cesky-raj": "Primera área protegida de Checoslovaquia (1955) y geoparque mundial UNESCO: ciudades de arenisca como Hrubá Skála y las rocas de Prachov, junto a Jičín, y el castillo de Trosky sobre dos chimeneas volcánicas. Una ruta clásica cruza las rocas de Hrubá Skála hasta el castillo de Valdštejn. Mejor de mayo a octubre, con base en Turnov o Jičín, que tienen tren.",
     "sk-mala-fatra": "Montañas calizas sobre Terchová, el pueblo del bandolero Jánošík: las gargantas de Jánošíkove diery se suben por escaleras y pasarelas entre cascadas, y el Veľký Rozsutec (1.610 m) es el pico emblema del parque. En las kolibas del valle de Vrátna se comen bryndzové halušky. Las escaleras resbalan con lluvia; la temporada de senderismo va de junio a octubre.",
@@ -540,7 +606,7 @@
     "cz-plzen": "Cuna de la cerveza pilsner, nacida aquí en 1842: la visita a la cervecería Pilsner Urquell, de unos 100 minutos, termina en las bodegas históricas con cerveza sin filtrar de barrica. La ciudad suma la Gran Sinagoga, la mayor del país, y la catedral gótica de San Bartolomé en la plaza. Tren directo desde Praga en 1 h 30; desde abril de 2026 la visita no es accesible en silla de ruedas por obras.",
     "cz-ceske-svycarsko": "Parque nacional de arenisca junto al Elba, con Pravčická brána, el mayor arco natural de piedra de Europa, y las gargantas del Kamenice, que se recorren en barca desde Hřensko de abril a octubre. Tras el incendio de 2022 parte de los senderos sigue cerrada y la garganta Edmundova estaba en obras: conviene consultar las rutas abiertas en la web del parque. Se llega en tren a Děčín y bus a Hřensko.",
     "cz-trebon": "Pueblo renacentista amurallado en el centro de Třeboňsko, reserva de la biosfera de estanques del siglo XVI como el Rožmberk, el mayor del país, que se recorren en bici por rutas llanas. Es la capital de la carpa checa: en otoño se hace la pesca tradicional de los estanques, y Šupina a Šupinka tiene Bib Gourmand. Suma un balneario de turba y la cervecería Regent.",
-    "cz-terezin": "Fortaleza del siglo XVIII que los nazis convirtieron en gueto y campo de tránsito: la Pequeña Fortaleza, prisión de la Gestapo, el Cementerio Nacional, el crematorio y los barracones de Magdeburgo, con su exposición sobre la vida cultural del gueto, forman un memorial que pide al menos cuatro horas. Está a 1 h de Praga en el bus 413 desde Letňany. El Museo del Gueto está cerrado por reconstrucción desde el 2 de noviembre de 2026, durante unos dos años.",
+    "cz-terezin": "Fortaleza del siglo XVIII que los nazis convirtieron en gueto y campo de tránsito: la Pequeña Fortaleza, prisión de la Gestapo, el Cementerio Nacional, el crematorio y los barracones de Magdeburgo, con su exposición sobre la vida cultural del gueto, forman un memorial que pide al menos cuatro horas. Está a 1 h de Praga en el bus 413 desde Letňany. El Museo del Gueto está cerrado por reconstrucción desde el 2 de noviembre de 2026 y su reapertura está prevista para 2029.",
     "cz-moravsky-kras": "Más de mil cuevas al norte de Brno: en las de Punkva se baja al fondo de la sima de Macocha, de unos 139 m, y se sigue en barca por un río subterráneo, con teleférico al mirador de arriba. Hay cupos limitados y algunas horas solo se venden en línea, así que conviene reservar. Temporada de abril a octubre; se llega en tren a Blansko y bus a Skalní mlýn.",
     "cz-krkonose-snezka": "Es la cara checa de los Montes de los Gigantes: el valle glaciar del Obří důl y el teleférico de Pec pod Sněžkou llevan al Sněžka, el techo del país. Desde Špindlerův Mlýn se camina por las crestas hasta el nacimiento del Elba, en la meseta de Labská louka, y se baja junto a las cascadas del Pančava, la más alta de Chequia, y del Labe.",
     "cz-ceske-budejovice": "La capital del sur de Bohemia tiene una de las mayores plazas de Europa, con la fuente de Sansón y la Torre Negra, y la cervecería Budvar, con visitas guiadas diarias y cerveza sin filtrar del tanque. A 10 km, el castillo de Hluboká, reconstruido por los Schwarzenberg en neogótico inspirado en Windsor, conserva sus interiores y un parque inglés junto al Moldava. Tren directo desde Praga en 2 h 30; buena base para Český Krumlov.",
@@ -575,7 +641,7 @@
     "hu-aggtelek": "Más de 700 cuevas en un sitio natural UNESCO compartido con Eslovaquia; la de Baradla, la mayor de Hungría, tiene enormes salas de estalactitas y sigue al otro lado de la frontera como Domica. Hay recorridos guiados de 1 a 5 horas desde Aggtelek y Jósvafő todo el año. El transporte público es escaso: mejor en coche, a unas 3 h de Budapest.",
     "hu-pannonhalma": "Abadía benedictina fundada en 996 y en uso desde hace más de mil años, Patrimonio Mundial: basílica medieval, una gran biblioteca y la primera escuela del país. Desde 2003 tiene una bodega moderna que se visita y elabora los blancos de clima fresco del distrito. Bus desde Győr en unos 30 minutos.",
     "si-ljubljana": "Capital pequeña y peatonal que Jože Plečnik transformó en el periodo de entreguerras: el Triple Puente, el mercado central y la Biblioteca Nacional son Patrimonio Mundial. El castillo domina el casco barroco y las terrazas a orillas del Ljubljanica, y los viernes de primavera a otoño la Odprta kuhna reúne a cocineros de todo el país. En invierno, el Krvavec, a 27 km, tiene bus de esquí los fines de semana.",
-    "si-bled": "Lago glaciar con la única isla natural de Eslovenia, una iglesia barroca en ella y un castillo sobre un acantilado; la vuelta al lago son 6 km y a la isla se llega en barca. A 4 km, la garganta de Vintgar se recorre por pasarelas (de abril a octubre, con entrada por franja horaria), y en la colina de Straža hay tobogán de verano. Hay que probar la kremšnita, la tarta de crema creada aquí en 1953.",
+    "si-bled": "Lago glaciar con la única isla natural de Eslovenia, una iglesia barroca en ella y un castillo sobre un acantilado; la vuelta al lago son 6 km y a la isla se llega en barca. A 4 km, la garganta de Vintgar se recorre por pasarelas (de abril a principios de noviembre, con entrada por franja horaria), y en la colina de Straža hay tobogán de verano. Hay que probar la kremšnita, la tarta de crema creada aquí en 1953.",
     "si-bohinj": "El mayor lago natural de Eslovenia, sin urbanizar y dentro del Parque Nacional del Triglav: unos 550 escalones suben a la cascada Savica, y el teleférico del Vogel lleva a 1.535 m, con esquí en invierno. En Stara Fužina, el museo de los pastores alpinos explica el mohant, un queso con denominación de origen. Es más tranquilo que Bled, a media hora en coche.",
     "si-piran": "El pueblo más bonito de la costa eslovena: calles venecianas, la plaza Tartini y la iglesia de San Jorge sobre el mar, y cerca las salinas de Sečovlje, donde la sal se sigue cosechando a mano. Un sendero costero lleva a Strunjan, con el acantilado de flysch más alto del Adriático. El casco está cerrado al tráfico: se aparca en Fornače y se sube en lanzadera.",
     "si-skocjan": "El río Reka corre por uno de los mayores cañones subterráneos del mundo, Patrimonio Mundial desde 1986, que se cruza por el puente de Cerkvenik. A 8 km, la yeguada de Lipica cría caballos lipizanos desde 1580, y los pueblos del Karst sirven teran y jamón kraški pršut. Las visitas son solo guiadas: conviene comprar la entrada en línea con unos días de antelación.",
@@ -654,7 +720,8 @@
     },
     "cobertura": "Tras evaluador-cobertura: Franconia separada de Baviera (Bamberg, Rothenburg, Núremberg, Wurzburgo); Recodo del Danubio separado de Pest (Szentendre, Visegrád, Esztergom); Krkonoše reorientado a la vertiente checa con base en Pec pod Sněžkou para no duplicar el pin polaco del Śnieżka.",
     "ronda3": "Huecos: Szeged nuevo (4,2); Rügen y Sopron guías 4; Fertőd guías 2; Terezín y Sopron cultura 4; Krkonoše checo con base en Pec y actividades checas; pl-pieniny sin el POI eslovaco de Lonely Planet, con fichas LP Polonia de Niedzica y Czorsztyn. El Museo del Salami Pick de Szeged cerró (hacia 2019): no se cita como visitable.",
-    "ronda4_curador": "Tras el revisor r1: por_que de Zielona Góra (principal región vinícola de Polonia, no la más septentrional de Europa), Deidesheim (ruta del vino más antigua de Alemania), Múnich (Eisbachwelle solo para expertos desde mayo de 2026), Terezín (Museo del Gueto cerrado; barracones de Magdeburgo) y Vipava (sin la frase de Lonely Planet 2018, solo respaldada por notas de prensa). Tatras separados del resto de Prešov (sk-altos-tatras, sk-zdiar) para que los destacados de SK no acaben en Trenčín y Bojnice. Etiqueta de pl-wolin corregida. Desempate de destacados: global, guías y luego el mejor temático (nuevo en construir-app.mjs). Mikulov y Lednice-Valtice siguen empatados también ahí (los dos con un temático de 4: Mikulov en gastronomía y adrenalina, Lednice-Valtice en cultura y gastronomía); entra Mikulov por orden y Lednice-Valtice, a 12 km, queda en «Ver más». Se acepta: los dos comparten la región vinícola de Mikulov y la visita a uno incluye al otro."
+    "ronda4_curador": "Tras el revisor r1: por_que de Zielona Góra (principal región vinícola de Polonia, no la más septentrional de Europa), Deidesheim (ruta del vino más antigua de Alemania), Múnich (Eisbachwelle solo para expertos desde mayo de 2026), Terezín (Museo del Gueto cerrado; barracones de Magdeburgo) y Vipava (sin la frase de Lonely Planet 2018, solo respaldada por notas de prensa). Tatras separados del resto de Prešov (sk-altos-tatras, sk-zdiar) para que los destacados de SK no acaben en Trenčín y Bojnice. Etiqueta de pl-wolin corregida. Desempate de destacados: global, guías y luego el mejor temático (nuevo en construir-app.mjs). Mikulov y Lednice-Valtice siguen empatados también ahí (los dos con un temático de 4: Mikulov en gastronomía y adrenalina, Lednice-Valtice en cultura y gastronomía); entra Mikulov por orden y Lednice-Valtice, a 12 km, queda en «Ver más». Se acepta: los dos comparten la región vinícola de Mikulov y la visita a uno incluye al otro.",
+    "ronda5": "Tras el revisor r2 (última ronda). A mano: por_que de Múnich (JAN y Tohru), Harz (Wurmberg), Selva Negra (casi sin interrupción y Bareiss), Terezín (reapertura en 2029), Bled (Vintgar hasta principios de noviembre) y Vipava (sin las rutas en bici sin fuente); acceso de Dessau por el RE7; 11 coordenadas a 4 decimales; Alpes Julianos separados de Gorenjska para que Bled vuelva a los destacados de SI; Zadov para la adrenalina de Šumava; sin la categoría de Visit Hungary en Pécs y Villány ni strbskepleso.sk en Košice; Arriva (Izola), Zsolnay (Pécs) y las fichas UNESCO de Weimar, Bardejov y Brno. Las URL de Fodor's de cdn.fodors.com y fodors.fodors.com se normalizan a www.fodors.com en curar.mjs. Quedan sin resolver (requieren investigación): 7 coordenadas de 2-3 decimales (Europa-Park, Hainich, Heide Park, Słowiński, Karpacz, Biebrza, Energylandia) y 4 del grupo b, la adrenalina de Rügen, Stralsund, Breslavia, Pilsen y Aggtelek, el puntaje de guías de Heidelberg y Szentendre, y 11 accesos sin operador oficial (Pécs, Villány, Eger, Tokaj, Telč, Žatec, Litomyšl, Bardejov, Poloniny, Tokaj eslovaco e Izola)."
   },
   "paises": [
     "CZ",
@@ -668,6 +735,48 @@
       "url": "https://www.lonelyplanet.com/points-of-interest/pieniny-national-park/1609355",
       "motivo": "El POI es de la guía de Eslovaquia (Červený Kláštor); solo sostiene sk-pieniny (guías r3).",
       "global": false
+    },
+    {
+      "id": "hu-pecs",
+      "url": "https://visithungary.com/fr/categorie/idees-de-programmes-pour-les-seniors-des-loisirs-actifs-a-la-detente",
+      "motivo": "Categoría de Visit Hungary que no aparece y no trata el acceso (revisor r2)."
+    },
+    {
+      "id": "hu-villany",
+      "url": "https://visithungary.com/fr/categorie/idees-de-programmes-pour-les-seniors-des-loisirs-actifs-a-la-detente",
+      "motivo": "Categoría de Visit Hungary que no aparece y no trata el acceso (revisor r2)."
+    },
+    {
+      "id": "sk-kosice",
+      "url": "https://www.strbskepleso.sk/how-to-get-here/train",
+      "motivo": "Trata el acceso a Štrbské Pleso, no a Košice (revisor r2)."
+    }
+  ],
+  "fuentes_agregar": [
+    {
+      "id": "si-izola",
+      "guia": "Arriva (bus Koper–Izola–Piran)",
+      "url": "https://arriva.si/en/?p=15398"
+    },
+    {
+      "id": "hu-pecs",
+      "guia": "Lonely Planet (barrio cultural Zsolnay, Top Choice)",
+      "url": "https://www.lonelyplanet.com/points-of-interest/zsolnay-cultural-quarter/1334259"
+    },
+    {
+      "id": "de-weimar",
+      "guia": "UNESCO (Weimar clásico)",
+      "url": "https://whc.unesco.org/en/list/846"
+    },
+    {
+      "id": "sk-bardejov",
+      "guia": "UNESCO (Bardejov)",
+      "url": "https://whc.unesco.org/en/list/973/"
+    },
+    {
+      "id": "cz-brno",
+      "guia": "UNESCO (villa Tugendhat)",
+      "url": "https://whc.unesco.org/en/list/1052"
     }
   ]
 }

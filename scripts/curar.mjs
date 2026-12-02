@@ -16,6 +16,7 @@
 //   "no_ciudad":  ["<id>"],
 //   "por_que":    { "<id>": "2–3 frases en español" },
 //   "fuentes_quitar": [{ "id": "<id>", "url": "https://..." }],   // como en los archivos fix
+//   "fuentes_agregar": [{ "id": "<id>", "guia": "...", "url": "https://..." }],   // fuentes añadidas a mano
 //   "quitar":     ["<id>"],      // ids que no se publican (además, nunca se publica un id sin nombre,
 //                                 // coordenadas, país o logística: p. ej. uno que solo aparece en puntajes)
 //   "notas":      { ... }        // se copian tal cual a curador.json (p. ej. búsquedas de guías sin resultado)
@@ -75,7 +76,9 @@ const reg = (id) => {
   if (!lugares.has(id)) lugares.set(id, { id, puntajes: {}, just: {}, fuentes: [], platos: [], actividades: [], tipos: [], origen: new Set() });
   return lugares.get(id);
 };
-const limpiarFuente = (s) => ({ guia: s.guia, url: s.url, _v: s.url_verificada === true ? 2 : s.url_verificada === false ? 0 : 1 });
+// copias espejo de una guía → URL canónica (cdn.fodors.com y fodors.fodors.com → www.fodors.com)
+const canonUrl = (u) => (typeof u === 'string' ? u.replace(/^https:\/\/(cdn|fodors)\.fodors\.com\//, 'https://www.fodors.com/') : u);
+const limpiarFuente = (s) => ({ guia: s.guia, url: canonUrl(s.url), _v: s.url_verificada === true ? 2 : s.url_verificada === false ? 0 : 1 });
 // una ronda posterior reemplaza el puntaje (las correcciones pueden bajarlo); en la misma ronda gana el mayor
 const ponerPuntaje = (r, c, v, ronda = 1) => {
   if (typeof v !== 'number') return;
@@ -90,7 +93,7 @@ const ponerBase = (r, e, prioridad) => {
 };
 
 // correcciones del revisor que traen los archivos <agente>-fix<n>.json
-const fuentesQuitar = [...(aj.fuentes_quitar || [])], coordenadas = [];
+const fuentesQuitar = (aj.fuentes_quitar || []).map((q) => ({ ...q, url: canonUrl(q.url) })), coordenadas = [];
 // se procesan por ronda ascendente para que los campos de logística de una ronda posterior ganen
 const entradas = archivos
   .map((f) => ({ f, d: JSON.parse(readFileSync(join(raiz, dirTrabajo, f), 'utf8')) }))
@@ -100,7 +103,7 @@ for (const { f, d } of entradas) {
   if (Array.isArray(d) || !d || typeof d !== 'object' || !d.agente) { console.warn(`  (ignoro ${f}: no es salida de agente)`); continue; }
   // solo las URLs que quita adrenalina (dueño de las actividades) se descartan como actividad en todos
   // los lugares; las de otros agentes (p. ej. "no sirve como fuente de logística de X") solo en ese lugar
-  fuentesQuitar.push(...(d.fuentes_quitar || []).map((q) => ({ ...q, global: q.global ?? /^adrenalina/.test(f), _crit: AGENTE_A_CRITERIO[agenteDe(f, d)] })));
+  fuentesQuitar.push(...(d.fuentes_quitar || []).map((q) => ({ ...q, url: canonUrl(q.url), global: q.global ?? /^adrenalina/.test(f), _crit: AGENTE_A_CRITERIO[agenteDe(f, d)] })));
   coordenadas.push(...(d.correcciones_base || []));
   const agente = agenteDe(f, d);
   const crit = AGENTE_A_CRITERIO[agente];
@@ -198,6 +201,12 @@ for (const q of fuentesQuitar) {
   // cita esa URL, se conserva. Las que quitan guías o curador-ajustes se quitan del todo.
   const todas = !q._crit || q._crit === 'guias';
   if (r) r.fuentes = r.fuentes.filter((s) => s.url !== q.url || (!todas && s._crit === 'guias'));
+}
+// fuentes que añade el curador a mano (p. ej. tras el revisor): [{ id, guia, url }]
+for (const f of aj.fuentes_agregar || []) {
+  const r = lugarDe(f.id);
+  if (!r || !/^https?:\/\//.test(f.url || '')) { console.warn(`  fuente agregada ignorada: ${f.id}`); continue; }
+  r.fuentes.push({ guia: f.guia, url: canonUrl(f.url), _g: 0, _v: 1, _crit: 'curador' });
 }
 for (const [id, c] of Object.entries(aj.lugares || {})) {
   const r = lugares.get(id);

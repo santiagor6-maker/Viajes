@@ -1,8 +1,8 @@
 {
   "pausado": false,
-  "subregion": "centroeuropa",
-  "paso": "revisor",
-  "ronda": 2,
+  "subregion": "balcanes-grecia",
+  "paso": "guias",
+  "ronda": 1,
   "orden_subregiones": [
     "iberica-italia",
     "francia-alpes",
@@ -14,7 +14,8 @@
   "terminadas": [
     "iberica-italia",
     "francia-alpes",
-    "britanicas-nordicos"
+    "britanicas-nordicos",
+    "centroeuropa"
   ],
   "notas": "centroeuropa: grupo a = DE, PL; grupo b = CZ, SK, HU, SI. Aplicar las lecciones de ORQUESTADOR.md desde la primera ronda. El mapa muestra solo los destacados por país; importa la calidad y el reparto regional, no inflar la cantidad.",
   "historial": [
@@ -275,6 +276,12 @@
       "subregion": "centroeuropa",
       "paso": "revisor",
       "resultado": "Respaldo: la cadena se cortó tras el curador post-fix1; se lanza revisor r2 (final) de los grupos a y b. La publicación del mapa quedó sin aprobar (el usuario la interrumpió) y no se reintenta sin preguntar."
+    },
+    {
+      "fecha": "2026-12-02",
+      "subregion": "centroeuropa",
+      "paso": "publicar",
+      "resultado": "Revisor r2 (final): DE 8,9, PL 9,0, CZ 9,1, SK 9,1, HU 9,1, SI 9,2; todos con revision_pendiente. Aprueban cultura, naturaleza y gastronomía en los dos grupos. Correcciones posteriores a mano aplicadas. 148 lugares. Subregión cerrada; sigue balcanes-grecia (guías). La publicación del artifact queda pendiente de la confirmación del usuario."
     }
   ],
   "ronda_revisor": 0,
