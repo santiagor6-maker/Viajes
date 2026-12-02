@@ -2,23 +2,36 @@
   "agente": "naturaleza",
   "subregion": "balcanes-grecia",
   "ronda": 3,
-  "estado": "parcial",
-  "notas": "Ronda de huecos, en curso.",
+  "estado": "completo",
+  "notas": "Ronda de huecos. (1) xk-mirusha, nuevo, con 3: cañón calizo del río Mirusha con 12 cascadas y 16 lagos encadenados, protegido como paisaje (parque natural regional) y con el curso del río como monumento natural (unas 598 ha según el plan espacial oficial). Coordenadas de la cascada principal: 42°31′26″ N, 20°34′59″ E → 42.5239, 20.5831. El aparcamiento queda unos 500 m al oeste. Fuentes: Visit Kosovo (turismo oficial) y el plan espacial del monumento del Ministerio de Medio Ambiente y Planificación Espacial (Instituto de Planificación Espacial con la agencia ambiental de Kosovo, 2013). (2) al-theth-valbona: entrada completa que sustituye la de la ronda 2, con el lago Koman y el ferry Koman–Fierzë como acceso clásico a Valbona, el circuito Shkodër–Koman–Fierzë–Valbona–Theth–Shkodër y nombre_sugerido. Se mantiene el 5. El punto no se mueve. Fuentes añadidas: la página del lago Koman en AKT (creado en 1985 con la presa de Koman), la página del río Shala en AKT, la de horarios del operador Berisha (9:00 de Koman a Fierzë y 13:00 de Fierzë a Koman) y la página de Albania de Bradt, cuyo texto, según el resultado de búsqueda, dice que el viaje por el lago Komani «deserves to be one of the world's classic boat trips». La duración de unas 2,5 h y la temporada (de primavera a octubre) solo salieron en fuentes no citables, así que en el texto van como aproximadas. (3) gr-sounion: 3. Promontorio de unos 60 m sobre el Egeo en el extremo sur del Ática, con vistas al golfo Sarónico. Detrás está el Parque Nacional de Sunión (1971), unas 4000 ha de pinar de pino carrasco hasta Lavrio, con senderos que salen del templo. Se queda en 3 y no en 4: es un buen entorno de costa y pinar, pero no un paisaje de primer nivel. Fuentes: visitgreece.gr (templo y parque nacional) y AllTrails. No se pudieron abrir con WebFetch visitkosovo.rks-gov.net, akt.gov.al, bradtguides.com ni komanilakeferry.com (dominios fuera de la red permitida), así que los datos salen de los resultados de búsqueda. Búsquedas usadas (10 de 10): 'Mirusha waterfalls regional natural park Malisheva official'; 'akt.gov.al Koman lake ferry Fierzë'; 'visitgreece Sounion Temple of Poseidon cape Aegean'; 'Liqeni i Komanit zonat turistike akt.gov.al'; '\"Lake Koman\" Albania national tourism agency natural park Shala' (dominios oficiales albaneses); 'Bradt guides Lake Koman ferry Albania' (bradtguides.com); 'Ujëvarat e Mirushës monument natyror 16 liqene 13 ujëvara Ministria e Mjedisit'; 'Mirusha waterfalls GPS coordinates 42.52 20.58 Llapçevë'; 'Sounio National Park Lavreotiki pine forest cape Sounion hiking official'.",
   "puntajes": [
     {
       "id": "al-theth-valbona",
       "puntaje": 5,
       "unesco": false,
       "nombre_sugerido": "Alpes Albaneses: Theth, Valbona y lago Koman",
-      "justificacion": "Valles glaciares de los Alpes Albaneses entre picos kársticos que culminan en el Jezerca (2694 m), dentro del Parque Nacional de los Alpes Albaneses. El río Valbona nace en el paso de Valbona, que une los dos valles; a Theth se llega en coche por el paso de Tërthore. Theth tiene la cascada de Grunas y el Ojo Azul de Kaprre. La entrada clásica a Valbona es por el lago Koman, el embalse del Drin creado en 1985 con la presa de Koman. El ferry de Koman a Fierzë navega unas 2,5 h por un cañón estrecho y sinuoso de paredes verticales y cascadas, con una salida diaria en cada sentido en temporada. Bradt lo cuenta entre los grandes viajes en barco del mundo. Con él se cierra el circuito Shkodër–Koman–Fierzë–Valbona, a pie a Theth por el paso de Valbona y vuelta a Shkodër.",
-      "actividad": "Ferry de Koman a Fierzë por el lago Koman y traslado a Valbona; travesía de Valbona a Theth por el paso de Valbona (unos 17 km, 7–9 h) y, en Theth, ruta a la cascada de Grunas y al Ojo Azul",
+      "justificacion": "Valles glaciares de los Alpes Albaneses entre picos kársticos que culminan en el Jezerca (2694 m), dentro del Parque Nacional de los Alpes Albaneses. El río Valbona nace en el paso de Valbona, que une los dos valles; a Theth se llega en coche por el paso de Tërthore. Theth tiene la cascada de Grunas y el Ojo Azul de Kaprre. La entrada clásica a Valbona es el lago Koman, un embalse del Drin creado en 1985 con la presa de Koman. El ferry de Koman a Fierzë tarda unas 2,5 h por un cañón estrecho y sinuoso de paredes verticales y cascadas, en el que el barco parece ir contra la roca hasta que se abre el siguiente tramo. En temporada hay una salida diaria en cada sentido: por la mañana desde Koman y a primera hora de la tarde desde Fierzë. Bradt lo cuenta entre los grandes viajes en barco del mundo. Desde el lago se puede remontar en barca el río Shala, que baja de Theth. El circuito clásico va de Shkodër a Koman por carretera, sigue en ferry hasta Fierzë y en minibús hasta Valbona, cruza a pie a Theth por el paso de Valbona y vuelve a Shkodër por Tërthore.",
+      "actividad": "Ferry de Koman a Fierzë por el lago Koman (unas 2,5 h, salida a las 9:00) y traslado a Valbona; travesía de Valbona a Theth por el paso de Valbona (unos 17 km, 7–9 h) y, en Theth, ruta a la cascada de Grunas y al Ojo Azul",
       "fuentes": [
         { "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)", "url": "https://akt.gov.al/en/natyre/parku-kombetar-i-alpeve-shqiptare/" },
         { "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)", "url": "https://akt.gov.al/en/nature/Valbona-River-Valley/" },
         { "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)", "url": "https://akt.gov.al/en/tourist_areas/valbone-valley/" },
         { "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)", "url": "https://akt.gov.al/en/zonat_turistike/liqeni-i-komanit/" },
+        { "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)", "url": "https://akt.gov.al/en/attractions/lumi-i-shales/" },
         { "guia": "Komani Lake Ferry Berisha (operador del ferry)", "url": "https://komanilakeferry.com/timetables-and-prices/" },
         { "guia": "Bradt Guides", "url": "https://www.bradtguides.com/destinations/europe/albania/" }
+      ]
+    },
+    {
+      "id": "gr-sounion",
+      "puntaje": 3,
+      "unesco": false,
+      "justificacion": "El templo de Poseidón corona el cabo Sunión, un promontorio de unos 60 m en el extremo sur del Ática. Se ve el Egeo abierto al sur y el golfo Sarónico al norte, y al atardecer el sol se pone sobre el mar. Detrás del cabo empieza el Parque Nacional de Sunión (1971), que llega hasta Lavrio. Tiene unas 4000 ha de colinas con el mayor pinar de pino carrasco bien conservado del este del Ática, antiguos pozos mineros y senderos expuestos al sol que salen del propio templo.",
+      "actividad": "Puesta de sol desde el promontorio del templo; ruta circular de Vigla y la estación de radio de Sunión desde el templo (8,6 km, unas 2,5 h), mejor a primera hora",
+      "fuentes": [
+        { "guia": "Visit Greece (Organización Nacional de Turismo de Grecia)", "url": "https://www.visitgreece.gr/en/experiences/nature/culture/temple-of-poseidon" },
+        { "guia": "Visit Greece (Organización Nacional de Turismo de Grecia)", "url": "https://www.visitgreece.gr/en/experiences/nature/gorges/sounio-national-park" },
+        { "guia": "AllTrails", "url": "https://www.alltrails.com/parks/greece/attica--4/sounio-national-park" }
       ]
     }
   ],
@@ -28,15 +41,17 @@
       "nombre": "Cascadas de Mirusha",
       "pais_iso": "XK",
       "region": "Prizren (Malisheva)",
-      "lat": 42.5240,
-      "lng": 20.5830,
+      "lat": 42.5239,
+      "lng": 20.5831,
       "tipo": "parque",
       "puntaje": 3,
       "unesco": false,
-      "justificacion": "Cañón calizo del río Mirusha, protegido como parque natural regional entre Malisheva, Klina y Rahovec, con una docena de cascadas que enlazan una cadena de lagos y pozas. La principal, junto a Llapçevë, cae en dos saltos sobre una poza en la que se nada en verano.",
-      "actividad": "Paseo por el sendero del cañón hasta la cascada principal y baño en sus pozas",
+      "justificacion": "Cañón calizo del río Mirusha, junto a Llapçevë (Malisheva). Es un parque natural regional que se reparte entre Malisheva, Klina y Rahovec. El río baja por una cadena de 12 cascadas y 16 lagos y pozas, un fenómeno poco común. El paisaje está protegido y el curso del río es monumento natural, con unas 598 ha y unas 330 especies de plantas vasculares. La cascada principal cae en dos saltos sobre una poza en la que se nada en verano. El camino es de tierra y piedra.",
+      "actividad": "Paseo por el sendero del cañón hasta la cascada principal y baño en sus pozas en verano; los tramos altos del cañón, solo con guía",
+      "por_que_sugerido": "Un cañón con una docena de cascadas y lagos encadenados en pleno centro de Kosovo. La cascada principal tiene una poza para bañarse en verano, y queda a 14 km de las bodegas de Rahovec, con las que se suele combinar.",
       "fuentes": [
-        { "guia": "Visit Kosovo (turismo oficial de Kosovo)", "url": "https://visitkosovo.rks-gov.net/blog/Uj%C3%ABvara" }
+        { "guia": "Visit Kosovo (turismo oficial de Kosovo)", "url": "https://visitkosovo.rks-gov.net/blog/Uj%C3%ABvara" },
+        { "guia": "Ministria e Mjedisit dhe Planifikimit Hapësinor de Kosovo (plan espacial del monumento natural)", "url": "https://mmphi.rks-gov.net/DivisionDocs/0913_IPH_-_Plani_Hapësinor_UM_720623_opt.pdf" }
       ]
     }
   ]

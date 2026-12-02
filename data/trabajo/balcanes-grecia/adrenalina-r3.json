@@ -1,0 +1,31 @@
+{
+  "agente": "adrenalina",
+  "subregion": "balcanes-grecia",
+  "ronda": 3,
+  "estado": "completo",
+  "criterio": "Misma regla de la subregión que en las rondas 1 y 2: toda actividad o parque a 60 km o menos en línea recta cuenta; tope de 2 para monumentos, museos y sitios religiosos salvo que la actividad esté en el propio lugar; tope de 3 para espacios naturales que solo se recorren a pie; 3 si hay una actividad notable en el radio; 2 si solo hay oferta menor o el lugar tiene tope de 2. km_aprox=true indica coordenadas de la actividad aproximadas (1–3 km).",
+  "notas": "Ronda de huecos (cobertura.json): puntaje y adrenalina_cerca de los dos lugares nuevos, xk-mirusha (42.5240, 20.5830) y gr-sounion (37.6503, 24.0245). Búsquedas usadas (6 de 6): 'Mirusha waterfalls canyoning cliff jumping tour Kosovo' (sin operador de canyoning ni de saltos; solo blogs y una excursión turística con cata en Rahovec, que no se cita); 'Boge ski resort Rugova Peja ski lifts' (turismo oficial de Peja; un telesquí y unos 3 km de pistas entre 1360 y 1570 m); 'Sounion scuba diving center Lavrio Legrena' (el buceo de Legrena solo salió en directorios y revendedores, sin web propia de un centro, así que no se lista); 'Kosovo paragliding tandem Peja Prizren Gjakova' (Balkan Natural Adventure y turismo de Peja); 'kitesurf school Anavyssos Attica Athens Riviera kite center' (guía oficial This is Athens, con Anavyssos, Varkiza y Loutsa); 'Prizren zip line adventure park Kosovo' (la zip line de Prizren solo aparece en prensa como obra en construcción, sin fecha de apertura, así que no se lista; sí salió la web del operador de la zip line de Rugova). WebFetch no pudo abrir pejatourism.org ni thisisathens.org porque el entorno no los resuelve, así que los datos salen de los fragmentos de búsqueda. Para cumplir la regla de que toda URL salga en las búsquedas de esta ronda, no se listan actividades cuya URL solo venía de rondas anteriores: las vías ferratas de Rugova (32 km de Mirusha), Brezovica (51 km de Mirusha) y Allou! Fun Park (46 km de Sunión). Ninguna cambia los puntajes. Popova Šapka queda a 62 km de Mirusha, fuera del radio. Coordenadas aproximadas: zip line de Rugova en la boca de la garganta, parapente en Peja ciudad, telesquí de Bogë, bahía de Anavyssos, playa de Varkiza y Loutsa.",
+  "busquedas_usadas": 6,
+  "puntajes": [
+    {
+      "id": "xk-mirusha",
+      "puntaje": 3,
+      "justificacion": "En el radio hay una actividad notable y otra menor, todas en la zona de Peja. A 29 km, Peja ofrece vuelos en parapente en tándem de 15 a 25 minutos con pilotos titulados. A 32 km, en la entrada de la garganta de Rugova, está la zip line de Balkan Natural Adventure, de unos 650–700 m, la principal del país. A 44 km queda la pequeña estación de Bogë, en Rugova, con un telesquí y unos 3 km de pistas. En las propias cascadas solo hay baño y saltos a las pozas por cuenta propia, sin operador de canyoning. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Parapente en tándem sobre Peja (Balkan Natural Adventure)", "tipo": "parapente", "km": 29, "lat": 42.6600, "lng": 20.2900, "temporada": "todo el año (según tiempo; mejor may–oct)", "url": "https://bnadventure.com/products/paragliding-above-peja/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Zip line de la garganta de Rugova (Balkan Natural Adventure)", "tipo": "tirolesa", "km": 32, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct (cierra los lunes)", "url": "https://bnadventure.com/products/zip-line-kosovo/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Bogë (Rugova)", "tipo": "esqui", "km": 44, "lat": 42.7290, "lng": 20.1270, "temporada": "dic–mar (según nieve)", "url": "https://pejatourism.org/sr/?p=1712", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "gr-sounion",
+      "puntaje": 2,
+      "justificacion": "La oferta del radio es de deportes de viento en la costa de Apolo. A 11 km, la bahía de Anavyssos, poco profunda, es un lugar de windsurf y kitesurf para principiantes cuando sopla viento del sur. A 27 km, en Varkiza, el Athens Watersports Club alquila material y da clases de windsurf y kitesurf para todos los niveles. A 35 km, en Loutsa, en la costa este del Ática, está uno de los mejores lugares de windsurf y kitesurf de Grecia. Tiene tope de 2 por ser un santuario arqueológico.",
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en la bahía de Anavyssos", "tipo": "otro", "km": 11, "lat": 37.7250, "lng": 23.9400, "temporada": "may–oct (según viento)", "url": "https://www.thisisathens.org/activities/sports-outdoors/windsurfing-kitesurfing", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Windsurf y kitesurf en Varkiza (Athens Watersports Club)", "tipo": "otro", "km": 27, "lat": 37.8160, "lng": 23.8050, "temporada": "may–oct (según viento)", "url": "https://www.thisisathens.org/activities/sports-outdoors/windsurfing-kitesurfing", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Windsurf y kitesurf en Loutsa (Nissakia)", "tipo": "otro", "km": 35, "lat": 37.9650, "lng": 24.0120, "temporada": "may–oct (según viento)", "url": "https://www.thisisathens.org/activities/sports-outdoors/windsurfing-kitesurfing", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    }
+  ]
+}
