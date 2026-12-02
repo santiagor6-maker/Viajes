@@ -1,0 +1,280 @@
+{
+  "agente": "evaluador-cobertura",
+  "subregion": "balcanes-grecia",
+  "ronda": 1,
+  "fecha": "2026-12-02",
+  "nota_general": "10 de los 11 países superan el mínimo de 10: HR 33, BA 15, RS 17, ME 12, AL 15, MK 10, GR 63, CY 13, BG 21 y RO 30. Kosovo tiene 8. Se pide añadir las cascadas de Mirusha, con lo que llega a 9, y se aprueba una excepción justificada por oferta limitada. En el área de la capital (≤ 50 km) ningún país pasa del 40 %, salvo Montenegro (7/12, 58 %). En su caso es un efecto del tamaño del país (13.812 km², con Podgorica en el centro): el radio llega a la bahía de Kotor, la costa y el lago Skadar, y Podgorica es el lugar con menos puntaje del país (2,5). Se acepta. Todos los países tienen 5 o 6 categorías. Grecia tiene 63 lugares, por encima de 20–30. No se pide recortar, porque el mapa solo muestra los destacados (mismo criterio que DE en centroeuropa). Se piden 2 lugares nuevos: xk-mirusha, de prioridad alta porque hace falta para el mínimo de Kosovo, y gr-sounion, de prioridad media. Se proponen 5 correcciones de puntaje (hr-pula, hr-krka, xk-gjakova, gr-samaria y ro-rosia-montana) y 1 ajuste de región (xk-sharr-brezovica a Ferizaj). Se pide además integrar el ferry del lago Koman en al-theth-valbona, sin pin nuevo. Simulé los destacados con la lógica de construir-app.mjs y estos cambios. HR: entra Pula y salen los pueblos de colina de Istria (3,9). GR: entra Samaria y sale Patmos (4,3). XK: entran Mirusha y Gjakova, que sube a 3,2, sale Gadime (2,2) y los «si hay tiempo» bajan de 4 a 3. BA, RS, ME, AL, MK, CY, BG y RO no cambian. En GR no se propone ajuste de región. Los 7 imprescindibles que quedan fuera (Mistrás, Nauplia, Monemvasía, Naxos, Cefalonia, Zante y ahora Patmos; Samaria entra) quedan fuera por el cupo de 15: el último destacado tiene 4,5, y dividir el Peloponeso no metería a ninguno. Descartes: ninguno es un imprescindible. Roșia Montană vuelve como «si hay tiempo» por coherencia de cultura (Patrimonio Mundial con cultura 3, cuando el resto de sitios UNESCO de la subregión tiene 4), no por guías. Duplicados transfronterizos revisados (Prespa GR/MK, Šar XK/MK, Puertas de Hierro RS/RO, Prokletije ME/AL): se aceptan todos, con bases y fuentes distintas. 12 WebSearch usadas.",
+  "paises": [
+    {
+      "pais_iso": "HR",
+      "total": 33,
+      "cumple": false,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 33 (mediano), muy por encima del mínimo. No se piden lugares nuevos ni recortes. El área de Zagreb (≤ 50 km) tiene 3/33 = 9 % (Zagreb, Plešivica y Zagorje). Hay 6 categorías. Están cubiertas todas las regiones: Istria, Kvarner, las tres Dalmacias, Lika, Zagreb, Zagorje y Croacia del Norte, y Eslavonia con Srijem. También las islas: Hvar, Korčula, Brač, Vis, Mljet, Lastovo, Pag, Cres y Kornati. Krk no está, pero no es imprescindible. Destacados actuales (10): Dubrovnik, Split, Plitvice, Zagreb, Hvar, Zadar, Korčula, Paklenica, Rovinj y los pueblos de colina de Istria. Pula (3,8) tiene guías 3, pero el Arena es «Fodor's Choice» y tiene ficha en Lonely Planet y en Frommer's, además del artículo de Rick Steves que ya cita (ver corrección). Con guías 4 pasa a 4,2 y entra en lugar de los pueblos de colina de Istria (3,9). Istria queda con Pula y Rovinj. Krka (3,6) tiene guías 3, pero es «Top Choice» de Lonely Planet y tiene ficha propia en Rough Guides, Fodor's y Frommer's: le toca 4 y pasa a 4,0. Aun así no entra. Empata a 4,0 con Korčula, Paklenica y Rovinj (guías 4 y temático 4 en los cuatro), y el desempate de construir-app.mjs lo resuelve el orden del archivo, que lo deja undécimo. Es un corte por cupo, no un error de calibración. Si el orquestador quiere a Krka por delante de Paklenica, tendría que añadir un desempate al script; no lo pido. Trogir (guías 2, Patrimonio Mundial) parece bajo, pero no cambia los destacados, porque Dalmacia Central ya llena su tope con Split y Hvar. Duplicados: la ficha UNESCO de las Obras de defensa venecianas (whc.unesco.org/document/159727) la comparten hr-zadar, hr-sibenik y me-kotor. Es correcto, porque es un bien seriado.",
+      "huecos": [
+        {
+          "tipo": "puntaje",
+          "id": "hr-pula",
+          "criterio": "guias",
+          "valor_actual": 3,
+          "valor_propuesto": 4,
+          "agente": "guias-expertas",
+          "pedido": "hr-pula: guías 3 → 4. Hoy cita el artículo general de Lonely Planet y «Idyllic Istria» de Rick Steves. Añadir: (1) Fodor's, que marca el Arena como Fodor's Choice: https://www.fodors.com/world/europe/croatia/istria/places/pula/things-to-do/sights; (2) la ficha de Lonely Planet del anfiteatro, que lo llama la vista más famosa e imponente de Pula: https://www.lonelyplanet.com/croatia/pula/attractions/roman-amphitheatre/a/poi-sig/470814/358781; (3) Frommer's: https://www.frommers.com/destinations/pula/attractions/roman-amphitheatre. Son 4 guías, y al menos 3 lo destacan."
+        },
+        {
+          "tipo": "puntaje",
+          "id": "hr-krka",
+          "criterio": "guias",
+          "valor_actual": 3,
+          "valor_propuesto": 4,
+          "agente": "guias-expertas",
+          "pedido": "hr-krka: guías 3 → 4. Hoy cita la lista de sitios de Fodor's del norte de Dalmacia y los «things not to miss» de Rough Guides. Añadir: (1) la ficha «Top Choice» de Lonely Planet: https://www.lonelyplanet.com/croatia/krka-national-park/attractions/krka-national-park/a/poi-sig/1273223/1318910 (o https://www.lonelyplanet.com/pois/1273223); (2) la ficha propia de Rough Guides: https://www.roughguides.com/croatia/northern-dalmatia/krka-national-park/; (3) la ficha de Fodor's: https://www.fodors.com/world/europe/croatia/central-dalmatia/places/krka-national-park; (4) Frommer's: https://frommers.com/destinations/sibenik/attractions/krka-national-park. No subir a 5 sin una segunda marca de top pick fuera de LP y Rough Guides (por ejemplo, Fodor's Choice)."
+        }
+      ]
+    },
+    {
+      "pais_iso": "BA",
+      "total": 15,
+      "cumple": true,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 15 (mediano). El área de Sarajevo (≤ 50 km) tiene 4/15 = 27 % (Sarajevo, Lukomir, Jahorina y Konjic). Hay 5 categorías; la de playa no aplica. Están cubiertas Herzegovina, Herzegovina Oriental, Sarajevo, Bosnia Central, Bosnia Oriental y Krajina. Posavina y el nordeste (Tuzla) no tienen lugares, pero tampoco un imprescindible. Destacados (10): Mostar (con Blagaj), Sarajevo, Una-Bihać, Lukomir, Počitelj, Trebinje, Banja Luka, Stolac, Višegrad y Jajce. Todos son muy recomendados o más, gracias al ajuste de Herzegovina Oriental que ya hizo el curador. Kravice (3,0) queda fuera por desempate con Jajce. Es aceptable, porque Herzegovina ya tiene Mostar y Počitelj. No falta ningún imprescindible. Livno sigue descartado (guías 0); no es imprescindible y no se pide rescatarlo.",
+      "huecos": []
+    },
+    {
+      "pais_iso": "RS",
+      "total": 17,
+      "cumple": true,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 17 (mediano). El área de Belgrado (≤ 50 km) tiene 2/17 = 12 % (Belgrado y Smederevo). Hay 5 categorías. Cubre Voivodina, Belgrado, Serbia Central, Occidental, Oriental y Meridional, y Sandžak. Destacados (10): Belgrado, Novi Sad (con Petrovaradin y Sremski Karlovci), Gamzigrad, Studenica, Tara, Zlatibor, Kopaonik, Novi Pazar (Sopoćani y Stari Ras), Đerdap y Fruška Gora. Están todos los sitios del Patrimonio Mundial del país fuera de Kosovo, ninguno de nivel «si hay tiempo», y bien repartidos. Niš (2,9) queda fuera, pero no es imprescindible. Rajac sigue descartado (guías 0). Sus bodegas tradicionales (pivnice) son curiosas, pero no son imprescindibles. Duplicado con RO: Đerdap y los Cazanele del Danubio (a unos 20 km) son orillas opuestas de la misma garganta, con bases distintas (Donji Milanovac y Golubac frente a Dubova y Orșova). Se aceptan. El curador ya dejó en 1 las guías de ro-cazanele, porque su artículo de LP trata la orilla serbia.",
+      "huecos": []
+    },
+    {
+      "pais_iso": "ME",
+      "total": 12,
+      "cumple": true,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 12 (pequeño en destacados), por encima del mínimo de 10. Capital: el radio de 50 km alrededor de Podgorica incluye 7/12 = 58 % (Kotor, Ostrog, Cetinje-Lovćen, Skadar, Budva, Stari Bar y Podgorica). No es concentración en la capital, sino el tamaño del país (13.812 km², con Podgorica en el centro y la costa a 30–40 km en línea recta). Podgorica es el lugar con menos puntaje (2,5), y el norte tiene 3 lugares (Durmitor, Biogradska Gora, Prokletije). Se acepta. Hay 6 categorías. Cubre la bahía de Kotor, la costa, el centro, el norte y el sur (Skadar y Ulcinj). Destacados (7): Kotor (con Perast), Ostrog, Durmitor con el Tara, Cetinje-Lovćen, Skadar, Biogradska Gora y Budva-Sveti Stefan. Ninguno es de nivel «si hay tiempo», y cubren costa, montaña y lago. No falta ningún imprescindible. Duplicado con AL: Prokletije-Plav y Theth-Valbona están a 27 km, a ambos lados de la frontera y con bases distintas. Se aceptan.",
+      "huecos": []
+    },
+    {
+      "pais_iso": "XK",
+      "total": 8,
+      "cumple": false,
+      "excepcion_minimo": true,
+      "justificacion": "Kosovo tendrá 9 lugares cuando se añadan las cascadas de Mirusha. Se aprueba como excepción al mínimo de 10 por oferta turística limitada: (1) Es un país de 10.887 km², más pequeño que Montenegro. (2) Las guías que lo cubren (Lonely Planet, en su capítulo de Kosovo, y la guía Bradt del país) se centran en Prizren, Peja con la garganta de Rugova, el Patriarcado y Dečani, Pristina con Gračanica y el santuario de osos, Gjakova, el valle del vino de Rahovec, la cueva de Gadime, Novo Brdo, los montes Sharr y Mirusha, y las 9 fichas ya lo recogen todo. Gračanica y Visoki Dečani, ambos Patrimonio Mundial, se quedan dentro de Pristina y Peja, a 8 y 13 km, por el mismo criterio que unió Wieliczka a Cracovia y Matka a Skopje. (3) El norte queda fuera del viaje turístico: el FCDO británico desaconseja todo viaje salvo esencial a Zvečan, Zubin Potok, Leposavić y la parte de Mitrovica al norte del Ibar, Canadá pide evitar los viajes no esenciales y EE. UU. lo califica de nivel 3 («reconsidere el viaje»). (4) Los candidatos que quedan (Mitrovica, Germia, el lago Batlava, Ulpiana) no aparecen como recomendación en las guías. Con ellos solo entrarían en el mapa más lugares de nivel «si hay tiempo», en un país cuyo cupo de destacados (7) ya es casi todo el país.",
+      "observaciones": "Cantidad: 8, por debajo de 10. Revisé los candidatos que se proponían. (1) Cascadas de Mirusha: vale la pena. Tienen ficha propia de Lonely Planet («small but pretty», poza de baño) y son un parque natural regional de 555,8 ha con una docena de cascadas y lagos en un cañón de unos 10 km. Están en Llapçevë (Malisheva), a unos 60 km de Pristina, 14 km al norte de Rahovec y 40 km de Prizren. Son un destino propio, distinto de la ficha del vino de Rahovec, igual que Kravice y Počitelj en BA. Se piden como lugar nuevo. (2) Gračanica: se queda dentro de Pristina, a 8 km. Separarla rompería el criterio de fusión usado en todas las subregiones, y Pristina ya lleva su cultura 4 por Gračanica. (3) Novo Brdo ya está, con 2,0. No se encontró un segundo lugar nuevo que lo merezca, así que se aprueba la excepción con justificación (ver campo justificacion). El área de Pristina (≤ 50 km) tiene 3/8 = 38 % (Pristina, Gadime y Novo Brdo); con Mirusha serán 3/9 = 33 %. Hay 4 categorías (cultura, naturaleza, adrenalina y ciudad), y gastronomía llegaría con Rahovec si se le añade. Destacados actuales (7): Prizren, Peja-Rugova, Pristina, Gjakova (2,8), Rahovec (2,6), Sharr (2,5) y Gadime (2,2), con 4 de nivel «si hay tiempo». Gjakova está infravalorada: el Gran Bazar (Čaršija e Madhe) tiene ficha de Lonely Planet además de Bradt, así que le toca guías 3 y pasa a 3,2 (muy recomendado). Además, xk-sharr-brezovica está en la región Prizren, pero el punto está en Brezovica (municipio de Štrpce, distrito de Ferizaj). Con el ajuste de región y Mirusha en Prizren, los destacados son Prizren, Peja-Rugova, Pristina, Gjakova (3,2), Rahovec (2,6), Mirusha (2,6 estimado) y Sharr (2,5). Sale Gadime y los «si hay tiempo» bajan de 4 a 3. Es el límite real del país. Duplicado con MK: Sharr-Brezovica y Šar Planina (Popova Šapka) están a unos 22 km, en vertientes y estaciones distintas, con fuentes distintas. Se aceptan.",
+      "huecos": [
+        {
+          "tipo": "lugar_nuevo",
+          "id": "xk-mirusha",
+          "nombre": "Cascadas de Mirusha",
+          "region": "Prizren (Malisheva)",
+          "agente": "naturaleza",
+          "agentes": [
+            "naturaleza",
+            "adrenalina",
+            "guias-expertas",
+            "logistica-temporada"
+          ],
+          "prioridad": "alta",
+          "pedido": "Ficha nueva del Parque Natural Regional de Mirusha: un cañón kárstico de unos 10 km con una docena de cascadas y lagos encadenados. La principal es una cascada doble sobre una poza de baño (Lonely Planet). Coordenadas aprox. 42.5240, 20.5830 (las cascadas, junto a Llapçevë, municipio de Malisheva). El parque abarca también Klina y Rahovec. Guías: Lonely Planet tiene ficha propia (https://www.lonelyplanet.com/points-of-interest/mirusha-waterfalls/1609810). Buscar la guía Bradt de Kosovo, que no salió en una búsqueda. Naturaleza: ficha del parque en el turismo oficial (https://visitkosovo.rks-gov.net/blog/Uj%C3%ABvara). Adrenalina: saltos y baño en las pozas; buscar operadores en 60 km (vía ferrata y parapente de Peja, zip line de Prizren). Logística: unos 60 km desde Pristina (1 h en coche) y 40 desde Prizren, con transporte público escaso. Los últimos metros a las cascadas son a pie, y el tramo alto del cañón no se recorre sin guía. Mejor de mayo a septiembre. En el por_que, la combinación clásica con las bodegas de Rahovec, a 14 km. Es necesario para el mínimo de Kosovo: con él son 9 y se aplica la excepción."
+        },
+        {
+          "tipo": "puntaje",
+          "id": "xk-gjakova",
+          "criterio": "guias",
+          "valor_actual": 2,
+          "valor_propuesto": 3,
+          "agente": "guias-expertas",
+          "pedido": "xk-gjakova: guías 2 → 3. Hoy cita solo la página genérica de la guía Bradt de Kosovo. Añadir la ficha de Lonely Planet del Gran Bazar, que lo describe como el bazar más antiguo que se conserva en Kosovo y, según dicen, el más largo de los Balcanes: https://www.lonelyplanet.com/points-of-interest/carsija-e-madhe/1545885. Son dos guías que lo recomiendan. Si aparece una página de Bradt propia de Gjakova (no la del producto), citarla en lugar de la genérica."
+        },
+        {
+          "tipo": "region",
+          "id": "xk-sharr-brezovica",
+          "agente": "curador",
+          "pedido": "En curador-ajustes.json → lugares.xk-sharr-brezovica.region: 'Ferizaj (Štrpce)'. El punto (42.20, 21.00) está en Brezovica, municipio de Štrpce, en el distrito de Ferizaj y no en el de Prizren. Efecto: con Mirusha en Prizren, Sharr (2,5) sigue en destacados y sale Gadime (2,2)."
+        }
+      ]
+    },
+    {
+      "pais_iso": "AL",
+      "total": 15,
+      "cumple": false,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 15. El área de Tirana (≤ 50 km) tiene 3/15 = 20 % (Tirana, Durrës y Krujë). Hay 6 categorías. Cubre el norte, el centro, el sur, la Riviera y el sudeste (Korçë). Destacados (7): Butrint-Ksamil, Gjirokastër, la Riviera de Himarë, Theth-Valbona, Berat, Tirana y Shkodër. Todos son muy recomendados o más. Hueco de contenido: el ferry del lago Koman (de Koman a Fierzë), que según la guía Bradt de Albania es «uno de los grandes viajes en barco del mundo», es la entrada clásica al valle de Valbona y la mitad de la ruta Shkodër–Koman–Valbona–Theth. Hoy al-theth-valbona solo lo cita en una URL de AKT y no lo menciona en el texto. No se pide un pin nuevo: el lago se recorre en la misma ruta y Norte ya llena su tope con Theth-Valbona y Shkodër. Ohrid y Prespa solo están en la orilla macedonia, y Pogradec no es imprescindible, así que no hay duplicado con MK.",
+      "huecos": [
+        {
+          "tipo": "contenido",
+          "id": "al-theth-valbona",
+          "agente": "naturaleza",
+          "agentes": [
+            "naturaleza",
+            "guias-expertas",
+            "logistica-temporada"
+          ],
+          "pedido": "Integrar el lago Koman en al-theth-valbona. Nombre: «Alpes Albaneses: Theth, Valbona y lago Koman». El por_que debe incluir el ferry de Koman a Fierzë (unas 2,5 h por el embalse encajado entre paredes, salida por la mañana) como acceso clásico a Valbona, y el circuito Shkodër–Koman–Fierzë–Valbona–(a pie)–Theth–Shkodër. Logística: horario y temporada del ferry (de mayo a octubre; un barco al día en cada sentido) con la web del operador o la página del lago en AKT, que ya se cita (https://akt.gov.al/en/zonat_turistike/liqeni-i-komanit/). Guías: buscar en bradtguides.com la página del ferry o del lago Koman y citarla. Una reseña de terceros recoge que Bradt lo llama «one of the world's classic boat trips», pero esa reseña no vale como fuente. No mover el punto."
+        }
+      ]
+    },
+    {
+      "pais_iso": "MK",
+      "total": 10,
+      "cumple": true,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 10, justo en el mínimo. El área de Skopje (≤ 50 km) tiene 2/10 = 20 % (Skopje con Matka y Šar Planina). Hay 5 categorías. Cubre el sudoeste (Ohrid, Prespa y Galičica), el oeste, el noroeste, Pelagonia y el Vardar (Tikveš con Stobi). El este (Kratovo, Strumica) no tiene lugares. Kokino sigue descartado (1,6) y no hay ningún imprescindible. Destacados (7): Ohrid, Mavrovo, Skopje, Prespa, Bitola, Pelister y Tikveš. Galičica (3,1, con San Naum) queda fuera por el tope del sudoeste, pero Ohrid ya lo cubre. Duplicados: Prespa MK (isla de Golem Grad) y Prespa GR (Psarades) están a 6 km, en orillas opuestas, con fuentes distintas (artículo de LP y Bradt frente a ViaMichelin). Cada por_que trata su orilla (Konjsko/Stenje y Kurbinovo frente a Psarades y San Aquiles). Se aceptan, igual que Pieniny PL/SK. Albania no tiene ficha de Prespa ni de Ohrid. Šar Planina y Sharr XK: ver XK.",
+      "huecos": []
+    },
+    {
+      "pais_iso": "GR",
+      "total": 63,
+      "cumple": false,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 63, por encima del objetivo de 20–30 de los países grandes. No se pide recortar, porque el mapa muestra solo 15 destacados. El área de Atenas (≤ 50 km) tiene 1/63 = 2 %. Hay 6 categorías. Cubre todas las grandes regiones: Ática, Peloponeso, Grecia Central, Tesalia, Epiro, las tres Macedonias y Tracia (Filipos y Kavala), Jónicas, Sarónicas, Cícladas, Dodecaneso, Egeo Septentrional, Espóradas y Creta. Destacados actuales (15): 9 en el continente (Atenas, Delfos, Epidauro, Meteora, Micenas, Zagori, Salónica, Olimpia y Vergina) y 6 en islas (Heraclión-Cnosos, Rodas, Mykonos-Delos, Santorini, Corfú y Patmos). Quedan fuera 7 imprescindibles. Mistrás, Nauplia y Monemvasía (4,4 / 4,4 / 4,3) se quedan fuera por el tope de 3 del Peloponeso. Samaria, Naxos, Cefalonia y Zante se quedan fuera por el cupo. Corrección propuesta: Samaria tiene guías 4, pero suma 5 guías con recomendación de primer nivel. Son Lonely Planet (ficha propia y «uno de los imprescindibles de Creta»), Rick Steves (artículo propio), los «things not to miss» de Rough Guides, la lista de lo mejor de Creta de Fodor's y un artículo de National Geographic. Le toca 5 y pasa a 4,7. Entra como segundo lugar de Creta y sale Patmos (4,3). Los destacados quedan en 9 en el continente y 6 en islas (Creta 2, Rodas, Mykonos, Santorini y Corfú), con dos de naturaleza fuerte (Meteora/Zagori y Samaria). ¿Hace falta un ajuste de región? No. Con Samaria a 4,7, el último destacado tiene 4,5 (Olimpia y Vergina). Mistrás y Nauplia (4,4) no entrarían aunque se separara la Argólida, y Naxos, Cefalonia y Zante (4,0) tampoco con ningún reparto. Es un corte por cupo con 22 imprescindibles para 15 plazas, no un problema de regiones. El reparto de 9 en el continente y 6 en islas es razonable para un país cuyas guías ponen en el centro la arqueología continental (Delfos, Micenas, Epidauro, Olimpia, Meteora). Hueco: el cabo Sunión (templo de Poseidón), «Top Choice» de Lonely Planet y con ficha en Frommer's y en Time Out, a 70 km de Atenas, no está ni como ficha ni en el por_que de Atenas. Se pide como lugar nuevo, de prioridad media. Con unos 4,0 estimados no entra en destacados y queda en «Ver más». Naoussa (guías 0) es correcta como «si hay tiempo». Duplicados: Prespa (ver MK). Monte Athos y Halcídica están a 40 km y son distintos.",
+      "huecos": [
+        {
+          "tipo": "puntaje",
+          "id": "gr-samaria",
+          "criterio": "guias",
+          "valor_actual": 4,
+          "valor_propuesto": 5,
+          "agente": "guias-expertas",
+          "pedido": "gr-samaria: guías 4 → 5. Hoy cita Rough Guides (things not to miss), Fodor's (best things to do in Crete) y el artículo general de Rick Steves sobre las islas. Añadir: (1) Lonely Planet, ficha https://www.lonelyplanet.com/points-of-interest/samaria-gorge/1026663 y artículo https://www.lonelyplanet.com/articles/planning-hike-samaria-gorge-crete-greece, que la llama «one of Crete's must-do experiences» (comprobar si la ficha lleva «Top Choice»); (2) el artículo propio de Rick Steves en lugar del general: https://www.ricksteves.com/watch-read-listen/read/articles/samaria-gorge; (3) National Geographic: https://www.nationalgeographic.com/travel/article/hiking-crete-monasteries-mountains. Son 5 guías y 4 la marcan como lo mejor de Creta. Si guias-expertas no ve recomendación destacada en Rick Steves ni Top Choice en LP, se queda en 4, sin bajar."
+        },
+        {
+          "tipo": "lugar_nuevo",
+          "id": "gr-sounion",
+          "nombre": "Cabo Sunión y templo de Poseidón",
+          "region": "Ática",
+          "agente": "cultura-historia",
+          "agentes": [
+            "cultura-historia",
+            "naturaleza",
+            "guias-expertas",
+            "logistica-temporada"
+          ],
+          "prioridad": "media",
+          "pedido": "Ficha nueva: templo de Poseidón (hacia 440 a. C.), sobre un promontorio de unos 65 m sobre el Egeo en el extremo sur del Ática, a unos 70 km de Atenas. Quedan 15 de sus 34 columnas, y en una está grabado el nombre de Byron. Se va por la puesta de sol. Coordenadas aprox. 37.6503, 24.0245. Guías encontradas: Lonely Planet Top Choice (https://www.lonelyplanet.com/greece/attractions/temple-of-poseidon/a/poi-sig/1289777/359417), Frommer's (https://www.frommers.com/destinations/athens/attractions/temple-of-poseidon) y Time Out (https://www.timeout.com/athens/attractions/temple-of-poseidon). Buscar también Fodor's y Rick Steves. Cultura: yacimiento del Ministerio de Cultura (odysseus.culture.gr), santuario de Atenea Suniada. Naturaleza: la costa de Apolo y calas cercanas. Logística: bus KTEL Ática desde Pedion tou Areos (unas 2 h por la costa) o coche; sin sombra; mejor de abril a mayo y de septiembre a octubre. Debe quedar como ficha propia, no dentro de Atenas: a 70 km supera de lejos el umbral de fusión."
+        }
+      ]
+    },
+    {
+      "pais_iso": "CY",
+      "total": 13,
+      "cumple": true,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 13 (pequeño en destacados), por encima del mínimo. El área de Nicosia (≤ 50 km) tiene 4/13 = 31 % (Nicosia, Kyrenia, Lárnaca y Choirokoitia-Lefkara). Está por debajo del 40 %, porque la isla es pequeña. Hay 5 categorías; no hay adrenalina propia, pero eso no lo exige el criterio. Cubre Pafos, Limasol, Troodos, Nicosia, Lárnaca, Famagusta y el norte (Kyrenia, Famagusta-Salamina y Karpaz). Destacados (7): Pafos, Nicosia, Kyrenia (con Bellapais y San Hilarión), Troodos (con Kykkos), Limasol-Kurion, Famagusta-Salamina y Akamas. Ninguno es de nivel «si hay tiempo», hay 5 en la República y 2 en el norte, y se mezclan cultura, montaña y costa. Karpaz (3,7) y la roca de Afrodita (3,6) quedan fuera por el tope de 2 del norte y de Pafos. Es aceptable. No falta ningún imprescindible. Los avisos del norte ya están en los por_que.",
+      "huecos": []
+    },
+    {
+      "pais_iso": "BG",
+      "total": 21,
+      "cumple": true,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 21. El área de Sofía (≤ 50 km) tiene 1/21 = 5 %; Rila está a 65 km. Hay 6 categorías. Cubre Sofía, Rila, Pirin, Ródope, Tracia, Bulgaria Central, Sredna Gora, los Balcanes centrales, la costa del mar Negro, el Danubio y el noroeste (Belogradchik), y el nordeste (Madara y Sveshtari). Destacados (10): los 10 imprescindibles (Rila, Plovdiv, Sofía, Bansko-Pirin, Nesebar, Veliko Tarnovo, Siete Lagos, Kazanlak, Koprivshtitsa y Bachkovo). Quedan fuera Melnik y los Ródope (3,9). Es razonable. No falta ningún imprescindible. Starosel sigue descartado (guías 0, 1,8). Es un buen complemento de vino y templo tracio, pero no es imprescindible, y Kazanlak ya representa las tumbas tracias. No se pide rescatarlo. Srebarna (guías 0, 2,3) es correcta como «si hay tiempo».",
+      "huecos": []
+    },
+    {
+      "pais_iso": "RO",
+      "total": 30,
+      "cumple": false,
+      "excepcion_minimo": false,
+      "justificacion": null,
+      "observaciones": "Cantidad: 30. El área de Bucarest (≤ 50 km) tiene 1/30 = 3 %. Hay 6 categorías. Cubre Transilvania y la Țara Bârsei, Maramureș, Bucovina, Moldavia, Dobrogea con el delta, Muntenia, Oltenia, Banato, Crișana y los Cárpatos Meridionales. Destacados (15): los 10 imprescindibles más Maramureș, Retezat, Constanța, Oradea y Prejmer, ninguno de nivel «si hay tiempo». Biertan y Viscri (3,5) quedan fuera por el tope de Transilvania, pero Prejmer representa las iglesias fortificadas. Es un buen reparto. Descartes: Roșia Montană (Patrimonio Mundial desde 2021) tiene cultura 3, cuando los demás sitios UNESCO de la subregión tienen 4 (Horezu, Sarmizegetusa, Choirokoitia, Filipos). La ficha UNESCO la define como el mejor ejemplo del mundo de minería romana de oro subterránea, con galerías que se visitan en Cătălina-Monulești. Con cultura 4 y guías 0 pasa a 2,3: vuelve como «si hay tiempo», no entra en destacados y no es un imprescindible. En mi búsqueda solo salieron Le Guide du Routard (no válido), un artículo de medio ambiente de National Geographic y la UNESCO; Rough Guides no apareció. Horezu (guías 0, 2,3) sigue en el mapa como «si hay tiempo». Tampoco encontré Lonely Planet ni otra guía válida (solo Routard y Atlas Obscura), y no es imprescindible para el mapa. Cotnari y Jidvei (vino, guías 0) no son imprescindibles. Duplicado con RS: Cazanele y Đerdap, ver RS.",
+      "huecos": [
+        {
+          "tipo": "puntaje",
+          "id": "ro-rosia-montana",
+          "criterio": "cultura",
+          "valor_actual": 3,
+          "valor_propuesto": 4,
+          "agente": "cultura-historia",
+          "pedido": "ro-rosia-montana: cultura 3 → 4, por coherencia con los demás sitios del Patrimonio Mundial de la subregión (Horezu, Sarmizegetusa Regia, Choirokoitia y Filipos tienen 4). La UNESCO lo define como «the world's pre-eminent example of underground Roman gold mining» (https://whc.unesco.org/en/list/1552/), con unos 7 km de galerías romanas estudiadas, tablillas de cera y ruedas hidráulicas, y está en la lista en peligro. Las galerías de Cătălina-Monulești se visitan con guía. Guías sigue en 0: no se encontró ninguna guía válida tras buscar Rough Guides (ni el curador con LP y Bradt). Efecto: global 1,8 → 2,3, sale de los descartes como «si hay tiempo» y no entra en destacados. El curador debe escribir su por_que (región 'Transilvania (montes Apuseni)'; logística 3 de logistica-temporada-b)."
+        }
+      ]
+    }
+  ],
+  "correcciones_puntaje": [
+    {
+      "id": "hr-pula",
+      "criterio": "guias",
+      "valor_actual": 3,
+      "valor_propuesto": 4,
+      "agente": "guias-expertas",
+      "motivo": "Cuatro guías y al menos tres lo destacan: el Arena es Fodor's Choice (fodors.com/world/europe/croatia/istria/places/pula/things-to-do/sights), tiene ficha de Lonely Planet como la vista más famosa de Pula y ficha de Frommer's, además del artículo de Rick Steves que ya se cita.",
+      "efecto_destacados": "global 3,8 → 4,2. Entra en destacados como primer lugar de Istria y sale el de los pueblos de colina de Istria (3,9)."
+    },
+    {
+      "id": "hr-krka",
+      "criterio": "guias",
+      "valor_actual": 3,
+      "valor_propuesto": 4,
+      "agente": "guias-expertas",
+      "motivo": "«Top Choice» de Lonely Planet (POI 1273223) y ficha propia en Rough Guides (además de sus «things not to miss»), en Fodor's y en Frommer's. Son 4 guías, y al menos 3 la destacan.",
+      "efecto_destacados": "global 3,6 → 4,0. No entra: empata con Korčula, Paklenica y Rovinj (4,0, guías 4, temático 4), y el orden del archivo la deja undécima en un cupo de 10."
+    },
+    {
+      "id": "xk-gjakova",
+      "criterio": "guias",
+      "valor_actual": 2,
+      "valor_propuesto": 3,
+      "agente": "guias-expertas",
+      "motivo": "La recomiendan dos guías: Bradt (guía de Kosovo, ya citada) y Lonely Planet, con ficha del Gran Bazar (points-of-interest/carsija-e-madhe/1545885).",
+      "efecto_destacados": "global 2,8 → 3,2. Pasa de «si hay tiempo» a muy recomendado; ya era destacado."
+    },
+    {
+      "id": "gr-samaria",
+      "criterio": "guias",
+      "valor_actual": 4,
+      "valor_propuesto": 5,
+      "agente": "guias-expertas",
+      "motivo": "Cinco guías: Lonely Planet (ficha propia y «one of Crete's must-do experiences»), Rick Steves (artículo propio), Rough Guides (things not to miss), Fodor's (lo mejor de Creta) y National Geographic. Al menos 4 la marcan como lo mejor de Creta.",
+      "efecto_destacados": "global 4,3 → 4,7. Entra como segundo destacado de Creta y sale Patmos (4,3). El reparto se mantiene en 9 en el continente y 6 en islas."
+    },
+    {
+      "id": "ro-rosia-montana",
+      "criterio": "cultura",
+      "valor_actual": 3,
+      "valor_propuesto": 4,
+      "agente": "cultura-historia",
+      "motivo": "Patrimonio Mundial (2021) y, según la UNESCO, el mejor ejemplo del mundo de minería romana de oro subterránea. Los demás sitios UNESCO de la subregión tienen cultura 4.",
+      "efecto_destacados": "global 1,8 → 2,3. Sale de los descartes como «si hay tiempo» y no entra en destacados (Transilvania ya llena su tope)."
+    }
+  ],
+  "ajustes_region": {
+    "nota": "Para curador-ajustes.json → lugares.<id>.region. construir-app.mjs agrupa por el texto que queda fuera de los paréntesis y antes de ' / '.",
+    "lugares": {
+      "xk-sharr-brezovica": "Ferizaj (Štrpce)",
+      "xk-mirusha": "Prizren (Malisheva)"
+    },
+    "efecto": {
+      "XK": "Brezovica está en Štrpce, distrito de Ferizaj, no en Prizren. Con Mirusha en Prizren (Malisheva), los destacados son Prizren, Peja-Rugova, Pristina, Gjakova, Rahovec, Mirusha y Sharr. Sale Gadime (2,2).",
+      "GR": "Sin ajuste. Con Samaria corregida, el último destacado tiene 4,5. Separar la Argólida del Peloponeso no metería a Nauplia ni a Mistrás (4,4), y Naxos, Cefalonia y Zante (4,0) quedan fuera por el cupo con cualquier reparto. Sin la corrección de Samaria, separar la Argólida solo cambiaría Patmos por Nauplia o Mistrás, que no es una mejora clara de representación."
+    }
+  },
+  "busquedas": {
+    "usadas": 12,
+    "detalle": [
+      "Cascadas de Mirusha en Bradt: no salió Bradt. Sí la ficha de Lonely Planet (POI 1609810) y la del turismo oficial de Kosovo.",
+      "Gjakova en Lonely Planet: ficha del Gran Bazar (Čaršija e Madhe, POI 1545885).",
+      "Avisos del FCDO para el norte de Kosovo: desaconseja todo viaje salvo esencial a Zvečan, Zubin Potok, Leposavić y Mitrovica al norte del Ibar. Canadá y EE. UU. (nivel 3) dicen lo mismo.",
+      "Krka en Lonely Planet: «Top Choice» (POI 1273223). También salieron fichas de Rough Guides y Frommer's.",
+      "Samaria en Lonely Planet: ficha (POI 1026663), artículo «must-do» y artículo propio de Rick Steves.",
+      "Krka en Fodor's: ficha propia (central-dalmatia/places/krka-national-park), sin la marca Fodor's Choice visible.",
+      "Arena de Pula en Fodor's: Fodor's Choice. También salieron las fichas de Lonely Planet y Frommer's.",
+      "Roșia Montană en Rough Guides: no salió. Solo UNESCO, Routard, National Geographic (medio ambiente) y blogs.",
+      "Horezu en Lonely Planet: no salió. Solo Routard, Atlas Obscura y la UNESCO.",
+      "Sunión: «Top Choice» de Lonely Planet (POI 1289777) y fichas de Frommer's y Time Out. No salió Fodor's Choice.",
+      "Ferry del lago Koman en Lonely Planet: sin ficha actual. Una reseña de terceros cita que Bradt lo llama «one of the world's classic boat trips».",
+      "Municipio de las cascadas de Mirusha: Llapçevë (Malisheva). El parque se reparte entre Klina, Malisheva y Rahovec. Coordenadas aprox. 42.524, 20.583."
+    ]
+  }
+}

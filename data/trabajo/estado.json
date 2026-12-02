@@ -1,8 +1,8 @@
 {
   "pausado": false,
   "subregion": "balcanes-grecia",
-  "paso": "cobertura",
-  "ronda": 2,
+  "paso": "huecos",
+  "ronda": 3,
   "orden_subregiones": [
     "iberica-italia",
     "francia-alpes",
@@ -318,6 +318,12 @@
       "subregion": "balcanes-grecia",
       "paso": "curador",
       "resultado": "Curador a y b unidos: 237 lugares (HR 33, BA 15, RS 17, ME 12, XK 8, AL 15, MK 10, GR 63, CY 13, BG 21, RO 30); 11 fusiones, 8 descartes; por_que de todos. URL espejo de Lonely Planet normalizadas; Horezu con guías 0 (Routard no está en la lista). validar.mjs: zonas extra para el norte de Chipre y Patmos. Pendiente: Kosovo con 8 lugares (<10) y 4 destacados «si hay tiempo»; Grecia deja fuera 7 imprescindibles de destacados."
+    },
+    {
+      "fecha": "2026-12-02",
+      "subregion": "balcanes-grecia",
+      "paso": "cobertura",
+      "resultado": "Cumplen BA, RS, ME, MK, CY y BG. Kosovo con excepción justificada (9 con Mirusha). 2 nuevos (xk-mirusha, gr-sounion), 5 correcciones (guías de Pula, Krka, Gjakova y Samaria; cultura de Roșia Montană), lago Koman en Theth-Valbona, Brezovica en Ferizaj. 12 búsquedas. Se lanza la ronda de huecos."
     }
   ],
   "ronda_revisor": 0,
