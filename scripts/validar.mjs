@@ -59,7 +59,8 @@ function kmABorde(pt, g) {
 }
 const TOLERANCIA_KM = 25; // costas, islas pequeñas y microestados simplificados a 1:50m
 // territorios que Natural Earth separa del país (sin contorno en los geojson): [lngMin, latMin, lngMax, latMax]
-const EXTRA_BBOX = { FI: [[19.2, 59.6, 21.4, 60.7]] }; // Åland
+// zonas que el contorno simplificado de Natural Earth no incluye: Åland, norte de Chipre, Patmos
+const EXTRA_BBOX = { FI: [[19.2, 59.6, 21.4, 60.7]], CY: [[33.0, 35.2, 34.65, 35.75]], GR: [[26.5, 37.25, 26.65, 37.38]] };
 const enExtra = ([lng, lat], iso) => (EXTRA_BBOX[iso] || []).some(([a, b, c, d]) => lng >= a && lng <= c && lat >= b && lat <= d);
 
 // ---------- lugares ----------

@@ -1,0 +1,188 @@
+{
+  "agente": "curador",
+  "subregion": "balcanes-grecia",
+  "fecha": "2026-12-02",
+  "fusionados": [
+    [
+      "mk-shar-planina",
+      "mk-popova-sapka"
+    ],
+    [
+      "gr-samos",
+      "gr-samos-pythagoreion"
+    ],
+    [
+      "me-durmitor",
+      "me-tara-rafting"
+    ],
+    [
+      "me-durmitor",
+      "me-nevidio"
+    ],
+    [
+      "mk-tikves",
+      "mk-stobi"
+    ],
+    [
+      "hr-kornati",
+      "hr-telascica"
+    ],
+    [
+      "mk-skopje",
+      "mk-matka"
+    ],
+    [
+      "al-butrint-ksamil",
+      "al-sarande"
+    ],
+    [
+      "gr-quios-nea-moni",
+      "gr-chios-mastichochoria"
+    ],
+    [
+      "cy-troodos",
+      "cy-kykkos"
+    ],
+    [
+      "cy-omodos",
+      "cy-commandaria"
+    ]
+  ],
+  "descartados": [
+    {
+      "id": "mk-kokino",
+      "global": 1.6,
+      "motivo": "global 1.6 < 2 (guías 1, mejor temático 2, logística 2)"
+    },
+    {
+      "id": "hr-dalmaland",
+      "global": 1.8,
+      "motivo": "global 1.8 < 2 (guías 0, mejor temático 3, logística 3)"
+    },
+    {
+      "id": "ro-rosia-montana",
+      "global": 1.8,
+      "motivo": "global 1.8 < 2 (guías 0, mejor temático 3, logística 3)"
+    },
+    {
+      "id": "ba-livno",
+      "global": 1.8,
+      "motivo": "global 1.8 < 2 (guías 0, mejor temático 3, logística 3)"
+    },
+    {
+      "id": "rs-rajac",
+      "global": 1.7,
+      "motivo": "global 1.7 < 2 (guías 0, mejor temático 3, logística 2)"
+    },
+    {
+      "id": "bg-starosel",
+      "global": 1.8,
+      "motivo": "global 1.8 < 2 (guías 0, mejor temático 3, logística 3)"
+    },
+    {
+      "id": "ro-cotnari",
+      "global": 1.8,
+      "motivo": "global 1.8 < 2 (guías 0, mejor temático 3, logística 3)"
+    },
+    {
+      "id": "ro-jidvei-tarnave",
+      "global": 1.8,
+      "motivo": "global 1.8 < 2 (guías 0, mejor temático 3, logística 3)"
+    }
+  ],
+  "conteo_por_pais": {
+    "HR": 33,
+    "BA": 15,
+    "RS": 17,
+    "ME": 12,
+    "XK": 8,
+    "AL": 15,
+    "MK": 10,
+    "GR": 63,
+    "CY": 13,
+    "BG": 21,
+    "RO": 30
+  },
+  "notas": {
+    "fusiones_previas": "Antes del cruce: Popova Šapka (adrenalina) se une al Parque Nacional de Šar Planina (naturaleza), mismo punto; Pitagorio y Hereo (cultura) se unen a Samos (gastronomía), a 8 km.",
+    "grupo_a": {
+      "grupo_a_HR_BA_RS_ME_XK_AL_MK": {
+        "busquedas": "35 WebSearch: 28 para las guías de los 23 lugares nuevos, 5 para coordenadas (Veliki Tabor, Kopački rit, Golem Grad, Mitrovac) y 2 para la cobertura de Kosovo. Solo se citan URL que salieron en los resultados; no se cuentan como guía blogs, revendedores, In Your Pocket, Atlas Obscura ni webs de turismo oficial. Escala de criterios.json sin bajar umbral: 2 = una guía, aunque tenga varias páginas o sea Top Choice en ella.",
+        "guias_nuevos": "De 23 lugares nuevos con guías 0, suben 20: hr-paklenica 4 (LP Top Choice, Fodor's Choice, Frommer's); 3 para hr-omis-cetina (Fodor's y LP Francia), hr-telascica (LP y Fodor's), hr-ilok (Fodor's, Frommer's y ficha de ViaMichelin sin estrella visible) y rs-gamzigrad-romuliana (LP y ficha de ViaMichelin); 2 para los demás. Quedan en 0 tras buscar: hr-dalmaland, ba-livno y rs-rajac (siguen descartados).",
+        "guias_en_0_tras_buscar": {
+          "hr-dalmaland": "2 búsquedas (LP, Fodor's, Time Out, Rough Guides, Frommer's): solo RCDB, Coasterpedia, revendedores y prensa local. Queda 0 y descartado (global 1,8).",
+          "ba-livno": "2 búsquedas (LP, Bradt): solo prensa, Wikipedia y turismo regional; la guía Bradt de Bosnia existe, pero no se pudo ver si cita Livno. Queda 0 y descartado (1,8).",
+          "rs-rajac": "2 búsquedas (LP, Bradt, Rough Guides, Fodor's): solo serbia.travel, prensa y blogs. Queda 0 y descartado (1,7). Probablemente está en la guía impresa de Bradt, pero no se pudo citar."
+        },
+        "guias_dudosas": {
+          "al-mrizi-i-zanave": "La ficha de Lonely Planet (Top choice) solo apareció en la copia imagizer; la canónica debería ser lonelyplanet.com/albania/restaurants/mrizi-i-zanave/a/poi-eat/1551568/358538.",
+          "me-tara-rafting / mk-tikves / al-osumi-canyon / hr-omis-cetina": "Parte de la prueba es la edición francesa de Lonely Planet (lonelyplanet.fr), que se cuenta como Lonely Planet.",
+          "ba-jahorina": "Lonely Planet la cita en su guía de Sarajevo (excursiones de esquí), no en ficha propia; se deja en 2.",
+          "rs-gamzigrad-romuliana / hr-ilok": "La ficha de ViaMichelin existe, pero no se ve su calificación; cuenta como segunda guía, no como ★★★.",
+          "xk-rahovec": "La URL de Bradt (?p=54986) es la de su guía de Kosovo, que trata Rahovec como zona del libro; no es una ficha propia."
+        },
+        "fusiones": {
+          "me-tara-rafting, me-nevidio -> me-durmitor": "El rafting del Tara (Šćepan Polje, 31 km) y el canyoning del Nevidio (16 km) son las actividades del parque de Durmitor y ya figuran en su adrenalina_cerca; el nombre del destino ya incluye el cañón del Tara. Se conservan sus fuentes.",
+          "mk-stobi -> mk-tikves": "Stobi está a unos 14 km de Kavadarci y Lonely Planet lo coloca dentro de la región vinícola de Tikveš; la bodega Stobi está junto al yacimiento. Nombre: «Región vinícola de Tikveš y Stobi».",
+          "hr-telascica -> hr-kornati": "Telašćica linda con Kornati (13 km entre puntos) y ambos se ven en la misma excursión en barco desde Zadar, Biograd o Sali. Se conserva el punto de Kornati.",
+          "mk-matka -> mk-skopje": "El cañón de Matka está a unos 12 km en línea recta (15 por carretera) y es la excursión clásica de medio día desde Skopje.",
+          "al-sarande -> al-butrint-ksamil": "Sarandë, a unos 14,5 km de Butrint y 15 de Ksamil, es la base urbana para ambos; su ficha (si hay tiempo) se integra en la de Butrint.",
+          "no_fusionados": "mk-pelister y mk-bitola (11 km): se dejan aparte, como hr-krka y hr-sibenik (9 km), por ser parques con acceso propio, como pidió guías-expertas. hr-opatija y hr-rijeka (11 km): dos ciudades distintas. ba-kravice, ba-pocitelj y ba-medjugorje (7-10 km entre sí): atractivos distintos de la excursión desde Mostar. me-cetinje-lovcen y me-kotor (12 km en línea recta, unos 40 por carretera): ciudades distintas. hr-trogir y hr-split (15,3 km), hr-istralandia y hr-porec (15,4 km), rs-fruska-gora y rs-novi-sad (15,6 km), ba-jahorina y ba-sarajevo (18 km): más de 15 km o destino propio."
+        },
+        "coordenadas": "Corregidas: hr-zadar (al casco antiguo, estaba 1 km al noreste), hr-brac-bol (estaba en el mar, al sur del puerto de Bol), hr-lastovo y hr-cres (al pueblo), hr-zagorje (a Veliki Tabor; estaba en un punto genérico), hr-kopacki-rit (a Kopačevo, coordenadas de Wikipedia del parque), hr-sibenik y hr-porec (a la catedral y a la basílica Eufrasiana), ba-visegrad (al puente), rs-tara (a Mitrovac, centro de visitantes, de donde sale la ruta a Banjska stena) y mk-prespa (a la isla de Golem Grad; el punto anterior caía en el agua del lago). Quedan con precisión baja pero dentro del lugar: hr-kornati (43.82, 15.3, en la isla de Kornat), rs-uvac, mk-mavrovo, mk-pelister y mk-galicica.",
+        "regiones": "xk-rahovec pasa de Prizren a Gjakova (municipio del distrito de Gjakova). ba-trebinje y ba-stolac pasan a «Herzegovina Oriental»: con todo en «Herzegovina» el tope de 2 por región dejaba el último cupo de BA a ba-sutjeska (si hay tiempo, 2,9); con el ajuste entran Trebinje y Stolac (muy recomendados) y no queda ningún «si hay tiempo» en los destacados de BA.",
+        "categorias": "playa: islas y costas de playa (hr-hvar, hr-korcula, hr-vis, hr-mljet, hr-lastovo, hr-cres, hr-pag, hr-porec, me-herceg-novi, al-durres). ciudad: ciudades y pueblos sin ella (hr-hvar, hr-rovinj, hr-korcula, hr-istria-hill-towns, hr-trogir, hr-porec, hr-ilok, ba-visegrad, ba-stolac, rs-smederevo, rs-zlatibor, me-budva-sveti-stefan, me-ulcinj, xk-rahovec) y, por la lección de francia-alpes, los que solo quedaban como adrenalina (hr-omis-cetina, hr-istralandia, ba-konjic, ba-jahorina, rs-kopaonik). Se dejan con su temático de respaldo (sin ciudad ni playa) los parajes y yacimientos: hr-zagorje, hr-plesivica, ba-kravice, rs-djavolja-varos, rs-viminacium, me-stari-bar, xk-novo-brdo, xk-gadime, al-blue-eye y al-apollonia.",
+        "destacados": "Simulados con curar.mjs y construir-app.mjs sobre una copia: HR 10 (los 9 imprescindibles, incluido hr-paklenica, que sube a 4,0, más los pueblos de Istria), BA 10, RS 10, ME 7, AL 7 y MK 7, todos de nivel muy recomendado o superior. En XK entran 4 «si hay tiempo» (Gjakova, Rahovec, Sharr, Gadime) porque el país solo tiene 3 lugares de 3,0 o más.",
+        "kosovo_cobertura": "Para el evaluador de cobertura: no se encontró ningún imprescindible que falte. Los grandes sitios de las guías (Prizren, Peja con el Patriarcado y Dečani, la garganta de Rugova, Pristina con Gračanica y el santuario de osos) ya están. Candidato menor: las cascadas de Mirusha (Lonely Planet, ficha propia: https://www.lonelyplanet.com/points-of-interest/mirusha-waterfalls/1609810, «pequeñas pero bonitas»), que con guías 2 quedarían en «si hay tiempo» o «muy recomendado». Rahovec sale del descarte (Bradt, guías 2) y Kosovo pasa a 8 lugares.",
+        "otros_descartes": "mk-kokino (global 1,6) no es nuevo: guías-expertas le dio 1 por una edición antigua de Bradt; sigue descartado.",
+        "por_que": "Escritos los por_que de los 112 lugares del grupo que se publican o podrían publicarse (incluidos los tres que siguen descartados); los cinco absorbidos en fusiones no lo necesitan y su contenido está en el texto del destino. Avisos al final cuando aplican: minas en Bosnia y en Eslavonia oriental o el interior de Zadar, norte de Kosovo, paso de Kosovo a Serbia, incendios en Albania.",
+        "validacion": "Simulado validar.mjs --sin-revision sobre la copia con los ajustes: ningún error de formato ni de coordenadas en HR, BA, RS, ME, XK, AL o MK. Quedan los errores de total_lugares (se arreglan con --actualizar) y «XK: 8 lugares < mínimo 10 sin excepción justificada», que necesita una excepción justificada (país pequeño; no falta ningún imprescindible) o que el evaluador de cobertura añada lugares como las cascadas de Mirusha."
+      }
+    },
+    "grupo_b": {
+      "grupo_b_GR_CY_BG_RO": {
+        "guias_busqueda": "37 WebSearch para los 30 lugares nuevos del grupo b (GR, CY, BG, RO). Escala de criterios.json sin bajar umbral: 2 = una guía, 3 = dos guías con recomendación (Top Choice de Lonely Planet, Fodor's Choice o reseña de Fodor's). Suben de 0: 22 de 30 (contando gr-chios-mastichochoria, que se fusiona en Quíos).",
+        "guias_en_0_tras_buscar": {
+          "ro-rosia-montana": "2 búsquedas (Lonely Planet, Bradt): solo UNESCO, prensa y artículos académicos; el de National Geographic es de medio ambiente, no de viaje. Queda 0 y sigue descartado (1,8).",
+          "bg-starosel": "2 búsquedas (Lonely Planet, Rough Guides): sin guía. Salió un artículo de In Your Pocket Plovdiv sobre estancias en bodegas que podría citarla, pero no se confirmó. Queda 0 y sigue descartado (1,8).",
+          "ro-cotnari": "1 búsqueda (Lonely Planet, Bradt): solo bodegas y revendedores; un artículo de Lonely Planet de 2019 sobre el vino rumano (copia PDF) no muestra Cotnari en el extracto. Queda 0 y sigue descartado (1,8).",
+          "ro-jidvei-tarnave": "1 búsqueda (Lonely Planet, Bradt): sin guía, solo turismo rumano y fuentes académicas. Queda 0 y sigue descartado (1,8).",
+          "ro-dealu-mare": "1 búsqueda (Lonely Planet, Bradt): solo Radio Rumania, Decanter y operadores. Queda 0 (global 2,3).",
+          "gr-naoussa": "2 búsquedas (Lonely Planet, Fodor's): solo prensa del vino y World's Best Vineyards (Kir-Yianni), que no es guía de viaje. Queda 0 (global 2,3).",
+          "bg-srebarna": "2 búsquedas (Lonely Planet, Frommer's): sin guía; solo Wikivoyage y sitios de aves. Queda 0 (global 2,3).",
+          "cy-commandaria": "1 búsqueda (Lonely Planet): solo Decanter, Cyprus Mail y Culture Trip. Queda 0, pero se fusiona en cy-omodos (guías 2)."
+        },
+        "guias_dudosas": {
+          "gr-kalymnos": "2 con fuente indirecta: la página del municipio de Kalymnos que reproduce el artículo de Lonely Planet «One-of-a-kind adventures in Greece» (y otro de National Geographic). No apareció la URL original de Lonely Planet; Fodor's y Rough Guides no salieron en 2 búsquedas.",
+          "gr-parnaso-esqui": "La ficha de Lonely Planet del Parque Nacional del Parnaso (con la estación de esquí) solo salió en nonprod.lonelyplanet.com; la canónica sería lonelyplanet.com/points-of-interest/parnassos-national-park/1277602.",
+          "ro-horezu": "2 con Le Guide du Routard, la única guía que salió en 3 búsquedas (Lonely Planet, ViaMichelin, Frommer's y Rough Guides sin resultado). El Routard no está en la lista de criterios.json: si el orquestador no lo acepta, baja a 0 y el global queda en 2,3.",
+          "cy-choirokoitia": "La ficha de Lonely Planet (pois/1435039) tiene un texto que parece de otro yacimiento neolítico (Kalavasos-Tenta); se añade la ficha de Lonely Planet Francia, que sí habla de Choirokoitia. Una sola guía: 2.",
+          "ro-cazanele-dunarii": "1 (mención menor): el artículo de Lonely Planet trata la garganta de las Puertas de Hierro desde la orilla serbia (Đerdap), no los Cazanele rumanos.",
+          "gr-prespa": "2 con ViaMichelin (Psarades, lagos Prespa). La ficha de Lonely Planet «Lake Prespa» es de la orilla de Macedonia del Norte (Galičica), así que no se cuenta.",
+          "gr-lousios-menalon": "2 con la ficha de Fodor's de Dimitsana, la puerta de la garganta. Con eso sale de los descartes (global 2,6).",
+          "bg-kaliakra": "2 con la ficha de Lonely Planet que ya citaba naturaleza. No se buscó una segunda guía. Sale de los descartes (global 2,6).",
+          "bg-madara y bg-sveshtari": "3 con Lonely Planet más ViaMichelin (y Frommer's en Sveshtari). Las fichas de ViaMichelin salieron en los resultados, pero no se vio su número de estrellas. Ambas salen de los descartes (global 3,0)."
+        },
+        "fusiones": {
+          "gr-chios-mastichochoria -> gr-quios-nea-moni": "Misma isla, a 17 km y con la misma propuesta (Nea Moni y los pueblos del mástique). Se mantiene el id en español y el punto de Nea Moni, en el centro de la isla; se suman la gastronomía 4 (almáciga) y las fuentes.",
+          "cy-kykkos -> cy-troodos": "A 14,6 km, en la vertiente noroeste del mismo macizo, y se visita en la misma ruta por los Troodos. Además, en un país pequeño (tope de 2 por región), dos fichas de Troodos ocupaban dos destacados.",
+          "cy-commandaria -> cy-omodos": "A 12,9 km y con la misma propuesta: pueblos del vino de las laderas sur de los Troodos. Omodos aporta guías 2; la Commandaria tenía guías 0.",
+          "no_fusionados": {
+            "bg-monasterio-rila / bg-siete-lagos-rila": "A 8 km en línea recta, pero con accesos distintos (Rila por el valle del monasterio y los lagos por el telesilla de Panichishte), uno es cultura y otro alta montaña, y los dos son imprescindibles.",
+            "gr-delfos / gr-parnaso-esqui": "12 km: la estación de esquí es destino propio de adrenalina.",
+            "gr-micenas / gr-nemea": "13 km: un sitio arqueológico y una región vinícola de unas 40 bodegas; ninguno es una ciudad.",
+            "ro-bran / ro-piatra-craiului": "11,6 km: un castillo-museo y un parque nacional que se recorre desde Zărnești.",
+            "cy-troodos / cy-omodos": "10,6 km: Omodos y la Commandaria son la zona del vino de la ladera sur; Troodos son la montaña y las iglesias pintadas. Se dejan aparte para no hacer una ficha del tamaño de medio Chipre."
+          }
+        },
+        "coordenadas": "Se corrigen 10 puntos con 2 decimales o mal situados: gr-halkidiki (estaba en el mar, en el golfo de Toroneos; se pasa a Nikiti, en la base de Sithonia), gr-monte-olimpo (a Litójoro, la puerta del parque), gr-zante-navagio (del interior a la ciudad de Zante), gr-lefkada (del interior a la ciudad de Léucade), gr-serifos (a la Hora), gr-ikaria (a Evdilos), gr-amorgos (a la Hora), ro-maramures (a Sighetu Marmației), ro-delta-danubio (a Tulcea, la puerta del delta) y cy-ayia-napa-cabo-greco (a Ayia Napa). Los demás puntos de GR, CY, BG y RO se revisaron y son coherentes con el nombre.",
+        "validador": "En una copia de prueba (scratchpad), validar.mjs da dos errores de contorno que no se arreglan moviendo el punto: cy-karpaz (a 68 km del borde) porque el geojson no incluye el norte de Chipre en CY, y gr-patmos (a 39 km) porque la isla no está en el contorno simplificado. Propuesta para el orquestador: añadir a EXTRA_BBOX en scripts/validar.mjs CY [33.0, 35.2, 34.65, 35.75] (norte de Chipre, sin Nicosia) y GR [26.5, 37.25, 26.65, 37.38] (Patmos). Kyrenia (20,5 km) y Famagusta (5,6 km) quedan como avisos tolerados.",
+        "regiones": "RO: Transilvania tenía 8 lugares y el tope de 3 dejaba fuera de los destacados a Bran y a Turda (imprescindibles), y metía a Timișoara (2,9, si hay tiempo). Se separa la Țara Bârsei (región histórica de Brașov: ro-brasov, ro-bran, ro-prejmer, ro-piatra-craiului). Valaquia/Muntenia se unifica como Muntenia (ro-bucarest, ro-sinaia-peles, igual que ro-dealu-mare), y ro-cazanele-dunarii pasa de «Banato / Oltenia» a Oltenia (Mehedinți es Oltenia). BG: bg-ivanovo y bg-srebarna pasan a «Danubio» (Ruse y Silistra), porque ni Ruse ni el Rusenski Lom son Dobruja.",
+        "destacados_simulados": "Simulación con construir-app.mjs (en el scratchpad, con los ajustes del grupo b unidos a curador-ajustes.json). GR 15: 9 en el continente (Atenas, Delfos, Meteora, Micenas, Epidauro, Olimpia, Zagori, Salónica, Vergina) y 6 islas (Heraclión, Rodas, Patmos, Santorini, Mykonos, Corfú). Quedan fuera 7 imprescindibles (Mistrás, Nauplia, Monemvasía, Samaria, Naxos, Cefalonia, Zante), inevitable con 22 imprescindibles y cupo 15. No se parte el Peloponeso: con Argólida aparte entrarían Nauplia y Mistrás, pero saldría Patmos y las islas bajarían a 5 de 15. RO 15: todos los imprescindibles y ninguno de «si hay tiempo» (el último es Prejmer, 3,2). BG 10: los 10 imprescindibles. CY 7: los 5 imprescindibles más Famagusta-Salamina y Akamas.",
+        "categorias": "Se añade playa a las islas y costas de baño (Cícladas, Jónicas, Espóradas, Dodecaneso y Egeo, Mani, Pelión, Rétimo, Lindos, Akamas, Karpaz, Lárnaca, Nesebar, Sozopol y Varna). Se añade ciudad a ciudades y pueblos (Nauplia, Ioánina, Salónica, Heraclión, Chania, Rétimo, Hidra, Monemvasía, Symi, Filipos/Kavala, Naoussa, Bran, Turda, Sinaia, Biertan, Viscri, Constanța, Iași, Timișoara, Oradea, Cluj, Alba Iulia, Koprivshtitsa, Melnik, Kazanlak, Bansko, Nesebar, Sozopol, Omodos y Choirokoitia/Lefkara). bg-troyan, bg-madara, bg-sveshtari (monumentos) y gr-lousios-menalon (sendero) se dejan con el temático de respaldo que pone el script (cultura o naturaleza 3), que los describe mejor que ciudad.",
+        "por_que": "127 textos: todos los lugares publicados de GR (63), CY (13), BG (21) y RO (30) después de las fusiones, incluidos los que salen de los descartes. Los cuatro que siguen descartados (ro-rosia-montana, bg-starosel, ro-cotnari, ro-jidvei-tarnave) no llevan texto. Los avisos del norte de Chipre van en la última frase de cy-kyrenia, cy-famagusta-salamis, cy-karpaz y cy-nicosia."
+      }
+    },
+    "orquestador": "Unión de los ajustes a y b. URL de Lonely Planet de copias imagizer y nonprod normalizadas a www.lonelyplanet.com (Mrizi i Zanave, Parnaso). Horezu queda con guías 0: su única fuente era Le Guide du Routard, que no está en la lista de guías de criterios.json."
+  }
+}

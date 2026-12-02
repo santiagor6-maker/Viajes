@@ -1,7 +1,7 @@
 {
   "pausado": false,
   "subregion": "balcanes-grecia",
-  "paso": "curador",
+  "paso": "cobertura",
   "ronda": 2,
   "orden_subregiones": [
     "iberica-italia",
@@ -312,6 +312,12 @@
       "subregion": "balcanes-grecia",
       "paso": "logistica",
       "resultado": "Cruce de adrenalina completo. Prueba en seco del curador: 238 lugares (HR 32, BA 15, RS 16, ME 14, XK 7, AL 16, MK 12, GR 63, CY 15, BG 18, RO 30), 16 nuevos descartados por guías 0. Se lanzan curador a y b: guías de los nuevos, fusiones, categorías, coordenadas, por_que y destacados (80 búsquedas)."
+    },
+    {
+      "fecha": "2026-12-02",
+      "subregion": "balcanes-grecia",
+      "paso": "curador",
+      "resultado": "Curador a y b unidos: 237 lugares (HR 33, BA 15, RS 17, ME 12, XK 8, AL 15, MK 10, GR 63, CY 13, BG 21, RO 30); 11 fusiones, 8 descartes; por_que de todos. URL espejo de Lonely Planet normalizadas; Horezu con guías 0 (Routard no está en la lista). validar.mjs: zonas extra para el norte de Chipre y Patmos. Pendiente: Kosovo con 8 lugares (<10) y 4 destacados «si hay tiempo»; Grecia deja fuera 7 imprescindibles de destacados."
     }
   ],
   "ronda_revisor": 0,
