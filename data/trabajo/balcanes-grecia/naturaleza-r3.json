@@ -1,0 +1,43 @@
+{
+  "agente": "naturaleza",
+  "subregion": "balcanes-grecia",
+  "ronda": 3,
+  "estado": "parcial",
+  "notas": "Ronda de huecos, en curso.",
+  "puntajes": [
+    {
+      "id": "al-theth-valbona",
+      "puntaje": 5,
+      "unesco": false,
+      "nombre_sugerido": "Alpes Albaneses: Theth, Valbona y lago Koman",
+      "justificacion": "Valles glaciares de los Alpes Albaneses entre picos kársticos que culminan en el Jezerca (2694 m), dentro del Parque Nacional de los Alpes Albaneses. El río Valbona nace en el paso de Valbona, que une los dos valles; a Theth se llega en coche por el paso de Tërthore. Theth tiene la cascada de Grunas y el Ojo Azul de Kaprre. La entrada clásica a Valbona es por el lago Koman, el embalse del Drin creado en 1985 con la presa de Koman. El ferry de Koman a Fierzë navega unas 2,5 h por un cañón estrecho y sinuoso de paredes verticales y cascadas, con una salida diaria en cada sentido en temporada. Bradt lo cuenta entre los grandes viajes en barco del mundo. Con él se cierra el circuito Shkodër–Koman–Fierzë–Valbona, a pie a Theth por el paso de Valbona y vuelta a Shkodër.",
+      "actividad": "Ferry de Koman a Fierzë por el lago Koman y traslado a Valbona; travesía de Valbona a Theth por el paso de Valbona (unos 17 km, 7–9 h) y, en Theth, ruta a la cascada de Grunas y al Ojo Azul",
+      "fuentes": [
+        { "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)", "url": "https://akt.gov.al/en/natyre/parku-kombetar-i-alpeve-shqiptare/" },
+        { "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)", "url": "https://akt.gov.al/en/nature/Valbona-River-Valley/" },
+        { "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)", "url": "https://akt.gov.al/en/tourist_areas/valbone-valley/" },
+        { "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)", "url": "https://akt.gov.al/en/zonat_turistike/liqeni-i-komanit/" },
+        { "guia": "Komani Lake Ferry Berisha (operador del ferry)", "url": "https://komanilakeferry.com/timetables-and-prices/" },
+        { "guia": "Bradt Guides", "url": "https://www.bradtguides.com/destinations/europe/albania/" }
+      ]
+    }
+  ],
+  "nuevos": [
+    {
+      "id": "xk-mirusha",
+      "nombre": "Cascadas de Mirusha",
+      "pais_iso": "XK",
+      "region": "Prizren (Malisheva)",
+      "lat": 42.5240,
+      "lng": 20.5830,
+      "tipo": "parque",
+      "puntaje": 3,
+      "unesco": false,
+      "justificacion": "Cañón calizo del río Mirusha, protegido como parque natural regional entre Malisheva, Klina y Rahovec, con una docena de cascadas que enlazan una cadena de lagos y pozas. La principal, junto a Llapçevë, cae en dos saltos sobre una poza en la que se nada en verano.",
+      "actividad": "Paseo por el sendero del cañón hasta la cascada principal y baño en sus pozas",
+      "fuentes": [
+        { "guia": "Visit Kosovo (turismo oficial de Kosovo)", "url": "https://visitkosovo.rks-gov.net/blog/Uj%C3%ABvara" }
+      ]
+    }
+  ]
+}
