@@ -1,8 +1,8 @@
 {
   "pausado": false,
   "subregion": "balcanes-grecia",
-  "paso": "especialistas",
-  "ronda": 1,
+  "paso": "logistica",
+  "ronda": 2,
   "orden_subregiones": [
     "iberica-italia",
     "francia-alpes",
@@ -294,6 +294,12 @@
       "subregion": "balcanes-grecia",
       "paso": "guias",
       "resultado": "Guías: grupo a 97 candidatos (HR 26, BA 14, RS 14, ME 12, XK 7, AL 13, MK 10), grupo b 104 (GR 49, RO 26, BG 16, CY 13). Se lanzan los 8 especialistas (168 búsquedas)."
+    },
+    {
+      "fecha": "2026-12-02",
+      "subregion": "balcanes-grecia",
+      "paso": "especialistas",
+      "resultado": "8 especialistas completos (cortados una vez por el límite de uso y retomados). 55 nuevos, 53 tras fusionar Popova Šapka con Šar Planina y Pitagorio con Samos. Muchos 2 provisionales por falta de fuente (38 en naturaleza a). Se lanzan logística a y b y el cruce de los 4 especialistas (170 búsquedas)."
     }
   ],
   "ronda_revisor": 0,
