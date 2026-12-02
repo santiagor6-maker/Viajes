@@ -2,10 +2,78 @@
   "agente": "logistica-temporada",
   "subregion": "balcanes-grecia",
   "ronda": 3,
-  "estado": "parcial",
+  "estado": "completo",
   "fecha_consulta": "2026-12-02",
-  "busquedas_usadas": 3,
-  "notas": "Borrador guardado temprano; se completa en esta misma ronda.",
-  "avisos_pais": [],
-  "logistica": []
+  "busquedas_usadas": 8,
+  "notas": "Ronda de huecos. (1) Logística de los lugares nuevos xk-mirusha y gr-sounion, pedidos en cobertura.json y pendientes-huecos.json. (2) Logística de al-theth-valbona rehecha para integrar el ferri del lago Koman (Koman–Fierzë), como pide el hueco de contenido de cobertura.json. El puntaje sigue en 2: la temporada útil de la travesía es corta y el circuito encadena minibús, ferri, furgoneta y una etapa a pie. dias_sugeridos sube de 3 a 4 porque ahora la ficha incluye el circuito completo con el lago. Los avisos de país (XK, AL y GR) son los de logistica-temporada-a.json y -b.json; no se volvieron a buscar en esta ronda. Búsquedas usadas (8): 'Komani Lake ferry Koman Fierzë schedule 2026 departure 9:00'; 'KTEL Attikis Sounion bus schedule Pedion tou Areos coastal route'; 'Mirusha waterfalls visitkosovo how to get there Malisheva'; 'ktelattikis.gr Σούνιο παραλιακή δρομολόγια Πεδίον του Άρεως'; 'Sounion Temple of Poseidon opening hours tickets odysseus.culture.gr'; 'Parku Natyror Ujëvarat e Mirushës Komuna e Malishevës vizitorë rruga'; '\"ktelattikis.gr\" Sounio timetable'; 'Ferry Berisha Komani Lake season April November daily 9:00 Koman 13:00 Fierza bus Shkodër 6:30'. No se pudieron abrir komanilakeferry.com, visitkosovo.rks-gov.net ni hh.gr desde esta sesión (el dominio no resuelve), así que los datos salen de los fragmentos de búsqueda. Los horarios del KTEL a Sunión solo salieron en agregadores y blogs, que no se citan y no coinciden entre sí; ktelattikis.gr no apareció como resultado propio. La temporada abril-noviembre del ferri de Koman solo salió en una guía italiana no citable; el operador solo confirma que empieza a llevar coches en abril y que en invierno cambia el horario.",
+  "avisos_pais": [
+    { "pais_iso": "XK", "emisor": "EE. UU.", "nivel": "Level 2 - Exercise increased caution; Level 3 - Reconsider travel en Mitrovica Norte, Leposavić, Zubin Potok y Zvečan (25-ago-2026); no se puede entrar a Serbia directamente desde Kosovo", "url": "https://travel.state.gov/en/international-travel/travel-advisories/kosovo.html" },
+    { "pais_iso": "XK", "emisor": "Reino Unido (FCDO)", "nivel": "En junio de 2026 retiró el consejo de evitar viajes no esenciales a los cuatro municipios del norte; el norte sigue políticamente sensible; minas residuales en zonas de montaña con vegetación: usar carreteras principales", "url": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks" },
+    { "pais_iso": "XK", "emisor": "Canadá", "nivel": "Avoid non-essential travel a Mitrovica Norte, Leposavić, Zubin Potok y Zvečan", "url": "https://travel.gc.ca/destinations/kosovo" },
+    { "pais_iso": "AL", "emisor": "EE. UU.", "nivel": "Level 2 - Exercise increased caution (crimen ligado a redes de droga y crimen organizado; 26-ago-2026); capacidad policial limitada en zonas remotas", "url": "https://travel.state.gov/en/international-travel/travel-advisories/albania.html" },
+    { "pais_iso": "AL", "emisor": "Reino Unido (FCDO)", "nivel": "Sin desaconsejar viajes; incendios forestales de abril a octubre; minas sin explotar en zonas remotas de la frontera norte con Kosovo: no salir de caminos marcados", "url": "https://www.gov.uk/foreign-travel-advice/albania/safety-and-security" },
+    { "pais_iso": "GR", "emisor": "EE. UU.", "nivel": "Level 1 - Exercise normal precautions (23-oct-2025); hurtos en zonas turísticas y una de las tasas de mortalidad vial más altas de la UE", "url": "https://travel.state.gov/en/international-travel/travel-advisories/greece.html" },
+    { "pais_iso": "GR", "emisor": "Reino Unido (FCDO)", "nivel": "Sin desaconsejar viajes; riesgo de incendios forestales de abril a octubre (provocar un fuego, aunque sea sin querer, es delito); alertas 112 en el móvil", "url": "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security" }
+  ],
+  "logistica": [
+    {
+      "id": "xk-mirusha",
+      "puntaje": 3,
+      "mejor_epoca": [5, 6, 7, 8, 9],
+      "dias_sugeridos": 1,
+      "costo": "$",
+      "temporada": "De mayo a septiembre para el baño en las pozas; julio y agosto con más gente los fines de semana y caudal bajo en los veranos secos. Los dos restaurantes junto a la última poza abren sobre todo en verano. En invierno, frío y camino embarrado.",
+      "acceso": "En coche, aprox. 1 h desde Pristina (unos 60 km) y unos 40 km desde Prizren, hasta Llapçevë (Malisheva) y por un camino de unos 3 km hasta el aparcamiento; los últimos metros a las cascadas son a pie. Sin transporte público práctico hasta el parque: taxi desde Rahovec (14 km) o Klina. Se combina en el día con las bodegas de Rahovec.",
+      "alerta": "El camino de acceso está en obras de asfaltado (proyecto firmado en 2024 y empezado con retraso): puede haber tramos de tierra. Rocas resbaladizas y saltos a las pozas bajo responsabilidad propia; el tramo alto del cañón no se recorre sin guía. Poca sombra: llevar agua. Minas residuales en zonas de montaña con vegetación en Kosovo: no salir de los caminos (FCDO).",
+      "justificacion": "Puntaje 3: no tiene transporte público práctico y requiere coche o taxi, con el último tramo por un camino en obras. Kosovo está en nivel 2 de EE. UU., pero el aviso de nivel 3 solo afecta a los cuatro municipios del norte, lejos de Malisheva. La temporada buena (mayo a septiembre) es amplia y la visita cabe en un día.",
+      "fuentes": [
+        { "guia": "VisitKosovo (turismo oficial de Kosovo, cascadas de Mirusha)", "url": "https://visitkosovo.rks-gov.net/blog/Uj%C3%ABvara" },
+        { "guia": "Lonely Planet (ficha de las cascadas de Mirusha)", "url": "https://www.lonelyplanet.com/points-of-interest/mirusha-waterfalls/1609810" },
+        { "guia": "Telegrafi (asfaltado del camino a las cascadas)", "url": "https://telegrafi.com/nis-asfaltimi-i-rruges-drejt-ujevarave-te-mirushes-theksohen-vonesa-prej-dy-vitesh-ne-nisje-te-projektit/" },
+        { "guia": "FCDO Reino Unido (Kosovo, riesgos regionales)", "url": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks" },
+        { "guia": "Departamento de Estado EE. UU. (Kosovo)", "url": "https://travel.state.gov/en/international-travel/travel-advisories/kosovo.html" }
+      ],
+      "nota": "La distancia a Rahovec y la falta de bus hasta el parque se dan por conocimiento general; la página oficial de VisitKosovo no se pudo abrir."
+    },
+    {
+      "id": "gr-sounion",
+      "puntaje": 4,
+      "mejor_epoca": [4, 5, 6, 9, 10],
+      "dias_sugeridos": 1,
+      "costo": "$$",
+      "temporada": "Abierto todo el año, de la mañana hasta la puesta de sol (última entrada unos 20 min antes): se va por la tarde para ver el atardecer desde el templo. Abril-mayo y septiembre-octubre son los mejores meses; en julio y agosto, calor fuerte y mucha gente a la puesta de sol. Las salidas del KTEL por la costa son más frecuentes en verano.",
+      "acceso": "Bus KTEL Ática de la línea de la costa (paralía) desde la calle Mavromateon, junto al Pedion tou Areos (cerca de la estación Victoria), unas 2 h por Vouliagmeni, Varkiza y Anávyssos; en coche, unos 70 km por la costa (1 h 15 sin tráfico). Muchas excursiones organizadas salen de Atenas por la tarde para el atardecer. Entradas en taquilla o en la tienda en línea Hellenic Heritage.",
+      "alerta": "Comprobar en ktelattikis.gr la hora del último bus de vuelta, porque al ponerse el sol puede no quedar ninguno, sobre todo en invierno. Promontorio sin sombra: agua y sombrero en verano. Riesgo de incendios forestales de abril a octubre (FCDO).",
+      "justificacion": "Puntaje 4: hay acceso directo en bus KTEL desde el centro de Atenas o en coche por la costa, y el sitio abre todo el año. Las limitaciones son pocas salidas de bus, que varían por temporada, y el calor del verano en un sitio sin sombra.",
+      "fuentes": [
+        { "guia": "Hellenic Heritage (venta oficial de entradas, Sunión)", "url": "https://www.hh.gr/en/destinations/sounion/" },
+        { "guia": "GTP (directorio, estación de KTEL Ática en Pedion tou Areos)", "url": "https://gtp.gr/TDirectoryDetails.asp?id=18503" },
+        { "guia": "Odigos tou Politi (las líneas a Sunión por la costa siguen saliendo de Pedion tou Areos)", "url": "https://www.odigostoupoliti.eu/metafora-tis-afetirias-ton-ktel-attikis-apo-to-pedion-tou-areos/" },
+        { "guia": "FCDO Reino Unido (Grecia)", "url": "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security" },
+        { "guia": "Departamento de Estado EE. UU. (Grecia)", "url": "https://travel.state.gov/en/international-travel/travel-advisories/greece.html" }
+      ],
+      "nota": "El horario del yacimiento y la duración del viaje en bus solo salieron en fuentes de terceros y deben confirmarse en hh.gr y ktelattikis.gr; no se dan horas de salida porque los agregadores se contradicen."
+    },
+    {
+      "id": "al-theth-valbona",
+      "puntaje": 2,
+      "mejor_epoca": [6, 7, 8, 9],
+      "dias_sugeridos": 4,
+      "costo": "$",
+      "temporada": "Temporada corta, de junio a septiembre: el paso de Valbona (unos 1800 m) queda libre de nieve y funcionan las furgonetas y las casas de huéspedes, que cierran en invierno. El ferri de Ferry Berisha sale a diario de Koman a las 9:00 y vuelve de Fierzë a las 13:00 (unas 2 h 30 de travesía; billete de pasajero de unos 9 € en línea y 10 € en efectivo). El operador empieza a llevar coches en abril y cambia el horario en invierno.",
+      "acceso": "Circuito clásico Shkodër–Koman–Fierzë–Valbona–Theth–Shkodër: minibús del operador desde Shkodër (sobre las 6:30-6:45, delante del hotel Rozafa) al embarcadero de Koman, ferri a Fierzë a las 9:00 y furgoneta a Valbona por Bajram Curri (23 km); al día siguiente, travesía a pie Valbona–Theth (7-9 h); vuelta de Theth a Shkodër en furgoneta por carretera (unas 2 h 30). Con coche, se puede subir al ferri (se cobra por m², con reserva en línea) o hacer el circuito sin él.",
+      "alerta": "Reservar el ferri y el minibús en julio y agosto. El horario del ferri puede cambiar por el tiempo o el nivel del agua del embalse: confirmarlo con el operador. Minas sin explotar en zonas remotas junto a la frontera con Kosovo (FCDO): no salir de los senderos. Montaña remota con capacidad de rescate limitada (EE. UU.).",
+      "justificacion": "Sin cambio de puntaje (2). El ferri de Koman añade una entrada clásica a Valbona con salida diaria a las 9:00, pero no amplía la temporada útil de la travesía (junio a septiembre), y el circuito encadena minibús de madrugada, ferri, furgoneta y una etapa de montaña de 7-9 h. dias_sugeridos pasa de 3 a 4 por incluir el día del lago.",
+      "fuentes": [
+        { "guia": "Ferry Berisha (operador, horarios y precios Koman–Fierzë)", "url": "https://komanilakeferry.com/timetables-and-prices/" },
+        { "guia": "Ferry Berisha (operador, minibús Shkodër–Koman y transporte del norte)", "url": "https://komanilakeferry.com/public-transport-north-albania/" },
+        { "guia": "AKT (turismo oficial de Albania, lago Komani)", "url": "https://akt.gov.al/en/zonat_turistike/liqeni-i-komanit/" },
+        { "guia": "AKT (turismo oficial de Albania, río Valbona)", "url": "https://akt.gov.al/en/zonat_turistike/lumi-i-valbones/" },
+        { "guia": "AKT (turismo oficial de Albania, Theth)", "url": "https://akt.gov.al/en/zonat_turistike/lugina-e-valbones/" },
+        { "guia": "FCDO Reino Unido (Albania)", "url": "https://www.gov.uk/foreign-travel-advice/albania/safety-and-security" },
+        { "guia": "Departamento de Estado EE. UU. (Albania)", "url": "https://travel.state.gov/en/international-travel/travel-advisories/albania.html" }
+      ],
+      "nota": "La web del operador no se pudo abrir: horario, precio y minibús salen de los fragmentos de búsqueda de sus páginas. El tiempo de furgoneta Theth–Shkodër y la travesía a pie se mantienen de la ronda 1."
+    }
+  ]
 }

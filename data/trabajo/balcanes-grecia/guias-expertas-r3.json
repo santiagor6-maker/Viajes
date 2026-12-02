@@ -2,14 +2,14 @@
   "agente": "guias-expertas",
   "subregion": "balcanes-grecia",
   "ronda": 3,
-  "estado": "parcial",
-  "notas": "Guardado intermedio: faltan xk-mirusha y gr-sounion.",
+  "estado": "completo",
+  "notas": "Ronda de huecos: 4 correcciones de puntaje de guías (hr-pula, hr-krka, xk-gjakova y gr-samaria) y puntaje de guías de los lugares nuevos xk-mirusha y gr-sounion. Ninguno lo crea guias-expertas, así que no hay 'nuevos'. Se usa la escala oficial de criterios.json. Usé las 15 WebSearch del cupo. Todas las URL salieron en resultados de WebSearch. WebFetch no resuelve www.bradtguides.com, así que no pude abrir las dos páginas de Bradt (?p=54986 y ?p=108035) que salieron en la búsqueda de Gjakova ni comprobar si tratan la ciudad; no se citan. No se citan nonprod.lonelyplanet.com, imagizer, Expedia, AAA, Afar, komoot, Wikipedia ni el foro de Rick Steves. La URL de Frommer's que daba el evaluador para Pula (/attractions/roman-amphitheatre) no salió en mis resultados; se cita la ficha que sí salió (/attractions/arena). Búsquedas: (1) Fodor's Pula Arena Fodor's Choice: «Fodor's Choice» en los 10 sitios de Pula y en los 37 de Istria; (2) LP Pula anfiteatro: ficha POI 470814, páginas de Frommer's, Time Out y Rough Guides; (3) LP Krka Top Choice: «Top Choice» (POI 1273223) y artículo de parques nacionales; (4) Frommer's Krka: ficha propia y fichas de Rough Guides; (5) LP Gjakova Čaršija e Madhe: ficha POI 1545885; (6) Bradt Gjakova: solo páginas del producto de la guía de Kosovo; (7) Fodor's Choice Krka: solo la ficha de lugar, sin la marca; (8) LP Samaria: ficha POI 1026663, artículo de cómo recorrerla y mejores caminatas de Creta; (9) Rick Steves Samaria: artículo propio y artículo de NatGeo de senderismo en Creta; (10) LP Mirusha: ficha POI 1609810; (11) Bradt Mirusha: nada de Bradt; (12) LP Sunión: «Top Choice» (POI 1289777), fichas de Frommer's y Time Out; (13) Fodor's Sunión: nada de Fodor's; (14) Rick Steves Sunión: solo un hilo del foro que dice que su guía de Grecia no lo menciona (no se cita); (15) Rough Guides, NatGeo y Frommer's Mirusha: nada.",
   "puntajes": [
     {
       "id": "hr-pula",
       "puntaje": 4,
       "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Rick Steves", "Frommer's", "Rough Guides", "Time Out"],
-      "justificacion": "Tres guías la destacan y otras tres la cubren. Lonely Planet pone su anfiteatro romano entre los 16 mejores lugares de Croacia y, en su ficha, lo llama la vista más famosa e imponente de Pula: 133 m de largo y 32 m de alto, el sexto mayor de su tipo, con conciertos y el espectáculo de gladiadores Spectacvla Antiqva en verano. Fodor's marca el Arena como «Fodor's Choice» en sus 10 mejores sitios de Pula y en sus 37 de Istria (unos 23.000 espectadores y un museo de prensas de aceite y ánforas en los subterráneos). Rick Steves la describe como la gran ciudad portuaria de Istria, con ruinas que recuerdan a Roma. Frommer's tiene ficha propia del Arena y una página de atracciones de Pula, Rough Guides le dedica una ficha de destino y Time Out tiene ficha del anfiteatro y una guía de cosas que hacer. No llega a 5: la marca de top pick explícita solo aparece en Lonely Planet y Fodor's, y no tiene ★★★ Michelin.",
+      "justificacion": "Tres guías la destacan y otras tres la cubren. Lonely Planet pone su anfiteatro romano entre los 16 mejores lugares de Croacia y, en su ficha, lo llama la vista más famosa e imponente de Pula: 133 m de largo y 32 m de alto, el sexto mayor de su tipo, con conciertos y el espectáculo de gladiadores Spectacvla Antiqva en verano. Fodor's marca el Arena como «Fodor's Choice» en sus 10 mejores sitios de Pula y en sus 37 de Istria (unos 23.000 espectadores y un museo de prensas de aceite y ánforas en los subterráneos). Rick Steves la describe como la gran ciudad portuaria de Istria, con ruinas que recuerdan a Roma. Frommer's tiene ficha propia del Arena y una página de atracciones de Pula, Rough Guides le dedica una ficha de destino y Time Out tiene ficha del anfiteatro. No llega a 5: la marca de top pick explícita solo aparece en Lonely Planet y Fodor's, y no tiene ★★★ Michelin.",
       "fuentes": [
         { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
         { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/croatia/pula/attractions/roman-amphitheatre/a/poi-sig/470814/358781" },
@@ -25,23 +25,23 @@
     {
       "id": "hr-krka",
       "puntaje": 4,
-      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Fodor's", "Frommer's"],
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's", "Fodor's"],
       "justificacion": "Tres guías lo destacan y una cuarta lo cubre. Lonely Planet lo marca como «Top Choice» y lo pone primero en su ranking de parques nacionales de Croacia como el mejor para cascadas: 16 saltos, entre ellos la mayor cascada de toba de Europa, y el monasterio ortodoxo de Krka en barco desde Roški Slap. Rough Guides lo incluye entre sus imprescindibles de Croacia y le dedica ficha propia en Dalmacia del Norte. Frommer's tiene ficha propia y llama a Skradinski buk (17 saltos y 46 m de desnivel) una de las mejores cascadas de Europa. Fodor's lo cubre con ficha de lugar y en su lista de sitios de Dalmacia del Norte, pero no encontré la marca «Fodor's Choice». No llega a 5 porque la marca de top pick solo aparece en Lonely Planet y Rough Guides. Punto en Skradinski buk, a unos 10 km de Šibenik; va aparte por ser un parque nacional con acceso propio.",
       "fuentes": [
         { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/croatia/krka-national-park/attractions/krka-national-park/a/poi-sig/1273223/1318910" },
         { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-national-parks-croatia" },
         { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" },
         { "guia": "Rough Guides", "url": "https://www.roughguides.com/croatia/northern-dalmatia/krka-national-park/" },
+        { "guia": "Frommer's", "url": "https://frommers.com/destinations/sibenik/attractions/krka-national-park" },
         { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/northern-dalmatia/things-to-do/sights" },
-        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/central-dalmatia/places/krka-national-park" },
-        { "guia": "Frommer's", "url": "https://frommers.com/destinations/sibenik/attractions/krka-national-park" }
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/central-dalmatia/places/krka-national-park" }
       ]
     },
     {
       "id": "xk-gjakova",
       "puntaje": 3,
       "guias_que_lo_recomiendan": ["Bradt", "Lonely Planet"],
-      "justificacion": "La recomiendan dos guías. Bradt la cubre en su guía de Kosovo, la única guía completa del país en inglés, con su bazar otomano restaurado como el más antiguo y grande del país. Lonely Planet tiene ficha propia del Gran Bazar (Čaršija e Madhe) en su sección de Gjakova: un kilómetro de tiendas de artesanos entre la mezquita de Hadum y la torre del reloj, reconstruido tras el incendio de 1999. No encontré una página de Bradt propia de Gjakova, así que se sigue citando la de la guía.",
+      "justificacion": "La recomiendan dos guías. Bradt la cubre en su guía de Kosovo, la única guía completa del país en inglés, y destaca su bazar otomano restaurado como el más antiguo y grande del país. Lonely Planet tiene ficha propia del Gran Bazar (Čaršija e Madhe) en su sección de Gjakova. Es una calle de tiendas de artesanos de cerca de un kilómetro, entre la mezquita de Hadum y la torre del reloj, que se reconstruyó tras el incendio de 1999. No encontré una página de Bradt propia de Gjakova, así que se sigue citando la de la guía.",
       "fuentes": [
         { "guia": "Bradt", "url": "https://www.bradtguides.com/product/kosovo-4" },
         { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/carsija-e-madhe/1545885" }
@@ -61,6 +61,27 @@
         { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics" },
         { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/crete/experiences/news/photos/best-things-to-do-in-crete-greece" },
         { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/hiking-crete-monasteries-mountains" }
+      ]
+    },
+    {
+      "id": "xk-mirusha",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Aparece en una guía. Lonely Planet le dedica una ficha propia: una cascada doble, pequeña pero bonita, que cae sobre una poza honda ideal para bañarse y que en verano se llena de gente del lugar. Busqué Bradt, Rough Guides, National Geographic y Frommer's sin encontrar páginas sobre Mirusha. Es una guía, así que le toca 2.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/mirusha-waterfalls/1609810" }
+      ]
+    },
+    {
+      "id": "gr-sounion",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Frommer's", "Time Out"],
+      "justificacion": "Tres guías le dedican ficha propia. Lonely Planet marca el templo de Poseidón como «Top Choice» entre lo imprescindible de Grecia y de los alrededores de Atenas: un espolón rocoso que cae 65 m al mar, a 70 km al sur de la capital. Frommer's tiene ficha propia: quedan 15 de las 34 columnas originales, y es costumbre buscar la columna donde Lord Byron grabó su nombre. Time Out también tiene ficha propia en su guía de Atenas. No encontré reseña de Fodor's, y la guía de Grecia de Rick Steves no lo trata. No llega a 5 porque solo Lonely Planet lo marca como top pick y no tiene ★★★ Michelin.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/greece/attractions/temple-of-poseidon/a/poi-sig/1289777/359417" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/greece/around-athens/attractions/temple-of-poseidon/a/poi-sig/1289777/1324715" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/athens/attractions/temple-of-poseidon" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/athens/attractions/temple-of-poseidon" }
       ]
     }
   ]
