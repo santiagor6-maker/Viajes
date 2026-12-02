@@ -1,7 +1,7 @@
 {
   "agente": "curador",
   "subregion": "centroeuropa",
-  "fecha": "2026-11-03",
+  "fecha": "2026-12-01",
   "fusionados": [
     [
       "de-selva-negra",
@@ -38,7 +38,7 @@
     "PL": 24,
     "CZ": 25,
     "SK": 19,
-    "HU": 20,
+    "HU": 21,
     "SI": 16
   },
   "notas": {
@@ -103,6 +103,8 @@
       "categorias": "ciudad para hu-szentendre, hu-visegrad y sk-zdiar (solo quedaban como adrenalina). playa para hu-balaton (destino de baño, como at-worthersee). hu-kiskunsag no tiene temático ≥ 3.5 ni es ciudad: el script usará naturaleza (3) como último recurso y avisará; es lo correcto para un parque. hu-hungaroring y cz-aqualand-moravia quedan solo como adrenalina (no son pueblos). Prueba en seco (copia en el scratchpad): el script avisa también de cz-terezin, sk-castillo-orava, sk-bojnice y hu-godollo (monumentos, cultura 3) y de hu-bukk-lillafured (naturaleza 3); se dejan con su temático máximo porque no son ciudades ni playas. Resultado en seco del grupo b: 80 lugares (CZ 25, HU 20, SK 19, SI 16), 2 fusiones, descartados cz-podyji y si-cerknica.",
       "coordenadas": "Revisadas las 81 coordenadas del grupo b y las de hu-kiskunsag: todas coherentes con el nombre; no hacen falta correcciones.",
       "por_que": "80 textos: los 79 lugares que quedan del volcado tras las 2 fusiones más hu-kiskunsag. No se escriben para cz-podyji ni si-cerknica (descartados)."
-    }
+    },
+    "cobertura": "Tras evaluador-cobertura: Franconia separada de Baviera (Bamberg, Rothenburg, Núremberg, Wurzburgo); Recodo del Danubio separado de Pest (Szentendre, Visegrád, Esztergom); Krkonoše reorientado a la vertiente checa con base en Pec pod Sněžkou para no duplicar el pin polaco del Śnieżka.",
+    "ronda3": "Huecos: Szeged nuevo (4,2); Rügen y Sopron guías 4; Fertőd guías 2; Terezín y Sopron cultura 4; Krkonoše checo con base en Pec y actividades checas; pl-pieniny sin el POI eslovaco de Lonely Planet, con fichas LP Polonia de Niedzica y Czorsztyn. El Museo del Salami Pick de Szeged cerró (hacia 2019): no se cita como visitable."
   }
 }
