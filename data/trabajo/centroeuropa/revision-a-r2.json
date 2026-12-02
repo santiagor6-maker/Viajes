@@ -1,0 +1,190 @@
+{
+  "subregion": "centroeuropa",
+  "grupo": "a",
+  "ronda": 2,
+  "fecha": "2026-12-02",
+  "ultima_ronda": true,
+  "estado": "completo",
+  "busquedas_usadas": 33,
+  "nota_alcance": "Segunda y última ronda de revisión de DE (43 lugares) y PL (24). Revisé, punto por punto frente a revision-a-r1.json, los *-fix1.json (ronda 4) de los seis especialistas (solo los ids de-/pl-), curador-ajustes.json (notas.ronda4_curador, fuentes_quitar, lugares y por_que), los 67 lugares finales de data/lugares/europa.json y el campo destacado de app/europa.json. WebFetch no se usó: una URL cuenta como verificada si WebSearch devuelve esa página o la misma ruta (también la misma ruta en cdn.fodors.com o fodors.fodors.com, que se anota aparte). Usé 33 de las 35 WebSearch. Comprobaciones automáticas en los 67 lugares: la fórmula global y el nivel son correctos en todos (con redondeo hacia arriba en x,x5); todos los puntajes de los cinco fix1 temáticos coinciden con el archivo final; ninguna URL de fuentes_quitar (de los seis fix1 y del curador) sigue publicada; app/europa.json coincide con data/lugares/europa.json en puntajes, coordenadas, textos y fuentes; ninguna actividad de adrenalina_cerca pasa de 60 km y los km coinciden con las coordenadas. Siguen sin corregir las 18 coordenadas de 2 o 3 decimales señaladas en r1. Destacados: DE baja de 5 a 4 destacados bávaros (3 «Baviera» y 1 «Franconia (Baviera)»), Aquisgrán entra con 4,6 sin depender del corte de 4,2-4,3 y Potsdam y Tréveris entran; PL no cambia y sigue bien repartido (ninguna región pasa de 3). Como es la última ronda, ningún agente se reenvía; cada comentario abierto separa lo que el orquestador puede arreglar a mano en curador-ajustes de lo que requiere investigación nueva.",
+  "criterio_fuentes_cruzadas": "Igual que en r1. Además, las copias de Fodor's en cdn.fodors.com y fodors.fodors.com sirven el mismo contenido que www.fodors.com, así que cuentan como verificadas, pero se publican con el dominio canónico, igual que ya se hace con nonprod.lonelyplanet.com e imagizer.",
+  "agentes": {
+    "guias-expertas": {
+      "nota": 9.0,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 1.5,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: guias-expertas-fix1.json (ronda 4), 27 puntajes de DE/PL y 15 fuentes quitadas, frente a revision-a-r1. Todo está propagado a europa.json.",
+        "Resueltos de r1: la lista «ultimate things to do» de Fodor's se quita de los 6 lugares y se sustituye por fichas Fodor's Choice (Kaiserburg, Schloss Heidelberg, Goethe Nationalmuseum, muralla de Rothenburg); de-berchtesgaden baja a 4 por no tener ficha Fodor's Choice; la ruta de Rick Steves de Polonia pasa a /tv-programmers/poland y pl-malbork suma el top 10 de LP; se corrige el error de ViaMichelin (★★★ de Sanssouci y del tesoro de Aquisgrán: de-potsdam y de-aquisgran a 5) y se buscó el ★★★ en los demás monumentos (todos ★★); de-rothenburg-ob-der-tauber baja a 4 y de-trier sube a 4; de-lubeck se queda en 4 con tres guías que lo destacan; salen las notas de proceso de de-rugen y pl-pieniny; y de-goslar (2), de-bremen (3) y de-deidesheim (3) se recalculan con Frommer's y Fodor's.",
+        "Búsquedas: 14 sobre 15 URL. Confirmadas 10: la página de sitios de Deidesheim de Fodor's (cdn.fodors.com/…/places/deidesheim/things-to-do/sights); la de Núremberg, con el Kaiserburg como Fodor's Choice; el Goethe Nationalmuseum como Fodor's Choice (además existe la reseña canónica www.fodors.com/…/sights/reviews/goethe-nationalmuseum-454895); la Porta Nigra como Top Choice de LP (las dos rutas citadas); roughguides.com/articles/germany-most-romantic-town-centres/ («5 of the most beautiful towns in Germany»: Bamberg, Lübeck, Weimar, Ratisbona y Stralsund); el itinerario de 10 días de Fodor's (empieza en Múnich y el día 10 es Potsdam); lonelyplanet.com/articles/best-national-parks-germany (Berchtesgaden, Selva Negra, Jasmund, Bosque Bávaro y Hainich); lonelyplanet.com/articles/best-places-to-visit-in-germany (el Valle del Rin es el n.º 1; Weimar y Colonia figuran); y las dos rutas de Rough Guides de Polonia (/best-things-to-do-in-poland/ y /poland-things-not-to-miss/ son el mismo artículo). No confirmadas 3: que roughguides.com/articles/germany-things-not-to-miss/ nombre la catedral de Aquisgrán; lonelyplanet.com/articles/things-to-do-in-bavaria (Würzburg; solo sale su página de destino, que llama a la Residenz «the definite highlight»); y el contenido de roughguides.com/germany/best-places-to-visit/ sobre Dresde (la página existe).",
+        "Abierto 1 (fuentes, A MANO): 13 URL de DE se publican en las copias cdn.fodors.com o fodors.fodors.com en lugar de www.fodors.com: de-rugen (4), de-selva-negra (2), de-weimar, de-heidelberg, de-lubeck, de-nuremberg, de-deidesheim, de-bremen y de-europa-park. Tus propias notas excluyen imagizer y nonprod por el mismo motivo. Cambia el dominio a www.fodors.com con la misma ruta; en de-weimar usa la reseña confirmada www.fodors.com/world/europe/germany/saxony-saxony-anhalt-and-thuringia/things-to-do/sights/reviews/goethe-nationalmuseum-454895.",
+        "Abierto 2 (coherencia, INVESTIGACIÓN o A MANO): de-heidelberg tiene 4, pero según tu regla solo dos guías lo destacan (Top Choice y ruta en coche de LP; Fodor's Choice). Rough Guides es una página de destino y Frommer's, una ficha del castillo: son recomendaciones. Con «4 = destacado en 3», le corresponde 3 (global 4,2 → 3,8) salvo que aparezca una tercera guía que lo destaque. No sale en la lista de mejores lugares de LP ni en la de Rough Guides en mis búsquedas. Además, tu regla cuenta el ★★ de ViaMichelin como «destaca», pero no dice si cuenta para el 5 («top pick en 4 guías»). Si contara, de-lubeck, de-bamberg, de-wurzburg y de-trier, con cuatro guías que los destacan, serían 5 como de-colonia. El resultado es coherente solo si el ★★ cuenta para el 4 y no para el 5. Escríbelo así en las notas (A MANO).",
+        "Abierto 3 (fuentes, A MANO): el artículo de Fodor's «how to see the Rhine & Mosel in 3, 5 or 7 days» existe, pero es antiguo (conserva la nota editorial «Omit for space in 2007») y el extracto solo muestra el Rheingau y el tramo Tréveris–Colonia por autopista. Se usa como parada de itinerario en de-colonia, de-aquisgran, de-trier y de-valle-del-rin. No cambia ningún puntaje, porque cada lugar tiene otras guías. En de-aquisgran, añade la ficha Top Choice de LP de la catedral (lonelyplanet.com/points-of-interest/aachener-dom/1205437, confirmada): así el 5 (★★★ + top pick) no depende de Rough Guides, que no confirmé.",
+        "Abierto 4 (INVESTIGACIÓN): en el artículo de Rough Guides de Polonia, los extractos solo muestran Breslavia, la Triciudad, Varsovia, el POLIN y los Tatras. No pude confirmar que nombre Auschwitz, Malbork ni Toruń. En Auschwitz y Malbork el 5 se sostiene sin él (LP, Frommer's y Rick Steves). En pl-torun (4) es una de las tres guías: sin ella quedaría con LP y Rick Steves, y Frommer's tiene página de Toruń (frommers.com/destinations/torun/things-to-do/, sale en los resultados) como recomendación.",
+        "Última ronda: no se reenvía."
+      ]
+    },
+    "cultura-historia": {
+      "nota": 9.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": true,
+      "comentarios": [
+        "Alcance: cultura-historia-fix1.json (ronda 4), 12 puntajes de DE/PL y 15 fuentes quitadas, frente a revision-a-r1. Todo está propagado a europa.json.",
+        "Resueltos de r1: de-goslar cita la ficha whc 623 en lugar de la evaluación de ICOMOS y añade rammelsberg.de y welterbeimharz.de; los documentos sueltos se cambian por la ficha del bien en de-neuschwanstein y de-garmisch-zugspitze (1726), de-lago-constanza (974), de-lubeck (272), de-colonia (292), pl-torun (835) y de-weimar y de-dessau (729); de-phantasialand baja a 1 y los palacios de Brühl quedan como mención con su ficha (288); y de-trier sube a 5, al nivel de Bamberg y Weimar.",
+        "Búsquedas: 1. Confirmada rammelsberg.de/en/mine-train-tour (siete recorridos subterráneos y tren minero, como dice la justificación) y la ficha de welterbeimharz.de de la mina.",
+        "Abierto (menor, A MANO): de-weimar describe dos sitios Patrimonio Mundial, pero solo cita la ficha Bauhaus (729). Falta la del Weimar clásico, whc.unesco.org/en/list/846. Las notas lo declaran con honestidad (no se buscó por falta de cupo), así que no resta más que medio punto.",
+        "Aprobado."
+      ]
+    },
+    "naturaleza": {
+      "nota": 10.0,
+      "desglose": {
+        "fuentes": 2.0,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": true,
+      "comentarios": [
+        "Alcance: naturaleza-fix1.json (ronda 4), 3 puntajes de DE/PL, frente a revision-a-r1. Todo está propagado a europa.json.",
+        "Resueltos de r1: pl-pieniny cambia la portada del archivo del parque por la página en inglés de la web actual del parque (piepn.gov.pl/english-version) y la ficha del sendero de la garganta de Visit Małopolska; pl-lagos-masurianos cambia el artículo general de poland.travel por el folleto oficial de la Ruta de los Grandes Lagos de mazury.travel y ajusta el trazado; y sale la nota interna de de-valle-del-rin.",
+        "Búsquedas: 2. Confirmadas: piepn.gov.pl/english-version (la plataforma de la Okrąglica con vista sobre la garganta del Dunajec) y mazury.travel/wp-content/uploads/2020/04/Szlak-Wielkich-Jezior-Mazurskich_GB.pdf; la página de la Ruta de las Velas Blancas del mismo portal confirma el paso por Węgorzewo, Giżycko, Ryn y Mikołajki.",
+        "Observación sin efecto en la nota: pl-wolin (3), con acantilados de 93 m, hayedo y recinto de bisontes, queda un punto por debajo de de-hainich y de-muritz (4). Es defendible porque estos son Patrimonio Natural, pero conviene que la justificación lo diga.",
+        "Aprobado."
+      ]
+    },
+    "gastronomia-vino": {
+      "nota": 9.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": true,
+      "comentarios": [
+        "Alcance: gastronomia-vino-fix1.json (ronda 4), 43 puntajes de DE/PL y 7 fuentes quitadas, frente a revision-a-r1. Todo está propagado a europa.json.",
+        "Resueltos de r1: regla única («un tres estrellas en el lugar o a 15 km o menos = 5»), aplicada a Múnich (JAN y Tohru), Berlín (Rutz), Hamburgo (The Table y Haerlin) y la Selva Negra (Schwarzwaldstube y Bareiss), que suben a 5, y a Colonia (Vendôme, dos estrellas) y Tréveris (Victor's, a 40 km), que se quedan en 3; Muga y Giewont se citan en pl-poznan y pl-zakopane-tatras; las fuentes débiles se cambian por EUR-Lex, la orden de NRW sobre la Kölsch, bamberg.info, la ficha de Ophelia y la de Ammolite; y las coletillas desaparecen de las 27 justificaciones.",
+        "Búsquedas: 3. Confirmadas: la guía Alemania 2026 tiene 12 triestrellados, L.A. Jordan es el único nuevo y el Restaurant Bareiss sigue en la lista (tageskarte.io); Muga y Giewont mantienen la estrella en la guía Polonia 2026 y Bottiglieria 1881 sigue siendo el único dos estrellas del país (michelin.com y guide.michelin.com, 27 de mayo de 2026); y Vendôme tiene dos estrellas (rebajado en 2022 y confirmado en 2026 con su nuevo chef, según hogapage), así que Colonia en 3 es correcto.",
+        "Abierto (menor, A MANO): de-lago-constanza cita la lista de estrellas de 2025 (guide.michelin.com/…/alle-sternerestaurants---guide-michelin-deutschland-2025) para KARRisma, VILLINO y Falconera. Cámbiala por la de 2026, por ejemplo tageskarte.io/gastronomie/detail/michelin-guide-deutschland-2026-alle-sternerestaurants.html, que salió en los resultados. Lo mismo vale para de-regensburg, aunque está fuera del alcance de este fix.",
+        "Aprobado."
+      ]
+    },
+    "adrenalina": {
+      "nota": 9.0,
+      "desglose": {
+        "fuentes": 2.0,
+        "exactitud": 1.5,
+        "criterio": 1.5,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: adrenalina-fix1.json (ronda 4), 37 puntajes de DE/PL y 5 fuentes quitadas, frente a revision-a-r1. Todo está propagado a europa.json; las distancias coinciden con las coordenadas y ninguna pasa de 60 km.",
+        "Resueltos de r1: de-berlin sube a 2 con Tropical Islands (58 km); de-harz sube a 4 con el Wurmberg y el Bikepark Braunlage (8 km), al nivel de Quedlinburg; de-munich baja a 3; de-zollverein lista el Movie Park Germany; de-wurzburg y de-rothenburg-ob-der-tauber suben a 2 con el Freizeit-Land Geiselwind; el Arber se cita con arber.de y de-bosque-bavaro sube a 3; de-sylt cita la escuela de surf de Westerland en sylt.de; los PDF de 2014-2015 de old.tmr.sk se cambian por vt.sk, tatry.sk y tmr.sk; y salen de las justificaciones las fórmulas sobre el tope y el proceso. El folleto del Eiskanal de 2023 y la falta de web propia de Geiselwind (se cita RCDB y el turismo de Núremberg) se explican con honestidad en las notas.",
+        "Búsquedas: 6. Confirmadas: en.braunlage.de/experience-in-braunlage/leisure-activities/wurmberg (la mayor estación de esquí alpino del norte de Alemania, con 7 remontes y 15 pistas; bikepark con cuatro trazados), tourismus.nuernberg.de/en/discover/region/location/freizeitland-geiselwind (ficha mínima), arber.de/en/service (telecabina de 6 plazas y unos 12 km de pistas), sylt.de/en/poi/surfschule-westerland y sylt.de/en/poi/surf-und-kiterevier-brandenburger-strand.",
+        "Abierto 1 (regla de 60 km, error en el texto; A MANO con URL o INVESTIGACIÓN para la web del operador): de-rugen (1) dice «sin parques de atracciones ni operadores de aventura a 60 km», y de-stralsund (1) dice lo mismo. Hay escuelas de kitesurf y windsurf en la isla, como Rügen-Kite y Windsurfing Rügen en Suhrendorf (Ummanz), Rügen Piraten en Dranske y ProBoarding en Klein Zicker, a unos 20-27 km del punto de de-rugen y a unos 18 km de Stralsund (Suhrendorf). Las recoge el turismo oficial de Mecklemburgo-Pomerania Occidental (visit-mv.com/surf/kite y off-to-mv.com/destinations/a-kite-and-surf-school-ruegen-kite, que salieron en los resultados). Con la escala que aplicas a de-sylt (4) y pl-peninsula-de-hel (4), Rügen debe quedar en 3 y Stralsund en 2 o 3, y las frases deben cambiar.",
+        "Abierto 2 (coherencia; A MANO): pl-wroclaw (1) dice «sin parques de atracciones grandes ni operadores de aventura a 60 km», pero en la propia ciudad está el Aquapark Wrocław, con 11 toboganes y el DuoRacer de 131 m, el tobogán doble más largo de Polonia (aquapark.wroc.pl/en/our-offer/recreational-zone/slides/, confirmada). Con el precedente que fijas en el grupo b (Aquapark Olomouc da 2 a cz-olomouc) y el de Berlín, le corresponde 2. Comprueba también pl-poznan (Termy Maltańskie); no lo busqué.",
+        "Última ronda: no se reenvía."
+      ]
+    },
+    "logistica-temporada": {
+      "nota": 9.0,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 1.5,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: logistica-temporada-fix1.json (ronda 4), 19 entradas de DE/PL y 18 fuentes quitadas, frente a revision-a-r1. Todo está propagado a europa.json.",
+        "Resueltos de r1: los 11 accesos alemanes citan ahora la página del tramo o del destino (ruegen.de y bahn.de/strecke/ruegen, potsdam.de con S-Bahn S7 y zonas ABC, Anhalt-Dessau-Wittenberg y bauhaus-dessau.de, visit-luebeck.com, bremen.eu, aachen.de, fichas de estación de DB para Goslar, Quedlinburg, Deidesheim, Stralsund y Ratisbona); el horario de HSB queda solo para la Selketalbahn; y en PL se citan las notas de PKP Intercity 2026/2027 por voivodato para Toruń, Lublin, Zamość, Wolin, Zielona Góra, Hel y Gdańsk.",
+        "Búsquedas: 6. Confirmadas: ruegen.de/en/travel-service/getting-here (unas 3 h de Berlín a Stralsund, regionales a Bergen y Sassnitz, IC desde Hamburgo a Binz), potsdam.de/de/content/how-get-here-public-transport, visit-luebeck.com/service/travelling-parking (tren cada 30 min de 8 a 20 h y cada hora fuera de esa franja, unos 40 min, como dice el acceso), la ficha de Goslar de bahnhof.de (RE 10 y RB 43) y la nota de Lubusz 2026/2027 (8 pares Zielona Góra–Poznań desde el 13 de diciembre, como dice el acceso).",
+        "Abierto 1 (pendientes declarados con honestidad; INVESTIGACIÓN): pl-karkonosze (bus Jelenia Góra–Karpacz), pl-lagos-masurianos (sigue con la nota nacional de PKP; falta Żegluga Mazurska o la nota de Varmia-Masuria), pl-zamosc (tramo Lublin–Zamość) y pl-biebrza (sigue con el FCDO en logística; el lugar ya cita biebrza.org.pl por naturaleza, pero no la página de acceso).",
+        "Abierto 2 (fuentes que caducan; A MANO con una comprobación): pl-karkonosze y pl-wolin citan los PDF de composición de trenes por estación de PKP Intercity («zestawienia pociągów», del 25 de octubre al 12 de diciembre de 2026). Esos carteles dicen expresamente que no forman parte del horario, caducan dentro de 10 días y la URL lleva un espacio y caracteres sin codificar. En pl-wolin basta la nota de Pomerania Occidental, que ya está citada. En pl-karkonosze, cita la nota de Baja Silesia 2026/2027, que en r1 salió en los resultados (ruta …/aktualnosci/rozklad-jazdy-2026/2027-dla-wojewodztwa-dolnoslaskiego.html; comprueba la ruta exacta antes de publicarla).",
+        "Abierto 3 (dato; A MANO): de-dessau dice «línea Berlín–Potsdam–Dessau», pero el RE7 va de Berlín por Wannsee y Bad Belzig a Dessau, sin pasar por Potsdam Hbf (vbb.de/unterwegs-im-vbb/regionalbahnlinien/re7/). Escribe «RE7 Berlín–Wannsee–Bad Belzig–Dessau (aprox. 1 h 20)».",
+        "Aviso (sin efecto en la nota): bahnhof.de anuncia que el 17 de noviembre de 2026 pasa a «DB Info». Las fichas de estación citadas (Goslar, Quedlinburg, Deidesheim, Stralsund, Bremen y Ratisbona) pueden redirigir; conviene revisarlas en la próxima actualización.",
+        "Última ronda: no se reenvía."
+      ]
+    },
+    "curador": {
+      "nota": 8.0,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 1.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 1.5
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: curador-ajustes.json (notas.ronda4_curador, fuentes_quitar, lugares, por_que), los 67 lugares de DE y PL en data/lugares/europa.json y los destacados de app/europa.json. La fórmula global y el nivel son correctos en los 67, los seis fix1 están propagados y ninguna URL de fuentes_quitar sigue publicada.",
+        "Resueltos de r1: el por_que de pl-zielona-gora (principal región vinícola de Polonia), el de de-deidesheim (ruta del vino más antigua de Alemania, 1935) y el de de-munich (Eisbachwelle reabierta en mayo de 2026 solo para expertos); la etiqueta de pl-wolin; la ficha de LP de la vertiente eslovaca se quita de pl-pieniny; la Selva Negra con gastronomía 5 y Phantasialand con cultura 1 (vía los especialistas); y los destacados de DE, que ya no dependen del corte entre 4,2 y 4,3: Baviera pasa de 5 a 4 de 15 destacados y entran Potsdam (5,0), Aquisgrán (4,6) y Tréveris (4,6).",
+        "Abierto 1 (coordenadas; A MANO): las 18 coordenadas de 2 o 3 decimales de r1 siguen igual, y notas.grupo_a sigue diciendo «no hizo falta corregir ninguna». En DE: de-berlin (52.52, 13.405; Puerta de Brandeburgo), de-valle-del-rin (lng 7.714; Loreley), de-heidelberg (lng 8.71; castillo), de-suiza-sajona (50.962, 14.073; Bastei), de-europa-park (48.266, 7.722; entrada), de-hainich (51.079, 10.504; Thiemsburg), de-phantasialand (50.799, 6.879; entrada), de-goslar (lat 51.906; Marktplatz) y de-heide-park (53.025, 9.87; entrada). En PL: pl-slowinski (54.742, 17.483; duna de Łącka), pl-bialowieza (lat 52.7; Białowieża), pl-torun (53.01, 18.605; Rynek Staromiejski), pl-lagos-masurianos (53.803, 21.57; Mikołajki), pl-karkonosze (50.777, 15.748; Karpacz o Śnieżka), pl-bieszczady (49.105, 22.65; Ustrzyki Górne), pl-lublin (51.248, 22.568; Brama Krakowska), pl-biebrza (53.48, 22.646; Osowiec) y pl-energylandia (49.999, 19.412; entrada). Pon 4 decimales en el punto indicado y corrige la nota.",
+        "Abierto 2 (fuentes; A MANO): se publican 13 URL de Fodor's en las copias cdn.fodors.com y fodors.fodors.com (de-rugen 4, de-selva-negra 2, de-weimar, de-heidelberg, de-lubeck, de-nuremberg, de-deidesheim, de-bremen, de-europa-park). Como hiciste con nonprod e imagizer, normalízalas a www.fodors.com con la misma ruta.",
+        "Abierto 3 (por_que; A MANO): de-munich sigue citando como alta cocina a Tantris (dos estrellas), cuando su gastronomía 5 sale de JAN y Tohru in der Schreiberei (tres estrellas); nómbralos. de-harz no menciona el Wurmberg (8 km), que es ahora el motivo de su adrenalina 4, y solo nombra Harzdrenalin (20 km). de-selva-negra dice que la Schwarzwaldstube tiene tres estrellas «desde los años noventa», pero su propia fuente (Tageskarte, «wieder mit drei Sternen») y gastronomía dicen «casi sin interrupción»; escríbelo así y añade el Bareiss.",
+        "Abierto 4 (heredados de los especialistas; A MANO al recurar): de-rugen y de-stralsund con adrenalina 1 pese a las escuelas de kite de la isla (ver adrenalina); pl-wroclaw con adrenalina 1 pese al Aquapark Wrocław; de-dessau con el acceso «Berlín–Potsdam–Dessau» (ver logística); y de-weimar sin la ficha whc 846 del Weimar clásico.",
+        "Última ronda: no se reenvía."
+      ]
+    }
+  },
+  "paises": {
+    "DE": {
+      "nota": 8.9,
+      "revision_pendiente": true,
+      "comentario": "Promedio de los 7 agentes: 9,1. Queda algo por debajo porque aquí se concentra lo pendiente: 9 coordenadas de 2 o 3 decimales sin tocar; 13 URL de Fodor's en dominios espejo; de-heidelberg con guías 4 y solo dos guías que lo destacan; de-rugen y de-stralsund con adrenalina 1 y la frase falsa «sin operadores de aventura», con escuelas de kite a 18-27 km; el acceso de de-dessau («Berlín–Potsdam–Dessau»); y los por_que de Múnich (Tantris en vez de JAN y Tohru), el Harz (sin el Wurmberg) y la Selva Negra. Está resuelto lo grave de r1: ViaMichelin (Potsdam y Aquisgrán a 5), Goslar, Bremen y Deidesheim; la lista de Fodor's que no existía; la escala de alta cocina (Múnich, Berlín, Hamburgo y Selva Negra a 5); Tropical Islands, el Wurmberg y Geiselwind; los 11 accesos de DB; las fichas UNESCO; Tréveris; Phantasialand; y los destacados bávaros."
+    },
+    "PL": {
+      "nota": 9.0,
+      "revision_pendiente": true,
+      "comentario": "Promedio de los 7 agentes: 9,1. Restan 9 coordenadas de 2 o 3 decimales; 4 accesos sin fuente oficial del último tramo (Karkonosze, Lagos Masurianos, Zamość y Biebrza); los carteles de PKP que caducan el 12 de diciembre en Karkonosze y Wolin; pl-wroclaw con adrenalina 1 pese al Aquapark Wrocław; y la lista de Rough Guides de Polonia, que no pude confirmar para Auschwitz, Malbork ni Toruń (solo afecta al 4 de Toruń). Resueltos: Zielona Góra, Muga y Giewont (confirmados en la guía 2026), las notas de PKP por voivodato, las estaciones eslovacas con webs actuales, Rick Steves con la ruta confirmada, Malbork con el top 10 de LP y Pieniny y Masuria con fuentes oficiales."
+    }
+  },
+  "pendientes": [
+    "A MANO (orquestador, curador-ajustes): las 18 coordenadas con 4 decimales en el punto indicado; normalizar las 13 URL de cdn.fodors.com y fodors.fodors.com a www.fodors.com (en de-weimar, la reseña …/reviews/goethe-nationalmuseum-454895); por_que de de-munich (JAN y Tohru), de-harz (Wurmberg) y de-selva-negra («casi sin interrupción» y Bareiss); acceso de de-dessau (RE7 por Wannsee y Bad Belzig); quitar los PDF de PKP «zestawienia pociągów» de pl-wolin y pl-karkonosze (en Karkonosze, sustituir por la nota de Baja Silesia 2026/2027 tras comprobar la ruta); añadir whc.unesco.org/en/list/846 a de-weimar y lonelyplanet.com/points-of-interest/aachener-dom/1205437 a de-aquisgran; cambiar la lista de estrellas 2025 por la de 2026 en de-lago-constanza; pl-wroclaw a adrenalina 2 con aquapark.wroc.pl/en/our-offer/recreational-zone/slides/; y de-rugen a adrenalina 3 y de-stralsund a 2 o 3 con visit-mv.com/surf/kite, cambiando la frase «sin operadores de aventura».",
+    "A MANO o INVESTIGACIÓN (guias-expertas): de-heidelberg a 3 (global 3,8) salvo que aparezca una tercera guía que lo destaque; escribir en las notas que el ★★ de ViaMichelin cuenta para el 4 y no para el 5.",
+    "INVESTIGACIÓN (guias-expertas): confirmar que el artículo de Rough Guides de Polonia nombra Toruń (si no, pl-torun queda con LP y Rick Steves, más Frommer's como recomendación) y que el de Alemania nombra la catedral de Aquisgrán.",
+    "INVESTIGACIÓN (logistica-temporada): bus Jelenia Góra–Karpacz para pl-karkonosze; Żegluga Mazurska o la nota de Varmia-Masuria para pl-lagos-masurianos; tramo Lublin–Zamość para pl-zamosc; página de acceso de biebrza.org.pl para pl-biebrza.",
+    "INVESTIGACIÓN (adrenalina): web propia de una escuela de kite de Rügen y Termy Maltańskie para pl-poznan."
+  ],
+  "resumen": {
+    "aprobados": [
+      "cultura-historia",
+      "naturaleza",
+      "gastronomia-vino"
+    ],
+    "rechazados_sin_reenvio": [
+      "guias-expertas",
+      "adrenalina",
+      "logistica-temporada",
+      "curador"
+    ],
+    "notas": {
+      "guias-expertas": 9.0,
+      "cultura-historia": 9.5,
+      "naturaleza": 10.0,
+      "gastronomia-vino": 9.5,
+      "adrenalina": 9.0,
+      "logistica-temporada": 9.0,
+      "curador": 8.0
+    },
+    "busquedas_usadas": 33
+  }
+}
