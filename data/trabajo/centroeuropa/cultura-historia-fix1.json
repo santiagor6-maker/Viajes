@@ -1,0 +1,16 @@
+{
+  "agente": "cultura-historia",
+  "subregion": "centroeuropa",
+  "ronda": 4,
+  "estado": "parcial",
+  "notas": ["Borrador inicial; se completa en las siguientes búsquedas."],
+  "puntajes": [
+    { "id": "de-trier", "puntaje": 5, "unesco": true, "justificacion": "La «Roma del Norte» reúne nueve monumentos Patrimonio Mundial: la Porta Nigra, la basílica de Constantino, las termas imperiales y las de Santa Bárbara, el anfiteatro y el puente romano sobre el Mosela, con la catedral de San Pedro, una de las iglesias más antiguas de Occidente, y la Liebfrauenkirche, de las primeras góticas de Alemania. Es el mayor conjunto romano al norte de los Alpes.", "fuentes": [{ "guia": "UNESCO", "url": "https://whc.unesco.org/en/list/367/" }] },
+    { "id": "de-phantasialand", "puntaje": 1, "unesco": false, "justificacion": "Parque temático sin patrimonio propio; en el mismo Brühl, a unos 2 km, están los palacios rococó de Augustusburg y Falkenlust, Patrimonio Mundial, que se visitan aparte.", "fuentes": [{ "guia": "UNESCO", "url": "https://whc.unesco.org/en/list/288/" }] },
+    { "id": "sk-vlkolinec", "puntaje": 3, "unesco": true, "justificacion": "Aldea de montaña de unas 45 casas de troncos con tejado de madera, Patrimonio Mundial desde 1993 y reserva de arquitectura popular desde 1977, a 7 km de Ružomberok: el conjunto rural de los Cárpatos mejor conservado de Eslovaquia, con una casa museo y el campanario de madera de 1770.", "fuentes": [{ "guia": "UNESCO", "url": "https://whc.unesco.org/en/list/622/" }] },
+    { "id": "hu-holloko", "puntaje": 3, "unesco": true, "justificacion": "Aldea palóc Patrimonio Mundial desde 1987, a unos 100 km de Budapest: casas de madera encaladas de los siglos XVII-XX en dos calles, un castillo medieval en ruinas sobre la colina y tradiciones vivas como su Pascua.", "fuentes": [{ "guia": "UNESCO", "url": "https://whc.unesco.org/en/list/401/" }] }
+  ],
+  "nuevos": [],
+  "fuentes_quitar": [],
+  "correcciones_base": []
+}

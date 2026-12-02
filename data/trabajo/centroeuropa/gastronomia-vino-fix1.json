@@ -1,0 +1,13 @@
+{
+  "agente": "gastronomia-vino",
+  "subregion": "centroeuropa",
+  "ronda": 4,
+  "estado": "en_progreso",
+  "notas": "Borrador inicial; se completa tras las búsquedas.",
+  "puntajes": [
+    {"id": "de-munich", "puntaje": 5, "justificacion": "En la guía Michelin Alemania 2026 tiene dos restaurantes con tres estrellas, como Baiersbronn: JAN, de Jan Hartwig, en Maxvorstadt, triestrellado desde 2023, y Tohru in der Schreiberei, de Tohru Nakamura, con la tercera estrella desde 2025. Tantris mantiene dos estrellas y el turismo oficial reúne el resto de restaurantes gastronómicos. A la alta cocina se suman el Viktualienmarkt, las grandes cervecerías y biergarten y el Oktoberfest.", "platos": ["Weißwurst con pretzel y mostaza dulce", "Schweinshaxe (codillo asado)", "Obatzda", "Cerveza de Múnich en biergarten"], "fuentes": [{"guia": "Guía Michelin (JAN, tres estrellas)", "url": "https://guide.michelin.com/de/de/bayern/mnchen/restaurant/jan-1204321"}, {"guia": "Guía Michelin (Tohru in der Schreiberei, tres estrellas)", "url": "https://guide.michelin.com/de/de/article/dining-out/restaurant-tohru-munchen---drei-michelin-sterne-in-bildern"}, {"guia": "munich.travel (turismo oficial, alta cocina en Múnich)", "url": "https://www.munich.travel/es/articulos/comer-y-beber/alta-cocina-munich"}, {"guia": "Michelin (ficha de Tantris)", "url": "https://guide.michelin.com/hr/en/bayern/mnchen/restaurant/tantris-75719"}, {"guia": "munich.travel (turismo oficial, restaurantes gastronómicos)", "url": "https://www.munich.travel/en/topics/eat-drink/gourmet-restaurants-munich"}]}
+  ],
+  "nuevos": [],
+  "fuentes_quitar": [],
+  "correcciones_base": []
+}
