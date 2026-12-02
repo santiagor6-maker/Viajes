@@ -1,0 +1,25 @@
+Revisión de calidad, **ronda 1**, subregión `balcanes-grecia`. Repo: /home/user/Viajes.
+
+Revisa:
+- Las salidas de los agentes de tu grupo en `data/trabajo/balcanes-grecia/`: `guias-expertas-<g>.json` y `-r3`, los especialistas `-<g>.json`, `-r2.json` y `-r3.json` (solo los ids de tus países), `logistica-temporada-<g>.json` y `-r3`, más `curador.json`, `curador-ajustes.json` (y `curador-ajustes-<g>.json`) y `cobertura.json`.
+- Los lugares finales de tus países en `data/lugares/europa.json`, y sus destacados en `app/europa.json` (campo `destacado`).
+
+Toma como modelo de formato, alcance y nivel de exigencia `data/trabajo/centroeuropa/revision-a-r1.json`. Mismo criterio de fuentes cruzadas: una URL de otro agente vale solo si respalda el dato concreto.
+
+Reglas del proyecto que debes aplicar (lecciones en `ORQUESTADOR.md`):
+- Escala de guías de `criterios.json` tal cual (ViaMichelin «Worth the trip» vale como ★★★). Un puntaje no se baja sin buscar.
+- Adrenalina: actividades a 60 km o menos; monumentos y museos máximo 2 salvo que la actividad esté en el lugar.
+- Logística citada con operador o turismo oficial; nada de blogs ni revendedores.
+- Gastronomía: una regla única de alta cocina por grupo (está en las notas del agente).
+- Destacados: importa la calidad y el reparto regional de los mejores.
+- Coordenadas con 4 decimales.
+
+En cada comentario separa lo que el orquestador puede arreglar a mano en curador-ajustes ([A MANO]: textos de por_que, una URL concreta, coordenadas, regiones) de lo que requiere que el agente investigue ([INVESTIGACIÓN]).
+
+Cupo: **40 WebSearch**. WebFetch casi no funciona porque muchos dominios no están permitidos: cuenta una URL como verificada si WebSearch muestra esa página o la misma ruta, y dilo en `nota_alcance`.
+
+Guarda temprano (borrador primero), porque los cortes por límite de uso son frecuentes.
+
+Salida: `data/trabajo/balcanes-grecia/revision-<g>-r1.json`, con el mismo formato que la de centroeuropa (nota y desglose por agente, aprobado, comentarios concretos con ids y URL, y nota por país en `paises`). No edites ningún otro archivo.
+
+Devuelve un resumen corto: nota por agente, nota por país, comentarios clave y búsquedas usadas.
