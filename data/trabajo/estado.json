@@ -282,6 +282,12 @@
       "subregion": "centroeuropa",
       "paso": "publicar",
       "resultado": "Revisor r2 (final): DE 8,9, PL 9,0, CZ 9,1, SK 9,1, HU 9,1, SI 9,2; todos con revision_pendiente. Aprueban cultura, naturaleza y gastronomía en los dos grupos. Correcciones posteriores a mano aplicadas. 148 lugares. Subregión cerrada; sigue balcanes-grecia (guías). La publicación del artifact queda pendiente de la confirmación del usuario."
+    },
+    {
+      "fecha": "2026-12-02",
+      "subregion": "balcanes-grecia",
+      "paso": "guias",
+      "resultado": "Se lanzan guias-expertas a (HR, BA, RS, ME, XK, AL, MK) y b (GR, CY, BG, RO), 85 búsquedas cada uno. Los prompts quedan en data/trabajo/balcanes-grecia/prompts/ para sobrevivir a los reinicios."
     }
   ],
   "ronda_revisor": 0,

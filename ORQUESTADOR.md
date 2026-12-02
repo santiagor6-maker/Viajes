@@ -53,6 +53,14 @@ Lecciones de `britanicas-nordicos`:
 - Los cortes por el límite de uso de 5 h son frecuentes: los agentes deben guardar temprano y se retoman con SendMessage.
 - La puntuación cruzada (ronda 2) sirve también para que cada especialista suba con fuente los puntajes que dejó en 2 por falta de búsqueda en la ronda 1.
 
+Lecciones de `centroeuropa`:
+- Guías: antes de dejar un lugar en 0 o 2, buscar Frommer's y la ficha de ViaMichelin («Worth the trip» = ★★★). Rick Steves, Fodor's y Rough Guides se citan con la página concreta del lugar, no con listas genéricas que luego no aparecen.
+- Gastronomía: una sola regla de alta cocina para todo el país (un tres estrellas Michelin del año a 15 km o menos da 5). Nada de coletillas como «Algo de interés» o «Poca oferta».
+- Adrenalina: antes de escribir «no se identificaron», buscar parques acuáticos, estaciones pequeñas y parques de aventura en 60 km. Si se mueve el punto de un lugar, revisar que sus actividades sigan dentro del radio.
+- Logística: el acceso se cita con la página del tramo o del operador regional, no con la nota nacional del operador ni la página de otra ciudad.
+- Destacados: revisar en cada país que el tope por región no deje fuera a un imprescindible (Bled) ni meta lugares de nivel «si hay tiempo» (Trenčín); se corrige con un ajuste de región en curador-ajustes.
+- Coordenadas siempre con 4 decimales desde el primer paso.
+
 ## Grupos de países por subregión
 Los grupos dividen el trabajo para que cada agente tenga un tamaño razonable.
 
