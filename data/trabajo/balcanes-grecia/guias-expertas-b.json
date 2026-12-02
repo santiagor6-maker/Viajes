@@ -3,8 +3,8 @@
   "subregion": "balcanes-grecia",
   "grupo": "b",
   "ronda": 1,
-  "estado": "en curso",
-  "notas": "Grupo b: GR, CY, BG, RO. WebFetch bloqueado (lonelyplanet.com, roughguides.com, timeout.com no resuelven); todas las URL salieron tal cual en resultados de WebSearch. No cuentan foros (community.ricksteves.com, fodors.com/community), librerías ni contenido pagado de NatGeo. Varias páginas del mismo sello cuentan como una sola guía. GR: 31 búsquedas. Guías consultadas en GR: Lonely Planet, Rough Guides, Time Out, Rick Steves, Fodor's, Frommer's, Michelin (ViaMichelin «Worth the trip» = ★★★), National Geographic. No se encontraron páginas públicas de DK Eyewitness, Condé Nast (dominio bloqueado) ni Moon para Grecia. Rick Steves no tiene guía editorial del norte de Grecia (solo foros), por eso Salónica y Halcídica no lo citan. Sin ficha ViaMichelin «Worth the trip» encontrada para Olimpia, Cnosos, Monemvasía, Hidra ni el monte Athos.",
+  "estado": "completo",
+  "notas": "Grupo b: GR, CY, BG, RO. 73 búsquedas WebSearch en total (GR 32, RO 19, BG 14, CY 8). WebFetch bloqueado (lonelyplanet.com, roughguides.com y timeout.com no resuelven), así que todas las URL salieron tal cual en resultados de WebSearch. No cuentan foros (community.ricksteves.com, fodors.com/community), librerías, tours vendidos en las webs de las guías, PDF de muestra de libros ni contenido pagado de NatGeo. Varias páginas del mismo sello cuentan como una sola guía. Michelin: se cuenta como ★★★ solo la ficha de ViaMichelin con «Worth the trip»; «Well worth a detour» (★★) cuenta como mención normal. GR: guías consultadas Lonely Planet, Rough Guides, Time Out, Rick Steves, Fodor's, Frommer's, Michelin, National Geographic; sin páginas públicas de DK Eyewitness ni Moon; Condé Nast bloqueado; Rick Steves no tiene guía editorial del norte de Grecia (solo foros); no se encontró ficha «Worth the trip» de Olimpia, Cnosos, Monemvasía, Hidra ni Athos. RO: Lonely Planet, Rough Guides, Frommer's, Time Out, National Geographic, Bradt (Transylvania), Michelin (solo Voroneț «Worth the trip»; reloj de Sighișoara ★★); Rick Steves y Fodor's no tienen guía editorial de Rumania (solo foros). BG: Lonely Planet, Rough Guides, Frommer's, Time Out, National Geographic, Bradt; sin Rick Steves, Fodor's ni Michelin (el Guide Vert no cubre Bulgaria). CY: Lonely Planet, Rough Guides, Time Out, Frommer's, National Geographic, Bradt (North Cyprus); sin Rick Steves, Fodor's ni Michelin. Los candidatos del norte de Chipre (cy-kyrenia, cy-famagusta-salamis, cy-karpaz y la parte norte de cy-nicosia) quedan fuera del control de la República de Chipre; la logística debe añadir la alerta.",
   "candidatos": [
     {
       "id": "gr-atenas",
@@ -278,6 +278,23 @@
         { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-northern-greece" },
         { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/thessaloniki-and-central-macedonia/things-to-do" },
         { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-of-byzantine--medieval-greece" }
+      ]
+    },
+    {
+      "id": "gr-vergina",
+      "nombre": "Vergina (Egas) y tumbas reales",
+      "pais_iso": "GR",
+      "region": "Macedonia Central",
+      "lat": 40.4870,
+      "lng": 22.3190,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Fodor's", "Frommer's", "Lonely Planet"],
+      "justificacion": "A 65 km de Salónica. Fodor's le dedica ficha de lugar (Egas, primera capital macedonia, tumba de Filipo II). Frommer's la llama el más importante de los sitios reales macedonios (al menos tres horas). Lonely Planet destaca el museo de las tumbas reales, con la tumba de Filipo II nunca saqueada. ViaMichelin tiene ficha de las tumbas, pero sin «Worth the trip» confirmado.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/thessaloniki-and-central-macedonia/places/vergina" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/macedonia/regions-in-brief/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/greece/attractions/vergina-royal-tombs-museum/a/poi-sig/1387640/359417" }
       ]
     },
     {
@@ -821,6 +838,940 @@
       "justificacion": "Lonely Planet la incluye en sus 12 mejores islas griegas (una de las cinco Zonas Azules del mundo).",
       "fuentes": [
         { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-greek-islands" }
+      ]
+    },
+    {
+      "id": "ro-bucarest",
+      "nombre": "Bucarest",
+      "pais_iso": "RO",
+      "region": "Valaquia (Bucarest)",
+      "lat": 44.4268,
+      "lng": 26.1025,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out", "National Geographic", "Frommer's"],
+      "justificacion": "Lonely Planet la elige para vida urbana en sus 9 lugares imprescindibles de Rumania y le dedica sus 12 mejores cosas que hacer. Rough Guides destaca el Museo de la Aldea y el del Campesino en sus 29 imprescindibles. Time Out la incluye entre las ciudades baratas y mejores de Europa (Palacio del Parlamento, parque Herăstrău). National Geographic le dedica una guía de la capital infravalorada y Frommer's la pone al inicio de su itinerario por Rumania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-romania" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-bucharest" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/things-to-do/best-cheapest-cities-to-visit-in-europe-on-a-budget" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/guide-to-bucharest-romania-underrated-capital" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/romania/suggested-itineraries/" }
+      ]
+    },
+    {
+      "id": "ro-brasov",
+      "nombre": "Brașov",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 45.6427,
+      "lng": 25.5887,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's", "National Geographic", "Time Out"],
+      "justificacion": "Lonely Planet la llama la joya de Rumania en sus 9 lugares imprescindibles. Rough Guides la propone como la mejor base de Transilvania (casco barroco, Iglesia Negra). Frommer's le dedica su página de qué ver (plaza del Consejo, barrio de Schei, teleférico de Tâmpa). National Geographic la incluye en su Best of the World 2025 como puerta de Transilvania. Time Out la cita junto a Poiana Brașov (8 km, se fusiona) en sus estaciones de esquí asequibles.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-romania" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/romania/transylvania/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/brasov/attractions/overview" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/slideshow/best-of-the-world-2025?loggedin=true&amp=&rnd=1729604013551" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/travel/affordable-ski-holidays-europe" }
+      ]
+    },
+    {
+      "id": "ro-sighisoara",
+      "nombre": "Sighișoara",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 46.2197,
+      "lng": 24.7922,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's", "Bradt", "National Geographic", "Michelin"],
+      "justificacion": "Lonely Planet incluye su ciudadela medieval en sus 20 mejores cosas que hacer en Rumania. Rough Guides la llama la ciudad más pintoresca y la mejor introducción a Transilvania. Frommer's la incluye en sus mejores pueblos de Europa del Este y le dedica guía propia. Bradt la destaca en su página de Transilvania y National Geographic en su fin de semana en Transilvania. ViaMichelin da ★★ (Well worth a detour) a la Torre del Reloj; sin ★★★.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-romania" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/romania/transylvania/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/eastern-europe/the-best-small-towns-and-villages/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/transylvania/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/how-to-spend-a-weekend-transylvania-romania-vampire-hunting" },
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/web/Tourist-Attraction/Sighisoara-_-Stundturm-13p7lo429" }
+      ]
+    },
+    {
+      "id": "ro-sibiu",
+      "nombre": "Sibiu",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 45.7983,
+      "lng": 24.1256,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's", "National Geographic", "Time Out"],
+      "justificacion": "Lonely Planet la incluye en sus 9 lugares imprescindibles de Rumania. Rough Guides la llama la cumbre de la arquitectura sajona de la región. Frommer's la incluye en sus mejores pueblos de Europa del Este y la llama uno de los lugares más atractivos del país. National Geographic destaca su ciudad alta y baja y el Museo Brukenthal. Time Out la incluyó en sus ciudades europeas emergentes (mercado navideño).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-romania" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/romania/transylvania/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/sibiu/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/carpathian-alps-swiss-alps-alternative" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/things-to-do/emerging-new-european-travel-destinations-to-visit" }
+      ]
+    },
+    {
+      "id": "ro-bran",
+      "nombre": "Castillo de Bran y Râșnov",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 45.5150,
+      "lng": 25.3672,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt", "National Geographic", "Frommer's"],
+      "justificacion": "Se fusiona con la fortaleza de Râșnov (12 km); a 26 km de Brașov. Lonely Planet lo incluye en sus 20 mejores cosas que hacer en Rumania. Bradt lo destaca en su página de Transilvania. National Geographic lo incluye en su fin de semana en Transilvania. Frommer's lo describe como un castillo de cuento en su itinerario por Rumania. Rough Guides lo menciona pero advierte que poco tiene que ver con Drácula.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-romania" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/transylvania/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/how-to-spend-a-weekend-transylvania-romania-vampire-hunting" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/romania/suggested-itineraries/" }
+      ]
+    },
+    {
+      "id": "ro-sinaia-peles",
+      "nombre": "Sinaia y castillo de Peleș",
+      "pais_iso": "RO",
+      "region": "Valaquia (valle del Prahova)",
+      "lat": 45.3597,
+      "lng": 25.5426,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Frommer's", "Lonely Planet"],
+      "justificacion": "Rough Guides incluye Peleș en sus 29 imprescindibles (el palacio más opulento del país). Frommer's lo llama uno de los mejores castillos de Europa en su página de Sinaia. Lonely Planet lo incluye en sus 15 mejores cosas que hacer en Transilvania.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/sinaia/things-to-do/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-transylvania" }
+      ]
+    },
+    {
+      "id": "ro-bucovina",
+      "nombre": "Monasterios pintados de Bucovina (Voroneț)",
+      "pais_iso": "RO",
+      "region": "Bucovina",
+      "lat": 47.5172,
+      "lng": 25.8642,
+      "tipo": "region",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Lonely Planet", "Rough Guides", "Frommer's", "Time Out"],
+      "justificacion": "ViaMichelin da «Worth the trip» (★★★) al monasterio de Voroneț («Capilla Sixtina de Oriente»). Lonely Planet incluye los monasterios pintados en sus 9 lugares imprescindibles. Rough Guides los incluye en sus 29 imprescindibles (Sucevița, Moldovița, Voroneț). Frommer's los recomienda en su itinerario. Time Out pone Bucovina en el número 1 de sus destinos infravalorados de 2027. Punto en Voroneț, junto a Gura Humorului.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/gura_humorului-_-a9c583661f71" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-romania" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/romania/suggested-itineraries/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/travel/worlds-most-underrated-travel-destinations" }
+      ]
+    },
+    {
+      "id": "ro-maramures",
+      "nombre": "Maramureș (iglesias de madera y Cementerio Alegre de Săpânța)",
+      "pais_iso": "RO",
+      "region": "Maramureș",
+      "lat": 47.8000,
+      "lng": 24.0000,
+      "tipo": "region",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's"],
+      "justificacion": "Lonely Planet incluye Maramureș en sus 9 lugares imprescindibles y tiene ficha del Cementerio Alegre de Săpânța. Rough Guides incluye las iglesias de madera y el Cementerio Alegre en sus 29 imprescindibles. Frommer's pone la estancia en una casa de pueblo de Maramureș entre sus experiencias favoritas de Europa del Este. Punto en el valle del Iza, cerca de Bârsana.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-romania" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/merry-cemetery/1055186" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/eastern-europe/frommers-favorite-experiences/" }
+      ]
+    },
+    {
+      "id": "ro-delta-danubio",
+      "nombre": "Delta del Danubio",
+      "pais_iso": "RO",
+      "region": "Dobrogea",
+      "lat": 45.1600,
+      "lng": 29.3000,
+      "tipo": "parque",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "National Geographic", "Frommer's"],
+      "justificacion": "Lonely Planet lo incluye en sus 9 lugares imprescindibles (paraíso de aves y pesca). Rough Guides lo incluye en sus 29 imprescindibles (avifauna sin igual en Europa). National Geographic le dedica un artículo como reserva de la biosfera y uno de los mayores humedales de Europa. Frommer's lo recomienda en su itinerario por Rumania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-romania" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/romania-edge-of-land-sea" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/romania/suggested-itineraries/" }
+      ]
+    },
+    {
+      "id": "ro-biertan",
+      "nombre": "Biertan (iglesia fortificada)",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 46.1350,
+      "lng": 24.5214,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet incluye las iglesias fortificadas sajonas de Biertan y Viscri en sus 20 mejores cosas que hacer en Rumania. Bradt destaca Biertan y su iglesia UNESCO en su página de Transilvania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-romania" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/transylvania/" }
+      ]
+    },
+    {
+      "id": "ro-viscri",
+      "nombre": "Viscri",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 46.0550,
+      "lng": 25.0886,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet incluye su iglesia fortificada en sus 20 mejores cosas que hacer en Rumania y recomienda alojarse en una casa tradicional. Bradt lo cita entre los pueblos sajones escondidos de Transilvania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-romania" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/transylvania/" }
+      ]
+    },
+    {
+      "id": "ro-prejmer",
+      "nombre": "Prejmer y Hărman (iglesias fortificadas)",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 45.7225,
+      "lng": 25.7764,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "A 18 km de Brașov. Rough Guides incluye las iglesias fortificadas de Hărman y Prejmer (la más espectacular, UNESCO) en sus 29 imprescindibles de Rumania.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" }
+      ]
+    },
+    {
+      "id": "ro-cluj-napoca",
+      "nombre": "Cluj-Napoca",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 46.7712,
+      "lng": 23.6236,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Time Out"],
+      "justificacion": "Lonely Planet la presenta como la capital moderna de Transilvania en sus 15 mejores cosas que hacer en la región. Time Out la llama candidata a ciudad más fascinante de Rumania en sus lugares infravalorados de Europa.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-transylvania" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/travel/most-underrated-travel-destinations-europe" }
+      ]
+    },
+    {
+      "id": "ro-turda",
+      "nombre": "Salina y garganta de Turda",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 46.5878,
+      "lng": 23.7875,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet", "Bradt", "Time Out"],
+      "justificacion": "A 30 km de Cluj; la garganta de Turda (8 km) se fusiona. Rough Guides incluye la salina en sus 29 imprescindibles de Rumania. Lonely Planet la incluye en sus 15 mejores cosas que hacer en Transilvania. Bradt destaca la garganta de Turda en su página de Transilvania. Time Out llama a la salina visita obligada desde Cluj.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-transylvania" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/transylvania/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/travel/most-underrated-travel-destinations-europe" }
+      ]
+    },
+    {
+      "id": "ro-transfagarasan",
+      "nombre": "Carretera Transfăgărășan y lago Bâlea",
+      "pais_iso": "RO",
+      "region": "Montes Făgăraș",
+      "lat": 45.6036,
+      "lng": 24.6169,
+      "tipo": "naturaleza",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Time Out", "National Geographic"],
+      "justificacion": "Lonely Planet la incluye en sus 9 lugares imprescindibles de Rumania. Time Out la incluye en sus mejores rutas por carretera de Europa (Pitești-lago Bâlea, 126 km). National Geographic la destaca en su artículo sobre los Alpes de Transilvania (abierta de finales de junio a mediados de octubre). Punto en el lago Bâlea.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-romania" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/travel/best-road-trips-in-europe" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/carpathian-alps-swiss-alps-alternative" }
+      ]
+    },
+    {
+      "id": "ro-castillo-corvino",
+      "nombre": "Castillo de Corvino (Hunedoara)",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 45.7494,
+      "lng": 22.8883,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet lo llama la fortaleza más espeluznante de Rumania en sus 15 mejores cosas que hacer en Transilvania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-transylvania" }
+      ]
+    },
+    {
+      "id": "ro-alba-iulia",
+      "nombre": "Alba Iulia",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 46.0675,
+      "lng": 23.5700,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet recomienda su fortaleza estrellada en sus 15 mejores cosas que hacer en Transilvania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-transylvania" }
+      ]
+    },
+    {
+      "id": "ro-retezat",
+      "nombre": "Parque Nacional Retezat",
+      "pais_iso": "RO",
+      "region": "Cárpatos Meridionales",
+      "lat": 45.3600,
+      "lng": 22.8800,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet recomienda sus lagos glaciares en sus 15 mejores cosas que hacer en Transilvania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-transylvania" }
+      ]
+    },
+    {
+      "id": "ro-piatra-craiului",
+      "nombre": "Parque Nacional Piatra Craiului",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 45.5300,
+      "lng": 25.2200,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet incluye su espectacular cresta caliza en sus 20 mejores cosas que hacer en Rumania. A unos 13 km de Bran; va aparte por ser espacio natural.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-romania" }
+      ]
+    },
+    {
+      "id": "ro-apuseni",
+      "nombre": "Montes Apuseni (meseta de Padiș)",
+      "pais_iso": "RO",
+      "region": "Transilvania / Crișana",
+      "lat": 46.6000,
+      "lng": 22.7300,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides le dedica página propia (caminatas fáciles y espeleología en la meseta de Padiș).",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/romania/transylvania/apuseni-mountains/" }
+      ]
+    },
+    {
+      "id": "ro-oradea",
+      "nombre": "Oradea",
+      "pais_iso": "RO",
+      "region": "Crișana",
+      "lat": 47.0465,
+      "lng": 21.9189,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet la incluye en sus 9 lugares imprescindibles de Rumania por su art nouveau (palacio del Águila Negra). Rough Guides la cubre en su guía del Banato y Crișana.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-romania" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/romania/the-banat-and-crisana/" }
+      ]
+    },
+    {
+      "id": "ro-timisoara",
+      "nombre": "Timișoara",
+      "pais_iso": "RO",
+      "region": "Banato",
+      "lat": 45.7489,
+      "lng": 21.2087,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides la incluye en sus 29 imprescindibles de Rumania y en su guía del Banato. No se confirmó una página editorial de Lonely Planet (solo actividades a la venta).",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/romania/the-banat-and-crisana/" }
+      ]
+    },
+    {
+      "id": "ro-iasi",
+      "nombre": "Iași",
+      "pais_iso": "RO",
+      "region": "Moldavia",
+      "lat": 47.1585,
+      "lng": 27.6014,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides la presenta como capital cultural de Moldavia en su guía regional.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/romania/moldavia/" }
+      ]
+    },
+    {
+      "id": "ro-garganta-bicaz",
+      "nombre": "Garganta de Bicaz y Lacu Roșu",
+      "pais_iso": "RO",
+      "region": "Moldavia",
+      "lat": 46.8111,
+      "lng": 25.8300,
+      "tipo": "naturaleza",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides describe la zona del lago Bicaz y el macizo Ceahlău en su guía de Moldavia.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/romania/moldavia/" }
+      ]
+    },
+    {
+      "id": "ro-constanta-mar-negro",
+      "nombre": "Constanța y costa del mar Negro (Mamaia, Vama Veche)",
+      "pais_iso": "RO",
+      "region": "Dobrogea",
+      "lat": 44.1733,
+      "lng": 28.6383,
+      "tipo": "costa",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet recomienda Mamaia (al norte de Constanța) y Vama Veche en sus 8 mejores playas de Rumania. Rough Guides incluye la costa del mar Negro en sus 29 imprescindibles.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-beaches-romania" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" }
+      ]
+    },
+    {
+      "id": "ro-targu-jiu",
+      "nombre": "Târgu Jiu (conjunto de Brâncuși)",
+      "pais_iso": "RO",
+      "region": "Oltenia",
+      "lat": 45.0386,
+      "lng": 23.2747,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides incluye la Columna sin Fin de Brâncuși en sus 29 imprescindibles de Rumania.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" }
+      ]
+    },
+    {
+      "id": "bg-sofia",
+      "nombre": "Sofía y monte Vitosha",
+      "pais_iso": "BG",
+      "region": "Sofía",
+      "lat": 42.6977,
+      "lng": 23.3219,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's", "National Geographic"],
+      "justificacion": "Vitosha y Boyana (10 km) se fusionan. Lonely Planet la incluye en sus 8 mejores lugares de Bulgaria (catedral de Alejandro Nevski, Santa Sofía, rotonda de San Jorge). Rough Guides pone la catedral y el Vitosha en sus 15 imprescindibles. Frommer's la abre en su itinerario por Bulgaria. National Geographic le dedica sus 10 mejores cosas que hacer.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-bulgaria" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-bulgaria/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/bulgaria/suggested-itineraries/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/top-activities-things-to-do-59" }
+      ]
+    },
+    {
+      "id": "bg-plovdiv",
+      "nombre": "Plovdiv",
+      "pais_iso": "BG",
+      "region": "Tracia",
+      "lat": 42.1354,
+      "lng": 24.7453,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out", "Frommer's", "National Geographic", "Bradt"],
+      "justificacion": "Lonely Planet la abre en sus 8 mejores lugares de Bulgaria (casco antiguo, estadio romano). Rough Guides le dedica sus 10 razones para visitarla y la pone en sus 15 imprescindibles. Time Out la nombra la ciudad más infravalorada de Europa en 2026. Frommer's le dedica guía como capital cultural. National Geographic la destaca en su reportaje sobre Bulgaria y Bradt cubre su casco antiguo.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-bulgaria" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/plovdiv-bulgaria/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/travel/plovdiv-city-guide" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/plovdiv-and-the-valley-of-the-kings/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/postmark-bulgaria/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/bulgaria/" }
+      ]
+    },
+    {
+      "id": "bg-monasterio-rila",
+      "nombre": "Monasterio de Rila",
+      "pais_iso": "BG",
+      "region": "Rila",
+      "lat": 42.1335,
+      "lng": 23.3403,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet", "Frommer's", "Bradt", "National Geographic"],
+      "justificacion": "Rough Guides lo pone en sus 15 imprescindibles (atracción más visitada del país). Lonely Planet lo destaca como Patrimonio de la Humanidad en su guía para primerizos. Frommer's lo incluye en su itinerario (excursión de un día desde Sofía, mejor en la misa matinal). Bradt lo encabeza en sus mejores monasterios de Bulgaria y National Geographic lo llama el monumento más icónico del país.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-bulgaria/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/first-time-guide-bulgaria" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/bulgaria/suggested-itineraries/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/finest-monasteries-bulgaria/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/destination/sofia" }
+      ]
+    },
+    {
+      "id": "bg-siete-lagos-rila",
+      "nombre": "Siete Lagos de Rila",
+      "pais_iso": "BG",
+      "region": "Rila",
+      "lat": 42.2050,
+      "lng": 23.3210,
+      "tipo": "parque",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet", "National Geographic"],
+      "justificacion": "Rough Guides los incluye en sus 15 imprescindibles (lagos glaciares a 2100-2500 m). Lonely Planet los pone en sus 7 mejores caminatas de Bulgaria. National Geographic los destaca como lo más conocido del parque nacional de Rila.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-bulgaria/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-hikes-in-bulgaria" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/destination/sofia" }
+      ]
+    },
+    {
+      "id": "bg-veliko-tarnovo",
+      "nombre": "Veliko Tarnovo y Arbanasi",
+      "pais_iso": "BG",
+      "region": "Bulgaria Central",
+      "lat": 43.0757,
+      "lng": 25.6172,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's", "Bradt"],
+      "justificacion": "Arbanasi (4 km) se fusiona. Lonely Planet la incluye en sus 8 mejores lugares de Bulgaria (antigua capital de los zares). Rough Guides pone la fortaleza de Tsarevets en sus 15 imprescindibles y la destaca en su guía de Bulgaria Central. Frommer's la incluye en su itinerario (capital medieval sobre acantilados). Bradt la llama probablemente la ciudad más pintoresca de Bulgaria.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-bulgaria" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/bulgaria/central-bulgaria/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/veliko-tarnovo/planning-a-trip/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/best-of-bulgaria/" }
+      ]
+    },
+    {
+      "id": "bg-koprivshtitsa",
+      "nombre": "Koprivshtitsa",
+      "pais_iso": "BG",
+      "region": "Sredna Gora",
+      "lat": 42.6364,
+      "lng": 24.3561,
+      "tipo": "pueblo",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Bradt", "Rough Guides", "Frommer's"],
+      "justificacion": "Bradt la incluye en lo mejor de Bulgaria (arquitectura del Renacimiento Nacional, casa Lyutov). Rough Guides la destaca en su guía de Bulgaria Central (Levantamiento de Abril de 1876). Frommer's la llama uno de los pueblos patrimoniales más bonitos del país.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/best-of-bulgaria/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/bulgaria/central-bulgaria/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/bulgaria/suggested-itineraries/" }
+      ]
+    },
+    {
+      "id": "bg-kazanlak",
+      "nombre": "Kazanlak, Valle de las Rosas y tumbas tracias",
+      "pais_iso": "BG",
+      "region": "Bulgaria Central",
+      "lat": 42.6194,
+      "lng": 25.3930,
+      "tipo": "region",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet", "Frommer's"],
+      "justificacion": "Rough Guides pone el Valle de las Rosas en sus 15 imprescindibles y destaca el Festival de las Rosas de junio. Lonely Planet tiene ficha de la tumba tracia de Kazanlak (UNESCO) y del Valle de los Reyes Tracios. Frommer's cubre las tumbas en su guía de Plovdiv y el Valle de los Reyes.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-bulgaria/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/bulgaria/central-balkans/kazanlak/attractions/thracian-tomb-of-kazanlak/a/poi-sig/1266870/358754" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/plovdiv-and-the-valley-of-the-kings/things-to-do/" }
+      ]
+    },
+    {
+      "id": "bg-bachkovo",
+      "nombre": "Monasterio de Bachkovo",
+      "pais_iso": "BG",
+      "region": "Ródope",
+      "lat": 41.9425,
+      "lng": 24.8486,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Bradt", "Rough Guides", "Time Out", "Frommer's"],
+      "justificacion": "A 28 km de Plovdiv. Bradt lo llama el segundo monasterio más importante del país en sus mejores monasterios. Rough Guides, Time Out y Frommer's lo recomiendan como excursión de un día desde Plovdiv. Cuatro guías lo recomiendan, pero solo Bradt lo destaca como top pick, así que queda en 4.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/finest-monasteries-bulgaria/" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/destinations/europe/bulgaria/southern-bulgaria" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/travel/plovdiv-city-guide" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/plovdiv-and-the-valley-of-the-kings/" }
+      ]
+    },
+    {
+      "id": "bg-rodopes",
+      "nombre": "Montes Ródope (Shiroka Laka, Trigrad y Garganta del Diablo)",
+      "pais_iso": "BG",
+      "region": "Ródope",
+      "lat": 41.6833,
+      "lng": 24.5833,
+      "tipo": "region",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "National Geographic"],
+      "justificacion": "Lonely Planet incluye los Ródope en sus 8 mejores lugares de Bulgaria y tiene ficha de la cueva de Trigrad. Rough Guides pone la Garganta del Diablo en sus 15 imprescindibles. National Geographic destaca los Ródope para senderismo y espeleología. Punto en Shiroka Laka.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-bulgaria" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-bulgaria/" },
+        { "guia": "National Geographic", "url": "https://nationalgeographic.com/adventure/destinations/europe/balkans-adventure-in-kosovo-macedonia-bulgaria" }
+      ]
+    },
+    {
+      "id": "bg-bansko-pirin",
+      "nombre": "Bansko y montes Pirin",
+      "pais_iso": "BG",
+      "region": "Pirin",
+      "lat": 41.8383,
+      "lng": 23.4885,
+      "tipo": "pueblo",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out"],
+      "justificacion": "Lonely Planet la incluye en sus 8 mejores lugares de Bulgaria (mejor estación de esquí del país). Rough Guides pone el esquí en Pirin en sus 15 imprescindibles y llama a Bansko la estación más conocida. Time Out la sitúa tercera entre las estaciones de esquí más bonitas de Europa.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-bulgaria" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/bulgaria/sports-outdoor-activities/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/news/this-is-officially-europes-most-beautiful-ski-resort-121324" }
+      ]
+    },
+    {
+      "id": "bg-melnik",
+      "nombre": "Melnik y monasterio de Rozhen",
+      "pais_iso": "BG",
+      "region": "Pirin",
+      "lat": 41.5236,
+      "lng": 23.3953,
+      "tipo": "pueblo",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Frommer's", "Bradt"],
+      "justificacion": "Rozhen (6 km) se fusiona. Lonely Planet incluye Melnik en sus 8 mejores lugares de Bulgaria. Frommer's lo describe como el pueblo vinícola más conocido del país y base para Rozhen. Bradt incluye Rozhen en sus mejores monasterios de Bulgaria.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-bulgaria" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/southwestern-bulgaria/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/finest-monasteries-bulgaria/" }
+      ]
+    },
+    {
+      "id": "bg-belogradchik",
+      "nombre": "Rocas y fortaleza de Belogradchik",
+      "pais_iso": "BG",
+      "region": "Noroeste de Bulgaria",
+      "lat": 43.6270,
+      "lng": 22.6830,
+      "tipo": "naturaleza",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Bradt", "Lonely Planet"],
+      "justificacion": "Bradt lo incluye en lo mejor de Bulgaria (formaciones rocosas de más de 50 km² y ciudadela). Lonely Planet tiene fichas de las rocas y de la fortaleza de Kaleto.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/best-of-bulgaria/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/belogradchik-rocks/1288897" }
+      ]
+    },
+    {
+      "id": "bg-troyan",
+      "nombre": "Monasterio de Troyan",
+      "pais_iso": "BG",
+      "region": "Balcanes centrales",
+      "lat": 42.8952,
+      "lng": 24.7137,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Bradt"],
+      "justificacion": "Bradt lo cuenta entre los mejores monasterios de Bulgaria (galerías de madera, frescos exteriores).",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/finest-monasteries-bulgaria/" }
+      ]
+    },
+    {
+      "id": "bg-nesebar",
+      "nombre": "Nesebar",
+      "pais_iso": "BG",
+      "region": "Costa del mar Negro",
+      "lat": 42.6595,
+      "lng": 27.7353,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt", "Frommer's", "Rough Guides", "National Geographic"],
+      "justificacion": "Lonely Planet la llama visita obligada en sus 8 mejores lugares de Bulgaria. Bradt la incluye en lo mejor de Bulgaria (40 iglesias, Pantocrátor). Frommer's la destaca como pueblo UNESCO en su guía de Varna. Rough Guides la destaca en su guía de la costa y National Geographic en sus 10 maneras de vivir Bulgaria. Sunny Beach (5 km), en los 15 imprescindibles de Rough Guides, se fusiona.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-bulgaria" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/best-of-bulgaria/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/varna/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/bulgaria/black-sea-coast/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/ten-ways-to-go-local-in-bulgaria" }
+      ]
+    },
+    {
+      "id": "bg-sozopol",
+      "nombre": "Sozopol",
+      "pais_iso": "BG",
+      "region": "Costa del mar Negro",
+      "lat": 42.4175,
+      "lng": 27.6956,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Frommer's"],
+      "justificacion": "Rough Guides la destaca en su guía de la costa (puerto pesquero, casas de madera, el asentamiento más antiguo de Bulgaria). Frommer's la recomienda como el casco antiguo tranquilo al sur de Nesebar.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/bulgaria/black-sea-coast/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/varna/" }
+      ]
+    },
+    {
+      "id": "bg-varna",
+      "nombre": "Varna",
+      "pais_iso": "BG",
+      "region": "Costa del mar Negro",
+      "lat": 43.2141,
+      "lng": 27.9147,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Frommer's"],
+      "justificacion": "Lonely Planet la incluye en sus 8 mejores lugares de Bulgaria (parque Primorski, Golden Sands cerca). Frommer's le dedica guía (Museo Arqueológico con el oro más antiguo del mundo).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-bulgaria" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/varna/" }
+      ]
+    },
+    {
+      "id": "cy-pafos",
+      "nombre": "Pafos (Kato Pafos y Tumbas de los Reyes)",
+      "pais_iso": "CY",
+      "region": "Pafos",
+      "lat": 34.7560,
+      "lng": 32.4070,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out", "Frommer's", "National Geographic"],
+      "justificacion": "El monasterio de Agios Neophytos (9 km) se fusiona. Lonely Planet incluye el sitio arqueológico, las Tumbas de los Reyes y Agios Neophytos en sus 12 mejores lugares de Chipre. Rough Guides destaca los mosaicos romanos y las Tumbas de los Reyes. Time Out le dedica sus mejores cosas que hacer en Pafos. Frommer's le dedica guía (ciudad UNESCO) y National Geographic destaca su parque arqueológico.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-cyprus" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/things-to-do/best-things-to-do-in-paphos" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/paphos/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/best-mediterannean-islands-for-families" }
+      ]
+    },
+    {
+      "id": "cy-petra-tou-romiou",
+      "nombre": "Roca de Afrodita (Petra tou Romiou)",
+      "pais_iso": "CY",
+      "region": "Pafos",
+      "lat": 34.6640,
+      "lng": 32.6270,
+      "tipo": "costa",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Time Out", "Frommer's"],
+      "justificacion": "A 25 km de Pafos. Lonely Planet la incluye en sus 12 mejores lugares de Chipre. Time Out la llama uno de los lugares más visitados de Pafos. Frommer's la incluye en sus 10 momentos favoritos en Chipre.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-cyprus" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/things-to-do/best-things-to-do-in-paphos" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/slideshows/835944-10-favorite-moments-in-cyprus/" }
+      ]
+    },
+    {
+      "id": "cy-akamas-lara",
+      "nombre": "Península de Akamas y bahía de Lara",
+      "pais_iso": "CY",
+      "region": "Pafos",
+      "lat": 35.0000,
+      "lng": 32.3300,
+      "tipo": "parque",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "National Geographic", "Frommer's"],
+      "justificacion": "Rough Guides destaca la península de Akamas y las tortugas de la bahía de Lara en sus mejores cosas que hacer en Chipre. National Geographic la recorre en su ruta por el oeste salvaje (Lara, Laguna Azul). Frommer's incluye el proyecto de tortugas de Lara en sus 10 momentos favoritos.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/road-trip-western-cyprus" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/slideshows/835944-10-favorite-moments-in-cyprus/" }
+      ]
+    },
+    {
+      "id": "cy-troodos",
+      "nombre": "Montes Troodos e iglesias pintadas",
+      "pais_iso": "CY",
+      "region": "Troodos",
+      "lat": 34.9228,
+      "lng": 32.8831,
+      "tipo": "region",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "National Geographic", "Frommer's"],
+      "justificacion": "Lonely Planet incluye las iglesias pintadas de Troodos en sus 12 mejores lugares de Chipre. Rough Guides las destaca (UNESCO) y elige Troodos para senderismo. National Geographic le dedica una guía (Platres, Kakopetria, sendero Caledonia). Frommer's incluye el sendero de Caledonia en sus 10 momentos favoritos. Punto en la plaza de Troodos.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-cyprus" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/what-to-do-in-cyprus-troodos-mountains-guide" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/slideshows/835944-10-favorite-moments-in-cyprus/" }
+      ]
+    },
+    {
+      "id": "cy-kykkos",
+      "nombre": "Monasterio de Kykkos",
+      "pais_iso": "CY",
+      "region": "Troodos",
+      "lat": 34.9839,
+      "lng": 32.7411,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's"],
+      "justificacion": "A unos 20 km de la plaza de Troodos. Lonely Planet lo incluye en sus 12 mejores lugares de Chipre (museo de iconos). Rough Guides lo llama el monasterio más famoso de Chipre. Frommer's incluye sus frescos y mosaicos en sus 10 momentos favoritos.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-cyprus" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/slideshows/835944-10-favorite-moments-in-cyprus/" }
+      ]
+    },
+    {
+      "id": "cy-omodos",
+      "nombre": "Omodos",
+      "pais_iso": "CY",
+      "region": "Limasol (Troodos)",
+      "lat": 34.8494,
+      "lng": 32.8083,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides lo incluye en sus mejores cosas que hacer en Chipre (pueblo vinícola de los Troodos).",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" }
+      ]
+    },
+    {
+      "id": "cy-limasol-kourion",
+      "nombre": "Limasol y Kurion",
+      "pais_iso": "CY",
+      "region": "Limasol",
+      "lat": 34.6786,
+      "lng": 33.0413,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's"],
+      "justificacion": "Kurion (14 km) y Kolossi (11 km) se fusionan. Lonely Planet incluye la antigua Kurion en sus 12 mejores lugares y le dedica página a Limasol (castillo, Commandaria). Rough Guides elige Limasol como la mejor ciudad para comer. Frommer's incluye el anfiteatro de Kurion y la fiesta del vino de Limasol en sus 10 momentos favoritos.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-cyprus" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/destinations/cyprus/lemesos-limassol" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/slideshows/835944-10-favorite-moments-in-cyprus/" }
+      ]
+    },
+    {
+      "id": "cy-nicosia",
+      "nombre": "Nicosia (Lefkosia y Lefkoșa)",
+      "pais_iso": "CY",
+      "region": "Nicosia",
+      "lat": 35.1725,
+      "lng": 33.3650,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "National Geographic", "Frommer's"],
+      "justificacion": "Lonely Planet le dedica sus 14 mejores cosas que hacer (Büyük Han, mezquita Selimiye, paso de Ledra). Rough Guides incluye el Museo de Chipre en sus mejores cosas que hacer. National Geographic destaca la última capital dividida y sus murallas venecianas. Frommer's incluye la mezquita Selimiye en sus 10 momentos favoritos. La mitad norte (Lefkoșa) está fuera del control de la República de Chipre; se cruza a pie por la Línea Verde.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-nicosia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "National Geographic", "url": "https://nationalgeographic.com/travel/destinations/europe/venetian-architecture-journey-greece-cyprus" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/slideshows/835944-10-favorite-moments-in-cyprus/" }
+      ]
+    },
+    {
+      "id": "cy-larnaca",
+      "nombre": "Lárnaca",
+      "pais_iso": "CY",
+      "region": "Lárnaca",
+      "lat": 34.9182,
+      "lng": 33.6296,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Frommer's"],
+      "justificacion": "Rough Guides incluye el pecio del Zenobia (uno de los mejores buceos del Mediterráneo) y la mezquita Hala Sultan Tekke en sus mejores cosas que hacer en Chipre. Frommer's le dedica guía de destino.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/larnaca/" }
+      ]
+    },
+    {
+      "id": "cy-ayia-napa-cabo-greco",
+      "nombre": "Ayia Napa y cabo Greco",
+      "pais_iso": "CY",
+      "region": "Famagusta (zona de la República)",
+      "lat": 34.9800,
+      "lng": 34.0300,
+      "tipo": "costa",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Time Out"],
+      "justificacion": "Lonely Planet recomienda el parque del cabo Greco (senderos, cuevas marinas, playa de Konnos) en sus parques nacionales de Chipre. Time Out informó de la playa de Nissi en Ayia Napa como la mejor de Europa en el índice europeo de playas.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-national-parks-cyprus" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/news/this-cyprus-beach-has-just-been-crowned-europes-best-082124" }
+      ]
+    },
+    {
+      "id": "cy-kyrenia",
+      "nombre": "Kyrenia (Girne), Bellapais y San Hilarión",
+      "pais_iso": "CY",
+      "region": "Norte de Chipre (Girne)",
+      "lat": 35.3417,
+      "lng": 33.3192,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Bradt", "Lonely Planet", "Frommer's"],
+      "justificacion": "Fuera del control de la República de Chipre (norte ocupado; se entra por los pasos de la Línea Verde). La abadía de Bellapais (5 km) y el castillo de San Hilarión (8 km) se fusionan. Rough Guides la llama la ciudad más bonita de Chipre y destaca San Hilarión y Bellapais. Bradt destaca el castillo de Kyrenia, Bellapais y San Hilarión en su guía del norte. Lonely Planet incluye su puerto en sus 15 mejores cosas que hacer en Chipre. Frommer's la llama la principal zona turística del norte.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/north-cyprus/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-cyprus" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/trip-ideas/beach-water-sports/talking-turkey-about-the-beaches-of-northern-cyprus/" }
+      ]
+    },
+    {
+      "id": "cy-famagusta-salamis",
+      "nombre": "Famagusta (Gazimağusa) y Salamina",
+      "pais_iso": "CY",
+      "region": "Norte de Chipre (Gazimağusa)",
+      "lat": 35.1250,
+      "lng": 33.9417,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Bradt"],
+      "justificacion": "Fuera del control de la República de Chipre (norte ocupado). Salamina (8 km) se fusiona. Lonely Planet incluye Famagusta y la antigua Salamina en sus 15 mejores cosas que hacer en Chipre. Rough Guides llama a Salamina uno de los sitios arqueológicos más importantes del Mediterráneo y destaca Gazimağusa. Bradt cubre Gazimağusa y Salamina en su guía del norte.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-cyprus" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/cyprus/north-cyprus/the-authors-take.html" }
+      ]
+    },
+    {
+      "id": "cy-karpaz",
+      "nombre": "Península de Karpaz (Golden Beach)",
+      "pais_iso": "CY",
+      "region": "Norte de Chipre (Karpaz)",
+      "lat": 35.6000,
+      "lng": 34.3800,
+      "tipo": "naturaleza",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Bradt", "Lonely Planet"],
+      "justificacion": "Fuera del control de la República de Chipre (norte ocupado). Rough Guides la elige para senderismo y considera Golden Sands una de las mejores playas de la isla. Bradt la llama la reserva natural de Chipre (burros salvajes, anidación de tortugas). Lonely Planet recomienda Golden Beach en sus excursiones desde Nicosia. Punto en Dipkarpaz.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/north-cyprus/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-day-trips-from-nicosia" }
       ]
     }
   ]
