@@ -3,16 +3,37 @@
   "subregion": "balcanes-grecia",
   "ronda": 2,
   "estado": "en_curso",
-  "notas": "Guardado inicial: nuevos de otros agentes puntuados con las actividades ya verificadas en la ronda 1; búsquedas pendientes.",
+  "notas": "Guardado intermedio tras 14 búsquedas.",
   "puntajes": [
     { "id": "rs-gamzigrad-romuliana", "puntaje": 1, "justificacion": "Palacio romano en el valle del Timok, sin parques ni operadores de adrenalina verificables a 60 km; Kopaonik queda a más de 100 km.", "actividades": [] },
     { "id": "rs-viminacium", "puntaje": 1, "justificacion": "Yacimiento romano junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     { "id": "rs-smederevo", "puntaje": 1, "justificacion": "Fortaleza medieval junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     { "id": "al-durres", "puntaje": 1, "justificacion": "Ciudad portuaria con anfiteatro romano, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     { "id": "mk-stobi", "puntaje": 1, "justificacion": "Yacimiento arqueológico en el valle del Vardar, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
-    { "id": "hr-pag", "puntaje": 1, "justificacion": "Isla de queso, salinas y playas, sin parques ni operadores de adrenalina verificables a 60 km; Dalmaland Fun Park queda a 63 km.", "actividades": [] },
-    { "id": "hr-plesivica", "puntaje": 1, "justificacion": "Ruta de bodegas en las colinas al oeste de Zagreb, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
-    { "id": "hr-ilok", "puntaje": 1, "justificacion": "Pueblo vinícola junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "hr-pag",
+      "puntaje": 3,
+      "justificacion": "La zona de escalada de Velika Paklenica, la principal de Croacia, con unas 600 vías equipadas y paredes de hasta 350 m en el Anića kuk, queda a 37 km, al otro lado del canal del Velebit. Dalmaland Fun Park queda a 63 km, fuera del radio.",
+      "actividades": [
+        { "nombre": "Escalada en Velika Paklenica (Anića kuk)", "tipo": "otro", "km": 37, "lat": 44.3010, "lng": 15.4700, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://www.np-paklenica.hr/en/climbing-en/climbing-site" }
+      ]
+    },
+    {
+      "id": "hr-plesivica",
+      "puntaje": 2,
+      "justificacion": "Solo hay oferta menor: la pequeña estación de Sljeme, en el monte Medvednica, sobre Zagreb, con unos 4 km de pistas y sede de pruebas de la Copa del Mundo de esquí, queda a 30 km.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Sljeme (Medvednica)", "tipo": "esqui", "km": 30, "lat": 45.9020, "lng": 15.9480, "temporada": "dic–mar", "url": "https://www.sljeme.hr/news/ski-resort/276" }
+      ]
+    },
+    {
+      "id": "hr-ilok",
+      "puntaje": 3,
+      "justificacion": "El aquapark Petroland, en Bački Petrovac (Serbia), a 22 km, tiene tres torres de toboganes, entre ellos el King Slide de 14 m, piscina de olas y río salvaje; abre en verano.",
+      "actividades": [
+        { "nombre": "Aquapark Petroland (Bački Petrovac)", "tipo": "parque_acuatico", "km": 22, "lat": 45.3580, "lng": 19.5850, "temporada": "jun–ago", "url": "https://www.petroland.rs/en/water-slides/" }
+      ]
+    },
     {
       "id": "ba-livno",
       "puntaje": 2,
@@ -37,18 +58,20 @@
     { "id": "mk-tikves", "puntaje": 1, "justificacion": "Región de viñedos en torno a Kavadarci, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     {
       "id": "hr-paklenica",
-      "puntaje": 3,
-      "justificacion": "Dalmaland Fun Park, el primer parque temático de Croacia, con tres montañas rusas, queda a 37 km, en Biograd na Moru. Tiene tope de 3 por ser un espacio natural.",
+      "puntaje": 4,
+      "justificacion": "Es la gran zona de escalada de Croacia: en la parte baja del cañón de Velika Paklenica hay unas 600 vías equipadas, del 3 al 8b+, y en el Anića kuk vías de hasta 350 m; se escala desde 1938 y el parque organiza un encuentro de escaladores cada mayo. Dalmaland Fun Park queda a 37 km.",
       "actividades": [
+        { "nombre": "Escalada en Velika Paklenica (Anića kuk)", "tipo": "otro", "km": 1, "lat": 44.3010, "lng": 15.4700, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://www.np-paklenica.hr/en/climbing-en/climbing-site" },
         { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 37, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" }
       ]
     },
     {
       "id": "hr-telascica",
       "puntaje": 3,
-      "justificacion": "Dalmaland Fun Park, con tres montañas rusas, queda a 26 km en línea recta, en Biograd na Moru, el puerto desde el que salen los barcos a Telašćica. Tiene tope de 3 por ser un espacio natural.",
+      "justificacion": "Dalmaland Fun Park, con tres montañas rusas, queda a 26 km en línea recta, en Biograd na Moru, el puerto desde el que salen los barcos a Telašćica; la escalada de Paklenica, a 52 km. Tiene tope de 3 por ser un espacio natural.",
       "actividades": [
-        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 26, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" }
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 26, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" },
+        { "nombre": "Escalada en Velika Paklenica (Anića kuk)", "tipo": "otro", "km": 52, "lat": 44.3010, "lng": 15.4700, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://www.np-paklenica.hr/en/climbing-en/climbing-site" }
       ]
     },
     {
@@ -158,11 +181,392 @@
         { "nombre": "Aqua Creta Limnoupolis", "tipo": "parque_acuatico", "km": 43, "lat": 35.4720, "lng": 23.9450, "temporada": "may–oct", "url": "https://limnoupolis.gr/" }
       ]
     },
-    { "id": "gr-prespa", "puntaje": 1, "justificacion": "Lagos de montaña para observar aves y pasear en barca, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "gr-prespa",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem del Parque Nacional Galičica, que despegan en el paraje de Baba, sobre la carretera Ohrid–Trpejca, y aterrizan junto al lago Ohrid, quedan a 24 km en línea recta, al otro lado de la frontera con Macedonia del Norte. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Parapente en tándem en Galičica (despegue de Baba)", "tipo": "parapente", "km": 24, "lat": 40.9700, "lng": 20.8100, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }
+      ]
+    },
     { "id": "gr-lousios-menalon", "puntaje": 2, "justificacion": "En la garganta del Lousios y en el Alfeo se hace rafting en temporada de caudal, pero no se encontró la web de un operador.", "actividades": [] },
     { "id": "bg-srebarna", "puntaje": 1, "justificacion": "Lago y reserva de aves junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     { "id": "bg-kaliakra", "puntaje": 1, "justificacion": "Cabo de acantilados sobre el mar Negro, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
-    { "id": "ro-cazanele-dunarii", "puntaje": 1, "justificacion": "Garganta del Danubio que se recorre en barco, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] }
+    { "id": "ro-cazanele-dunarii", "puntaje": 1, "justificacion": "Garganta del Danubio que se recorre en barco, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+
+    {
+      "id": "hr-zagreb",
+      "puntaje": 3,
+      "justificacion": "La estación de Sljeme, en la cima del monte Medvednica, a 10 km del centro, tiene unos 4 km de pistas, tres remontes, cañones de nieve y esquí nocturno, y lleva décadas acogiendo pruebas de la Copa del Mundo de esquí de la FIS.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Sljeme (Medvednica)", "tipo": "esqui", "km": 10, "lat": 45.9020, "lng": 15.9480, "temporada": "dic–mar", "url": "https://www.sljeme.hr/news/ski-resort/276" }
+      ]
+    },
+    {
+      "id": "hr-zagorje",
+      "puntaje": 2,
+      "justificacion": "Solo hay oferta menor: la pequeña estación de Sljeme, en el monte Medvednica, con unos 4 km de pistas, queda a 23 km.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Sljeme (Medvednica)", "tipo": "esqui", "km": 23, "lat": 45.9020, "lng": 15.9480, "temporada": "dic–mar", "url": "https://www.sljeme.hr/news/ski-resort/276" }
+      ]
+    },
+    {
+      "id": "hr-varazdin",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de Sljeme, sobre Zagreb, queda a 54 km, en el borde del radio. En la ciudad no se encontró otra oferta de adrenalina verificable.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Sljeme (Medvednica)", "tipo": "esqui", "km": 54, "lat": 45.9020, "lng": 15.9480, "temporada": "dic–mar", "url": "https://www.sljeme.hr/news/ski-resort/276" }
+      ]
+    },
+    {
+      "id": "hr-zadar",
+      "puntaje": 3,
+      "justificacion": "Dalmaland Fun Park, el primer parque temático de Croacia, con tres montañas rusas (entre ellas Big Blue, una Looping Star de Schwarzkopf), queda a 26 km, en Biograd na Moru, y la zona de escalada de Velika Paklenica, la principal del país, a 28 km.",
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 26, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" },
+        { "nombre": "Escalada en Velika Paklenica (Anića kuk)", "tipo": "otro", "km": 28, "lat": 44.3010, "lng": 15.4700, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://www.np-paklenica.hr/en/climbing-en/climbing-site" }
+      ]
+    },
+    {
+      "id": "hr-kornati",
+      "puntaje": 3,
+      "justificacion": "Dalmaland Fun Park, el primer parque temático de Croacia, con tres montañas rusas, queda a 21 km, en Biograd na Moru, el puerto de salida hacia las Kornati; la escalada de Paklenica, a 55 km. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 21, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" },
+        { "nombre": "Escalada en Velika Paklenica (Anića kuk)", "tipo": "otro", "km": 55, "lat": 44.3010, "lng": 15.4700, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://www.np-paklenica.hr/en/climbing-en/climbing-site" }
+      ]
+    },
+    {
+      "id": "ba-konjic",
+      "puntaje": 4,
+      "justificacion": "Es la base del rafting en el Neretva: los operadores salen del propio pueblo, junto al Puente Viejo, y bajan unos 18–23 km desde Glavatičevo, de marzo a noviembre. La estación olímpica de Bjelašnica queda a 25 km y Jahorina a 50 km.",
+      "actividades": [
+        { "nombre": "Rafting en el Neretva (Rafting Neretva, Glavatičevo–Konjic)", "tipo": "rafting", "km": 0, "lat": 43.6530, "lng": 17.9620, "temporada": "mar–nov", "url": "https://raftingneretva.ba/rafting-neretva-3/" },
+        { "nombre": "Esquí en Bjelašnica (Babin Do, sede olímpica de 1984)", "tipo": "esqui", "km": 25, "lat": 43.7200, "lng": 18.2580, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" },
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 50, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" }
+      ]
+    },
+    {
+      "id": "ba-mostar",
+      "puntaje": 3,
+      "justificacion": "El rafting en el Neretva, que sale de Konjic, queda a 37 km, y la estación olímpica de Bjelašnica a 55 km. Los saltos desde el Stari Most se pueden ver cada verano, pero no se encontró una web oficial que los ofrezca a visitantes.",
+      "actividades": [
+        { "nombre": "Rafting en el Neretva (Rafting Neretva, Glavatičevo–Konjic)", "tipo": "rafting", "km": 37, "lat": 43.6530, "lng": 17.9620, "temporada": "mar–nov", "url": "https://raftingneretva.ba/rafting-neretva-3/" },
+        { "nombre": "Esquí en Bjelašnica (Babin Do, sede olímpica de 1984)", "tipo": "esqui", "km": 55, "lat": 43.7200, "lng": 18.2580, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" }
+      ]
+    },
+    {
+      "id": "ba-sarajevo",
+      "puntaje": 4,
+      "justificacion": "Dos estaciones de esquí olímpicas de 1984 a menos de 20 km: Jahorina, la mayor del país, a 18 km, y Bjelašnica, a 20 km, que forma con Igman el área de esquí del cantón. El rafting del Neretva, en Konjic, queda a 43 km.",
+      "actividades": [
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 18, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" },
+        { "nombre": "Esquí en Bjelašnica (Babin Do, sede olímpica de 1984)", "tipo": "esqui", "km": 20, "lat": 43.7200, "lng": 18.2580, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" },
+        { "nombre": "Rafting en el Neretva (Rafting Neretva, Glavatičevo–Konjic)", "tipo": "rafting", "km": 43, "lat": 43.6530, "lng": 17.9620, "temporada": "mar–nov", "url": "https://raftingneretva.ba/rafting-neretva-3/" }
+      ]
+    },
+    {
+      "id": "ba-lukomir-rakitnica",
+      "puntaje": 3,
+      "justificacion": "Lukomir está en el macizo de Bjelašnica: la estación olímpica de Babin Do queda a 11 km, el rafting del Neretva en Konjic a 18 km y Jahorina a 32 km. Tiene tope de 3 por ser un espacio natural que se recorre a pie.",
+      "actividades": [
+        { "nombre": "Esquí en Bjelašnica (Babin Do, sede olímpica de 1984)", "tipo": "esqui", "km": 11, "lat": 43.7200, "lng": 18.2580, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" },
+        { "nombre": "Rafting en el Neretva (Rafting Neretva, Glavatičevo–Konjic)", "tipo": "rafting", "km": 18, "lat": 43.6530, "lng": 17.9620, "temporada": "mar–nov", "url": "https://raftingneretva.ba/rafting-neretva-3/" },
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 32, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" }
+      ]
+    },
+    {
+      "id": "ba-medjugorje",
+      "puntaje": 2,
+      "justificacion": "El rafting en el Neretva, que sale de Konjic, queda a 56 km, en el borde del radio. Tiene tope de 2 por ser un lugar de peregrinación.",
+      "actividades": [
+        { "nombre": "Rafting en el Neretva (Rafting Neretva, Glavatičevo–Konjic)", "tipo": "rafting", "km": 56, "lat": 43.6530, "lng": 17.9620, "temporada": "mar–nov", "url": "https://raftingneretva.ba/rafting-neretva-3/" }
+      ]
+    },
+    {
+      "id": "ba-banja-luka",
+      "puntaje": 4,
+      "justificacion": "El cañón de Tijesno, en el Vrbas, a 12 km, es uno de los grandes ríos de rafting de los Balcanes (rápidos de grado 3–4, unos 17 km de descenso y pista iluminada para rafting nocturno) y acogió el Campeonato de Europa de rafting de mayo de 2026.",
+      "actividades": [
+        { "nombre": "Rafting en el Vrbas (cañón de Tijesno)", "tipo": "rafting", "km": 12, "lat": 44.6650, "lng": 17.1800, "temporada": "abr–oct", "url": "https://www.banjaluka-tourism.com/index.php/sr/component/k2/item/2645-avantura" }
+      ]
+    },
+    {
+      "id": "ba-jajce",
+      "puntaje": 3,
+      "justificacion": "El rafting en el cañón de Tijesno, en el Vrbas, sede del Campeonato de Europa de rafting de 2026, queda a 37 km, camino de Banja Luka.",
+      "actividades": [
+        { "nombre": "Rafting en el Vrbas (cañón de Tijesno)", "tipo": "rafting", "km": 37, "lat": 44.6650, "lng": 17.1800, "temporada": "abr–oct", "url": "https://www.banjaluka-tourism.com/index.php/sr/component/k2/item/2645-avantura" }
+      ]
+    },
+    {
+      "id": "rs-novi-sad",
+      "puntaje": 3,
+      "justificacion": "El aquapark Petroland, en Bački Petrovac, a 23 km, tiene tres torres de toboganes, entre ellos el King Slide de 14 m, piscina de olas y río salvaje; abre en verano.",
+      "actividades": [
+        { "nombre": "Aquapark Petroland (Bački Petrovac)", "tipo": "parque_acuatico", "km": 23, "lat": 45.3580, "lng": 19.5850, "temporada": "jun–ago", "url": "https://www.petroland.rs/en/water-slides/" }
+      ]
+    },
+    {
+      "id": "rs-fruska-gora",
+      "puntaje": 3,
+      "justificacion": "El aquapark Petroland, en Bački Petrovac, con tres torres de toboganes y piscina de olas, queda a 25 km. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Aquapark Petroland (Bački Petrovac)", "tipo": "parque_acuatico", "km": 25, "lat": 45.3580, "lng": 19.5850, "temporada": "jun–ago", "url": "https://www.petroland.rs/en/water-slides/" }
+      ]
+    },
+    {
+      "id": "me-budva-sveti-stefan",
+      "puntaje": 3,
+      "justificacion": "Desde el despegue de Brajići, a unos 760 m y a 4 km, salen vuelos en parapente en tándem de 15–20 minutos que aterrizan en la playa de Bečići; en primavera hay vuelos térmicos más largos que bajan hasta Sveti Stefan.",
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 4, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" }
+      ]
+    },
+    {
+      "id": "me-kotor",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, que aterrizan en la playa de Bečići, quedan a 15 km.",
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 15, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" }
+      ]
+    },
+    {
+      "id": "me-cetinje-lovcen",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, quedan a 9 km, en la vertiente costera del Lovćen.",
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 9, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" }
+      ]
+    },
+    {
+      "id": "me-lake-skadar",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre la costa de Budva, quedan a 19 km. En el lago solo hay barco y kayak tranquilo. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 19, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" }
+      ]
+    },
+    {
+      "id": "me-herceg-novi",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, quedan a 32 km.",
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 32, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" }
+      ]
+    },
+    {
+      "id": "me-stari-bar",
+      "puntaje": 2,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, quedan a 32 km. Tiene tope de 2 por ser una ciudad en ruinas.",
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 32, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" }
+      ]
+    },
+    {
+      "id": "me-ulcinj",
+      "puntaje": 2,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, quedan a 51 km, en el borde del radio. El kitesurf de Velika Plaža no se cita por falta de web de una escuela.",
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 51, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" }
+      ]
+    },
+    {
+      "id": "me-podgorica",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, quedan a 35 km, y Kolašin 1600 a 52 km.",
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 35, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" },
+        { "nombre": "Esquí en Kolašin 1600 (conectada con Kolašin 1450)", "tipo": "esqui", "km": 52, "lat": 42.8300, "lng": 19.6150, "temporada": "dic–mar", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/" }
+      ]
+    },
+    {
+      "id": "me-ostrog",
+      "puntaje": 2,
+      "justificacion": "El canyoning en el cañón del Nevidio queda a 39 km, el parapente de Brajići a 42 km y Kolašin 1600 a 51 km. Tiene tope de 2 por ser un monasterio.",
+      "actividades": [
+        { "nombre": "Canyoning en el cañón del Nevidio (Durmitor Adventure)", "tipo": "canyoning", "km": 39, "lat": 43.0290, "lng": 19.0240, "temporada": "jul–sep", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning" },
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 42, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" },
+        { "nombre": "Esquí en Kolašin 1600 (conectada con Kolašin 1450)", "tipo": "esqui", "km": 51, "lat": 42.8300, "lng": 19.6150, "temporada": "dic–mar", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/" }
+      ]
+    },
+    {
+      "id": "mk-ohrid",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem sobre el lago despegan en el Parque Nacional Galičica, en el paraje de Baba, a 16 km, y aterrizan en la playa del camping de Ljubaništa. Kruševo, presentado por el turismo oficial como uno de los mejores lugares de parapente de Europa, queda a 46 km.",
+      "actividades": [
+        { "nombre": "Parapente en tándem en Galičica (despegue de Baba)", "tipo": "parapente", "km": 16, "lat": 40.9700, "lng": 20.8100, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" },
+        { "nombre": "Parapente en Kruševo (despegue de Mečkin Kamen, 1420 m)", "tipo": "parapente", "km": 46, "lat": 41.3740, "lng": 21.2380, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }
+      ]
+    },
+    {
+      "id": "mk-galicica",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem sobre el lago Ohrid despegan dentro del parque, en el paraje de Baba, sobre la carretera Ohrid–Trpejca, a 3 km del punto. Kruševo queda a 58 km.",
+      "actividades": [
+        { "nombre": "Parapente en tándem en Galičica (despegue de Baba)", "tipo": "parapente", "km": 3, "lat": 40.9700, "lng": 20.8100, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" },
+        { "nombre": "Parapente en Kruševo (despegue de Mečkin Kamen, 1420 m)", "tipo": "parapente", "km": 58, "lat": 41.3740, "lng": 21.2380, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }
+      ]
+    },
+    {
+      "id": "mk-bitola",
+      "puntaje": 3,
+      "justificacion": "Kruševo, presentado por el turismo oficial como uno de los mejores lugares de parapente de Europa, con despegue en Mečkin Kamen (1420 m), queda a 39 km, y el parapente de Galičica a 44 km.",
+      "actividades": [
+        { "nombre": "Parapente en Kruševo (despegue de Mečkin Kamen, 1420 m)", "tipo": "parapente", "km": 39, "lat": 41.3740, "lng": 21.2380, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" },
+        { "nombre": "Parapente en tándem en Galičica (despegue de Baba)", "tipo": "parapente", "km": 44, "lat": 40.9700, "lng": 20.8100, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }
+      ]
+    },
+    {
+      "id": "mk-pelister",
+      "puntaje": 3,
+      "justificacion": "El parapente de Galičica queda a 33 km y el de Kruševo a 42 km. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Parapente en tándem en Galičica (despegue de Baba)", "tipo": "parapente", "km": 33, "lat": 40.9700, "lng": 20.8100, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" },
+        { "nombre": "Parapente en Kruševo (despegue de Mečkin Kamen, 1420 m)", "tipo": "parapente", "km": 42, "lat": 41.3740, "lng": 21.2380, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }
+      ]
+    },
+    {
+      "id": "mk-prilep-treskavec",
+      "puntaje": 4,
+      "justificacion": "Kruševo, a 27 km, es el gran lugar de parapente del país, que el turismo oficial presenta como uno de los mejores de Europa y del mundo, con despegue en Mečkin Kamen (1420 m) a menos de 5 km del pueblo.",
+      "actividades": [
+        { "nombre": "Parapente en Kruševo (despegue de Mečkin Kamen, 1420 m)", "tipo": "parapente", "km": 27, "lat": 41.3740, "lng": 21.2380, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }
+      ]
+    },
+    {
+      "id": "mk-prespa",
+      "puntaje": 3,
+      "justificacion": "El parapente de Galičica, que despega sobre la carretera Ohrid–Trpejca, queda a 19 km, y el de Kruševo a 50 km. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Parapente en tándem en Galičica (despegue de Baba)", "tipo": "parapente", "km": 19, "lat": 40.9700, "lng": 20.8100, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" },
+        { "nombre": "Parapente en Kruševo (despegue de Mečkin Kamen, 1420 m)", "tipo": "parapente", "km": 50, "lat": 41.3740, "lng": 21.2380, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }
+      ]
+    },
+    {
+      "id": "mk-mavrovo",
+      "puntaje": 4,
+      "justificacion": "La estación de Zare Lazarevski, en las laderas del monte Bistra, está dentro del parque, a 5 km (1255–1860 m); Lonely Planet la llama la mayor estación de esquí del país. Popova Šapka queda a 42 km y el parapente de Kruševo a 52 km.",
+      "actividades": [
+        { "nombre": "Esquí en Zare Lazarevski (Mavrovo)", "tipo": "esqui", "km": 5, "lat": 41.6920, "lng": 20.7470, "temporada": "dic–mar", "url": "https://npmavrovo.org.mk/%d0%b7%d0%b8%d0%bc%d1%81%d0%ba%d0%b8-%d1%82%d1%83%d1%80%d0%b8%d0%b7%d0%b0%d0%bc/" },
+        { "nombre": "Esquí en Popova Šapka", "tipo": "esqui", "km": 42, "lat": 42.0140, "lng": 20.8850, "temporada": "dic–mar", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" },
+        { "nombre": "Parapente en Kruševo (despegue de Mečkin Kamen, 1420 m)", "tipo": "parapente", "km": 52, "lat": 41.3740, "lng": 21.2380, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }
+      ]
+    },
+    {
+      "id": "al-korce",
+      "puntaje": 3,
+      "justificacion": "El parapente en tándem de Galičica, sobre el lago Ohrid, queda a 39 km en línea recta, al otro lado de la frontera; el rafting del cañón del Osumi (48 km) y el del Vjosa (56 km) quedan en el borde del radio.",
+      "actividades": [
+        { "nombre": "Parapente en tándem en Galičica (despegue de Baba)", "tipo": "parapente", "km": 39, "lat": 40.9700, "lng": 20.8100, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" },
+        { "nombre": "Rafting en el cañón del Osumi (Albania Rafting Group)", "tipo": "rafting", "km": 48, "lat": 40.5040, "lng": 20.2270, "temporada": "feb–jun", "url": "https://albrafting.org/tour/rafting-osumi-canyon-top-10-albania-tours" },
+        { "nombre": "Rafting en el Vjosa (Albania Rafting Group, Përmet)", "tipo": "rafting", "km": 56, "lat": 40.2350, "lng": 20.3550, "temporada": "abr–oct", "url": "https://www.albrafting.org/node/136" }
+      ]
+    },
+
+    {
+      "id": "ro-sinaia-peles",
+      "puntaje": 4,
+      "justificacion": "El dominio esquiable de Sinaia está sobre el propio pueblo, entre Cota 1000 y Cota 2000, con la telegóndola hasta Cota 1400 y la Gondola Carp hasta Cota 2000, y pistas como Carp (1,5 km, para expertos) y Drumul de Vara (3 km). Poiana Brașov, la principal estación de Rumania, queda a 26 km.",
+      "actividades": [
+        { "nombre": "Dominio esquiable de Sinaia (Cota 1400–2000, Gondola Carp)", "tipo": "esqui", "km": 2, "lat": 45.3530, "lng": 25.5250, "temporada": "dic–mar", "url": "https://www.gondolasinaia.ro/partii-de-schi/" },
+        { "nombre": "Estación de esquí de Poiana Brașov", "tipo": "esqui", "km": 26, "lat": 45.5940, "lng": 25.5530, "temporada": "dic–mar", "url": "https://www.discoverpoiana.ro/en/cartele" }
+      ]
+    },
+    {
+      "id": "ro-bran",
+      "puntaje": 2,
+      "justificacion": "Poiana Brașov queda a 17 km y el dominio esquiable de Sinaia a 22 km; como Bran es un castillo-museo, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Poiana Brașov", "tipo": "esqui", "km": 17, "lat": 45.5940, "lng": 25.5530, "temporada": "dic–mar", "url": "https://www.discoverpoiana.ro/en/cartele" },
+        { "nombre": "Dominio esquiable de Sinaia (Cota 1400–2000, Gondola Carp)", "tipo": "esqui", "km": 22, "lat": 45.3530, "lng": 25.5250, "temporada": "dic–mar", "url": "https://www.gondolasinaia.ro/partii-de-schi/" }
+      ]
+    },
+    {
+      "id": "ro-brasov",
+      "puntaje": 4,
+      "justificacion": "Poiana Brașov, la principal estación de esquí de Rumania, está a 6 km del casco viejo, con telegóndola y los teleféricos Postăvarul Express, Capra Neagră y Kanzel hacia el Postăvarul. El dominio esquiable de Sinaia queda a 33 km.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Poiana Brașov", "tipo": "esqui", "km": 6, "lat": 45.5940, "lng": 25.5530, "temporada": "dic–mar", "url": "https://www.discoverpoiana.ro/en/cartele" },
+        { "nombre": "Dominio esquiable de Sinaia (Cota 1400–2000, Gondola Carp)", "tipo": "esqui", "km": 33, "lat": 45.3530, "lng": 25.5250, "temporada": "dic–mar", "url": "https://www.gondolasinaia.ro/partii-de-schi/" }
+      ]
+    },
+    {
+      "id": "ro-prejmer",
+      "puntaje": 2,
+      "justificacion": "Poiana Brașov queda a 22 km y el dominio esquiable de Sinaia a 45 km; como Prejmer es una iglesia fortificada, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Poiana Brașov", "tipo": "esqui", "km": 22, "lat": 45.5940, "lng": 25.5530, "temporada": "dic–mar", "url": "https://www.discoverpoiana.ro/en/cartele" },
+        { "nombre": "Dominio esquiable de Sinaia (Cota 1400–2000, Gondola Carp)", "tipo": "esqui", "km": 45, "lat": 45.3530, "lng": 25.5250, "temporada": "dic–mar", "url": "https://www.gondolasinaia.ro/partii-de-schi/" }
+      ]
+    },
+    {
+      "id": "ro-piatra-craiului",
+      "puntaje": 3,
+      "justificacion": "La cresta se recorre a pie (tope de 3). Poiana Brașov queda a 27 km y el dominio esquiable de Sinaia a 31 km.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Poiana Brașov", "tipo": "esqui", "km": 27, "lat": 45.5940, "lng": 25.5530, "temporada": "dic–mar", "url": "https://www.discoverpoiana.ro/en/cartele" },
+        { "nombre": "Dominio esquiable de Sinaia (Cota 1400–2000, Gondola Carp)", "tipo": "esqui", "km": 31, "lat": 45.3530, "lng": 25.5250, "temporada": "dic–mar", "url": "https://www.gondolasinaia.ro/partii-de-schi/" }
+      ]
+    },
+    {
+      "id": "ro-constanta-mar-negro",
+      "puntaje": 3,
+      "justificacion": "Aqua Magic, en Mamaia, a 5 km, es uno de los mayores parques acuáticos de Rumania, con Kamikaze y Mega Pipe desde 11,4 m, Space Bowl y el Black Hole de 70 m; abre en julio y agosto.",
+      "actividades": [
+        { "nombre": "Aqua Magic Mamaia", "tipo": "parque_acuatico", "km": 5, "lat": 44.2200, "lng": 28.6240, "temporada": "jul–ago", "url": "https://www.aqua-magic.ro/atractii/kamikaze/" }
+      ]
+    },
+    {
+      "id": "gr-corfu",
+      "puntaje": 3,
+      "justificacion": "Aqualand Corfu, en Agios Ioannis, a 6 km de la ciudad, tiene 51 toboganes, entre ellos Tornado y una zona de toboganes gigantes; hay autobús urbano (línea 8) desde la plaza San Rocco.",
+      "actividades": [
+        { "nombre": "Aqualand Corfu", "tipo": "parque_acuatico", "km": 6, "lat": 39.6075, "lng": 19.8565, "temporada": "may–oct", "url": "https://aqualand-corfu.com/aqualand-corfu" }
+      ]
+    },
+    {
+      "id": "gr-lefkada",
+      "puntaje": 4,
+      "justificacion": "Vasiliki, a 9 km, es uno de los grandes lugares de windsurf del Mediterráneo: el viento térmico local («Eric») sopla de fuerza 5 a 6 por las tardes de abril a octubre, y centros como Club Vass, que funciona desde 1987, dan clases para principiantes por la mañana y navegación con viento fuerte por la tarde.",
+      "actividades": [
+        { "nombre": "Windsurf en Vasiliki (Club Vass)", "tipo": "otro", "km": 9, "lat": 38.6280, "lng": 20.6080, "temporada": "abr–oct", "url": "https://clubvass.com/the-club/" }
+      ]
+    },
+    {
+      "id": "gr-cefalonia",
+      "puntaje": 2,
+      "justificacion": "El windsurf de Vasiliki, en el sur de Léucade, queda a 51 km en línea recta, en el borde del radio y al otro lado del mar.",
+      "actividades": [
+        { "nombre": "Windsurf en Vasiliki (Club Vass)", "tipo": "otro", "km": 51, "lat": 38.6280, "lng": 20.6080, "temporada": "abr–oct", "url": "https://clubvass.com/the-club/" }
+      ]
+    },
+    {
+      "id": "bg-sofia",
+      "puntaje": 3,
+      "justificacion": "Aleko, en el Vitosha, a 13 km del centro, es la estación de esquí más antigua de Bulgaria, a unos 1800 m, con más de 10 pistas, telecabina desde Simeonovo, dos telesillas y temporada de diciembre a mediados de abril.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Aleko (Vitosha)", "tipo": "esqui", "km": 13, "lat": 42.5830, "lng": 23.2900, "temporada": "dic–abr", "url": "https://www.visitsofia.bg/en/cityinfrastructure/what-to-do/winter-sports/skiing" }
+      ]
+    },
+    {
+      "id": "bg-monasterio-rila",
+      "puntaje": 2,
+      "justificacion": "Bansko queda a 36 km y la estación de Aleko, en el Vitosha, a 50 km; como Rila es un monasterio, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Bansko", "tipo": "esqui", "km": 36, "lat": 41.8255, "lng": 23.4870, "temporada": "dic–abr", "url": "https://www.banskoski.com/en/page/prices" },
+        { "nombre": "Estación de esquí de Aleko (Vitosha)", "tipo": "esqui", "km": 50, "lat": 42.5830, "lng": 23.2900, "temporada": "dic–abr", "url": "https://www.visitsofia.bg/en/cityinfrastructure/what-to-do/winter-sports/skiing" }
+      ]
+    },
+    {
+      "id": "bg-siete-lagos-rila",
+      "puntaje": 3,
+      "justificacion": "Los lagos se recorren a pie (tope de 3). La estación de Aleko, en el Vitosha, queda a 42 km y Bansko, la mayor estación de esquí de Bulgaria, a 44 km.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Aleko (Vitosha)", "tipo": "esqui", "km": 42, "lat": 42.5830, "lng": 23.2900, "temporada": "dic–abr", "url": "https://www.visitsofia.bg/en/cityinfrastructure/what-to-do/winter-sports/skiing" },
+        { "nombre": "Estación de esquí de Bansko", "tipo": "esqui", "km": 44, "lat": 41.8255, "lng": 23.4870, "temporada": "dic–abr", "url": "https://www.banskoski.com/en/page/prices" }
+      ]
+    }
   ],
   "nuevos": []
 }
