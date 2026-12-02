@@ -1,0 +1,26 @@
+{
+  "agente": "logistica-temporada",
+  "subregion": "balcanes-grecia",
+  "grupo": "b",
+  "ronda": 1,
+  "estado": "en curso",
+  "paises": ["GR", "CY", "BG", "RO"],
+  "fecha_consulta": "2026-12-02",
+  "busquedas_usadas": 7,
+  "avisos_pais": [
+    { "pais_iso": "GR", "emisor": "EE. UU.", "nivel": "Level 1 - Exercise normal precautions (23-oct-2025); hurtos en zonas turísticas, manifestaciones con poco aviso y una de las tasas de mortalidad vial más altas de la UE", "url": "https://travel.state.gov/en/international-travel/travel-advisories/greece.html" },
+    { "pais_iso": "GR", "emisor": "Reino Unido (FCDO)", "nivel": "Sin desaconsejar viajes; riesgo de incendios forestales de abril a octubre (provocar un fuego, aunque sea sin querer, es delito), mapa diario de riesgo de Protección Civil, alertas 112 en el móvil; huelgas (1 de mayo)", "url": "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security" },
+    { "pais_iso": "GR", "emisor": "Canadá", "nivel": "Take normal security precautions (5-oct-2026); carteristas organizados en lugares turísticos, transporte y playas; huelgas que afectan al transporte", "url": "https://travel.gc.ca/destinations/greece.html?wbdisable=true" },
+    { "pais_iso": "CY", "emisor": "EE. UU.", "nivel": "Level 1 - Exercise normal precautions (1-jun-2026, bajó desde Level 3 de marzo de 2026); Level 2 en la zona administrada por los turcochipriotas", "url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/cyprus-travel-advisory.html" },
+    { "pais_iso": "CY", "emisor": "Reino Unido (FCDO)", "nivel": "Sin desaconsejar viajes; en el norte la asistencia consular es limitada; los coches de alquiler del sur suelen no tener seguro en el norte; Ledra Palace y Ledra/Lokmacı solo para peatones", "url": "https://www.gov.uk/foreign-travel-advice/cyprus/regional-risks" },
+    { "pais_iso": "CY", "emisor": "Canadá", "nivel": "Take normal security precautions en la República; high degree of caution en el norte (11-ago-2026); entrar a la isla por el norte es ilegal según la República; la zona de amortiguación de la ONU solo se cruza por los pasos designados", "url": "https://travel.gc.ca/destinations/cyprus.html?wbdisable=true" },
+    { "pais_iso": "BG", "emisor": "EE. UU.", "nivel": "Level 1 - Exercise normal precautions (9-oct-2025)", "url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/bulgaria-travel-advisory.html" },
+    { "pais_iso": "BG", "emisor": "Reino Unido (FCDO)", "nivel": "Sin desaconsejar viajes (1-dic-2026); carteristas en zonas turísticas, buses, trenes y aeropuertos; robos en hoteles de Sunny Beach; cobros abusivos en clubes de Sofía, Bansko, Borovets y Sunny Beach; llevar documento de identidad", "url": "https://www.gov.uk/foreign-travel-advice/bulgaria/safety-and-security" },
+    { "pais_iso": "BG", "emisor": "Canadá", "nivel": "Take normal security precautions (13-oct-2026); carteristas en estaciones; robos en coches; cajeros con lectores fraudulentos en Sofía, Burgas y Varna", "url": "https://travel.gc.ca/destinations/bulgaria.html" },
+    { "pais_iso": "RO", "emisor": "EE. UU.", "nivel": "Level 1 - Exercise normal precautions (14-oct-2025); riesgo sísmico, mayor en Bucarest", "url": "https://travel.state.gov/en/international-travel/travel-advisories/romania.html" },
+    { "pais_iso": "RO", "emisor": "Reino Unido (FCDO)", "nivel": "Sin desaconsejar viajes; drones de la guerra de Ucrania han entrado en el espacio aéreo y aguas rumanas y algunos con explosivos han caído o llegado a la costa: seguir RO-Alert y no acercarse a restos militares (actualizado 18-sep-2026)", "url": "https://www.gov.uk/foreign-travel-advice/romania/safety-and-security" },
+    { "pais_iso": "RO", "emisor": "Canadá", "nivel": "Take normal security precautions (11-ago-2026); carteristas y tirones en Bucarest; restos de drones en zonas cercanas a la frontera con Ucrania", "url": "https://travel.gc.ca/destinations/romania" }
+  ],
+  "logistica": [],
+  "notas": "En curso. WebFetch no disponible en esta sesión (travel.state.gov y otros hosts no resuelven): todas las URL salen tal cual en resultados de WebSearch."
+}

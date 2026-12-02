@@ -1,0 +1,168 @@
+{
+  "agente": "adrenalina",
+  "subregion": "balcanes-grecia",
+  "ronda": 2,
+  "estado": "en_curso",
+  "notas": "Guardado inicial: nuevos de otros agentes puntuados con las actividades ya verificadas en la ronda 1; búsquedas pendientes.",
+  "puntajes": [
+    { "id": "rs-gamzigrad-romuliana", "puntaje": 1, "justificacion": "Palacio romano en el valle del Timok, sin parques ni operadores de adrenalina verificables a 60 km; Kopaonik queda a más de 100 km.", "actividades": [] },
+    { "id": "rs-viminacium", "puntaje": 1, "justificacion": "Yacimiento romano junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "rs-smederevo", "puntaje": 1, "justificacion": "Fortaleza medieval junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "al-durres", "puntaje": 1, "justificacion": "Ciudad portuaria con anfiteatro romano, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "mk-stobi", "puntaje": 1, "justificacion": "Yacimiento arqueológico en el valle del Vardar, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "hr-pag", "puntaje": 1, "justificacion": "Isla de queso, salinas y playas, sin parques ni operadores de adrenalina verificables a 60 km; Dalmaland Fun Park queda a 63 km.", "actividades": [] },
+    { "id": "hr-plesivica", "puntaje": 1, "justificacion": "Ruta de bodegas en las colinas al oeste de Zagreb, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "hr-ilok", "puntaje": 1, "justificacion": "Pueblo vinícola junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "ba-livno",
+      "puntaje": 2,
+      "justificacion": "La zipline del cañón del Cetina, en Omiš, queda a 48 km, en el borde del radio. En el altiplano de Livno no se encontró otra oferta de adrenalina verificable.",
+      "actividades": [
+        { "nombre": "Zipline sobre el cañón del Cetina (Omiš)", "tipo": "tirolesa", "km": 48, "lat": 43.4480, "lng": 16.7300, "temporada": "abr–oct", "url": "https://www.dalmatia.hr/?p=19310" }
+      ]
+    },
+    { "id": "rs-rajac", "puntaje": 1, "justificacion": "Bodegas de piedra en la Krajina de Negotin, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "xk-rahovec",
+      "puntaje": 3,
+      "justificacion": "En el radio hay tres actividades, ninguna cerca: la estación de Brezovica, a 37 km; las cuatro vías ferratas y la zip line de la garganta de Rugova (Peja), a 45 km, y Popova Šapka, a 47 km.",
+      "actividades": [
+        { "nombre": "Esquí en Brezovica (montes Šar)", "tipo": "esqui", "km": 37, "lat": 42.1950, "lng": 21.0150, "temporada": "dic–mar", "url": "https://visitkosovo.rks-gov.net/page/brezovica" },
+        { "nombre": "Vías ferratas de la garganta de Rugova (Peja)", "tipo": "via_ferrata", "km": 45, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct", "url": "https://pejatourism.org/via-ferrata/" },
+        { "nombre": "Zip line de la garganta de Rugova (Peja)", "tipo": "tirolesa", "km": 45, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct", "url": "https://pejatourism.org/zip-line" },
+        { "nombre": "Esquí en Popova Šapka", "tipo": "esqui", "km": 47, "lat": 42.0140, "lng": 20.8850, "temporada": "dic–mar", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" }
+      ]
+    },
+    { "id": "al-mrizi-i-zanave", "puntaje": 1, "justificacion": "Agroturismo rural en la llanura de Lezhë, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "mk-tikves", "puntaje": 1, "justificacion": "Región de viñedos en torno a Kavadarci, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "hr-paklenica",
+      "puntaje": 3,
+      "justificacion": "Dalmaland Fun Park, el primer parque temático de Croacia, con tres montañas rusas, queda a 37 km, en Biograd na Moru. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 37, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" }
+      ]
+    },
+    {
+      "id": "hr-telascica",
+      "puntaje": 3,
+      "justificacion": "Dalmaland Fun Park, con tres montañas rusas, queda a 26 km en línea recta, en Biograd na Moru, el puerto desde el que salen los barcos a Telašćica. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 26, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" }
+      ]
+    },
+    {
+      "id": "mk-shar-planina",
+      "puntaje": 4,
+      "justificacion": "Varias estaciones de esquí en el radio: Popova Šapka, la de pistas más altas del país, está dentro del parque, sobre Tetovo; Brezovica, en la vertiente kosovar de los montes Šar, queda a 23 km, y Zare Lazarevski (Mavrovo) a 38 km.",
+      "actividades": [
+        { "nombre": "Esquí en Popova Šapka", "tipo": "esqui", "km": 0, "lat": 42.0140, "lng": 20.8850, "temporada": "dic–mar", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" },
+        { "nombre": "Esquí en Brezovica (montes Šar)", "tipo": "esqui", "km": 23, "lat": 42.1950, "lng": 21.0150, "temporada": "dic–mar", "url": "https://visitkosovo.rks-gov.net/page/brezovica" },
+        { "nombre": "Esquí en Zare Lazarevski (Mavrovo)", "tipo": "esqui", "km": 38, "lat": 41.6920, "lng": 20.7470, "temporada": "dic–mar", "url": "https://npmavrovo.org.mk/%d0%b7%d0%b8%d0%bc%d1%81%d0%ba%d0%b8-%d1%82%d1%83%d1%80%d0%b8%d0%b7%d0%b0%d0%bc/" }
+      ]
+    },
+    {
+      "id": "gr-hosios-loukas",
+      "puntaje": 2,
+      "justificacion": "La estación de esquí del Parnaso, la mayor de Grecia, queda a 20 km, y el bungee de Zulu Bungy sobre el canal de Corinto a 56 km. Tiene tope de 2 por ser un monasterio.",
+      "actividades": [
+        { "nombre": "Estación de esquí del Parnaso", "tipo": "esqui", "km": 20, "lat": 38.5480, "lng": 22.6150, "temporada": "dic–abr", "url": "https://parnassos-ski.gr/general-information/parnassos-ski-centre/pistes/?lang=en" },
+        { "nombre": "Bungee en el canal de Corinto (Zulu Bungy)", "tipo": "bungee", "km": 56, "lat": 37.9318, "lng": 22.9870, "temporada": "temporada del operador (cierra lunes y martes)", "url": "https://visitpeloponnese.com/en/prdct/experience-one-worlds-top-spots-bungee-jumping-corinth-canal" }
+      ]
+    },
+    { "id": "gr-basas", "puntaje": 1, "justificacion": "Templo aislado en las montañas de Arcadia y Mesenia, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "gr-filipos", "puntaje": 1, "justificacion": "Yacimiento arqueológico y ciudad costera de Kavala, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "gr-quios-nea-moni", "puntaje": 1, "justificacion": "Monasterio y pueblos del interior de Quíos, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "cy-choirokoitia",
+      "puntaje": 2,
+      "justificacion": "Fasouri Watermania queda a 38 km, el esquí de Troodos a 47 km y WaterWorld (Ayia Napa) a 60 km. Tiene tope de 2 por ser un yacimiento arqueológico.",
+      "actividades": [
+        { "nombre": "Fasouri Watermania", "tipo": "parque_acuatico", "km": 38, "lat": 34.6600, "lng": 32.9600, "temporada": "abr–oct", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families" },
+        { "nombre": "Esquí en Troodos (monte Olimpo)", "tipo": "esqui", "km": 47, "lat": 34.9370, "lng": 32.8640, "temporada": "ene–mar", "url": "https://www.cyprusski.com/" },
+        { "nombre": "WaterWorld Ayia Napa", "tipo": "parque_acuatico", "km": 60, "lat": 34.9870, "lng": 33.9550, "temporada": "abr–nov", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families" }
+      ]
+    },
+    { "id": "bg-ivanovo", "puntaje": 1, "justificacion": "Iglesias excavadas en la roca del valle del Rusenski Lom, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "bg-madara", "puntaje": 1, "justificacion": "Relieve rupestre en la meseta de Madara, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "bg-sveshtari", "puntaje": 1, "justificacion": "Tumba tracia en la llanura del Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "ro-horezu",
+      "puntaje": 2,
+      "justificacion": "Păltiniș, la estación de esquí más antigua de Rumania, queda a 55 km, en el borde del radio. Tiene tope de 2 por ser un monasterio.",
+      "actividades": [
+        { "nombre": "Arena Platoș Păltiniș", "tipo": "esqui", "km": 55, "lat": 45.6620, "lng": 23.9500, "temporada": "dic–mar", "url": "https://sibiucityapp.ro/en/places/p-ltini--arena" }
+      ]
+    },
+    {
+      "id": "ro-sarmizegetusa-regia",
+      "puntaje": 2,
+      "justificacion": "Păltiniș, la estación de esquí más antigua de Rumania, queda a 50 km, en el borde del radio. Tiene tope de 2 por ser un yacimiento arqueológico.",
+      "actividades": [
+        { "nombre": "Arena Platoș Păltiniș", "tipo": "esqui", "km": 50, "lat": 45.6620, "lng": 23.9500, "temporada": "dic–mar", "url": "https://sibiucityapp.ro/en/places/p-ltini--arena" }
+      ]
+    },
+    { "id": "ro-rosia-montana", "puntaje": 1, "justificacion": "Paisaje minero de los montes Apuseni que se visita a pie y en galerías, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "gr-nemea",
+      "puntaje": 3,
+      "justificacion": "El salto en bungee de Zulu Bungy desde el puente sobre el canal de Corinto, de unos 79 m y considerado uno de los mejores puntos de bungee del mundo, queda a 31 km.",
+      "actividades": [
+        { "nombre": "Bungee en el canal de Corinto (Zulu Bungy)", "tipo": "bungee", "km": 31, "lat": 37.9318, "lng": 22.9870, "temporada": "temporada del operador (cierra lunes y martes)", "url": "https://visitpeloponnese.com/en/prdct/experience-one-worlds-top-spots-bungee-jumping-corinth-canal" }
+      ]
+    },
+    {
+      "id": "gr-naoussa",
+      "puntaje": 3,
+      "justificacion": "La estación de esquí de 3-5 Pigadia, en el Vermio, que supera los 2.000 m, queda a 7 km, sobre la propia Naoussa.",
+      "actividades": [
+        { "nombre": "Estación de esquí 3-5 Pigadia (Vermio)", "tipo": "esqui", "km": 7, "lat": 40.6650, "lng": 22.0060, "temporada": "dic–mar", "url": "https://www.discovergreece.com/travel-ideas/best-of/8-most-popular-places-snow-ski-greece" }
+      ]
+    },
+    { "id": "gr-samos", "puntaje": 1, "justificacion": "Isla de viñedos y yacimientos, sin parques ni operadores de adrenalina verificables a 60 km; Kalymnos queda a más de 80 km.", "actividades": [] },
+    { "id": "gr-chios-mastichochoria", "puntaje": 1, "justificacion": "Pueblos medievales del sur de Quíos, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "cy-commandaria",
+      "puntaje": 3,
+      "justificacion": "El esquí de Troodos, en la cima del monte Olimpo, y Fasouri Watermania, el gran parque acuático de Limasol, quedan a 16 km; Aphrodite Waterpark, en Pafos, a 45 km.",
+      "actividades": [
+        { "nombre": "Esquí en Troodos (monte Olimpo)", "tipo": "esqui", "km": 16, "lat": 34.9370, "lng": 32.8640, "temporada": "ene–mar", "url": "https://www.cyprusski.com/" },
+        { "nombre": "Fasouri Watermania", "tipo": "parque_acuatico", "km": 16, "lat": 34.6600, "lng": 32.9600, "temporada": "abr–oct", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families" },
+        { "nombre": "Aphrodite Waterpark", "tipo": "parque_acuatico", "km": 45, "lat": 34.7450, "lng": 32.4470, "temporada": "may–oct", "url": "https://www.aphroditewaterpark.com/en/article/top-10-things-do-see-cyprus-2023" }
+      ]
+    },
+    { "id": "bg-starosel", "puntaje": 1, "justificacion": "Bodega y tumbas tracias al pie de la Sredna Gora, sin parques ni operadores de adrenalina verificables a 60 km; Pamporovo queda a más de 90 km.", "actividades": [] },
+    {
+      "id": "ro-dealu-mare",
+      "puntaje": 3,
+      "justificacion": "Therme București, en Balotești, a 44 km, es un gran complejo acuático abierto todo el año, con una laguna de casi 10.000 m² y toboganes.",
+      "actividades": [
+        { "nombre": "Therme București", "tipo": "parque_acuatico", "km": 44, "lat": 44.6146, "lng": 26.0541, "temporada": "todo el año", "url": "https://www.bucharest.ro/articles/water-parks-in-bucharest-2026-where-to-escape-the-heat-this-summer-1597" }
+      ]
+    },
+    { "id": "ro-cotnari", "puntaje": 1, "justificacion": "Pueblo vinícola de Moldavia, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "ro-jidvei-tarnave", "puntaje": 1, "justificacion": "Bodega y castillo en el valle del Târnave, sin parques ni operadores de adrenalina verificables a 60 km; Păltiniș queda a unos 66 km.", "actividades": [] },
+    {
+      "id": "gr-balos-gramvousa",
+      "puntaje": 3,
+      "justificacion": "El parque acuático Aqua Creta Limnoupolis, en Varypetro, con una caída libre de 55 m, queda a 34 km. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Aqua Creta Limnoupolis", "tipo": "parque_acuatico", "km": 34, "lat": 35.4720, "lng": 23.9450, "temporada": "may–oct", "url": "https://limnoupolis.gr/" }
+      ]
+    },
+    {
+      "id": "gr-elafonisi",
+      "puntaje": 3,
+      "justificacion": "El parque acuático Aqua Creta Limnoupolis, en Varypetro, con una caída libre de 55 m, queda a 43 km. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Aqua Creta Limnoupolis", "tipo": "parque_acuatico", "km": 43, "lat": 35.4720, "lng": 23.9450, "temporada": "may–oct", "url": "https://limnoupolis.gr/" }
+      ]
+    },
+    { "id": "gr-prespa", "puntaje": 1, "justificacion": "Lagos de montaña para observar aves y pasear en barca, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "gr-lousios-menalon", "puntaje": 2, "justificacion": "En la garganta del Lousios y en el Alfeo se hace rafting en temporada de caudal, pero no se encontró la web de un operador.", "actividades": [] },
+    { "id": "bg-srebarna", "puntaje": 1, "justificacion": "Lago y reserva de aves junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "bg-kaliakra", "puntaje": 1, "justificacion": "Cabo de acantilados sobre el mar Negro, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "ro-cazanele-dunarii", "puntaje": 1, "justificacion": "Garganta del Danubio que se recorre en barco, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] }
+  ],
+  "nuevos": []
+}
