@@ -1,0 +1,880 @@
+{
+  "agente": "adrenalina",
+  "subregion": "centroeuropa",
+  "ronda": 4,
+  "estado": "completo",
+  "busquedas_usadas": 30,
+  "criterio": "Toda actividad o parque a 60 km o menos en línea recta cuenta para cada lugar del radio; cada actividad nueva de esta ronda se añadió a los lugares de la subregión que quedan a 60 km o menos y que se tocan en esta ronda. Escala de 0 a 5 según criterios.json: 5 oferta de clase mundial en el lugar o a 15 km o menos; 4 una actividad de primer nivel a 30 km o menos o varias destacadas; 3 al menos una actividad notable; 2 oferta menor o una sola actividad en el borde del radio (50–60 km); 1 mínimo o nada. Monumentos, museos y sitios religiosos tienen máximo 2 salvo que la actividad esté en el propio lugar; los espacios naturales que solo se recorren a pie tienen máximo 3 salvo que haya una actividad notable a 10 km o menos. km_aprox=true indica que las coordenadas de la actividad son aproximadas (1–3 km). Cada entrada reemplaza a la anterior del mismo id e incluye la lista completa de actividades.",
+  "notas": [
+    "Búsquedas (30 de 30): (1) Tropical Islands water park Berlin slides; (2) Wurmberg Braunlage skiing area bikepark; (3) Movie Park Germany Star Trek Operation Enterprise attraction; (4) Freizeit-Land Geiselwind Achterbahnen offizielle Seite; (5) Eiskanal Augsburg Rafting Wildwasser buchen; (6) Großer Arber arber.de Skigebiet Gondelbahn Pisten; (7) Kiteschule Westerland Sylt Kitesurfkurs; (8) vt.sk Tatranská Lomnica ski resort Lomnické sedlo; (9) tatralandia.sk aquapark Liptovský Mikuláš; (10) jasna.sk ski resort Jasná Nízke Tatry Chopok; (11) Hungarospa Hajdúszoboszló aquapark slides Extreme; (12) Aquapark Istralandia Brtonigla slides; (13) Aquapark Olomouc tobogán Black Hole; (14) Salamandra Resort Hodruša-Hámre ski; (15) Bachledka bobová dráha Ždiar bobsleigh track; (16) bobová dráha Kamzík Bratislava; (17) Aquathermal Senec aquapark tobogany; (18) Plzeň adrenalin bobová dráha lanové centrum aquapark Slovany; (19) Vodní ráj Jihlava tobogán aquapark Telč okolí; (20) Bardejov lyžiarske stredisko Regetovka bobová dráha aquapark; (21) Bojnice Prievidza Remata aquapark tobogán; (22) Ski Bezovec Piešťany Kálnica Trenčín; (23) Aggtelek Jósvafő kalandpark barlangtúra Baradla; (24) Postojna adventure park zipline; (25) rcdb Freizeit-Land Geiselwind; (26) Rafting Isar Lenggries Bad Tölz; (27) Pustolovski park Postojna; (28) trencinregion.sk Kálnica Bezovec; (29) visitpilsen.eu adrenaline activities; (30) Augsburg Eiskanal Raftingfahrten für Gäste.",
+    "Grupo a, Berlín: Tropical Islands (Krausnick) confirmado en tropical-islands.de/en/water-park-berlin y en la página de toboganes (torre de 27 m, turbo hasta 74 km/h). Queda a 58 km: de-berlin pasa de 1 a 2. Potsdam queda a 61 km y no se toca.",
+    "Grupo a, Harz: la estación del Wurmberg (Braunlage), la mayor del Harz, con 7 remontes y 15 pistas, y el Bikepark Braunlage, con unos 15 km de trazados y subida en el teleférico, se confirmaron en en.braunlage.de y en.harzinfo.de. La ruta en.braunlage.de/poi/skiing-area-wurmberg que cita el revisor no salió; se usa en.braunlage.de/experience-in-braunlage/leisure-activities/wurmberg. Están a unos 8 km del Brocken: el máximo de 3 de los espacios naturales ya no aplica y de-harz pasa de 3 a 4, igual que de-quedlinburg. El Wurmberg se añade también a de-goslar (23 km, sigue en 3: Harzdrenalin queda a 37 km) y a de-quedlinburg (37 km, sigue en 4).",
+    "Grupo a, Múnich: baja de 4 a 3. La Eisbachwelle es solo para surfistas con experiencia y el Eiskanal está en el borde del radio. Para el Eiskanal no apareció una página vigente con bajadas para el público: en las dos búsquedas solo salieron las guías para espectadores de la ICF, el Red Bull Paddelfest y revendedores. Por eso se mantiene el folleto oficial de Augsburg Tourismus de 2023, que es la única fuente oficial que describe el rafting. Para el rafting del Isar entre Lenggries y Bad Tölz solo salieron revendedores (CheckYeti), así que no se añade.",
+    "Grupo a, Zollverein: se lista el Movie Park Germany (Star Trek: Operation Enterprise, montaña rusa de triple lanzamiento) a 16 km, con la página del parque. El puntaje sigue en 2 porque es un monumento industrial.",
+    "Grupo a, Würzburg y Rothenburg: no apareció la web propia del Freizeit-Land Geiselwind (los resultados dan dos dominios distintos y ninguno como página). Se cita RCDB (rcdb.com/4876.htm: 7 montañas rusas en funcionamiento) y la ficha del turismo oficial de Núremberg. Con el parque a 37 y 49 km, de-wurzburg y de-rothenburg-ob-der-tauber pasan de 1 a 2. Se añade también a de-bamberg (33 km) y de-nuremberg (57 km), que siguen en 2; de sus justificaciones se quita el Erlebnispark Schloss Thurn, del que no hay web oficial.",
+    "Grupo a, fuentes: el Großer Arber se cita con arber.de (www.arber.de/en/service) en lugar de la página de accesibilidad de bavaria.travel. Como el Wurmberg sube el Harz, el Arber (la mayor estación familiar del Bosque Bávaro, con telecabina y unos 12 km de pistas) cuenta como actividad notable: de-bosque-bavaro pasa de 2 a 3. En de-sylt no apareció una escuela de kitesurf con web propia en Westerland. Se cita la ficha de la escuela de surf de Westerland (Duotone Pro Center Sylt) y la del área de surf y kite de la playa Brandenburger Strand en sylt.de. La página de las Copas del Mundo se mantiene como fuente del dato de las competiciones.",
+    "Grupos a y b, notas de prensa de TMR: los PDF de old.tmr.sk de 2014 y 2015 se sustituyen en todos los lugares: Tatranská Lomnica por vt.sk/en/stredisko/strediska/tatranska-lomnica; Jasná por la ficha del operador Tatry Mountain Resorts (tmr.sk/en/about-us/resorts/jasna-nizke-tatry), ya que jasna.sk no salió en los resultados; Tatralandia por la ficha de Visit Liptov, más tatralandia.sk como sitio oficial. Lugares: pl-zakopane-tatras, pl-pieniny, sk-altos-tatras, sk-zdiar, sk-pieniny, sk-slovensky-raj, sk-dobsinska, sk-spis-levoca, sk-demanovska, sk-vlkolinec, sk-castillo-orava y sk-mala-fatra (12; sk-dobsinska también los tenía). Las URL viejas se quitan en fuentes_quitar.",
+    "Grupo b, actividades nuevas: Hungarospa Aquapark (15 toboganes gigantes y zona Extreme) a 24 km de hu-hortobagy, que pasa de 1 a 3. Istralandia (23 toboganes, ficha de istra.hr; istralandia.com no salió como resultado) a 18 km de si-piran y si-izola, que pasan de 1 a 3, a 42 km de si-skocjan (de 1 a 3) y a 58 km de si-vipava (sigue en 3). Aquapark Olomouc (ficha del turismo oficial; la ruta que salió es /aquapark-olomouc-2) en la propia ciudad: cz-olomouc pasa de 1 a 2. También se añade a cz-kromeriz (36 km, de 1 a 2) y a cz-moravsky-kras (45 km, sigue en 2). Salamandra Resort (slovakia.travel) a unos 9 km de sk-banska-stiavnica: pasa de 1 a 2 y no a 3. Según la ficha es una estación pequeña, con un telesilla de 271 m, un remonte infantil y nieve artificial, así que entra en «algo menor», igual que Regetovka en Bardejov.",
+    "Grupo b, nueva búsqueda en los 8 lugares que decían «No se identificaron»: cz-telc (26 km) y cz-trebic (31 km): Vodní ráj Jihlava, el mayor parque acuático de Vysočina (ficha de vysocina.eu); los dos pasan de 1 a 2. sk-bardejov: estación de Regetovka (15 km) y Aquaruthenia de Svidník (21 km), ambos en la web de la organización turística Región Šariš; pasa de 1 a 2. sk-trencin (17 km) y sk-piestany (21 km): estación de Kálnica, citada por el turismo oficial de la región de Trenčín; pasan de 1 a 2. Para Bezovec solo salieron agregadores. sk-bojnice: Salamandra (38 km) y Kálnica (50 km); pasa de 1 a 2. La piscina termal Čajka no tiene toboganes y para Remata no salió la web del operador. hu-aggtelek: la travesía de aventura Extreme3 del Parque Nacional de Aggtelek (anp.hu), que exige buena forma física y saber escalar; pasa de 1 a 3. También se añade a sk-dobsinska (48 km) y sk-slovensky-raj (52 km), que siguen en 3. si-postojna-predjama: Postojna Adventure Park, parque de cuerdas junto a la cueva con tirolina, citado en slovenia.info; pasa de 1 a 2. Se añade también a si-cerknica (12 km, de 1 a 2), si-skocjan (21 km), si-vipava (20 km), si-idrija (28 km), si-ljubljana (38 km), si-izola (50 km) y si-piran (57 km). cz-plzen: solo salió la página genérica de actividades de aventura de Visit Pilsen (puenting, motos, globo), sin operadores ni lugares; no se puede ubicar a 60 km o menos y Plzeň sigue en 1.",
+    "Grupo b, sk-malokarpatska: para la pista de trineo de Koliba (Kamzík), en Bratislava, solo salieron panorama.sk y fichas de RCDB que no se pudieron atribuir con seguridad a esta pista. Para Aquathermal Senec solo salieron blogs y cuponeras. No hay web del operador, así que no se listan y el lugar sigue en 1.",
+    "Grupo b, sk-zdiar: se añade la pista de trineo de Bachledka (bachledka.sk, reabierta el 8 de agosto de 2026 tras su reconstrucción) a 4 km. También se añade a sk-altos-tatras (17 km), sk-pieniny (14 km), pl-pieniny (16 km), pl-zakopane-tatras (27 km), sk-slovensky-raj (38 km), sk-spis-levoca (46 km) y sk-dobsinska (46 km). Ningún puntaje cambia por ella; sk-demanovska queda a 62 km.",
+    "Coherencia: hu-heviz pasa de 2 a 3 (alpine coaster de Balatonboglár a 36 km, como hu-balaton, hu-holloko y hu-villany). sk-vlkolinec baja de 4 a 3, igual que la aldea de hu-holloko: es una aldea museo que se visita por fuera y su oferta (Tatralandia y Jasná) está a 22–24 km. Con la regla aplicada al Harz (sin el máximo de 3 si hay una actividad notable a 10 km o menos), si-triglav-vrsic pasa de 3 a 4, como si-kranjska-gora, porque la Planica Zipline está a 5 km. En los demás espacios naturales (pl-pieniny, sk-pieniny, sk-slovensky-raj, pl-gory-stolowe, si-logarska-dolina, cz-adrspach-teplice, cz-cesky-raj, cz-ceske-svycarsko, sk-mala-fatra y sk-dobsinska) la actividad más cercana está a más de 10 km o la escala da 3 por sí sola, así que el puntaje se mantiene.",
+    "Texto: se quitaron de las justificaciones las fórmulas «con tope de 2», «con tope de 3», «no se verificó», «verificables» y «No se identificaron ... con web oficial». Afecta a los lugares de esta ronda y a 17 lugares de DE y PL con puntaje 1 que solo cambian de texto (de-regensburg, de-weimar, de-lago-constanza, de-frankfurt, de-rugen, de-stralsund, de-potsdam, de-trier, pl-bieszczady, pl-malbork, pl-slowinski, pl-torun, pl-wroclaw, pl-poznan, pl-lublin, pl-zamosc y pl-lagos-masurianos).",
+    "Coordenadas de las actividades nuevas (aproximadas, km_aprox=true): Tropical Islands 52.0381, 13.7486; Wurmberg (estación del valle del teleférico, Braunlage) 51.7310, 10.6110; Movie Park Germany 51.6215, 6.9726; Freizeit-Land Geiselwind 49.7735, 10.4700; Hungarospa 47.4460, 21.3920; Istralandia 45.3790, 13.6430; Aquapark Olomouc 49.6050, 17.2390; Vodní ráj Jihlava 49.4040, 15.5730; Salamandra Resort 48.4600, 18.7700; Kálnica 48.7700, 17.9000; Regetovka 49.4250, 21.2780; Aquaruthenia (Svidník) 49.3060, 21.5680; Bachledka 49.2830, 20.3150; Extreme3 (Jósvafő) 48.4830, 20.5500; Postojna Adventure Park 45.7810, 14.2050. Los km se calcularon desde las coordenadas de los lugares; si el lugar usa otro punto, pueden variar 1–3 km."
+  ],
+  "puntajes": [
+    {
+      "id": "de-berlin",
+      "puntaje": 2,
+      "justificacion": "Tropical Islands, en Krausnick, a 58 km, en el borde del radio, es uno de los mayores parques acuáticos cubiertos de Europa: tiene la torre de toboganes más alta de Alemania, de 27 m, con un turbo que alcanza 74 km/h, y abre todo el año.",
+      "fuentes": [
+        { "guia": "Tropical Islands (sitio oficial)", "url": "https://www.tropical-islands.de/en/water-park-berlin" },
+        { "guia": "Tropical Islands (toboganes)", "url": "https://www.tropical-islands.de/en/tropical-world/tropical-waters/waterslides/" }
+      ],
+      "actividades": [
+        { "nombre": "Tropical Islands (torre de toboganes de 27 m)", "tipo": "parque_acuatico", "km": 58, "lat": 52.0381, "lng": 13.7486, "temporada": "todo el año", "url": "https://www.tropical-islands.de/en/water-park-berlin", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "de-harz",
+      "puntaje": 4,
+      "justificacion": "Hay varias actividades destacadas. A unos 8 km del Brocken está el Wurmberg, en Braunlage, la mayor estación de esquí alpino del Harz, con siete remontes y 15 pistas; en verano su teleférico sube las bicicletas del Bikepark Braunlage, con unos 15 km de trazados de descenso. En la presa del Rappbode, a 20 km, Harzdrenalin reúne la Megazipline, anunciada como la mayor tirolesa doble de Europa, el GigaSwing, con unos 70 m de caída, y la catapulta Ultrashot.",
+      "fuentes": [
+        { "guia": "Braunlage (turismo oficial, Wurmberg)", "url": "https://en.braunlage.de/experience-in-braunlage/leisure-activities/wurmberg" },
+        { "guia": "Braunlage (turismo oficial, bikepark)", "url": "https://en.braunlage.de/poi/bikepark-braunlage" },
+        { "guia": "Harzinfo (Bikepark Braunlage)", "url": "https://en.harzinfo.de/poi/bikepark-braunlage" },
+        { "guia": "Harzdrenalin (operador)", "url": "https://harzdrenalin.de/en/" }
+      ],
+      "actividades": [
+        { "nombre": "Estación de esquí del Wurmberg (Braunlage)", "tipo": "esqui", "km": 8, "lat": 51.7310, "lng": 10.6110, "temporada": "dic–mar (según nieve)", "url": "https://en.braunlage.de/experience-in-braunlage/leisure-activities/wurmberg", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Bikepark Braunlage (Wurmberg)", "tipo": "otro", "km": 8, "lat": 51.7310, "lng": 10.6110, "temporada": "primavera–otoño", "url": "https://en.braunlage.de/poi/bikepark-braunlage", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Harzdrenalin: Megazipline y GigaSwing (presa del Rappbode)", "tipo": "tirolesa", "km": 20, "lat": 51.7390, "lng": 10.8930, "temporada": "mar–nov (según clima)", "url": "https://harzdrenalin.de/en/", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "de-quedlinburg",
+      "puntaje": 4,
+      "justificacion": "En la presa del Rappbode, a 18 km, Harzdrenalin reúne la Megazipline, anunciada como la mayor tirolesa doble de Europa, el GigaSwing, un péndulo de unos 70 m de caída libre desde el puente colgante Titan RT, y la catapulta Ultrashot. El Wurmberg, la mayor estación de esquí del Harz, con bikepark en verano, queda a 37 km.",
+      "fuentes": [
+        { "guia": "Harzdrenalin (operador)", "url": "https://harzdrenalin.de/en/" },
+        { "guia": "Braunlage (turismo oficial, Wurmberg)", "url": "https://en.braunlage.de/experience-in-braunlage/leisure-activities/wurmberg" }
+      ],
+      "actividades": [
+        { "nombre": "Harzdrenalin: Megazipline y GigaSwing (presa del Rappbode)", "tipo": "tirolesa", "km": 18, "lat": 51.7390, "lng": 10.8930, "temporada": "mar–nov (según clima)", "url": "https://harzdrenalin.de/en/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí del Wurmberg (Braunlage)", "tipo": "esqui", "km": 37, "lat": 51.7310, "lng": 10.6110, "temporada": "dic–mar (según nieve)", "url": "https://en.braunlage.de/experience-in-braunlage/leisure-activities/wurmberg", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "de-goslar",
+      "puntaje": 3,
+      "justificacion": "El Wurmberg, en Braunlage, a 23 km, es la mayor estación de esquí alpino del Harz y en verano tiene el Bikepark Braunlage, con subida en teleférico. En la presa del Rappbode, a 37 km, Harzdrenalin reúne la Megazipline, anunciada como la mayor tirolesa doble de Europa, el GigaSwing, un péndulo de unos 70 m de caída, y la catapulta Ultrashot.",
+      "fuentes": [
+        { "guia": "Braunlage (turismo oficial, Wurmberg)", "url": "https://en.braunlage.de/experience-in-braunlage/leisure-activities/wurmberg" },
+        { "guia": "Braunlage (turismo oficial, bikepark)", "url": "https://en.braunlage.de/poi/bikepark-braunlage" },
+        { "guia": "Harzdrenalin (operador)", "url": "https://harzdrenalin.de/en/" }
+      ],
+      "actividades": [
+        { "nombre": "Estación de esquí del Wurmberg (Braunlage)", "tipo": "esqui", "km": 23, "lat": 51.7310, "lng": 10.6110, "temporada": "dic–mar (según nieve)", "url": "https://en.braunlage.de/experience-in-braunlage/leisure-activities/wurmberg", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Bikepark Braunlage (Wurmberg)", "tipo": "otro", "km": 23, "lat": 51.7310, "lng": 10.6110, "temporada": "primavera–otoño", "url": "https://en.braunlage.de/poi/bikepark-braunlage", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Harzdrenalin: Megazipline y GigaSwing (presa del Rappbode)", "tipo": "tirolesa", "km": 37, "lat": 51.7390, "lng": 10.8930, "temporada": "mar–nov (según clima)", "url": "https://harzdrenalin.de/en/", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "de-munich",
+      "puntaje": 3,
+      "justificacion": "En el Englischer Garten, a 1 km del centro, está la Eisbachwelle, la ola estacionaria de río más famosa del mundo. El ayuntamiento volvió a permitir el surf el 8 de mayo de 2026, pero solo para surfistas con experiencia; para el resto de los viajeros es un espectáculo para mirar desde el puente. El Eiskanal de Augsburgo, el canal de aguas bravas de los Juegos Olímpicos de 1972, donde se hace rafting de abril a noviembre, queda en el borde del radio, a 54 km.",
+      "fuentes": [
+        { "guia": "muenchen.de (Eisbachwelle)", "url": "https://www.muenchen.de/en/sights/attractions/eisbach-surferwelle" },
+        { "guia": "Augsburg Tourismus (folleto del Eiskanal)", "url": "https://www.augsburg-tourismus.de/files/augsburgtourismus/media/infomaterial/pdf/2023/regio_eiskanal_flyer_6seiter_2023%20Kopie_DRUCK.pdf" }
+      ],
+      "actividades": [
+        { "nombre": "Surf en la Eisbachwelle (Englischer Garten), solo para surfistas con experiencia", "tipo": "otro", "km": 1, "lat": 48.1435, "lng": 11.5880, "temporada": "todo el año (según caudal y normas municipales)", "url": "https://www.muenchen.de/en/sights/attractions/eisbach-surferwelle", "url_tipo": "turismo_oficial", "km_aprox": false },
+        { "nombre": "Eiskanal de Augsburgo (canal olímpico de aguas bravas)", "tipo": "rafting", "km": 54, "lat": 48.3500, "lng": 10.9260, "temporada": "abr–nov", "url": "https://www.augsburg-tourismus.de/files/augsburgtourismus/media/infomaterial/pdf/2023/regio_eiskanal_flyer_6seiter_2023%20Kopie_DRUCK.pdf", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "de-zollverein",
+      "puntaje": 2,
+      "justificacion": "El Movie Park Germany, en Bottrop-Kirchhellen, a 16 km, tiene Star Trek: Operation Enterprise, una montaña rusa de triple lanzamiento con tres inversiones, la única con licencia oficial de Star Trek. En Zollverein la visita es la del complejo minero y sus museos.",
+      "fuentes": [
+        { "guia": "Movie Park Germany (sitio oficial)", "url": "https://www.movieparkgermany.de/en/erlebnisse/attraktionen/star-trek-operation-enterprise" }
+      ],
+      "actividades": [
+        { "nombre": "Movie Park Germany (Star Trek: Operation Enterprise)", "tipo": "parque_diversiones", "km": 16, "lat": 51.6215, "lng": 6.9726, "temporada": "abr–nov (por calendario)", "url": "https://www.movieparkgermany.de/en/erlebnisse/attraktionen/star-trek-operation-enterprise", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "de-wurzburg",
+      "puntaje": 2,
+      "justificacion": "El Freizeit-Land Geiselwind, en el Steigerwald, a 37 km, es un parque de atracciones mediano con siete montañas rusas en funcionamiento. No hay otra oferta de adrenalina a 60 km.",
+      "fuentes": [
+        { "guia": "RCDB (Freizeit-Land Geiselwind)", "url": "https://rcdb.com/4876.htm" },
+        { "guia": "Turismo de Núremberg (Freizeit-Land Geiselwind)", "url": "https://tourismus.nuernberg.de/en/discover/region/location/freizeitland-geiselwind" }
+      ],
+      "actividades": [
+        { "nombre": "Freizeit-Land Geiselwind", "tipo": "parque_diversiones", "km": 37, "lat": 49.7735, "lng": 10.4700, "temporada": "abr–nov", "url": "https://rcdb.com/4876.htm", "url_tipo": "rcdb", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "de-rothenburg-ob-der-tauber",
+      "puntaje": 2,
+      "justificacion": "El Freizeit-Land Geiselwind, un parque de atracciones mediano con siete montañas rusas en funcionamiento, queda a 49 km. En el pueblo la visita es la de la muralla y el casco medieval.",
+      "fuentes": [
+        { "guia": "RCDB (Freizeit-Land Geiselwind)", "url": "https://rcdb.com/4876.htm" },
+        { "guia": "Turismo de Núremberg (Freizeit-Land Geiselwind)", "url": "https://tourismus.nuernberg.de/en/discover/region/location/freizeitland-geiselwind" }
+      ],
+      "actividades": [
+        { "nombre": "Freizeit-Land Geiselwind", "tipo": "parque_diversiones", "km": 49, "lat": 49.7735, "lng": 10.4700, "temporada": "abr–nov", "url": "https://rcdb.com/4876.htm", "url_tipo": "rcdb", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "de-bamberg",
+      "puntaje": 2,
+      "justificacion": "El Freizeit-Land Geiselwind, en el Steigerwald, a 33 km, es un parque de atracciones mediano con siete montañas rusas en funcionamiento. No hay oferta de adrenalina de primer nivel en el radio.",
+      "fuentes": [
+        { "guia": "RCDB (Freizeit-Land Geiselwind)", "url": "https://rcdb.com/4876.htm" },
+        { "guia": "Turismo de Núremberg (Freizeit-Land Geiselwind)", "url": "https://tourismus.nuernberg.de/en/discover/region/location/freizeitland-geiselwind" }
+      ],
+      "actividades": [
+        { "nombre": "Freizeit-Land Geiselwind", "tipo": "parque_diversiones", "km": 33, "lat": 49.7735, "lng": 10.4700, "temporada": "abr–nov", "url": "https://rcdb.com/4876.htm", "url_tipo": "rcdb", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "de-nuremberg",
+      "puntaje": 2,
+      "justificacion": "El Freizeit-Land Geiselwind, un parque de atracciones mediano con siete montañas rusas en funcionamiento, queda en el borde del radio, a 57 km. No hay oferta de adrenalina de primer nivel más cerca.",
+      "fuentes": [
+        { "guia": "Turismo de Núremberg (Freizeit-Land Geiselwind)", "url": "https://tourismus.nuernberg.de/en/discover/region/location/freizeitland-geiselwind" },
+        { "guia": "RCDB (Freizeit-Land Geiselwind)", "url": "https://rcdb.com/4876.htm" }
+      ],
+      "actividades": [
+        { "nombre": "Freizeit-Land Geiselwind", "tipo": "parque_diversiones", "km": 57, "lat": 49.7735, "lng": 10.4700, "temporada": "abr–nov", "url": "https://tourismus.nuernberg.de/en/discover/region/location/freizeitland-geiselwind", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "de-sylt",
+      "puntaje": 4,
+      "justificacion": "La playa Brandenburger Strand de Westerland es sede de la Copa del Mundo de windsurf y de la prueba alemana del Kitesurf World Tour, a finales de agosto. En la misma playa, la escuela de surf de Westerland (Duotone Pro Center Sylt) da clases y alquila material, y la isla, abierta al viento del mar del Norte, tiene más escuelas de kitesurf, windsurf y surf en Westerland y List. En la costa oeste hay rompiente y corriente: para el kite se recomiendan casco y chaleco de impacto.",
+      "fuentes": [
+        { "guia": "Sylt (turismo oficial, escuela de surf de Westerland)", "url": "https://www.sylt.de/en/poi/surfschule-westerland" },
+        { "guia": "Sylt (turismo oficial, área de surf y kite de Brandenburger Strand)", "url": "https://www.sylt.de/en/poi/surf-und-kiterevier-brandenburger-strand" },
+        { "guia": "Sylt (turismo oficial, Copas del Mundo)", "url": "https://www.sylt.de/en/veranstaltungen/surf-cups" }
+      ],
+      "actividades": [
+        { "nombre": "Escuela de surf de Westerland (Duotone Pro Center Sylt)", "tipo": "otro", "km": 0, "lat": 54.9050, "lng": 8.3020, "temporada": "abr–oct", "url": "https://www.sylt.de/en/poi/surfschule-westerland", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Kitesurf y windsurf en Brandenburger Strand (sede de las Copas del Mundo)", "tipo": "otro", "km": 0, "lat": 54.9050, "lng": 8.3020, "temporada": "may–oct", "url": "https://www.sylt.de/en/poi/surf-und-kiterevier-brandenburger-strand", "url_tipo": "turismo_oficial", "km_aprox": false }
+      ]
+    },
+    {
+      "id": "de-bosque-bavaro",
+      "puntaje": 3,
+      "justificacion": "El Großer Arber, a 35 km, es la mayor estación familiar de esquí del Bosque Bávaro: unos 12 km de pistas, telecabina de seis plazas que sube casi hasta la cumbre, telesillas y un eslalon gigante con cronometraje. En el parque nacional la oferta es de senderismo.",
+      "fuentes": [
+        { "guia": "Arber (sitio oficial)", "url": "https://www.arber.de/en/service" }
+      ],
+      "actividades": [
+        { "nombre": "Großer Arber (telecabina y estación de esquí)", "tipo": "esqui", "km": 35, "lat": 49.1110, "lng": 13.1370, "temporada": "dic–abr (telecabina todo el año)", "url": "https://www.arber.de/en/service", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "pl-zakopane-tatras",
+      "puntaje": 4,
+      "justificacion": "El Kasprowy Wierch, a 8 km, es la única estación de alta montaña de Polonia. Al otro lado de la frontera hay varias actividades más: la pista de trineo de Bachledka, la más larga de los Tatras, reabierta en 2026, a 27 km; la estación de Tatranská Lomnica, con la pista desde el Lomnické sedlo (2190 m), y el alpine coaster Tatrabob, a 28 km; el Aquapark Tatralandia, el mayor de Eslovaquia, a 35 km; AquaCity Poprad, a 36 km, y Jasná, la mayor estación eslovaca, a 47 km.",
+      "fuentes": [
+        { "guia": "PKL (Kasprowy Wierch)", "url": "https://www.pkl.pl/kasprowy-wierch/trasy-narciarskie.html" },
+        { "guia": "Bachledka (operador)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run" },
+        { "guia": "Vysoké Tatry (operador, Tatranská Lomnica)", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica" },
+        { "guia": "Tatry.sk (Tatrabob)", "url": "https://tatry.sk/en/tatrabob-roller-coaster" },
+        { "guia": "Visit Liptov (Tatralandia)", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/" },
+        { "guia": "Tatralandia (sitio oficial)", "url": "https://www.tatralandia.sk/en/info/tatralandia/contact" },
+        { "guia": "AquaCity Poprad (operador)", "url": "https://aquacity.sk/en/o-aquacity-poprad/" },
+        { "guia": "Tatry Mountain Resorts (Jasná)", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry" }
+      ],
+      "actividades": [
+        { "nombre": "Esquí en el Kasprowy Wierch (PKL)", "tipo": "esqui", "km": 8, "lat": 49.2320, "lng": 19.9819, "temporada": "dic–may (según nieve)", "url": "https://www.pkl.pl/kasprowy-wierch/trasy-narciarskie.html", "url_tipo": "operador_oficial", "km_aprox": false },
+        { "nombre": "Pista de trineo de Bachledka (Ždiar)", "tipo": "alpine_coaster", "km": 27, "lat": 49.2830, "lng": 20.3150, "temporada": "todo el año (según clima)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Tatranská Lomnica (Lomnické sedlo)", "tipo": "esqui", "km": 28, "lat": 49.1650, "lng": 20.2790, "temporada": "dic–abr", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tatrabob (Tatranská Lomnica)", "tipo": "alpine_coaster", "km": 28, "lat": 49.1650, "lng": 20.2830, "temporada": "todo el año", "url": "https://tatry.sk/en/tatrabob-roller-coaster", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Aquapark Tatralandia (Liptovský Mikuláš)", "tipo": "parque_acuatico", "km": 35, "lat": 49.1050, "lng": 19.5640, "temporada": "todo el año", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "AquaCity Poprad", "tipo": "parque_acuatico", "km": 36, "lat": 49.0600, "lng": 20.2900, "temporada": "todo el año", "url": "https://aquacity.sk/en/o-aquacity-poprad/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Jasná Nízke Tatry", "tipo": "esqui", "km": 47, "lat": 48.9550, "lng": 19.5850, "temporada": "dic–abr", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "pl-pieniny",
+      "puntaje": 3,
+      "justificacion": "La garganta del Dunajec se recorre a pie o en almadía tradicional. En el radio, al otro lado de la frontera, están la pista de trineo de Bachledka, la más larga de los Tatras, a 16 km; la estación de Tatranská Lomnica y el alpine coaster Tatrabob, a 29 km; el Kasprowy Wierch, a 37 km, y AquaCity Poprad, a 40 km.",
+      "fuentes": [
+        { "guia": "Bachledka (operador)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run" },
+        { "guia": "Vysoké Tatry (operador, Tatranská Lomnica)", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica" },
+        { "guia": "Tatry.sk (Tatrabob)", "url": "https://tatry.sk/en/tatrabob-roller-coaster" },
+        { "guia": "PKL (Kasprowy Wierch)", "url": "https://www.pkl.pl/kasprowy-wierch/trasy-narciarskie.html" },
+        { "guia": "AquaCity Poprad (operador)", "url": "https://aquacity.sk/en/o-aquacity-poprad/" }
+      ],
+      "actividades": [
+        { "nombre": "Pista de trineo de Bachledka (Ždiar)", "tipo": "alpine_coaster", "km": 16, "lat": 49.2830, "lng": 20.3150, "temporada": "todo el año (según clima)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Tatranská Lomnica (Lomnické sedlo)", "tipo": "esqui", "km": 29, "lat": 49.1650, "lng": 20.2790, "temporada": "dic–abr", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tatrabob (Tatranská Lomnica)", "tipo": "alpine_coaster", "km": 29, "lat": 49.1650, "lng": 20.2830, "temporada": "todo el año", "url": "https://tatry.sk/en/tatrabob-roller-coaster", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Esquí en el Kasprowy Wierch (PKL)", "tipo": "esqui", "km": 37, "lat": 49.2320, "lng": 19.9819, "temporada": "dic–may (según nieve)", "url": "https://www.pkl.pl/kasprowy-wierch/trasy-narciarskie.html", "url_tipo": "operador_oficial", "km_aprox": false },
+        { "nombre": "AquaCity Poprad", "tipo": "parque_acuatico", "km": 40, "lat": 49.0600, "lng": 20.2900, "temporada": "todo el año", "url": "https://aquacity.sk/en/o-aquacity-poprad/", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "pl-gory-stolowe",
+      "puntaje": 3,
+      "justificacion": "Las mesetas de arenisca se recorren a pie. La Zieleniec Ski Arena, a 16 km, es una de las mayores estaciones de Polonia, con unos 28 km de pistas y la temporada más larga del país; la Karpacz Ski Arena y Špindlerův Mlýn quedan en el borde del radio, a 52–58 km.",
+      "fuentes": [
+        { "guia": "Zieleniec Ski Arena (operador)", "url": "https://www.zieleniec.pl/en/zima/dla-kogo-zieleniec" },
+        { "guia": "Karpacz Ski Arena (operador)", "url": "https://karpaczskiarena.pl/routes-and-lifts/?lang=en" },
+        { "guia": "Skiareál Špindlerův Mlýn (operador)", "url": "https://www.skiareal.cz/en/ski-resort" }
+      ],
+      "actividades": [
+        { "nombre": "Zieleniec Ski Arena (Duszniki-Zdrój)", "tipo": "esqui", "km": 16, "lat": 50.3400, "lng": 16.3900, "temporada": "dic–abr (según nieve)", "url": "https://www.zieleniec.pl/en/zima/dla-kogo-zieleniec", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Karpacz Ski Arena (telesilla Zbyszek al Kopa)", "tipo": "esqui", "km": 52, "lat": 50.7600, "lng": 15.7380, "temporada": "dic–mar (según nieve)", "url": "https://karpaczskiarena.pl/routes-and-lifts/?lang=en", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Skiareál Špindlerův Mlýn (Medvědín y Svatý Petr)", "tipo": "esqui", "km": 58, "lat": 50.7270, "lng": 15.6100, "temporada": "dic–abr", "url": "https://www.skiareal.cz/en/ski-resort", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "pl-swidnica",
+      "puntaje": 2,
+      "justificacion": "Solo hay oferta en el borde del radio: la Karpacz Ski Arena, en el Kopa, a 53 km, y la estación de Zieleniec, a 57 km. En Świdnica la visita es la de la Iglesia de la Paz.",
+      "fuentes": [
+        { "guia": "Karpacz Ski Arena (operador)", "url": "https://karpaczskiarena.pl/routes-and-lifts/?lang=en" },
+        { "guia": "Zieleniec Ski Arena (operador)", "url": "https://www.zieleniec.pl/en/zima/dla-kogo-zieleniec" }
+      ],
+      "actividades": [
+        { "nombre": "Karpacz Ski Arena (telesilla Zbyszek al Kopa)", "tipo": "esqui", "km": 53, "lat": 50.7600, "lng": 15.7380, "temporada": "dic–mar (según nieve)", "url": "https://karpaczskiarena.pl/routes-and-lifts/?lang=en", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Zieleniec Ski Arena (Duszniki-Zdrój)", "tipo": "esqui", "km": 57, "lat": 50.3400, "lng": 16.3900, "temporada": "dic–abr (según nieve)", "url": "https://www.zieleniec.pl/en/zima/dla-kogo-zieleniec", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    { "id": "de-regensburg", "puntaje": 1, "justificacion": "Ciudad medieval a orillas del Danubio sin parques de atracciones, estaciones ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "de-weimar", "puntaje": 1, "justificacion": "Ciudad clásica de Turingia sin parques de atracciones, estaciones ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "de-lago-constanza", "puntaje": 1, "justificacion": "Lago con pueblos y viñedos; a 60 km de Meersburg no hay parques de atracciones, estaciones ni operadores de aventura. La oferta del lago es de vela y paseos en barco.", "fuentes": [], "actividades": [] },
+    { "id": "de-frankfurt", "puntaje": 1, "justificacion": "Ciudad sin parques de atracciones grandes ni operadores de aventura a 60 km; Plopsaland Deutschland queda a unos 88 km.", "fuentes": [], "actividades": [] },
+    { "id": "de-rugen", "puntaje": 1, "justificacion": "Isla de acantilados de creta y balnearios del Báltico sin parques de atracciones ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "de-stralsund", "puntaje": 1, "justificacion": "Ciudad hanseática sin parques de atracciones ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "de-potsdam", "puntaje": 1, "justificacion": "Ciudad de palacios y jardines sin parques de atracciones ni operadores de aventura a 60 km; el parque acuático Tropical Islands queda a unos 61 km, justo fuera del radio.", "fuentes": [], "actividades": [] },
+    { "id": "de-trier", "puntaje": 1, "justificacion": "Ciudad romana sin parques de atracciones ni operadores de aventura a 60 km; el Nürburgring queda a unos 65 km, fuera del radio.", "fuentes": [], "actividades": [] },
+    { "id": "pl-bieszczady", "puntaje": 1, "justificacion": "Montañas de praderas altas (połoniny) para senderismo, sin parques de atracciones, estaciones destacadas ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "pl-malbork", "puntaje": 1, "justificacion": "Castillo teutónico a orillas del Nogat sin parques de atracciones ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "pl-slowinski", "puntaje": 1, "justificacion": "Dunas móviles que se recorren a pie, sin parques de atracciones ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "pl-torun", "puntaje": 1, "justificacion": "Ciudad gótica a orillas del Vístula sin parques de atracciones ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "pl-wroclaw", "puntaje": 1, "justificacion": "Ciudad sin parques de atracciones grandes ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "pl-poznan", "puntaje": 1, "justificacion": "Ciudad sin parques de atracciones grandes ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "pl-lublin", "puntaje": 1, "justificacion": "Ciudad sin parques de atracciones ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "pl-zamosc", "puntaje": 1, "justificacion": "Ciudad renacentista sin parques de atracciones ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    { "id": "pl-lagos-masurianos", "puntaje": 1, "justificacion": "Distrito de lagos para vela y piragüismo tranquilo, sin parques de atracciones ni operadores de aventura a 60 km.", "fuentes": [], "actividades": [] },
+    {
+      "id": "cz-olomouc",
+      "puntaje": 2,
+      "justificacion": "El Aquapark Olomouc, en la propia ciudad, a unos 2 km del centro, tiene un tobogán exterior de 123 m, un tobogán cerrado y un embudo, además de río bravo. Es un parque acuático urbano, una oferta menor.",
+      "fuentes": [
+        { "guia": "Turismo oficial de Olomouc (Aquapark Olomouc)", "url": "https://tourism.olomouc.eu/en/mista/aquapark-olomouc-2" },
+        { "guia": "VisitCzechia (Aquapark Olomouc)", "url": "https://www.visitczechia.com/de-de/things-to-do/places/spa-and-wellness/aquaparks-and-swimming-pools/c-olomouc-aquapark" }
+      ],
+      "actividades": [
+        { "nombre": "Aquapark Olomouc (tobogán exterior de 123 m)", "tipo": "parque_acuatico", "km": 2, "lat": 49.6050, "lng": 17.2390, "temporada": "todo el año (zona exterior en verano)", "url": "https://tourism.olomouc.eu/en/mista/aquapark-olomouc-2", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cz-kromeriz",
+      "puntaje": 2,
+      "justificacion": "El Aquapark Olomouc, con un tobogán exterior de 123 m y río bravo, queda a 36 km. En Kroměříž la visita es la del palacio arzobispal y sus jardines.",
+      "fuentes": [
+        { "guia": "Turismo oficial de Olomouc (Aquapark Olomouc)", "url": "https://tourism.olomouc.eu/en/mista/aquapark-olomouc-2" }
+      ],
+      "actividades": [
+        { "nombre": "Aquapark Olomouc (tobogán exterior de 123 m)", "tipo": "parque_acuatico", "km": 36, "lat": 49.6050, "lng": 17.2390, "temporada": "todo el año (zona exterior en verano)", "url": "https://tourism.olomouc.eu/en/mista/aquapark-olomouc-2", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cz-moravsky-kras",
+      "puntaje": 2,
+      "justificacion": "Las cuevas y el abismo de Macocha se visitan a pie. El Aquapark Olomouc queda a 45 km, y el gran parque acuático Aqualand Moravia, en el borde del radio, a 54 km.",
+      "fuentes": [
+        { "guia": "Turismo oficial de Olomouc (Aquapark Olomouc)", "url": "https://tourism.olomouc.eu/en/mista/aquapark-olomouc-2" },
+        { "guia": "VisitCzechia (Aqualand Moravia)", "url": "https://www.visitczechia.com/es-es/things-to-do/places/spa-and-wellness/aquaparks-and-swimming-pools/s-pasohlavky-aqualand-moravia" }
+      ],
+      "actividades": [
+        { "nombre": "Aquapark Olomouc (tobogán exterior de 123 m)", "tipo": "parque_acuatico", "km": 45, "lat": 49.6050, "lng": 17.2390, "temporada": "todo el año (zona exterior en verano)", "url": "https://tourism.olomouc.eu/en/mista/aquapark-olomouc-2", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Aqualand Moravia (Pasohlávky)", "tipo": "parque_acuatico", "km": 54, "lat": 48.9020, "lng": 16.5480, "temporada": "todo el año", "url": "https://www.visitczechia.com/es-es/things-to-do/places/spa-and-wellness/aquaparks-and-swimming-pools/s-pasohlavky-aqualand-moravia", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cz-telc",
+      "puntaje": 2,
+      "justificacion": "El Vodní ráj de Jihlava, a 26 km, es el mayor parque acuático de Vysočina: abre todo el año y tiene toboganes, río bravo y zona exterior en verano. En Telč la visita es la de la plaza renacentista y el palacio.",
+      "fuentes": [
+        { "guia": "Vysočina (turismo oficial, Vodní ráj Jihlava)", "url": "https://www.vysocina.eu/en/for-children/water-paradice-jihlava" }
+      ],
+      "actividades": [
+        { "nombre": "Vodní ráj Jihlava (parque acuático)", "tipo": "parque_acuatico", "km": 26, "lat": 49.4040, "lng": 15.5730, "temporada": "todo el año (zona exterior en verano)", "url": "https://www.vysocina.eu/en/for-children/water-paradice-jihlava", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cz-trebic",
+      "puntaje": 2,
+      "justificacion": "El Vodní ráj de Jihlava, el mayor parque acuático de Vysočina, con toboganes y río bravo, queda a 31 km. En Třebíč la visita es la del barrio judío y la basílica de San Procopio.",
+      "fuentes": [
+        { "guia": "Vysočina (turismo oficial, Vodní ráj Jihlava)", "url": "https://www.vysocina.eu/en/for-children/water-paradice-jihlava" }
+      ],
+      "actividades": [
+        { "nombre": "Vodní ráj Jihlava (parque acuático)", "tipo": "parque_acuatico", "km": 31, "lat": 49.4040, "lng": 15.5730, "temporada": "todo el año (zona exterior en verano)", "url": "https://www.vysocina.eu/en/for-children/water-paradice-jihlava", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cz-plzen",
+      "puntaje": 1,
+      "justificacion": "Ciudad cervecera sin parques de atracciones, estaciones ni operadores de aventura a 60 km; en la ciudad solo hay piscinas con tobogán y parques de cuerdas urbanos.",
+      "fuentes": [],
+      "actividades": []
+    },
+    {
+      "id": "cz-litomysl",
+      "puntaje": 2,
+      "justificacion": "La estación polaca de Zieleniec, con unos 28 km de pistas, queda en el borde del radio, a 52 km. En Litomyšl la visita es la del palacio renacentista.",
+      "fuentes": [
+        { "guia": "Zieleniec Ski Arena (operador)", "url": "https://www.zieleniec.pl/en/zima/dla-kogo-zieleniec" }
+      ],
+      "actividades": [
+        { "nombre": "Zieleniec Ski Arena (Duszniki-Zdrój)", "tipo": "esqui", "km": 52, "lat": 50.3400, "lng": 16.3900, "temporada": "dic–abr (según nieve)", "url": "https://www.zieleniec.pl/en/zima/dla-kogo-zieleniec", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cz-terezin",
+      "puntaje": 2,
+      "justificacion": "La escalada guiada en las torres de arenisca de la Suiza Sajona (Kletterschule Ottendorfer Hütte) está a 48 km. En Terezín la visita es la del memorial.",
+      "fuentes": [
+        { "guia": "Sächsische Schweiz (turismo oficial, Kletterschule Ottendorfer Hütte)", "url": "https://www.saechsische-schweiz.de/ausflugsziele/ottendorfer-huette-kletterschule" }
+      ],
+      "actividades": [
+        { "nombre": "Escalada en arenisca guiada (Kletterschule Ottendorfer Hütte)", "tipo": "otro", "km": 48, "lat": 50.9380, "lng": 14.1960, "temporada": "abr–oct (según clima)", "url": "https://www.saechsische-schweiz.de/ausflugsziele/ottendorfer-huette-kletterschule", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cz-adrspach-teplice",
+      "puntaje": 3,
+      "justificacion": "El laberinto de rocas se recorre a pie. En el radio están la Karpacz Ski Arena, a 31 km; la Zieleniec Ski Arena, a 36 km, y Špindlerův Mlýn, la principal estación checa, con su pista de trineo de montaña de 1400 m, a 38 km.",
+      "fuentes": [
+        { "guia": "Karpacz Ski Arena (operador)", "url": "https://karpaczskiarena.pl/routes-and-lifts/?lang=en" },
+        { "guia": "Zieleniec Ski Arena (operador)", "url": "https://www.zieleniec.pl/en/zima/dla-kogo-zieleniec" },
+        { "guia": "Skiareál Špindlerův Mlýn (operador)", "url": "https://www.skiareal.cz/en/ski-resort" },
+        { "guia": "Kudy z nudy (bobová dráha de Špindlerův Mlýn)", "url": "https://www.kudyznudy.cz/aktivity/bobova-draha-happyworld-spindleruv-mlyn" }
+      ],
+      "actividades": [
+        { "nombre": "Karpacz Ski Arena (telesilla Zbyszek al Kopa)", "tipo": "esqui", "km": 31, "lat": 50.7600, "lng": 15.7380, "temporada": "dic–mar (según nieve)", "url": "https://karpaczskiarena.pl/routes-and-lifts/?lang=en", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Zieleniec Ski Arena (Duszniki-Zdrój)", "tipo": "esqui", "km": 36, "lat": 50.3400, "lng": 16.3900, "temporada": "dic–abr (según nieve)", "url": "https://www.zieleniec.pl/en/zima/dla-kogo-zieleniec", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Skiareál Špindlerův Mlýn (Medvědín y Svatý Petr)", "tipo": "esqui", "km": 38, "lat": 50.7270, "lng": 15.6100, "temporada": "dic–abr", "url": "https://www.skiareal.cz/en/ski-resort", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Bobová dráha Špindlerův Mlýn (1400 m)", "tipo": "alpine_coaster", "km": 38, "lat": 50.7290, "lng": 15.6000, "temporada": "todo el año", "url": "https://www.kudyznudy.cz/aktivity/bobova-draha-happyworld-spindleruv-mlyn", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cz-cesky-raj",
+      "puntaje": 3,
+      "justificacion": "Las rocas y los castillos se recorren a pie. Špindlerův Mlýn, la principal estación de esquí checa, con su pista de trineo de montaña de 1400 m, está a 35–36 km, y la Karpacz Ski Arena a 45 km.",
+      "fuentes": [
+        { "guia": "Kudy z nudy (bobová dráha de Špindlerův Mlýn)", "url": "https://www.kudyznudy.cz/aktivity/bobova-draha-happyworld-spindleruv-mlyn" },
+        { "guia": "Skiareál Špindlerův Mlýn (operador)", "url": "https://www.skiareal.cz/en/ski-resort" },
+        { "guia": "Karpacz Ski Arena (operador)", "url": "https://karpaczskiarena.pl/routes-and-lifts/?lang=en" }
+      ],
+      "actividades": [
+        { "nombre": "Bobová dráha Špindlerův Mlýn (1400 m)", "tipo": "alpine_coaster", "km": 35, "lat": 50.7290, "lng": 15.6000, "temporada": "todo el año", "url": "https://www.kudyznudy.cz/aktivity/bobova-draha-happyworld-spindleruv-mlyn", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Skiareál Špindlerův Mlýn (Medvědín y Svatý Petr)", "tipo": "esqui", "km": 36, "lat": 50.7270, "lng": 15.6100, "temporada": "dic–abr", "url": "https://www.skiareal.cz/en/ski-resort", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Karpacz Ski Arena (telesilla Zbyszek al Kopa)", "tipo": "esqui", "km": 45, "lat": 50.7600, "lng": 15.7380, "temporada": "dic–mar (según nieve)", "url": "https://karpaczskiarena.pl/routes-and-lifts/?lang=en", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cz-ceske-svycarsko",
+      "puntaje": 3,
+      "justificacion": "El parque de arenisca se recorre a pie. Al otro lado de la frontera, a 8 km, la Kletterschule Ottendorfer Hütte ofrece cursos y salidas guiadas de escalada y vía ferrata en las torres de la Suiza Sajona, cuna de la escalada libre.",
+      "fuentes": [
+        { "guia": "Sächsische Schweiz (turismo oficial, Kletterschule Ottendorfer Hütte)", "url": "https://www.saechsische-schweiz.de/ausflugsziele/ottendorfer-huette-kletterschule" }
+      ],
+      "actividades": [
+        { "nombre": "Escalada en arenisca guiada (Kletterschule Ottendorfer Hütte)", "tipo": "otro", "km": 8, "lat": 50.9380, "lng": 14.1960, "temporada": "abr–oct (según clima)", "url": "https://www.saechsische-schweiz.de/ausflugsziele/ottendorfer-huette-kletterschule", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "hu-hortobagy",
+      "puntaje": 3,
+      "justificacion": "El Hungarospa Aquapark de Hajdúszoboszló, a 24 km, tiene 15 toboganes gigantes y 8 infantiles. Su zona Extreme, abierta en 2014, tiene toboganes de caída libre, un looping en cápsula y un tsunami, que salen de plataformas de 16 a 20 m. En la puszta la oferta es de paseos a pie, a caballo y en carro.",
+      "fuentes": [
+        { "guia": "Hungarospa (operador)", "url": "https://hungarospa.hu/en/aquapark/" },
+        { "guia": "Hajdúszoboszló (turismo oficial)", "url": "https://hajduszoboszlo.hu/en/aquapark" }
+      ],
+      "actividades": [
+        { "nombre": "Hungarospa Aquapark (zona Extreme)", "tipo": "parque_acuatico", "km": 24, "lat": 47.4460, "lng": 21.3920, "temporada": "may–sep (temporada exterior)", "url": "https://hungarospa.hu/en/aquapark/", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "hu-aggtelek",
+      "puntaje": 3,
+      "justificacion": "Además de los recorridos iluminados de la cueva de Baradla, el Parque Nacional de Aggtelek organiza la travesía de aventura Extreme3, la más dura de sus cuevas: exige buena forma física y saber escalar, y termina en el manantial de Nagy-Tohonya, donde empieza la visita a la cueva Kossuth.",
+      "fuentes": [
+        { "guia": "Parque Nacional de Aggtelek (Extreme3)", "url": "https://anp.hu/tura/361" }
+      ],
+      "actividades": [
+        { "nombre": "Extreme3, travesía de aventura en cueva (Parque Nacional de Aggtelek)", "tipo": "otro", "km": 4, "lat": 48.4830, "lng": 20.5500, "temporada": "con reserva previa", "url": "https://anp.hu/tura/361", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "hu-heviz",
+      "puntaje": 3,
+      "justificacion": "El alpine coaster del Kalandpark de Balatonboglár, en la orilla sur del Balaton, está a 36 km, y el del Sobri Jóska Élménypark de Kislőd, en los montes Bakony, a 52 km.",
+      "fuentes": [
+        { "guia": "RCDB (Balatonboglár)", "url": "https://rcdb.com/13365.htm" },
+        { "guia": "RCDB (Kislőd)", "url": "https://rcdb.com/13211.htm" }
+      ],
+      "actividades": [
+        { "nombre": "Balatonboglár Kalandpark, Bobpálya", "tipo": "alpine_coaster", "km": 36, "lat": 46.7750, "lng": 17.6550, "temporada": "abr–oct", "url": "https://rcdb.com/13365.htm", "url_tipo": "rcdb", "km_aprox": true },
+        { "nombre": "Sobri Jóska Élménypark, Bob Pálya (Kislőd)", "tipo": "alpine_coaster", "km": 52, "lat": 47.1530, "lng": 17.6230, "temporada": "abr–oct", "url": "https://rcdb.com/13211.htm", "url_tipo": "rcdb", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "hu-fertod",
+      "puntaje": 2,
+      "justificacion": "El Familypark Neusiedlersee, el gran parque de atracciones del Burgenland austriaco, está a 27 km, en St. Margarethen. En Fertőd la visita es la del palacio Esterházy.",
+      "fuentes": [
+        { "guia": "Burgenland (turismo oficial, Familypark)", "url": "https://burgenland.info/en/dc/detail/POI/familypark-13" }
+      ],
+      "actividades": [
+        { "nombre": "Familypark Neusiedlersee (St. Margarethen)", "tipo": "parque_diversiones", "km": 27, "lat": 47.8000, "lng": 16.6250, "temporada": "primavera–otoño", "url": "https://burgenland.info/en/dc/detail/POI/familypark-13", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-banska-stiavnica",
+      "puntaje": 2,
+      "justificacion": "Salamandra Resort, en Hodruša-Hámre, a unos 9 km, es una estación de esquí pequeña para familias, una de las más meridionales de Eslovaquia: un telesilla de 271 m, un remonte infantil, pistas con nieve artificial y escuela de esquí y snowboard.",
+      "fuentes": [
+        { "guia": "Slovakia Travel (Salamandra Resort)", "url": "https://slovakia.travel/en/salamandra-resort" }
+      ],
+      "actividades": [
+        { "nombre": "Salamandra Resort (Hodruša-Hámre)", "tipo": "esqui", "km": 9, "lat": 48.4600, "lng": 18.7700, "temporada": "ene–mar (según nieve)", "url": "https://slovakia.travel/en/salamandra-resort", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-bardejov",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de Regetovka, a 15 km, junto a la frontera polaca, tiene unos 3 km de pistas y cinco remontes. El parque acuático Aquaruthenia, en Svidník, a 21 km, abre todo el año.",
+      "fuentes": [
+        { "guia": "Región Šariš (turismo oficial, Regetovka)", "url": "https://www.regionsaris.sk/en/sport/regetovka-ski-regetovka/" },
+        { "guia": "Región Šariš (turismo oficial, Aquaruthenia)", "url": "https://www.regionsaris.sk/en/pre-rodiny/aquaruthenia-svidnik/" }
+      ],
+      "actividades": [
+        { "nombre": "Ski Regetovka", "tipo": "esqui", "km": 15, "lat": 49.4250, "lng": 21.2780, "temporada": "dic–mar (según nieve)", "url": "https://www.regionsaris.sk/en/sport/regetovka-ski-regetovka/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Aquaruthenia (Svidník)", "tipo": "parque_acuatico", "km": 21, "lat": 49.3060, "lng": 21.5680, "temporada": "todo el año", "url": "https://www.regionsaris.sk/en/pre-rodiny/aquaruthenia-svidnik/", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-bojnice",
+      "puntaje": 2,
+      "justificacion": "Solo hay oferta menor: la pequeña estación de Salamandra, en Hodruša-Hámre, a 38 km, y la de Kálnica, en el borde del radio, a 50 km. En Bojnice la visita es la del castillo y el balneario.",
+      "fuentes": [
+        { "guia": "Slovakia Travel (Salamandra Resort)", "url": "https://slovakia.travel/en/salamandra-resort" },
+        { "guia": "Región de Trenčín (turismo oficial, Kálnica)", "url": "https://www.trencinregion.sk/en/81449/if-it-is-cold-the-experience-is-guaranteed" }
+      ],
+      "actividades": [
+        { "nombre": "Salamandra Resort (Hodruša-Hámre)", "tipo": "esqui", "km": 38, "lat": 48.4600, "lng": 18.7700, "temporada": "ene–mar (según nieve)", "url": "https://slovakia.travel/en/salamandra-resort", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Kálnica", "tipo": "esqui", "km": 50, "lat": 48.7700, "lng": 17.9000, "temporada": "dic–feb (según nieve)", "url": "https://www.trencinregion.sk/en/81449/if-it-is-cold-the-experience-is-guaranteed", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-trencin",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de Kálnica, a 17 km, cerca de Nové Mesto nad Váhom y a unos 5 km de la autopista, tiene pistas con nieve artificial; en inviernos suaves su temporada es corta. En Trenčín la visita es la del castillo.",
+      "fuentes": [
+        { "guia": "Región de Trenčín (turismo oficial, Kálnica)", "url": "https://www.trencinregion.sk/en/81449/if-it-is-cold-the-experience-is-guaranteed" }
+      ],
+      "actividades": [
+        { "nombre": "Estación de esquí de Kálnica", "tipo": "esqui", "km": 17, "lat": 48.7700, "lng": 17.9000, "temporada": "dic–feb (según nieve)", "url": "https://www.trencinregion.sk/en/81449/if-it-is-cold-the-experience-is-guaranteed", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-piestany",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de Kálnica, a 21 km, tiene pistas con nieve artificial y una temporada corta en inviernos suaves. En Piešťany la oferta es la del balneario termal.",
+      "fuentes": [
+        { "guia": "Región de Trenčín (turismo oficial, Kálnica)", "url": "https://www.trencinregion.sk/en/81449/if-it-is-cold-the-experience-is-guaranteed" }
+      ],
+      "actividades": [
+        { "nombre": "Estación de esquí de Kálnica", "tipo": "esqui", "km": 21, "lat": 48.7700, "lng": 17.9000, "temporada": "dic–feb (según nieve)", "url": "https://www.trencinregion.sk/en/81449/if-it-is-cold-the-experience-is-guaranteed", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-malokarpatska",
+      "puntaje": 1,
+      "justificacion": "Ruta de bodegas al pie de los Pequeños Cárpatos, sin parques de atracciones, estaciones ni operadores de aventura a 60 km; el Prater de Viena y el Familypark Neusiedlersee quedan a 64–72 km.",
+      "fuentes": [],
+      "actividades": []
+    },
+    {
+      "id": "sk-zdiar",
+      "puntaje": 4,
+      "justificacion": "En Bachledova dolina, a 4 km, está la pista de trineo de Bachledka, la más larga de los Tatras, reabierta en agosto de 2026 tras una reforma que la alargó; cada uno controla la velocidad con el freno. La estación de Tatranská Lomnica, la de mayor altitud de Eslovaquia, y el alpine coaster Tatrabob están a 12 km; el Kasprowy Wierch, a 21 km, y AquaCity Poprad, a 24 km. Tatralandia queda a 54 km.",
+      "fuentes": [
+        { "guia": "Bachledka (operador)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run" },
+        { "guia": "Bachledka (entradas de la pista de trineo)", "url": "https://bachledka.skiperformance.com/en/product/tickets/bobsleigh-track/5709/34694" },
+        { "guia": "Vysoké Tatry (operador, Tatranská Lomnica)", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica" },
+        { "guia": "Tatry.sk (Tatrabob)", "url": "https://tatry.sk/en/tatrabob-roller-coaster" },
+        { "guia": "PKL (Kasprowy Wierch)", "url": "https://www.pkl.pl/kasprowy-wierch/trasy-narciarskie.html" },
+        { "guia": "AquaCity Poprad (operador)", "url": "https://aquacity.sk/en/o-aquacity-poprad/" },
+        { "guia": "Visit Liptov (Tatralandia)", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/" },
+        { "guia": "Tatralandia (sitio oficial)", "url": "https://www.tatralandia.sk/en/info/tatralandia/contact" }
+      ],
+      "actividades": [
+        { "nombre": "Pista de trineo de Bachledka (Bachledova dolina)", "tipo": "alpine_coaster", "km": 4, "lat": 49.2830, "lng": 20.3150, "temporada": "todo el año (según clima)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Tatranská Lomnica (Lomnické sedlo)", "tipo": "esqui", "km": 12, "lat": 49.1650, "lng": 20.2790, "temporada": "dic–abr", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tatrabob (Tatranská Lomnica)", "tipo": "alpine_coaster", "km": 12, "lat": 49.1650, "lng": 20.2830, "temporada": "todo el año", "url": "https://tatry.sk/en/tatrabob-roller-coaster", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Esquí en el Kasprowy Wierch (PKL)", "tipo": "esqui", "km": 21, "lat": 49.2320, "lng": 19.9819, "temporada": "dic–may (según nieve)", "url": "https://www.pkl.pl/kasprowy-wierch/trasy-narciarskie.html", "url_tipo": "operador_oficial", "km_aprox": false },
+        { "nombre": "AquaCity Poprad", "tipo": "parque_acuatico", "km": 24, "lat": 49.0600, "lng": 20.2900, "temporada": "todo el año", "url": "https://aquacity.sk/en/o-aquacity-poprad/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Aquapark Tatralandia (Liptovský Mikuláš)", "tipo": "parque_acuatico", "km": 54, "lat": 49.1050, "lng": 19.5640, "temporada": "todo el año", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-altos-tatras",
+      "puntaje": 4,
+      "justificacion": "Hay varias actividades destacadas. En Tatranská Lomnica, a 5 km, está la estación de mayor altitud de Eslovaquia, con una pista negra desde el Lomnické sedlo (2190 m) y 1300 m de desnivel, y el alpine coaster Tatrabob, abierto todo el año. AquaCity Poprad, parque acuático termal, está a 10 km; la pista de trineo de Bachledka, la más larga de los Tatras, a 17 km, y el Kasprowy Wierch polaco a 20 km. Tatralandia y Jasná quedan a 48–51 km.",
+      "fuentes": [
+        { "guia": "Vysoké Tatry (operador, Tatranská Lomnica)", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica" },
+        { "guia": "Tatry.sk (Tatrabob)", "url": "https://tatry.sk/en/tatrabob-roller-coaster" },
+        { "guia": "AquaCity Poprad (operador)", "url": "https://aquacity.sk/en/o-aquacity-poprad/" },
+        { "guia": "Bachledka (operador)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run" },
+        { "guia": "PKL (Kasprowy Wierch)", "url": "https://www.pkl.pl/kasprowy-wierch/trasy-narciarskie.html" },
+        { "guia": "Visit Liptov (Tatralandia)", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/" },
+        { "guia": "Tatralandia (sitio oficial)", "url": "https://www.tatralandia.sk/en/info/tatralandia/contact" },
+        { "guia": "Tatry Mountain Resorts (Jasná)", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry" }
+      ],
+      "actividades": [
+        { "nombre": "Estación de esquí de Tatranská Lomnica (Lomnické sedlo)", "tipo": "esqui", "km": 5, "lat": 49.1650, "lng": 20.2790, "temporada": "dic–abr", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tatrabob (Tatranská Lomnica)", "tipo": "alpine_coaster", "km": 5, "lat": 49.1650, "lng": 20.2830, "temporada": "todo el año", "url": "https://tatry.sk/en/tatrabob-roller-coaster", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "AquaCity Poprad", "tipo": "parque_acuatico", "km": 10, "lat": 49.0600, "lng": 20.2900, "temporada": "todo el año", "url": "https://aquacity.sk/en/o-aquacity-poprad/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Pista de trineo de Bachledka (Ždiar)", "tipo": "alpine_coaster", "km": 17, "lat": 49.2830, "lng": 20.3150, "temporada": "todo el año (según clima)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Esquí en el Kasprowy Wierch (PKL)", "tipo": "esqui", "km": 20, "lat": 49.2320, "lng": 19.9819, "temporada": "dic–may (según nieve)", "url": "https://www.pkl.pl/kasprowy-wierch/trasy-narciarskie.html", "url_tipo": "operador_oficial", "km_aprox": false },
+        { "nombre": "Aquapark Tatralandia (Liptovský Mikuláš)", "tipo": "parque_acuatico", "km": 48, "lat": 49.1050, "lng": 19.5640, "temporada": "todo el año", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Jasná Nízke Tatry", "tipo": "esqui", "km": 51, "lat": 48.9550, "lng": 19.5850, "temporada": "dic–abr", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-pieniny",
+      "puntaje": 3,
+      "justificacion": "La garganta del Dunajec se recorre a pie, en bicicleta o en almadía tradicional. En el radio están la pista de trineo de Bachledka, la más larga de los Tatras, a 14 km; la estación de Tatranská Lomnica y el alpine coaster Tatrabob, a 27 km; el Kasprowy Wierch, a 36 km, y AquaCity Poprad, a 38 km.",
+      "fuentes": [
+        { "guia": "Bachledka (operador)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run" },
+        { "guia": "Vysoké Tatry (operador, Tatranská Lomnica)", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica" },
+        { "guia": "Tatry.sk (Tatrabob)", "url": "https://tatry.sk/en/tatrabob-roller-coaster" },
+        { "guia": "PKL (Kasprowy Wierch)", "url": "https://www.pkl.pl/kasprowy-wierch/trasy-narciarskie.html" },
+        { "guia": "AquaCity Poprad (operador)", "url": "https://aquacity.sk/en/o-aquacity-poprad/" }
+      ],
+      "actividades": [
+        { "nombre": "Pista de trineo de Bachledka (Ždiar)", "tipo": "alpine_coaster", "km": 14, "lat": 49.2830, "lng": 20.3150, "temporada": "todo el año (según clima)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Tatranská Lomnica (Lomnické sedlo)", "tipo": "esqui", "km": 27, "lat": 49.1650, "lng": 20.2790, "temporada": "dic–abr", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tatrabob (Tatranská Lomnica)", "tipo": "alpine_coaster", "km": 27, "lat": 49.1650, "lng": 20.2830, "temporada": "todo el año", "url": "https://tatry.sk/en/tatrabob-roller-coaster", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Esquí en el Kasprowy Wierch (PKL)", "tipo": "esqui", "km": 36, "lat": 49.2320, "lng": 19.9819, "temporada": "dic–may (según nieve)", "url": "https://www.pkl.pl/kasprowy-wierch/trasy-narciarskie.html", "url_tipo": "operador_oficial", "km_aprox": false },
+        { "nombre": "AquaCity Poprad", "tipo": "parque_acuatico", "km": 38, "lat": 49.0600, "lng": 20.2900, "temporada": "todo el año", "url": "https://aquacity.sk/en/o-aquacity-poprad/", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-slovensky-raj",
+      "puntaje": 3,
+      "justificacion": "Las gargantas se recorren a pie por escaleras, cadenas y pasarelas. AquaCity Poprad está a 15 km; la estación de Tatranská Lomnica y el Tatrabob, a 26 km, y la pista de trineo de Bachledka, a 38 km. La travesía de aventura Extreme3 en las cuevas de Aggtelek, en Hungría, queda a 52 km, y Jasná, en el borde del radio, a 59 km.",
+      "fuentes": [
+        { "guia": "AquaCity Poprad (operador)", "url": "https://aquacity.sk/en/o-aquacity-poprad/" },
+        { "guia": "Vysoké Tatry (operador, Tatranská Lomnica)", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica" },
+        { "guia": "Tatry.sk (Tatrabob)", "url": "https://tatry.sk/en/tatrabob-roller-coaster" },
+        { "guia": "Bachledka (operador)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run" },
+        { "guia": "Parque Nacional de Aggtelek (Extreme3)", "url": "https://anp.hu/tura/361" },
+        { "guia": "Tatry Mountain Resorts (Jasná)", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry" }
+      ],
+      "actividades": [
+        { "nombre": "AquaCity Poprad", "tipo": "parque_acuatico", "km": 15, "lat": 49.0600, "lng": 20.2900, "temporada": "todo el año", "url": "https://aquacity.sk/en/o-aquacity-poprad/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Tatranská Lomnica (Lomnické sedlo)", "tipo": "esqui", "km": 26, "lat": 49.1650, "lng": 20.2790, "temporada": "dic–abr", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tatrabob (Tatranská Lomnica)", "tipo": "alpine_coaster", "km": 26, "lat": 49.1650, "lng": 20.2830, "temporada": "todo el año", "url": "https://tatry.sk/en/tatrabob-roller-coaster", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Pista de trineo de Bachledka (Ždiar)", "tipo": "alpine_coaster", "km": 38, "lat": 49.2830, "lng": 20.3150, "temporada": "todo el año (según clima)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Extreme3, travesía de aventura en cueva (Parque Nacional de Aggtelek)", "tipo": "otro", "km": 52, "lat": 48.4830, "lng": 20.5500, "temporada": "con reserva previa", "url": "https://anp.hu/tura/361", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Jasná Nízke Tatry", "tipo": "esqui", "km": 59, "lat": 48.9550, "lng": 19.5850, "temporada": "dic–abr", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-dobsinska",
+      "puntaje": 3,
+      "justificacion": "La cueva de hielo se visita a pie. AquaCity Poprad está a 21 km, y la estación de Tatranská Lomnica y el Tatrabob a 33 km. La pista de trineo de Bachledka queda a 46 km, la travesía de aventura Extreme3 de las cuevas de Aggtelek a 48 km y Jasná a 53 km.",
+      "fuentes": [
+        { "guia": "AquaCity Poprad (operador)", "url": "https://aquacity.sk/en/o-aquacity-poprad/" },
+        { "guia": "Vysoké Tatry (operador, Tatranská Lomnica)", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica" },
+        { "guia": "Tatry.sk (Tatrabob)", "url": "https://tatry.sk/en/tatrabob-roller-coaster" },
+        { "guia": "Bachledka (operador)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run" },
+        { "guia": "Parque Nacional de Aggtelek (Extreme3)", "url": "https://anp.hu/tura/361" },
+        { "guia": "Tatry Mountain Resorts (Jasná)", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry" }
+      ],
+      "actividades": [
+        { "nombre": "AquaCity Poprad", "tipo": "parque_acuatico", "km": 21, "lat": 49.0600, "lng": 20.2900, "temporada": "todo el año", "url": "https://aquacity.sk/en/o-aquacity-poprad/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Tatranská Lomnica (Lomnické sedlo)", "tipo": "esqui", "km": 33, "lat": 49.1650, "lng": 20.2790, "temporada": "dic–abr", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tatrabob (Tatranská Lomnica)", "tipo": "alpine_coaster", "km": 33, "lat": 49.1650, "lng": 20.2830, "temporada": "todo el año", "url": "https://tatry.sk/en/tatrabob-roller-coaster", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Pista de trineo de Bachledka (Ždiar)", "tipo": "alpine_coaster", "km": 46, "lat": 49.2830, "lng": 20.3150, "temporada": "todo el año (según clima)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Extreme3, travesía de aventura en cueva (Parque Nacional de Aggtelek)", "tipo": "otro", "km": 48, "lat": 48.4830, "lng": 20.5500, "temporada": "con reserva previa", "url": "https://anp.hu/tura/361", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Jasná Nízke Tatry", "tipo": "esqui", "km": 53, "lat": 48.9550, "lng": 19.5850, "temporada": "dic–abr", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-spis-levoca",
+      "puntaje": 2,
+      "justificacion": "AquaCity Poprad está a 36 km, la estación de Tatranská Lomnica y el Tatrabob a 40 km, y la pista de trineo de Bachledka a 46 km. En Spiš y Levoča la visita es la del castillo y la ciudad histórica.",
+      "fuentes": [
+        { "guia": "AquaCity Poprad (operador)", "url": "https://aquacity.sk/en/o-aquacity-poprad/" },
+        { "guia": "Vysoké Tatry (operador, Tatranská Lomnica)", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica" },
+        { "guia": "Tatry.sk (Tatrabob)", "url": "https://tatry.sk/en/tatrabob-roller-coaster" },
+        { "guia": "Bachledka (operador)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run" }
+      ],
+      "actividades": [
+        { "nombre": "AquaCity Poprad", "tipo": "parque_acuatico", "km": 36, "lat": 49.0600, "lng": 20.2900, "temporada": "todo el año", "url": "https://aquacity.sk/en/o-aquacity-poprad/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Tatranská Lomnica (Lomnické sedlo)", "tipo": "esqui", "km": 40, "lat": 49.1650, "lng": 20.2790, "temporada": "dic–abr", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tatrabob (Tatranská Lomnica)", "tipo": "alpine_coaster", "km": 40, "lat": 49.1650, "lng": 20.2830, "temporada": "todo el año", "url": "https://tatry.sk/en/tatrabob-roller-coaster", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Pista de trineo de Bachledka (Ždiar)", "tipo": "alpine_coaster", "km": 46, "lat": 49.2830, "lng": 20.3150, "temporada": "todo el año (según clima)", "url": "https://bachledka.sk/en/the-longest-bobsleigh-track-in-the-tatras-is-back-we-are-opening-a-reconstructed-adrenaline-attraction-and-a-brand-new-marble-run", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-demanovska",
+      "puntaje": 4,
+      "justificacion": "Jasná, en el propio valle de Demänová a 4 km de las cuevas, es la mayor estación de esquí de Eslovaquia, en las dos vertientes del Chopok unidas por remontes. El Aquapark Tatralandia, el mayor parque acuático del país, abierto todo el año con agua termal, está a 13 km. AquaCity Poprad, Tatranská Lomnica y el Tatrabob quedan en el borde del radio, a 52–55 km.",
+      "fuentes": [
+        { "guia": "Tatry Mountain Resorts (Jasná)", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry" },
+        { "guia": "Slovakia Travel (Jasná)", "url": "https://slovakia.travel/en/jasna-nizke-tatry" },
+        { "guia": "Visit Liptov (Tatralandia)", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/" },
+        { "guia": "Tatralandia (sitio oficial)", "url": "https://www.tatralandia.sk/en/info/tatralandia/contact" },
+        { "guia": "AquaCity Poprad (operador)", "url": "https://aquacity.sk/en/o-aquacity-poprad/" },
+        { "guia": "Vysoké Tatry (operador, Tatranská Lomnica)", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica" },
+        { "guia": "Tatry.sk (Tatrabob)", "url": "https://tatry.sk/en/tatrabob-roller-coaster" }
+      ],
+      "actividades": [
+        { "nombre": "Jasná Nízke Tatry", "tipo": "esqui", "km": 4, "lat": 48.9550, "lng": 19.5850, "temporada": "dic–abr", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Aquapark Tatralandia (Liptovský Mikuláš)", "tipo": "parque_acuatico", "km": 13, "lat": 49.1050, "lng": 19.5640, "temporada": "todo el año", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "AquaCity Poprad", "tipo": "parque_acuatico", "km": 52, "lat": 49.0600, "lng": 20.2900, "temporada": "todo el año", "url": "https://aquacity.sk/en/o-aquacity-poprad/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Tatranská Lomnica (Lomnické sedlo)", "tipo": "esqui", "km": 54, "lat": 49.1650, "lng": 20.2790, "temporada": "dic–abr", "url": "https://vt.sk/en/stredisko/strediska/tatranska-lomnica", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tatrabob (Tatranská Lomnica)", "tipo": "alpine_coaster", "km": 55, "lat": 49.1650, "lng": 20.2830, "temporada": "todo el año", "url": "https://tatry.sk/en/tatrabob-roller-coaster", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-vlkolinec",
+      "puntaje": 3,
+      "justificacion": "La aldea de casas de troncos se visita a pie y por fuera. A las puertas del Liptov, el Aquapark Tatralandia, el mayor parque acuático de Eslovaquia, abierto todo el año con agua termal, está a 22 km, y Jasná, la mayor estación de esquí del país, a 24 km.",
+      "fuentes": [
+        { "guia": "Visit Liptov (Tatralandia)", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/" },
+        { "guia": "Tatralandia (sitio oficial)", "url": "https://www.tatralandia.sk/en/info/tatralandia/contact" },
+        { "guia": "Tatry Mountain Resorts (Jasná)", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry" }
+      ],
+      "actividades": [
+        { "nombre": "Aquapark Tatralandia (Liptovský Mikuláš)", "tipo": "parque_acuatico", "km": 22, "lat": 49.1050, "lng": 19.5640, "temporada": "todo el año", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Jasná Nízke Tatry", "tipo": "esqui", "km": 24, "lat": 48.9550, "lng": 19.5850, "temporada": "dic–abr", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-castillo-orava",
+      "puntaje": 2,
+      "justificacion": "El Aquapark Tatralandia está a 23 km y la estación de Jasná a 38 km. En Oravský Podzámok la visita es la del castillo sobre el río Orava.",
+      "fuentes": [
+        { "guia": "Visit Liptov (Tatralandia)", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/" },
+        { "guia": "Tatralandia (sitio oficial)", "url": "https://www.tatralandia.sk/en/info/tatralandia/contact" },
+        { "guia": "Tatry Mountain Resorts (Jasná)", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry" }
+      ],
+      "actividades": [
+        { "nombre": "Aquapark Tatralandia (Liptovský Mikuláš)", "tipo": "parque_acuatico", "km": 23, "lat": 49.1050, "lng": 19.5640, "temporada": "todo el año", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Jasná Nízke Tatry", "tipo": "esqui", "km": 38, "lat": 48.9550, "lng": 19.5850, "temporada": "dic–abr", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "sk-mala-fatra",
+      "puntaje": 3,
+      "justificacion": "Las gargantas y las crestas se recorren a pie. El Aquapark Tatralandia, el mayor parque acuático de Eslovaquia, está a 40 km, y Jasná, la mayor estación de esquí del país, a 50 km.",
+      "fuentes": [
+        { "guia": "Visit Liptov (Tatralandia)", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/" },
+        { "guia": "Tatralandia (sitio oficial)", "url": "https://www.tatralandia.sk/en/info/tatralandia/contact" },
+        { "guia": "Tatry Mountain Resorts (Jasná)", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry" }
+      ],
+      "actividades": [
+        { "nombre": "Aquapark Tatralandia (Liptovský Mikuláš)", "tipo": "parque_acuatico", "km": 40, "lat": 49.1050, "lng": 19.5640, "temporada": "todo el año", "url": "https://www.visitliptov.sk/en/interests/aquapark-tatralandia/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Jasná Nízke Tatry", "tipo": "esqui", "km": 50, "lat": 48.9550, "lng": 19.5850, "temporada": "dic–abr", "url": "https://tmr.sk/en/about-us/resorts/jasna-nizke-tatry", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "si-piran",
+      "puntaje": 3,
+      "justificacion": "Istralandia, en Brtonigla (Croacia), a 18 km, fue el primer gran parque acuático de Croacia: 23 toboganes Polin con más de 2 km de recorrido, entre ellos un black hole y un tobogán de 27 m de altura. El parque de aventura de Postojna, con circuitos entre los árboles y tirolina, queda a 57 km.",
+      "fuentes": [
+        { "guia": "Istria (turismo oficial, Istralandia)", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" },
+        { "guia": "Slovenia.info (parques de aventura)", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia" }
+      ],
+      "actividades": [
+        { "nombre": "Aquapark Istralandia (Brtonigla, Croacia)", "tipo": "parque_acuatico", "km": 18, "lat": 45.3790, "lng": 13.6430, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Postojna Adventure Park (circuitos en los árboles y tirolina)", "tipo": "tirolesa", "km": 57, "lat": 45.7810, "lng": 14.2050, "temporada": "abr–oct", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "si-izola",
+      "puntaje": 3,
+      "justificacion": "Istralandia, en Brtonigla (Croacia), a 18 km, fue el primer gran parque acuático de Croacia: 23 toboganes Polin con más de 2 km de recorrido, entre ellos un black hole y un tobogán de 27 m de altura. El parque de aventura de Postojna, con circuitos entre los árboles y tirolina, queda a 50 km.",
+      "fuentes": [
+        { "guia": "Istria (turismo oficial, Istralandia)", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" },
+        { "guia": "Slovenia.info (parques de aventura)", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia" }
+      ],
+      "actividades": [
+        { "nombre": "Aquapark Istralandia (Brtonigla, Croacia)", "tipo": "parque_acuatico", "km": 18, "lat": 45.3790, "lng": 13.6430, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Postojna Adventure Park (circuitos en los árboles y tirolina)", "tipo": "tirolesa", "km": 50, "lat": 45.7810, "lng": 14.2050, "temporada": "abr–oct", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "si-skocjan",
+      "puntaje": 3,
+      "justificacion": "Las cuevas se visitan a pie. El parque de aventura de Postojna, con circuitos entre los árboles y tirolina, está a 21 km, e Istralandia, el gran parque acuático de Istria, con 23 toboganes, a 42 km, en Croacia.",
+      "fuentes": [
+        { "guia": "Slovenia.info (parques de aventura)", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia" },
+        { "guia": "Istria (turismo oficial, Istralandia)", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" }
+      ],
+      "actividades": [
+        { "nombre": "Postojna Adventure Park (circuitos en los árboles y tirolina)", "tipo": "tirolesa", "km": 21, "lat": 45.7810, "lng": 14.2050, "temporada": "abr–oct", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Aquapark Istralandia (Brtonigla, Croacia)", "tipo": "parque_acuatico", "km": 42, "lat": 45.3790, "lng": 13.6430, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "si-postojna-predjama",
+      "puntaje": 2,
+      "justificacion": "Junto a la cueva de Postojna, el Postojna Adventure Park tiene circuitos entre los árboles de distinta dificultad, con puentes, redes y una tirolina; el equipo de seguridad va incluido y hay monitores. Es una oferta menor, apta para familias.",
+      "fuentes": [
+        { "guia": "Slovenia.info (parques de aventura)", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia" }
+      ],
+      "actividades": [
+        { "nombre": "Postojna Adventure Park (circuitos en los árboles y tirolina)", "tipo": "tirolesa", "km": 1, "lat": 45.7810, "lng": 14.2050, "temporada": "abr–oct", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "si-cerknica",
+      "puntaje": 2,
+      "justificacion": "El lago intermitente se recorre a pie o en bicicleta. El Postojna Adventure Park, con circuitos entre los árboles y tirolina, está a 12 km.",
+      "fuentes": [
+        { "guia": "Slovenia.info (parques de aventura)", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia" }
+      ],
+      "actividades": [
+        { "nombre": "Postojna Adventure Park (circuitos en los árboles y tirolina)", "tipo": "tirolesa", "km": 12, "lat": 45.7810, "lng": 14.2050, "temporada": "abr–oct", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "si-vipava",
+      "puntaje": 3,
+      "justificacion": "El Postojna Adventure Park, con circuitos entre los árboles y tirolina, está a 20 km. El esquí del Vogel, sobre el lago Bohinj, una de las mayores estaciones de Eslovenia (unos 22 km de pistas), está a 47 km. El barranquismo de Sušec, Istralandia y el tobogán de Straža (Bled) quedan en el borde del radio, a 58–59 km.",
+      "fuentes": [
+        { "guia": "Slovenia.info (parques de aventura)", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia" },
+        { "guia": "Vogel (operador)", "url": "https://vogel.si/en/vogel-ski-center/" },
+        { "guia": "Soča Valley (turismo oficial, barranquismo)", "url": "https://www.soca-valley.com/en/in-search-of-adventure/activities/on-the-water/2021010510032015/canyoning" },
+        { "guia": "Istria (turismo oficial, Istralandia)", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" },
+        { "guia": "Bled (turismo oficial, tobogán de verano)", "url": "https://www.bled.si/en/what-to-do/summer-sports/summer-sledding" }
+      ],
+      "actividades": [
+        { "nombre": "Postojna Adventure Park (circuitos en los árboles y tirolina)", "tipo": "tirolesa", "km": 20, "lat": 45.7810, "lng": 14.2050, "temporada": "abr–oct", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Vogel Ski Center (Bohinj)", "tipo": "esqui", "km": 47, "lat": 46.2620, "lng": 13.8380, "temporada": "dic–abr (solo nieve natural)", "url": "https://vogel.si/en/vogel-ski-center/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Barranquismo en Sušec y Fratarica (Bovec)", "tipo": "canyoning", "km": 58, "lat": 46.3020, "lng": 13.5900, "temporada": "verano", "url": "https://www.soca-valley.com/en/in-search-of-adventure/activities/on-the-water/2021010510032015/canyoning", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Aquapark Istralandia (Brtonigla, Croacia)", "tipo": "parque_acuatico", "km": 58, "lat": 45.3790, "lng": 13.6430, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Tobogán de verano de Straža (Bled)", "tipo": "alpine_coaster", "km": 59, "lat": 46.3633, "lng": 14.1050, "temporada": "abr–oct", "url": "https://www.bled.si/en/what-to-do/summer-sports/summer-sledding", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "si-idrija",
+      "puntaje": 3,
+      "justificacion": "Hay varias actividades en el radio, ninguna cerca: el Postojna Adventure Park, con tirolina, a 28 km; el esquí del Vogel, sobre Bohinj, a 32 km; el tobogán de verano de Straža (Bled), a 40 km; el barranquismo de Sušec, a 48 km; el Krvavec, a 51 km; el rafting del Soča, a 52 km, y la Planica Zipline, a 58 km.",
+      "fuentes": [
+        { "guia": "Slovenia.info (parques de aventura)", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia" },
+        { "guia": "Vogel (operador)", "url": "https://vogel.si/en/vogel-ski-center/" },
+        { "guia": "Bled (turismo oficial, tobogán de verano)", "url": "https://www.bled.si/en/what-to-do/summer-sports/summer-sledding" },
+        { "guia": "Soča Valley (turismo oficial, barranquismo)", "url": "https://www.soca-valley.com/en/in-search-of-adventure/activities/on-the-water/2021010510032015/canyoning" },
+        { "guia": "Krvavec (operador)", "url": "https://rtc-krvavec.si/skiing" },
+        { "guia": "Aktivni Planet (rafting)", "url": "https://aktivniplanet.si/en/rafting-soca-in-bovec/" },
+        { "guia": "Kranjska Gora (turismo oficial, Planica Zipline)", "url": "https://kranjska-gora.si/en/activities/planica-zipline" }
+      ],
+      "actividades": [
+        { "nombre": "Postojna Adventure Park (circuitos en los árboles y tirolina)", "tipo": "tirolesa", "km": 28, "lat": 45.7810, "lng": 14.2050, "temporada": "abr–oct", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Vogel Ski Center (Bohinj)", "tipo": "esqui", "km": 32, "lat": 46.2620, "lng": 13.8380, "temporada": "dic–abr (solo nieve natural)", "url": "https://vogel.si/en/vogel-ski-center/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tobogán de verano de Straža (Bled)", "tipo": "alpine_coaster", "km": 40, "lat": 46.3633, "lng": 14.1050, "temporada": "abr–oct", "url": "https://www.bled.si/en/what-to-do/summer-sports/summer-sledding", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Barranquismo en Sušec y Fratarica (Bovec)", "tipo": "canyoning", "km": 48, "lat": 46.3020, "lng": 13.5900, "temporada": "verano", "url": "https://www.soca-valley.com/en/in-search-of-adventure/activities/on-the-water/2021010510032015/canyoning", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Krvavec (Cerklje na Gorenjskem)", "tipo": "esqui", "km": 51, "lat": 46.2960, "lng": 14.5360, "temporada": "dic–mar", "url": "https://rtc-krvavec.si/skiing", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Rafting en el Soča (Aktivni Planet, Bovec)", "tipo": "rafting", "km": 52, "lat": 46.3380, "lng": 13.5520, "temporada": "mar–oct", "url": "https://aktivniplanet.si/en/rafting-soca-in-bovec/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Planica Zipline (566 m, hasta 85 km/h)", "tipo": "tirolesa", "km": 58, "lat": 46.4780, "lng": 13.7220, "temporada": "may–nov", "url": "https://kranjska-gora.si/en/activities/planica-zipline", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "si-ljubljana",
+      "puntaje": 3,
+      "justificacion": "El Krvavec, la estación de esquí de la capital, elegida mejor estación de Eslovenia en los World Ski Awards, está a 27 km, con cumbre a 1971 m y temporada de diciembre a finales de marzo; en invierno hay autobús de esquí desde Liubliana los fines de semana. El Postojna Adventure Park, con tirolina, está a 38 km; el tobogán de Straža (Bled), a 46 km, y el Vogel, a 56 km.",
+      "fuentes": [
+        { "guia": "Krvavec (operador)", "url": "https://rtc-krvavec.si/skiing" },
+        { "guia": "Slovenia.info (parques de aventura)", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia" },
+        { "guia": "Bled (turismo oficial, tobogán de verano)", "url": "https://www.bled.si/en/what-to-do/summer-sports/summer-sledding" },
+        { "guia": "Vogel (operador)", "url": "https://vogel.si/en/vogel-ski-center/" }
+      ],
+      "actividades": [
+        { "nombre": "Krvavec (Cerklje na Gorenjskem)", "tipo": "esqui", "km": 27, "lat": 46.2960, "lng": 14.5360, "temporada": "dic–mar", "url": "https://rtc-krvavec.si/skiing", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Postojna Adventure Park (circuitos en los árboles y tirolina)", "tipo": "tirolesa", "km": 38, "lat": 45.7810, "lng": 14.2050, "temporada": "abr–oct", "url": "https://www.slovenia.info/en/stories/adrenaline-and-adventure-parks-in-slovenia", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Tobogán de verano de Straža (Bled)", "tipo": "alpine_coaster", "km": 46, "lat": 46.3633, "lng": 14.1050, "temporada": "abr–oct", "url": "https://www.bled.si/en/what-to-do/summer-sports/summer-sledding", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Vogel Ski Center (Bohinj)", "tipo": "esqui", "km": 56, "lat": 46.2620, "lng": 13.8380, "temporada": "dic–abr (solo nieve natural)", "url": "https://vogel.si/en/vogel-ski-center/", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "si-triglav-vrsic",
+      "puntaje": 4,
+      "justificacion": "Hay varias actividades destacadas a las puertas del parque. La Planica Zipline, a 5 km, baja por el perfil de la gran rampa de saltos de Planica y es la tirolina más empinada del mundo (566 m, hasta 85 km/h). El rafting del Soča está a 18 km, el barranquismo de Sušec a 19 km, el esquí del Vogel a 20 km y el tobogán de Straža (Bled) a 29 km.",
+      "fuentes": [
+        { "guia": "Kranjska Gora (turismo oficial, Planica Zipline)", "url": "https://kranjska-gora.si/en/activities/planica-zipline" },
+        { "guia": "Aktivni Planet (rafting)", "url": "https://aktivniplanet.si/en/rafting-soca-in-bovec/" },
+        { "guia": "Soča Valley (turismo oficial, barranquismo)", "url": "https://www.soca-valley.com/en/in-search-of-adventure/activities/on-the-water/2021010510032015/canyoning" },
+        { "guia": "Vogel (operador)", "url": "https://vogel.si/en/vogel-ski-center/" },
+        { "guia": "Bled (turismo oficial, tobogán de verano)", "url": "https://www.bled.si/en/what-to-do/summer-sports/summer-sledding" }
+      ],
+      "actividades": [
+        { "nombre": "Planica Zipline (566 m, hasta 85 km/h)", "tipo": "tirolesa", "km": 5, "lat": 46.4780, "lng": 13.7220, "temporada": "may–nov", "url": "https://kranjska-gora.si/en/activities/planica-zipline", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Rafting en el Soča (Aktivni Planet, Bovec)", "tipo": "rafting", "km": 18, "lat": 46.3380, "lng": 13.5520, "temporada": "mar–oct", "url": "https://aktivniplanet.si/en/rafting-soca-in-bovec/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Barranquismo en Sušec y Fratarica (Bovec)", "tipo": "canyoning", "km": 19, "lat": 46.3020, "lng": 13.5900, "temporada": "verano", "url": "https://www.soca-valley.com/en/in-search-of-adventure/activities/on-the-water/2021010510032015/canyoning", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Vogel Ski Center (Bohinj)", "tipo": "esqui", "km": 20, "lat": 46.2620, "lng": 13.8380, "temporada": "dic–abr (solo nieve natural)", "url": "https://vogel.si/en/vogel-ski-center/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tobogán de verano de Straža (Bled)", "tipo": "alpine_coaster", "km": 29, "lat": 46.3633, "lng": 14.1050, "temporada": "abr–oct", "url": "https://www.bled.si/en/what-to-do/summer-sports/summer-sledding", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "si-logarska-dolina",
+      "puntaje": 3,
+      "justificacion": "El valle glaciar se recorre a pie. El Krvavec, elegido mejor estación de esquí de Eslovenia en los World Ski Awards, está a 13 km en línea recta, y el tobogán de verano de Straža (Bled) a 40 km.",
+      "fuentes": [
+        { "guia": "Krvavec (operador)", "url": "https://rtc-krvavec.si/skiing" },
+        { "guia": "Bled (turismo oficial, tobogán de verano)", "url": "https://www.bled.si/en/what-to-do/summer-sports/summer-sledding" }
+      ],
+      "actividades": [
+        { "nombre": "Krvavec (Cerklje na Gorenjskem)", "tipo": "esqui", "km": 13, "lat": 46.2960, "lng": 14.5360, "temporada": "dic–mar", "url": "https://rtc-krvavec.si/skiing", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Tobogán de verano de Straža (Bled)", "tipo": "alpine_coaster", "km": 40, "lat": 46.3633, "lng": 14.1050, "temporada": "abr–oct", "url": "https://www.bled.si/en/what-to-do/summer-sports/summer-sledding", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    }
+  ],
+  "nuevos": [],
+  "fuentes_quitar": [
+    { "id": "de-bosque-bavaro", "url": "https://bavaria.travel/accessible-holidays/arber-bergbahn/", "motivo": "Página de accesibilidad; se sustituye por arber.de." },
+    { "id": "pl-zakopane-tatras", "url": "https://old.tmr.sk/data/upload/short.messages/tatranska-lomnica-otvara-zjazdovku-v-lomnickom-sedle-_3_20140321_111111.pdf", "motivo": "Nota de prensa de 2014; se sustituye por vt.sk." },
+    { "id": "pl-zakopane-tatras", "url": "https://old.tmr.sk/data/upload/short.messages/tatralandia-je-rajom-pre-surferov_3_20150727_093816.pdf", "motivo": "Nota de prensa de 2015; se sustituye por Visit Liptov y tatralandia.sk." },
+    { "id": "pl-zakopane-tatras", "url": "https://old.tmr.sk/data/upload/short.messages/jasna-uspela-v-silnej-konkurencii-alpskych-stredisk_3_20140416_163536.pdf", "motivo": "Nota de prensa de 2014; se sustituye por la ficha de Jasná de TMR." },
+    { "id": "pl-pieniny", "url": "https://old.tmr.sk/data/upload/short.messages/tatranska-lomnica-otvara-zjazdovku-v-lomnickom-sedle-_3_20140321_111111.pdf", "motivo": "Nota de prensa de 2014; se sustituye por vt.sk." },
+    { "id": "sk-altos-tatras", "url": "https://old.tmr.sk/data/upload/short.messages/tatranska-lomnica-otvara-zjazdovku-v-lomnickom-sedle-_3_20140321_111111.pdf", "motivo": "Nota de prensa de 2014; se sustituye por vt.sk." },
+    { "id": "sk-altos-tatras", "url": "https://old.tmr.sk/data/upload/short.messages/tatralandia-je-rajom-pre-surferov_3_20150727_093816.pdf", "motivo": "Nota de prensa de 2015; se sustituye por Visit Liptov y tatralandia.sk." },
+    { "id": "sk-altos-tatras", "url": "https://old.tmr.sk/data/upload/short.messages/jasna-uspela-v-silnej-konkurencii-alpskych-stredisk_3_20140416_163536.pdf", "motivo": "Nota de prensa de 2014; se sustituye por la ficha de Jasná de TMR." },
+    { "id": "sk-zdiar", "url": "https://old.tmr.sk/data/upload/short.messages/tatranska-lomnica-otvara-zjazdovku-v-lomnickom-sedle-_3_20140321_111111.pdf", "motivo": "Nota de prensa de 2014; se sustituye por vt.sk." },
+    { "id": "sk-zdiar", "url": "https://old.tmr.sk/data/upload/short.messages/tatralandia-je-rajom-pre-surferov_3_20150727_093816.pdf", "motivo": "Nota de prensa de 2015; se sustituye por Visit Liptov y tatralandia.sk." },
+    { "id": "sk-pieniny", "url": "https://old.tmr.sk/data/upload/short.messages/tatranska-lomnica-otvara-zjazdovku-v-lomnickom-sedle-_3_20140321_111111.pdf", "motivo": "Nota de prensa de 2014; se sustituye por vt.sk." },
+    { "id": "sk-slovensky-raj", "url": "https://old.tmr.sk/data/upload/short.messages/tatranska-lomnica-otvara-zjazdovku-v-lomnickom-sedle-_3_20140321_111111.pdf", "motivo": "Nota de prensa de 2014; se sustituye por vt.sk." },
+    { "id": "sk-slovensky-raj", "url": "https://old.tmr.sk/data/upload/short.messages/jasna-uspela-v-silnej-konkurencii-alpskych-stredisk_3_20140416_163536.pdf", "motivo": "Nota de prensa de 2014; se sustituye por la ficha de Jasná de TMR." },
+    { "id": "sk-dobsinska", "url": "https://old.tmr.sk/data/upload/short.messages/tatranska-lomnica-otvara-zjazdovku-v-lomnickom-sedle-_3_20140321_111111.pdf", "motivo": "Nota de prensa de 2014; se sustituye por vt.sk." },
+    { "id": "sk-dobsinska", "url": "https://old.tmr.sk/data/upload/short.messages/jasna-uspela-v-silnej-konkurencii-alpskych-stredisk_3_20140416_163536.pdf", "motivo": "Nota de prensa de 2014; se sustituye por la ficha de Jasná de TMR." },
+    { "id": "sk-spis-levoca", "url": "https://old.tmr.sk/data/upload/short.messages/tatranska-lomnica-otvara-zjazdovku-v-lomnickom-sedle-_3_20140321_111111.pdf", "motivo": "Nota de prensa de 2014; se sustituye por vt.sk." },
+    { "id": "sk-demanovska", "url": "https://old.tmr.sk/data/upload/short.messages/jasna-uspela-v-silnej-konkurencii-alpskych-stredisk_3_20140416_163536.pdf", "motivo": "Nota de prensa de 2014; se sustituye por la ficha de Jasná de TMR." },
+    { "id": "sk-demanovska", "url": "https://old.tmr.sk/data/upload/short.messages/tatralandia-je-rajom-pre-surferov_3_20150727_093816.pdf", "motivo": "Nota de prensa de 2015; se sustituye por Visit Liptov y tatralandia.sk." },
+    { "id": "sk-demanovska", "url": "https://old.tmr.sk/data/upload/short.messages/tatranska-lomnica-otvara-zjazdovku-v-lomnickom-sedle-_3_20140321_111111.pdf", "motivo": "Nota de prensa de 2014; se sustituye por vt.sk." },
+    { "id": "sk-vlkolinec", "url": "https://old.tmr.sk/data/upload/short.messages/tatralandia-je-rajom-pre-surferov_3_20150727_093816.pdf", "motivo": "Nota de prensa de 2015; se sustituye por Visit Liptov y tatralandia.sk." },
+    { "id": "sk-vlkolinec", "url": "https://old.tmr.sk/data/upload/short.messages/jasna-uspela-v-silnej-konkurencii-alpskych-stredisk_3_20140416_163536.pdf", "motivo": "Nota de prensa de 2014; se sustituye por la ficha de Jasná de TMR." },
+    { "id": "sk-castillo-orava", "url": "https://old.tmr.sk/data/upload/short.messages/tatralandia-je-rajom-pre-surferov_3_20150727_093816.pdf", "motivo": "Nota de prensa de 2015; se sustituye por Visit Liptov y tatralandia.sk." },
+    { "id": "sk-castillo-orava", "url": "https://old.tmr.sk/data/upload/short.messages/jasna-uspela-v-silnej-konkurencii-alpskych-stredisk_3_20140416_163536.pdf", "motivo": "Nota de prensa de 2014; se sustituye por la ficha de Jasná de TMR." },
+    { "id": "sk-mala-fatra", "url": "https://old.tmr.sk/data/upload/short.messages/tatralandia-je-rajom-pre-surferov_3_20150727_093816.pdf", "motivo": "Nota de prensa de 2015; se sustituye por Visit Liptov y tatralandia.sk." },
+    { "id": "sk-mala-fatra", "url": "https://old.tmr.sk/data/upload/short.messages/jasna-uspela-v-silnej-konkurencii-alpskych-stredisk_3_20140416_163536.pdf", "motivo": "Nota de prensa de 2014; se sustituye por la ficha de Jasná de TMR." }
+  ],
+  "correcciones_base": []
+}
