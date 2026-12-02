@@ -1,0 +1,457 @@
+{
+  "agente": "gastronomia-vino",
+  "subregion": "balcanes-grecia",
+  "grupo": "b",
+  "ronda": 1,
+  "paises": ["GR", "CY", "BG", "RO"],
+  "estado": "en curso",
+  "notas": "En curso: Grecia hecha; faltan CY, BG y RO.",
+  "puntajes": [
+    {
+      "id": "gr-atenas",
+      "puntaje": 4,
+      "justificacion": "Es la capital de la alta cocina griega. La guía Michelin Atenas, Salónica y Santorini 2027 (octubre de 2026) reúne 62 restaurantes, 38 de ellos en Atenas, y cuatro atenienses (Aleria, see|ds, SENSE y Simul) ganaron su primera estrella; Delta conserva una tras perder la segunda. Grecia suma 19 restaurantes con estrella y la mayoría están en Atenas. A eso se suman el mercado central de Varvakios, las tabernas de mezedes y la cocina griega, que TasteAtlas situó en lo más alto de su ranking de cocinas del mundo 2024/25.",
+      "platos": ["Souvlaki y gyros", "Musaka", "Loukoumades (buñuelos con miel)", "Mezedes con ouzo"],
+      "fuentes": [
+        {"guia": "Michelin (nota de prensa de la guía Atenas, Salónica y Santorini 2027)", "url": "https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-athens-thessaloniki-santorini-2027"},
+        {"guia": "Michelin (la guía se amplía en Grecia en 2026)", "url": "https://guide.michelin.com/en/article/news-and-views/the-michelin-guide-expands-in-greece-for-2026"},
+        {"guia": "Time Out (TasteAtlas: mejores cocinas del mundo 2024/25)", "url": "https://www.timeout.com/news/the-worlds-best-cuisines-have-been-crowned-and-italy-lost-out-on-the-top-spot-121924"}
+      ]
+    },
+    {
+      "id": "gr-delfos",
+      "puntaje": 2,
+      "justificacion": "A unos 10 km está Arájova, el pueblo de montaña del Parnaso conocido por su queso formaela, que se come a la plancha, y por sus tabernas de carne a la brasa.",
+      "platos": ["Formaela de Arájova a la plancha", "Cordero a la brasa", "Hilopites (pasta de huevo)"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-meteora",
+      "puntaje": 1,
+      "justificacion": "Kalambaka tiene tabernas de cocina tesalia de montaña para visitantes, sin productos ni bodegas destacadas en el entorno inmediato.",
+      "platos": ["Pites (empanadas) tesalias", "Cordero al horno"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-nafplio",
+      "puntaje": 2,
+      "justificacion": "Es la base más cómoda para la región vinícola de Nemea (a unos 30 km, ver gr-nemea) y está rodeada de los naranjales de la Argólida. El puerto tiene tabernas de pescado y una buena oferta de restaurantes.",
+      "platos": ["Agiorgitiko de Nemea", "Naranjas de la Argólida", "Pescado del golfo Argólico"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-micenas",
+      "puntaje": 2,
+      "justificacion": "Está a unos 13 km de Nemea, en el borde de la zona de viñedo de agiorgitiko; el sitio en sí solo tiene tabernas para visitantes.",
+      "platos": ["Agiorgitiko de Nemea", "Naranjas de la Argólida"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-epidauro",
+      "puntaje": 1,
+      "justificacion": "Es un sitio arqueológico con tabernas sencillas en Ligurio y en el pequeño puerto de Palea Epidavros.",
+      "platos": ["Pescado a la brasa en Palea Epidavros"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-olimpia",
+      "puntaje": 2,
+      "justificacion": "Está en la Élide, comarca de aceite de oliva y viñedo con bodegas cerca de Pirgos, aunque el pueblo de Olimpia vive del turismo del sitio arqueológico.",
+      "platos": ["Aceite de oliva de la Élide", "Vino de la Élide"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-monemvasia",
+      "puntaje": 2,
+      "justificacion": "Dio nombre a la malvasía, el vino dulce que los venecianos exportaban desde su puerto, y en la zona se ha recuperado la producción con denominación propia. Tiene tabernas dentro de la ciudad amurallada.",
+      "platos": ["Malvasía de Monemvasía", "Aceite de Laconia", "Pescado del puerto"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-mistras",
+      "puntaje": 2,
+      "justificacion": "A 6 km está Esparta, en el valle del Eurotas, tierra de aceite de oliva de Laconia y de naranjas, con un museo del olivo y del aceite.",
+      "platos": ["Aceite de oliva de Laconia", "Naranjas del Eurotas"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-mani",
+      "puntaje": 2,
+      "justificacion": "Tiene productos propios: el siglino (cerdo curado y ahumado), las lalagia (tiras de masa frita) y el aceite de oliva de Mani, que se prueban en las tabernas de Areópoli y Kardamyli.",
+      "platos": ["Siglino (cerdo ahumado de Mani)", "Lalagia", "Aceite de oliva de Mani"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-hidra",
+      "puntaje": 2,
+      "justificacion": "Sus dulces de almendra (amygdalota de Hidra) son el recuerdo clásico de la isla, y el puerto tiene tabernas de pescado.",
+      "platos": ["Amygdalota de Hidra", "Pescado a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-zagori",
+      "puntaje": 2,
+      "justificacion": "Zagori es la tierra de las pites del Epiro, empanadas de hojaldre fino rellenas de verduras silvestres, queso o carne, que se sirven en las tabernas de los pueblos de piedra. Queda provisional: no se buscó fuente en esta ronda.",
+      "platos": ["Pites de Zagori (hortopita, tiropita)", "Cordero de montaña", "Té de montaña"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-ioannina",
+      "puntaje": 2,
+      "justificacion": "Tiene cocina propia del lago Pamvotis (ancas de rana, trucha, anguila), una gran tradición de dulces de almíbar y, a unos 25 km, los viñedos de la denominación Zitsa. Queda provisional: no se buscó fuente en esta ronda.",
+      "platos": ["Ancas de rana del lago Pamvotis", "Baklava de Ioánina", "Vino espumoso de Zitsa"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-metsovo",
+      "puntaje": 3,
+      "justificacion": "El turismo oficial griego presenta sus quesos como símbolo del pueblo: el metsovone, queso ahumado con denominación de origen protegida desde 1996, y la metsovela se elaboran en la quesería de la Fundación Tositsa. La bodega Katogi Averoff, pionera del vino de altura del Epiro, se visita junto a los jardines Averoff.",
+      "platos": ["Metsovone (DOP) a la plancha", "Metsovela", "Vino de Katogi Averoff", "Pites del Epiro"],
+      "fuentes": [
+        {"guia": "Visit Greece (los símbolos gastronómicos de Métsovo)", "url": "https://www.visitgreece.gr/en/experiences/nature/culture/metsovo-cheeses"},
+        {"guia": "Discover Greece (qué hacer en Métsovo)", "url": "https://www.discovergreece.com/travel-ideas/cover-story/things-to-do-in-metsovo"}
+      ]
+    },
+    {
+      "id": "gr-salonica",
+      "puntaje": 4,
+      "justificacion": "Es Ciudad Creativa de la Gastronomía de la UNESCO desde 2021, la única de Grecia, y entró en la guía Michelin en la edición 2026. Tiene dos mercados emblemáticos: el Modiano, de 1922, y el Kapani, el mercado al aire libre más antiguo de la ciudad. Es la ciudad de la bougatsa de desayuno y la base para las bodegas de Naoussa (a 90 km).",
+      "platos": ["Bougatsa", "Koulouri de Salónica", "Trigona de Panorama", "Mezedes con tsipouro"],
+      "fuentes": [
+        {"guia": "Visit Greece (Salónica, paraíso culinario con sello UNESCO)", "url": "https://www.visitgreece.gr/en/experiences/gastronomy/traditional-cuisine/thessaloniki-a-culinary-paradise"},
+        {"guia": "National Geographic (Salónica, ciudad de la gastronomía)", "url": "https://www.nationalgeographic.com/travel/article/why-you-should-visit-thessaloniki-greeces-city-of-gastronomy"},
+        {"guia": "Michelin (la guía se amplía a Salónica y Santorini en 2026)", "url": "https://guide.michelin.com/en/article/news-and-views/the-michelin-guide-expands-in-greece-for-2026"}
+      ]
+    },
+    {
+      "id": "gr-vergina",
+      "puntaje": 2,
+      "justificacion": "Está a unos 15 km de Veria, conocida por su revani (bizcocho en almíbar), y a unos 25 km de los viñedos de xinomavro de Naoussa (ver gr-naoussa).",
+      "platos": ["Revani de Veria", "Xinomavro de Naoussa", "Melocotones de Imathia"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-monte-olimpo",
+      "puntaje": 1,
+      "justificacion": "Litójoro tiene tabernas para senderistas; los refugios del Olimpo sirven cocina sencilla de montaña.",
+      "platos": ["Fasolada (sopa de alubias)"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-halkidiki",
+      "puntaje": 2,
+      "justificacion": "Es la tierra de las aceitunas verdes de Halcídica, con denominación de origen, y en Sithonia está la finca vinícola de Porto Carras, con viñedos sobre el mar. Queda provisional: no se buscó fuente en esta ronda.",
+      "platos": ["Aceitunas verdes de Halcídica", "Mejillones del golfo Termaico", "Vino de Sithonia"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-monte-athos",
+      "puntaje": 2,
+      "justificacion": "Los monasterios mantienen una cocina monástica de vigilia y elaboran vino desde hace siglos; el acceso está restringido a hombres con permiso.",
+      "platos": ["Cocina monástica de vigilia", "Vino de los monasterios del Athos"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-pelion",
+      "puntaje": 2,
+      "justificacion": "Makrinitsa está a unos 10 km de Volos, la ciudad de los tsipouradika (tabernas de tsipouro con mezedes de marisco), y la montaña tiene cocina propia como el spetzofai. Queda provisional: no se buscó fuente en esta ronda.",
+      "platos": ["Spetzofai (salchicha con pimientos)", "Tsipouro con mezedes en Volos", "Manzanas del Pelión"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-santorini",
+      "puntaje": 5,
+      "justificacion": "Combina una región vinícola de referencia mundial con alta cocina. Sus viñedos volcánicos, con las cepas enrolladas en cesta (kouloura), dan tres vinos con denominación de origen protegida: el assyrtiko de Santorini, el nychteri y el vinsanto de uva pasificada al sol. Bodegas como Santo Wines, Argyros, Venetsanos o Gavalas se visitan con cata. En la guía Michelin 2027 Lycabettus (Oia) debutó con dos estrellas, y Selene, Lauda y Botrini's Santorini con una.",
+      "platos": ["Assyrtiko de Santorini (DOP)", "Vinsanto", "Fava de Santorini", "Tomatokeftedes (buñuelos de tomate)"],
+      "fuentes": [
+        {"guia": "Visit Greece (la huella volcánica del viñedo de Santorini)", "url": "https://www.visitgreece.gr/experiences/gastronomy/greek-wines/santorini-winemaking/"},
+        {"guia": "Michelin (nota de prensa de la guía Atenas, Salónica y Santorini 2027)", "url": "https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-athens-thessaloniki-santorini-2027"},
+        {"guia": "National Geographic (el vinsanto de Santorini)", "url": "https://www.nationalgeographic.com/travel/article/vinsanto-santorini-dessert-wine-greece"}
+      ]
+    },
+    {
+      "id": "gr-mykonos-delos",
+      "puntaje": 2,
+      "justificacion": "Tiene una escena de restaurantes de lujo de temporada y productos propios como el queso kopanisti y la louza (lomo curado). Queda provisional: no se buscó fuente en esta ronda.",
+      "platos": ["Kopanisti de Mykonos", "Louza (lomo curado)", "Pescado del Egeo"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-naxos",
+      "puntaje": 3,
+      "justificacion": "Es la gran despensa de las Cícladas: su graviera de leche de vaca es el queso más conocido del archipiélago y la isla produce también xinomyzithra, kopanisti, patatas y el licor kitron. El turismo oficial destaca cómo el microclima de cada isla da su cocina propia.",
+      "platos": ["Graviera de Naxos", "Patatas de Naxos", "Kitron (licor de cidra)"],
+      "fuentes": [
+        {"guia": "Visit Greece (las Cícladas guiadas por el gusto)", "url": "https://www.visitgreece.gr/experiences/gastronomy/traditional-cuisine/cycladic-cuisine/"},
+        {"guia": "To Vima (un viaje gastronómico por las Cícladas)", "url": "https://www.tovima.com/travel/a-taste-of-the-cyclades-a-gastronomic-voyage-through-the-aegean"}
+      ]
+    },
+    {
+      "id": "gr-paros",
+      "puntaje": 2,
+      "justificacion": "Tiene viñedo con denominación de origen Paros y bodegas como Moraitis en Naoussa de Paros, además de tabernas de pescado en el puerto.",
+      "platos": ["Vino de Paros (monemvasia y mandilaria)", "Gouna (caballa secada al sol)"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-milos",
+      "puntaje": 2,
+      "justificacion": "Tiene especialidades propias como la ladenia (pan plano con tomate) y los pitarakia (empanadillas de queso), que se prueban en las tabernas de Adamas y Plaka.",
+      "platos": ["Ladenia", "Pitarakia", "Queso manoura"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-sifnos",
+      "puntaje": 4,
+      "justificacion": "Es la isla gastronómica de las Cícladas: de aquí era Nikolaos Tselementes, padre de la cocina griega moderna, y el turismo oficial presenta su cocina como cultura propia (guisos en vasija de barro cocidos en horno de leña, quesos xinomyzithra y manoura, miel de tomillo). National Geographic la llama la isla gourmet de Grecia.",
+      "platos": ["Revithada (garbanzos en vasija de barro)", "Mastelo (cordero al vino tinto)", "Manoura", "Amygdalota"],
+      "fuentes": [
+        {"guia": "Visit Greece (la cocina de Sifnos como cultura)", "url": "https://www.visitgreece.gr/en/experiences/nature/culture/the-gastronomy-of-sifnos"},
+        {"guia": "National Geographic (Sifnos, la isla gourmet de Grecia)", "url": "https://www.nationalgeographic.com/travel/article/exploring-flavours-sifnos-greeces-gourmet-island"}
+      ]
+    },
+    {
+      "id": "gr-serifos",
+      "puntaje": 1,
+      "justificacion": "Es una isla tranquila con pocas tabernas y cocina cicládica sencilla.",
+      "platos": ["Revithada", "Queso fresco local"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-amorgos",
+      "puntaje": 2,
+      "justificacion": "Tiene la psimeni raki (aguardiente con miel y especias) y el patatato (cabra guisada con patatas), que se sirven en las tabernas de Hora y Egiali.",
+      "platos": ["Psimeni raki", "Patatato"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-tinos",
+      "puntaje": 3,
+      "justificacion": "El turismo oficial destaca su artesanía gastronómica, sobre todo sus quesos (volaki, kopanisti), y la isla celebra su propio festival gastronómico, Tinos Food Paths, normalmente en mayo. También es conocida por sus alcachofas y su louza.",
+      "platos": ["Volaki de Tinos", "Alcachofas de Tinos", "Louza", "Kopanisti"],
+      "fuentes": [
+        {"guia": "Visit Greece (la gastronomía artesanal de Tinos)", "url": "https://www.visitgreece.gr/en/experiences/nature/culture/traditional-products-and-local-cuisine-of-tinos"}
+      ]
+    },
+    {
+      "id": "gr-heraklion-knossos",
+      "puntaje": 4,
+      "justificacion": "El turismo oficial presenta Heraclión como capital de la cocina cretense, la que sirvió de modelo a la dieta mediterránea. A unos 15-20 km están los viñedos de Peza y Arjanes, el corazón vinícola de Creta (vilana, kotsifali, mandilari), con bodegas que hacen catas y una ruta del vino que incluye el lagar minoico de Vathypetro.",
+      "platos": ["Dakos", "Kalitsounia", "Vino de Peza (vilana, kotsifali)", "Raki (tsikoudia)"],
+      "fuentes": [
+        {"guia": "Visit Greece (la gastronomía de Heraclión)", "url": "https://www.visitgreece.gr/en/experiences/nature/culture/gastronomy-in-heraklion"},
+        {"guia": "Discover Greece (rutas del vino de Heraclión)", "url": "https://www.discovergreece.com/experiences/sample-wine-routes-heraklion"}
+      ]
+    },
+    {
+      "id": "gr-chania",
+      "puntaje": 4,
+      "justificacion": "El turismo oficial la llama el paraíso de los amantes de la comida: cocina cretense de aceite, huerta y monte, con platos propios como el boureki de Chania y los huevos con staka. Su mercado municipal, inaugurado en 1913, es el gran mercado de Creta.",
+      "platos": ["Boureki de Chania", "Huevos con staka", "Kalitsounia", "Kserotigana"],
+      "fuentes": [
+        {"guia": "Visit Greece (Chania, paraíso de los amantes de la comida)", "url": "https://www.visitgreece.gr/en/experiences/nature/gastronomy/chania-the-ultimate-food-lovers-paradise"},
+        {"guia": "National Geographic (guía de Chania)", "url": "https://www.nationalgeographic.com/travel/article/guide-to-chania-crete"}
+      ]
+    },
+    {
+      "id": "gr-rethymno",
+      "puntaje": 2,
+      "justificacion": "Comparte la cocina cretense de aceite, quesos y raki, con tabernas en el casco veneciano y el mercado municipal de Kountouriotou. Queda provisional: no se encontró fuente propia de Rétimo en esta ronda.",
+      "platos": ["Kalitsounia", "Gamopilafo (arroz de boda)", "Raki (tsikoudia)"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-samaria",
+      "puntaje": 2,
+      "justificacion": "La garganta termina en la costa de Sfakiá, tierra de la sfakiani pita (torta fina de queso con miel), que se sirve en las tabernas de Agia Roumeli y Hora Sfakion.",
+      "platos": ["Sfakiani pita con miel", "Cordero de Sfakiá"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-spinalonga-elounda",
+      "puntaje": 2,
+      "justificacion": "Elounda tiene restaurantes de hoteles de lujo y la meseta de Lasithi cultiva patatas y manzanas con cocina de montaña.",
+      "platos": ["Patatas de Lasithi", "Kalitsounia", "Raki"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-festos",
+      "puntaje": 2,
+      "justificacion": "Está en la llanura de Mesara, una de las grandes zonas de aceite de oliva de Creta, con tabernas en los pueblos cercanos.",
+      "platos": ["Aceite de oliva de Mesara", "Dakos"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-rodas",
+      "puntaje": 2,
+      "justificacion": "La isla tiene vino con denominación de origen (bodegas de Embonas, en el monte Atavyros) y el aguardiente souma, y la ciudad vieja tiene muchas tabernas.",
+      "platos": ["Vino de Rodas (athiri)", "Souma", "Pitaroudia (buñuelos de garbanzo)"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-lindos",
+      "puntaje": 1,
+      "justificacion": "Es un pueblo muy turístico con restaurantes en azoteas orientados al visitante.",
+      "platos": ["Pitaroudia"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-patmos",
+      "puntaje": 2,
+      "justificacion": "Tiene su propia tiropita (empanada de queso de Patmos) y tabernas en Skala y Hora.",
+      "platos": ["Tiropita de Patmos", "Pescado del Dodecaneso"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-symi",
+      "puntaje": 2,
+      "justificacion": "Su producto propio son las gambitas de Symi (symiako garidaki), fritas enteras, que se sirven en las tabernas del puerto de Yialos.",
+      "platos": ["Symiako garidaki (gambitas fritas)", "Pescado a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-kos",
+      "puntaje": 1,
+      "justificacion": "Es una isla de turismo de playa con restaurantes para visitantes y el queso krasotyri curado en vino como producto local.",
+      "platos": ["Krasotyri (queso curado en vino)"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-corfu",
+      "puntaje": 2,
+      "justificacion": "Su cocina tiene influencia veneciana (pastitsada, sofrito, bourdeto) y la isla produce licor de kumquat. Queda provisional: no se buscó fuente en esta ronda.",
+      "platos": ["Pastitsada", "Sofrito", "Bourdeto", "Licor de kumquat"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-cefalonia",
+      "puntaje": 2,
+      "justificacion": "Es la isla del vino blanco robola, con denominación de origen y bodegas visitables en el valle de Omala, y del pastel de carne de Cefalonia. Queda provisional: no se buscó fuente en esta ronda.",
+      "platos": ["Robola de Cefalonia", "Kreatopita (pastel de carne)", "Miel de tomillo"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-zante-navagio",
+      "puntaje": 2,
+      "justificacion": "Tiene el vino verdea y el queso ladotyri curado en aceite como productos propios.",
+      "platos": ["Verdea", "Ladotyri de Zante"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-lefkada",
+      "puntaje": 2,
+      "justificacion": "Sus productos conocidos son el salami de Léucade y las lentejas de Englouvi, que se prueban en las tabernas de la isla.",
+      "platos": ["Salami de Léucade", "Lentejas de Englouvi"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-citera",
+      "puntaje": 2,
+      "justificacion": "Es conocida por su miel de tomillo y sus panes y biscotes artesanos.",
+      "platos": ["Miel de tomillo de Citera", "Paximadia (biscotes)"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-skiathos",
+      "puntaje": 1,
+      "justificacion": "Es una isla de playas con restaurantes y bares orientados al turismo de verano.",
+      "platos": ["Pescado a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-skopelos",
+      "puntaje": 2,
+      "justificacion": "Su especialidad es la tiropita en espiral de Skopelos, frita, y la isla es conocida por sus ciruelas.",
+      "platos": ["Tiropita de Skopelos", "Ciruelas de Skopelos"],
+      "fuentes": []
+    },
+    {
+      "id": "gr-lesbos",
+      "puntaje": 4,
+      "justificacion": "Es la cuna del ouzo: en Plomari, a unos 37 km de Mitilene, las destilerías Isidoros Arvanitis (desde 1894, museo El Mundo del Ouzo) y Barbayannis abren sus alambiques y museos con cata. La isla añade las sardinas de Kalloni y el queso ladotyri de Mitilene.",
+      "platos": ["Ouzo de Plomari", "Sardinas de Kalloni", "Ladotyri de Mitilene"],
+      "fuentes": [
+        {"guia": "Visit Greece (Plomari, la patria del ouzo)", "url": "https://visitgreece.gr/blog/travel-tips/1286/plomari-the-homeland-of-ouzo/"},
+        {"guia": "Discover Greece (la tradición del ouzo en Plomari)", "url": "https://www.discovergreece.com/experiences/sampling-ouzo-tradition-plomari"},
+        {"guia": "Destilería Isidoros Arvanitis (museo del ouzo)", "url": "https://theworldofouzo.gr/en/ouzo-plomari/ouzo-museum.php"}
+      ]
+    },
+    {
+      "id": "gr-ikaria",
+      "puntaje": 2,
+      "justificacion": "Es una de las Zonas Azules de longevidad, con cocina de huerta, hierbas y legumbres, y celebra en verano los panigyria, fiestas de pueblo con comida y vino local.",
+      "platos": ["Soufiko (pisto de verduras)", "Vino tinto de Icaria", "Té de hierbas de montaña"],
+      "fuentes": []
+    }
+  ],
+  "nuevos": [
+    {
+      "id": "gr-nemea",
+      "nombre": "Nemea (región vinícola del agiorgitiko)",
+      "pais_iso": "GR",
+      "region": "Peloponeso",
+      "lat": 37.8186,
+      "lng": 22.6603,
+      "tipo": "region",
+      "puntaje": 4,
+      "justificacion": "Es la mayor región de vino tinto de Grecia y la tierra del agiorgitiko, con denominación de origen protegida. Más de 40 bodegas, de grandes fincas a pequeñas casas familiares, y alrededor de 30 abren a visitas y catas; la mejor época es la vendimia de septiembre, con las jornadas de puertas abiertas «Grandes Días de Nemea». Algunas bodegas están junto al templo de Zeus de la antigua Nemea. Está a unos 13 km de Micenas y a 30 km de Nauplia.",
+      "platos": ["Agiorgitiko de Nemea (DOP)", "Rosado de agiorgitiko", "Aceite y aceitunas de Corintia"],
+      "fuentes": [
+        {"guia": "Visit Greece (viñedos y enoturismo de Nemea)", "url": "https://www.visitgreece.gr/en/experiences/nature/gastronomy/the-vineyards-of-nemea"},
+        {"guia": "Discover Greece (rutas del vino de Nemea)", "url": "https://www.discovergreece.com/experiences/exploring-wine-routes-nemea"},
+        {"guia": "Visit Peloponnese (viñedos de Nemea)", "url": "https://visitpeloponnese.com/en/prdct/vineyards-nemea"}
+      ]
+    },
+    {
+      "id": "gr-naoussa",
+      "nombre": "Naoussa (región vinícola del xinomavro)",
+      "pais_iso": "GR",
+      "region": "Macedonia Central",
+      "lat": 40.6292,
+      "lng": 22.0681,
+      "tipo": "region",
+      "puntaje": 4,
+      "justificacion": "Fue en 1971 la primera zona vinícola protegida de Grecia y su denominación es solo para tintos 100 % xinomavro, el gran tinto de guarda del país. Bodegas como Kir-Yianni, Boutari, Dalamaras, Thymiopoulos o Vaeni reciben visitas, y el turismo oficial la incluye en sus rutas del vino de Macedonia. Está a 90 km de Salónica, como excursión de un día.",
+      "platos": ["Xinomavro de Naoussa (DOP)", "Melocotones de Imathia", "Revani de Veria"],
+      "fuentes": [
+        {"guia": "Wines of Greece (DOP Naoussa)", "url": "https://winesofgreece.org/?p=1085"},
+        {"guia": "Visit Greece (rutas del vino de Macedonia: Naoussa, Amyntaio y Drama)", "url": "https://www.visitgreece.gr/en/routes/wine-culture-routes-in-macedonia-from-naoussa-and-amyntaio-to-drama"},
+        {"guia": "Kir-Yianni (visitas a la bodega)", "url": "https://kiryianni.gr/visits/"}
+      ]
+    },
+    {
+      "id": "gr-samos",
+      "nombre": "Samos (moscatel de Samos)",
+      "pais_iso": "GR",
+      "region": "Egeo Septentrional",
+      "lat": 37.7548,
+      "lng": 26.9778,
+      "tipo": "isla",
+      "puntaje": 4,
+      "justificacion": "Su moscatel blanco tiene una de las denominaciones de origen más antiguas de Grecia (1970) y es el vino griego más conocido en el extranjero. La Unión de Cooperativas Vinícolas, fundada en 1934, tiene bodegas en Malagari, junto a Vathy, donde está el Museo del Vino de Samos con cata, y en Karlovasi, donde trabajan también productores independientes.",
+      "platos": ["Moscatel de Samos (DOP)", "Samos Anthemis y Nectar (moscateles de guarda)", "Revithokeftedes (buñuelos de garbanzo)"],
+      "fuentes": [
+        {"guia": "Visit Greece (los vinos DOP de Samos)", "url": "https://www.visitgreece.gr/en/experiences/nature/gastronomy/samian-wine"},
+        {"guia": "Wines of Greece (DOP Samos)", "url": "https://winesofgreece.org/?p=1093"},
+        {"guia": "Lonely Planet (Museo de los Vinos de Samos)", "url": "https://lonelyplanet.com/greece/vathy-1003426/attractions/museum-of-samos-wines/a/poi-sig/1420602/1003426"}
+      ]
+    },
+    {
+      "id": "gr-chios-mastichochoria",
+      "nombre": "Chios y los pueblos de la almáciga (Pyrgi, Mesta)",
+      "pais_iso": "GR",
+      "region": "Egeo Septentrional",
+      "lat": 38.2228,
+      "lng": 26.0411,
+      "tipo": "region",
+      "puntaje": 4,
+      "justificacion": "El sur de Chios es el único lugar del mundo donde el lentisco da la almáciga (mastiha), una resina con denominación de origen que se cultiva en 24 pueblos medievales, los mastichochoria. En Pyrgi está el Museo de la Almáciga de Chios, con un huerto de lentiscos, y en agosto y septiembre se ve el sangrado de los árboles. Mesta y Pyrgi, con sus fachadas esgrafiadas, son los pueblos mejor conservados.",
+      "platos": ["Mastiha de Chios (almáciga)", "Licor de mastiha", "Dulces y loukoumi de mastiha"],
+      "fuentes": [
+        {"guia": "National Geographic (Chios, la única isla de la almáciga)", "url": "https://www.nationalgeographic.com/travel/article/fascinating-chios-island-only-home-of-healing-plant"},
+        {"guia": "Visit Greece (Museo de la Almáciga)", "url": "https://visitgreece.gr/experiences/culture/museums/the-mastic-museum/"},
+        {"guia": "Discover Greece (las tradiciones de la almáciga de Chios)", "url": "https://www.discovergreece.com/experiences/exploring-mastic-traditions-chios"}
+      ]
+    }
+  ]
+}

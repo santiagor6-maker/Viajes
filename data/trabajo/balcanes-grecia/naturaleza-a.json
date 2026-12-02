@@ -1,0 +1,73 @@
+{
+  "agente": "naturaleza",
+  "subregion": "balcanes-grecia",
+  "grupo": "a",
+  "ronda": 1,
+  "estado": "en curso",
+  "paises": ["HR", "BA", "RS", "ME", "XK", "AL", "MK"],
+  "notas": "En curso. HR terminado (8 búsquedas).",
+  "puntajes": [
+    { "id": "hr-dubrovnik", "puntaje": 2, "unesco": false, "justificacion": "Ciudad amurallada sobre el Adriático, con la isla de Lokrum (reserva forestal) a 600 m del puerto viejo, las islas Elafiti enfrente y el monte Srđ detrás.", "actividad": "Kayak de mar bajo las murallas hasta Lokrum; subida al Srđ", "fuentes": [] },
+    { "id": "hr-plitvice", "puntaje": 5, "unesco": true, "justificacion": "Dieciséis lagos escalonados unidos por barreras de toba y cascadas en un bosque de hayas y abetos, Patrimonio Natural UNESCO desde 1979. El parque ofrece siete recorridos por el sistema de lagos y cuatro rutas de senderismo; los lagos superiores e inferiores se unen en barco eléctrico por el lago Kozjak.", "actividad": "Recorrido por pasarelas de madera de los lagos inferiores hasta Veliki slap y barco por el Kozjak a los lagos superiores (programas de 3 a 8 h; entrada con cupo horario en verano)", "fuentes": [ { "guia": "Nacionalni park Plitvička jezera (oficial)", "url": "https://np-plitvicka-jezera.hr/en/?p=3334" } ] },
+    { "id": "hr-split", "puntaje": 2, "unesco": false, "justificacion": "Ciudad con el parque forestal del Marjan, una colina de pinares con calas al oeste del casco antiguo; las islas centrales de Dalmacia quedan a un ferry.", "actividad": "Subida al Marjan por las escaleras desde Veli Varoš y baño en Kašjuni", "fuentes": [] },
+    { "id": "hr-hvar", "puntaje": 2, "unesco": false, "justificacion": "Isla de pinares, campos de lavanda y calas; frente a la ciudad de Hvar están las islas Pakleni, con calas a las que se llega en taxi-barco.", "actividad": "Taxi-barco a las islas Pakleni (Palmižana) y baño en sus calas", "fuentes": [] },
+    { "id": "hr-zagreb", "puntaje": 2, "unesco": false, "justificacion": "Capital al pie del Parque Natural de Medvednica, con bosques de haya y la cumbre de Sljeme (1033 m) a menos de 20 km del centro; parque de Maksimir en la ciudad.", "actividad": "Subida a Sljeme por los senderos de Medvednica; paseo por Maksimir", "fuentes": [] },
+    { "id": "hr-rovinj", "puntaje": 2, "unesco": false, "justificacion": "Pueblo costero con el parque forestal de Punta Corrente (Zlatni rt) a 1 km y un archipiélago de islotes enfrente; el canal de Lim, un estuario kárstico, queda a unos 12 km.", "actividad": "Paseo y bici por el parque forestal de Zlatni rt; barco por el canal de Lim", "fuentes": [] },
+    { "id": "hr-korcula", "puntaje": 2, "unesco": false, "justificacion": "Isla boscosa de pinos y encinas con calas en la costa sur y el archipiélago de islotes de Korčula frente a la ciudad.", "actividad": "Kayak por los islotes frente a la ciudad de Korčula; calas de Pupnatska Luka", "fuentes": [] },
+    { "id": "hr-istria-hill-towns", "puntaje": 2, "unesco": false, "justificacion": "Pueblos sobre colinas que dominan el valle del Mirna y el bosque de Motovun, conocido por las trufas.", "actividad": "Ruta en bici por la antigua vía férrea Parenzana entre Motovun y Grožnjan", "fuentes": [] },
+    { "id": "hr-zadar", "puntaje": 2, "unesco": false, "justificacion": "Ciudad costera, base para las excursiones en barco a Kornati y Telašćica; el Parque Nacional de Paklenica queda a unos 45 km (se agrega aparte).", "actividad": "Excursión en barco de un día a Telašćica y Kornati", "fuentes": [] },
+    { "id": "hr-krka", "puntaje": 4, "unesco": false, "justificacion": "Parque nacional del cañón del Krka, con barreras de toba y cascadas. En Skradinski buk un sendero de 1900 m recorre las cascadas por pasarelas de madera; Roški slap tiene un circuito educativo de 1360 m sobre las «Ogrlice» (collares), y entre ambos hay excursiones en barco. El baño junto a Skradinski buk ya no está permitido.", "actividad": "Sendero de pasarelas de Skradinski buk (1,9 km) y excursión en barco a Roški slap (circuito de 1,36 km)", "fuentes": [ { "guia": "Nacionalni park Krka (oficial)", "url": "https://www.npkrka.hr/wp-content/uploads/NPKrka_iBrosura_2025_EN.pdf" }, { "guia": "Nacionalni park Krka (oficial)", "url": "https://npkrka.hr/en_us/posjeti/sadrzaji/roski-slap/" } ] },
+    { "id": "hr-pula", "puntaje": 3, "unesco": false, "justificacion": "Ciudad en el extremo sur de Istria; desde Fažana, a 8 km, salen los barcos al Parque Nacional de Brijuni (islas con parque de safari y huellas de dinosaurio), y el cabo de Kamenjak, con calas salvajes, queda a unos 10 km.", "actividad": "Barco de Fažana a Veli Brijun y recorrido por la isla; calas del cabo Kamenjak", "fuentes": [ { "guia": "Parks of Croatia (asociación oficial de parques, PDF de Učka)", "url": "https://www.pp-ucka.hr/2020/wp-content/uploads/PARKS-OF-CROATIA_ENG.pdf" } ] },
+    { "id": "hr-mljet", "puntaje": 4, "unesco": false, "justificacion": "El tercio occidental de la isla es parque nacional, con pinares de pino carrasco y dos lagos de agua salada, Veliko jezero y Malo jezero, unidos por un canal. En el Veliko jezero está el islote de Santa María con su monasterio benedictino del siglo XII.", "actividad": "Paseo o bici alrededor de los lagos desde Pomena o Polače y barco al islote de Santa María (incluido en la entrada)", "fuentes": [ { "guia": "Parkovi Hrvatske (oficial)", "url": "https://www.parkovihrvatske.hr/en/nacionalni-park-mljet-v2" } ] },
+    { "id": "hr-sibenik", "puntaje": 3, "unesco": false, "justificacion": "Ciudad en la desembocadura del Krka; Skradin, puerta en barco al Parque Nacional de Krka, está a unos 15 km, y el archipiélago de Šibenik queda enfrente.", "actividad": "Barco o coche a Skradin y sendero de Skradinski buk; excursiones por las islas de Šibenik", "fuentes": [ { "guia": "Nacionalni park Krka (oficial)", "url": "https://www.npkrka.hr/wp-content/uploads/NPKrka_iBrosura_2025_EN.pdf" } ] },
+    { "id": "hr-vis", "puntaje": 4, "unesco": false, "justificacion": "El archipiélago de Vis es Geoparque Mundial UNESCO desde 2019 (no es Patrimonio Mundial). En Biševo está la Cueva Azul, monumento natural desde 1951, y la cueva de la foca monje; en Vis, la cala de Stiniva es paisaje protegido desde 1967.", "actividad": "Barco de Komiža a la Cueva Azul de Biševo; bajada a la cala de Stiniva", "fuentes": [ { "guia": "Geopark Vis Archipelago (oficial)", "url": "https://www.geopark-vis.com/eng/zasticeni-spomenici-prirode-i-znacajni-krajobrazi" }, { "guia": "Turistička zajednica Komiža (oficial)", "url": "https://www.tz-komiza.hr/what-to-do/geopark-vis-archipelago" } ] },
+    { "id": "hr-brac-bol", "puntaje": 2, "unesco": false, "justificacion": "La playa de Zlatni Rat, una lengua de guijarros que cambia de forma con viento y corrientes, bajo Vidova gora (778 m), la cumbre más alta de las islas del Adriático.", "actividad": "Baño y windsurf en Zlatni Rat; subida a pie de Bol a Vidova gora", "fuentes": [] },
+    { "id": "hr-peljesac-ston", "puntaje": 2, "unesco": false, "justificacion": "Península montañosa con la bahía de Mali Ston, sus criaderos de ostras y las salinas de Ston; desde Orebić se sube al monte Sveti Ilija (961 m).", "actividad": "Subida de Orebić a Sveti Ilija; paseo por las salinas de Ston", "fuentes": [] },
+    { "id": "hr-trogir", "puntaje": 1, "unesco": false, "justificacion": "Casco medieval sobre un islote; las playas de la isla de Čiovo quedan al lado.", "actividad": "Baño en las calas de Čiovo", "fuentes": [] },
+    { "id": "hr-zagorje", "puntaje": 2, "unesco": false, "justificacion": "Región de colinas verdes, viñedos y bosques al norte de Zagreb, con el lago del castillo de Trakošćan.", "actividad": "Paseo alrededor del lago de Trakošćan", "fuentes": [] },
+    { "id": "hr-varazdin", "puntaje": 1, "unesco": false, "justificacion": "Ciudad barroca en la llanura del Drava, sin paisaje natural destacado.", "actividad": "Paseo por la orilla del Drava", "fuentes": [] },
+    { "id": "hr-kopacki-rit", "puntaje": 4, "unesco": false, "justificacion": "Llanura de inundación en la confluencia del Drava y el Danubio, en Baranja. El parque la presenta como la reserva zoológica más valiosa de Croacia (garzas, cigüeñas negras, pigargos, ciervos en berrea); es sitio Ramsar.", "actividad": "Paseo en barco por los canales y el lago Sakadaš, y sendero de pasarelas desde el centro de visitantes", "fuentes": [ { "guia": "Parkovi Hrvatske (oficial)", "url": "https://www.parkovihrvatske.hr/en/park-prirode-kopacki-rit-v2" }, { "guia": "Park prirode Kopački rit (oficial)", "url": "https://pp-kopacki-rit.hr/wildlife/?lang=en" }, { "guia": "Ramsar", "url": "https://rsis.ramsar.org/ris/583" } ] },
+    { "id": "hr-porec", "puntaje": 1, "unesco": false, "justificacion": "Pueblo costero rodeado de complejos de playa, sin naturaleza destacada; el canal de Lim queda a unos 20 km.", "actividad": "Barco a la isla de San Nicolás", "fuentes": [] },
+    { "id": "hr-opatija", "puntaje": 3, "unesco": false, "justificacion": "Balneario al pie del Parque Natural de Učka; Vojak (1401 m), su cumbre, queda a unos 12 km y tiene vistas sobre el golfo de Kvarner. El paseo marítimo Lungomare une Volosko con Lovran a lo largo de 12 km.", "actividad": "Lungomare de Volosko a Lovran (12 km); subida a Vojak en el Parque Natural de Učka", "fuentes": [ { "guia": "Parks of Croatia (Park prirode Učka, oficial)", "url": "https://www.pp-ucka.hr/2020/wp-content/uploads/PARKS-OF-CROATIA_ENG.pdf" } ] },
+    { "id": "hr-rijeka", "puntaje": 2, "unesco": false, "justificacion": "Ciudad portuaria entre el Parque Natural de Učka y el Gorski kotar; el cañón del Rječina sube desde la ciudad y el Parque Nacional de Risnjak queda a unos 30 km.", "actividad": "Paseo por el cañón del Rječina; excursión a Risnjak", "fuentes": [] },
+    { "id": "hr-cres", "puntaje": 2, "unesco": false, "justificacion": "Isla larga y poco poblada de pastos, encinares y acantilados, con colonias de buitre leonado en la costa norte y el lago de Vrana, de agua dulce, en el centro.", "actividad": "Bajada de Lubenice a la cala de Sveti Ivan", "fuentes": [] },
+    { "id": "hr-lastovo", "puntaje": 4, "unesco": false, "justificacion": "El archipiélago de Lastovo, con 46 islas e islotes, es parque natural: bosques de encina y pino, fondos marinos ricos y uno de los cielos más oscuros del Adriático.", "actividad": "Kayak y buceo entre los islotes de Lastovo; paseo a Hum (417 m)", "fuentes": [ { "guia": "Parks of Croatia (asociación oficial de parques)", "url": "https://www.pp-ucka.hr/2020/wp-content/uploads/PARKS-OF-CROATIA_ENG.pdf" } ] },
+    { "id": "hr-makarska", "puntaje": 4, "unesco": false, "justificacion": "Riviera de playas de guijarros bajo el macizo kárstico de Biokovo, que sube a 1762 m en Sveti Jure. La entrada del Parque Natural de Biokovo está a unos 6 km de Makarska; la carretera de Biokovo llega a la cumbre y en Ravna Vlaška (1228 m, km 13) está el Skywalk, una pasarela de cristal sobre el vacío. El acceso de coches está limitado.", "actividad": "Carretera de Biokovo al Skywalk y a Sveti Jure; subida a pie desde Makarska por Vošac", "fuentes": [ { "guia": "Park prirode Biokovo (oficial)", "url": "https://pp-biokovo.hr/en/skywalk-biokovo" }, { "guia": "Park prirode Biokovo (oficial)", "url": "https://pp-biokovo.hr/en/explore-biokovo/lookouts" }, { "guia": "Turistička zajednica Makarska (oficial)", "url": "https://makarska-info.hr/en/biokovo/" } ] },
+    { "id": "hr-kornati", "puntaje": 4, "unesco": false, "justificacion": "Parque nacional que protege 89 de las cerca de 140 islas del archipiélago de Kornati, de caliza desnuda. Sus «coronas» son acantilados que caen al mar abierto. Solo se llega en barco (excursiones desde Murter, Zadar o Šibenik) y la entrada es de pago.", "actividad": "Excursión de un día en barco por las islas y los acantilados de las coronas; buceo solo con centros autorizados", "fuentes": [ { "guia": "Parkovi Hrvatske (oficial)", "url": "https://www.parkovihrvatske.hr/en/nacionalni-park-kornati-v2" } ] }
+  ],
+  "nuevos": [
+    {
+      "id": "hr-paklenica",
+      "nombre": "Parque Nacional de Paklenica",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Norte",
+      "lat": 44.2967,
+      "lng": 15.4600,
+      "tipo": "parque",
+      "puntaje": 4,
+      "unesco": false,
+      "justificacion": "Dos cañones kársticos, Velika y Mala Paklenica, que bajan del Velebit al mar junto a Starigrad. Desde el aparcamiento del cañón se sube en 20 minutos a Anića luka (250 m), bajo la pared de Anića kuk, la gran escuela de escalada de Croacia, y en hora y media más al refugio. Coordenadas en la entrada de Velika Paklenica; está a unos 45 km de Zadar.",
+      "actividad": "Ruta por el cañón de Velika Paklenica hasta Anića luka y el refugio de Paklenica (unas 2 h de subida); escalada en Anića kuk",
+      "fuentes": [
+        { "guia": "Parkovi Hrvatske (oficial)", "url": "https://www.parkovihrvatske.hr:443/en/nacionalni-park-paklenica-v2" },
+        { "guia": "Hrvatska turistička zajednica (oficial)", "url": "https://www.htz.hr/sites/default/files/2023-09/Hiking%20map%20-%20ENG.pdf" }
+      ]
+    },
+    {
+      "id": "hr-telascica",
+      "nombre": "Parque Natural de Telašćica (Dugi Otok)",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Norte",
+      "lat": 43.8917,
+      "lng": 15.1667,
+      "tipo": "parque",
+      "puntaje": 4,
+      "unesco": false,
+      "justificacion": "Bahía profunda del sureste de Dugi Otok, con calas, cabos e islotes, que linda con Kornati. Tiene acantilados de hasta 161 m sobre el mar abierto y el lago salado de Mir, rodeado de pinar.",
+      "actividad": "Excursión en barco desde Zadar o Sali; paseo a los acantilados y baño en el lago Mir",
+      "fuentes": [
+        { "guia": "Parks of Croatia (asociación oficial de parques)", "url": "https://www.pp-ucka.hr/2020/wp-content/uploads/PARKS-OF-CROATIA_ENG.pdf" }
+      ]
+    }
+  ]
+}

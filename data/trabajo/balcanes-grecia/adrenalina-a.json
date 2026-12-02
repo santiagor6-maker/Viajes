@@ -1,0 +1,876 @@
+{
+  "agente": "adrenalina",
+  "subregion": "balcanes-grecia",
+  "grupo": "a",
+  "paises": ["HR", "BA", "RS", "ME", "XK", "AL", "MK"],
+  "ronda": 1,
+  "estado": "completo",
+  "criterio": "Toda actividad o parque a 60 km o menos en línea recta desde las coordenadas del candidato cuenta para cada lugar del radio. Monumentos, museos y sitios religiosos tienen tope de 2 salvo que la actividad esté en el propio lugar; espacios naturales que solo se recorren a pie, tope de 3. Escala: 5 si hay oferta de clase mundial en el lugar o a 15 km o menos; 4 si hay una actividad de primer nivel europeo o balcánico a 30 km o menos, o varias actividades destacadas; 3 si hay una actividad notable en el radio; 2 si solo hay oferta menor (estaciones pequeñas como Tornik o Brezovica, a más de 15 km) o la única actividad está en el borde del radio (unos 48–60 km); 1 si no se encontró oferta verificable. Un 3 o más exige al menos una actividad con web del operador, turismo oficial o RCDB.",
+  "busquedas_usadas": 20,
+  "notas": "97 candidatos puntuados (HR 27, BA 14, RS 14, ME 12, XK 7, AL 13, MK 10) y 8 nuevos. Búsquedas: 20 de 20 (rafting del Tara; zipline del puente Đurđevića Tara; Kolašin 1600; Jahorina y Bjelašnica; Kopaonik; Brezovica; Popova Šapka y Mavrovo; rafting del Neretva en Konjic; rafting del Una; zipline de Omiš; Fun Park Biograd; Istralandia; parapente en Budva; canyoning en el Nevidio; rafting del Cetina; Zlatibor y Tornik; vía ferrata de Rugova; parapente en Ohrid; rafting del Vjosa; rafting del Osumi). WebFetch no se usó; todas las URL salieron en los resultados. Sin web oficial (solo revendedores como Manawa, Expedia, Booking o GetYourGuide), y por eso sin actividad citada: rafting del Neretva en Konjic, rafting del Cetina en Omiš, parapente en Brajići (Budva) y parapente en Galičica (Ohrid). 2 provisionales por oferta conocida que no se pudo verificar por cupo o por falta de web del operador: Zagreb y Zagorje (esquí en Sljeme), Rijeka (Platak), Korčula y Pelješac (windsurf y kitesurf en Viganj), Banja Luka y Jajce (rafting en el Vrbas, Tijesno), Belgrado (Ada Ciganlija), Novi Sad y Fruška Gora (aquapark Petroland, Bački Petrovac), Kotor, Budva, Cetinje, lago Skadar, Herceg Novi y Stari Bar (parapente en Brajići), Ulcinj (kitesurf en Velika Plaža), Tirana (Dajti), Himarë (parapente en Llogara), Ohrid y Galičica (parapente), Bitola, Pelister y Prilep (parapente en Kruševo, esquí en Pelister). Konjic y Mostar podrían subir con una web oficial del rafting del Neretva o de los saltos del Stari Most. Durmitor también tiene esquí en Savin Kuk (Žabljak), no buscado. La URL del rafting del Vjosa (albrafting.org/node/136) salió en la búsqueda de Përmet, pero no se pudo abrir para confirmar el tramo. Coordenadas de actividades aproximadas a la base o al punto de salida: Šćepan Polje para el Tara, el puente para la zipline, Podašpilje para Omiš, Mirnovec para Dalmaland, Štrbački buk para el Una y Çorovodë para el Osumi.",
+  "puntajes": [
+    {
+      "id": "hr-dubrovnik",
+      "puntaje": 1,
+      "justificacion": "No se encontró oferta de adrenalina verificable a 60 km: la zipline del Cetina, en Omiš, y el rafting del Tara quedan fuera del radio. La oferta local es kayak de mar bajo las murallas y hacia las islas Elafiti, que no entra en este criterio.",
+      "actividades": []
+    },
+    {
+      "id": "hr-plitvice",
+      "puntaje": 3,
+      "justificacion": "El rafting en el Una arranca bajo la cascada de Štrbački buk (23,5 m), en el Parque Nacional del Una, a 24 km en línea recta, al otro lado de la frontera con Bosnia. Tiene tope de 3 por ser un espacio natural que se recorre a pie.",
+      "actividades": [
+        { "nombre": "Rafting en el Una desde Štrbački buk (Una Aquarius)", "tipo": "rafting", "km": 24, "lat": 44.7380, "lng": 15.8350, "temporada": "abr–oct", "url": "https://una-aquarius.com/rafting-on-una-river/" }
+      ]
+    },
+    {
+      "id": "hr-split",
+      "puntaje": 3,
+      "justificacion": "La zipline del cañón del Cetina sale de Omiš, a 24 km: son ocho cables que suman 2,1 km, y el más largo mide 700 m y pasa a 150 m sobre el río. En el mismo cañón hay rafting y saltos al río, pero no se encontró la web propia de un operador.",
+      "actividades": [
+        { "nombre": "Zipline sobre el cañón del Cetina (Omiš)", "tipo": "tirolesa", "km": 24, "lat": 43.4480, "lng": 16.7300, "temporada": "abr–oct", "url": "https://www.dalmatia.hr/?p=19310" }
+      ]
+    },
+    {
+      "id": "hr-hvar",
+      "puntaje": 3,
+      "justificacion": "La zipline del cañón del Cetina, en Omiš, queda a 38 km en línea recta: son ocho cables, con un tramo de 700 m a 150 m de altura. Para llegar hay que cruzar en ferry a Split o Makarska.",
+      "actividades": [
+        { "nombre": "Zipline sobre el cañón del Cetina (Omiš)", "tipo": "tirolesa", "km": 38, "lat": 43.4480, "lng": 16.7300, "temporada": "abr–oct", "url": "https://www.dalmatia.hr/?p=19310" }
+      ]
+    },
+    {
+      "id": "hr-zagreb",
+      "puntaje": 2,
+      "justificacion": "Sobre la ciudad, el monte Medvednica (Sljeme) tiene pistas de esquí donde se corre la Copa del Mundo de eslalon. No se encontró la página del operador en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "hr-rovinj",
+      "puntaje": 3,
+      "justificacion": "El Aquapark Istralandia, en Brtonigla, a 31 km, fue el primer parque acuático de Croacia: tiene más de 20 toboganes y una gran piscina de olas, y abre en verano.",
+      "actividades": [
+        { "nombre": "Aquapark Istralandia", "tipo": "parque_acuatico", "km": 31, "lat": 45.3640, "lng": 13.6210, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" }
+      ]
+    },
+    {
+      "id": "hr-korcula",
+      "puntaje": 2,
+      "justificacion": "Al otro lado del canal de Pelješac, a unos 5 km, la costa de Viganj es uno de los lugares de windsurf y kitesurf más conocidos de Croacia. No se encontró la web de un operador en esta ronda, así que el 2 es provisional. La zipline de Omiš queda a 63 km, fuera del radio.",
+      "actividades": []
+    },
+    {
+      "id": "hr-istria-hill-towns",
+      "puntaje": 3,
+      "justificacion": "El Aquapark Istralandia, el primer parque acuático de Croacia, con más de 20 toboganes y una piscina de olas, queda a 17 km de Motovun, en Brtonigla.",
+      "actividades": [
+        { "nombre": "Aquapark Istralandia", "tipo": "parque_acuatico", "km": 17, "lat": 45.3640, "lng": 13.6210, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" }
+      ]
+    },
+    {
+      "id": "hr-zadar",
+      "puntaje": 3,
+      "justificacion": "Dalmaland Fun Park (antes Fun Park Mirnovec o Biograd), el primer parque temático de Croacia, queda a 26 km, junto a Biograd na Moru. Tiene tres montañas rusas, entre ellas Big Blue, una Looping Star de Schwarzkopf. El kayak en el Zrmanja y la escalada en Paklenica no se buscaron por cupo.",
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 26, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" }
+      ]
+    },
+    {
+      "id": "hr-krka",
+      "puntaje": 3,
+      "justificacion": "Dalmaland Fun Park, el primer parque temático de Croacia, con tres montañas rusas, queda a 43 km, en Biograd na Moru. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 43, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" }
+      ]
+    },
+    {
+      "id": "hr-pula",
+      "puntaje": 2,
+      "justificacion": "El Aquapark Istralandia queda a 58 km, en el borde del radio. En la ciudad no se encontró oferta de adrenalina verificable.",
+      "actividades": [
+        { "nombre": "Aquapark Istralandia", "tipo": "parque_acuatico", "km": 58, "lat": 45.3640, "lng": 13.6210, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" }
+      ]
+    },
+    {
+      "id": "hr-mljet",
+      "puntaje": 1,
+      "justificacion": "Isla de parque nacional, con lagos salados, bici y kayak tranquilo; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "hr-sibenik",
+      "puntaje": 3,
+      "justificacion": "Dalmaland Fun Park, el primer parque temático de Croacia, con tres montañas rusas (entre ellas una Looping Star de Schwarzkopf), queda a 43 km, en Biograd na Moru.",
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 43, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" }
+      ]
+    },
+    {
+      "id": "hr-vis",
+      "puntaje": 1,
+      "justificacion": "La zipline de Omiš queda a 61 km, justo fuera del radio. En la isla no se encontró oferta de adrenalina verificable.",
+      "actividades": []
+    },
+    {
+      "id": "hr-brac-bol",
+      "puntaje": 3,
+      "justificacion": "La zipline del cañón del Cetina, en Omiš, queda a 22 km, al otro lado del canal de Brač. Bol también es un lugar conocido de windsurf, pero no se buscó la web de un operador.",
+      "actividades": [
+        { "nombre": "Zipline sobre el cañón del Cetina (Omiš)", "tipo": "tirolesa", "km": 22, "lat": 43.4480, "lng": 16.7300, "temporada": "abr–oct", "url": "https://www.dalmatia.hr/?p=19310" }
+      ]
+    },
+    {
+      "id": "hr-peljesac-ston",
+      "puntaje": 2,
+      "justificacion": "En el extremo occidental de la península, junto a Orebić, Viganj es uno de los lugares de windsurf y kitesurf más conocidos de Croacia. No se encontró la web de un operador en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "hr-trogir",
+      "puntaje": 3,
+      "justificacion": "La zipline del cañón del Cetina, en Omiš, queda a 39 km: son ocho cables que suman 2,1 km, con un tramo de 700 m.",
+      "actividades": [
+        { "nombre": "Zipline sobre el cañón del Cetina (Omiš)", "tipo": "tirolesa", "km": 39, "lat": 43.4480, "lng": 16.7300, "temporada": "abr–oct", "url": "https://www.dalmatia.hr/?p=19310" }
+      ]
+    },
+    {
+      "id": "hr-zagorje",
+      "puntaje": 2,
+      "justificacion": "Las pistas de esquí de Sljeme, en el monte Medvednica, sobre Zagreb, quedan a unos 23 km. No se encontró la página del operador en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "hr-varazdin",
+      "puntaje": 1,
+      "justificacion": "Ciudad barroca del interior; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "hr-kopacki-rit",
+      "puntaje": 1,
+      "justificacion": "Humedal para observar aves en la llanura de Eslavonia; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "hr-porec",
+      "puntaje": 3,
+      "justificacion": "El Aquapark Istralandia, el primer parque acuático de Croacia, con más de 20 toboganes y una piscina de olas, queda a 15 km, en Brtonigla.",
+      "actividades": [
+        { "nombre": "Aquapark Istralandia", "tipo": "parque_acuatico", "km": 15, "lat": 45.3640, "lng": 13.6210, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" }
+      ]
+    },
+    {
+      "id": "hr-opatija",
+      "puntaje": 2,
+      "justificacion": "El Aquapark Istralandia queda a 54 km, en el borde del radio. La pequeña estación de esquí de Platak, sobre Rijeka, no se buscó por cupo.",
+      "actividades": [
+        { "nombre": "Aquapark Istralandia", "tipo": "parque_acuatico", "km": 54, "lat": 45.3640, "lng": 13.6210, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" }
+      ]
+    },
+    {
+      "id": "hr-rijeka",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de esquí de Platak queda a unos 20 km, en el macizo de Risnjak, pero no se buscó su web en esta ronda, así que el 2 es provisional. Istralandia queda a 64 km, fuera del radio.",
+      "actividades": []
+    },
+    {
+      "id": "hr-cres",
+      "puntaje": 1,
+      "justificacion": "Isla tranquila de Kvarner; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "hr-lastovo",
+      "puntaje": 1,
+      "justificacion": "Isla remota de parque natural; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "hr-makarska",
+      "puntaje": 3,
+      "justificacion": "La zipline del cañón del Cetina, en Omiš, queda a 29 km. En Brela, en la misma riviera, se hace parapente en tándem desde las laderas del Biokovo, pero no se buscó la web de un operador.",
+      "actividades": [
+        { "nombre": "Zipline sobre el cañón del Cetina (Omiš)", "tipo": "tirolesa", "km": 29, "lat": 43.4480, "lng": 16.7300, "temporada": "abr–oct", "url": "https://www.dalmatia.hr/?p=19310" }
+      ]
+    },
+    {
+      "id": "hr-kornati",
+      "puntaje": 3,
+      "justificacion": "Dalmaland Fun Park, el primer parque temático de Croacia, con tres montañas rusas, queda a 21 km, en Biograd na Moru, el puerto de salida hacia las Kornati. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 21, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" }
+      ]
+    },
+
+    {
+      "id": "ba-mostar",
+      "puntaje": 2,
+      "justificacion": "La estación olímpica de Bjelašnica queda a 55 km, en el borde del radio. En la ciudad, los saltos desde el Stari Most (unos 20 m) son una tradición que se puede ver cada verano, y el rafting del Neretva sale de Konjic, a unos 40 km, pero no se encontró la web oficial de ninguno de los dos.",
+      "actividades": [
+        { "nombre": "Esquí en Bjelašnica (Babin Do, sede olímpica de 1984)", "tipo": "esqui", "km": 55, "lat": 43.7200, "lng": 18.2580, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" }
+      ]
+    },
+    {
+      "id": "ba-sarajevo",
+      "puntaje": 4,
+      "justificacion": "Dos estaciones de esquí olímpicas de 1984 a menos de 20 km: Jahorina, la mayor del país, a 18 km, y Bjelašnica, a 20 km, que forma con Igman el área de esquí del cantón.",
+      "actividades": [
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 18, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" },
+        { "nombre": "Esquí en Bjelašnica (Babin Do, sede olímpica de 1984)", "tipo": "esqui", "km": 20, "lat": 43.7200, "lng": 18.2580, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" }
+      ]
+    },
+    {
+      "id": "ba-pocitelj",
+      "puntaje": 1,
+      "justificacion": "Pueblo-fortaleza otomano; no se encontró oferta de adrenalina verificable a 60 km. Bjelašnica y Omiš quedan fuera del radio.",
+      "actividades": []
+    },
+    {
+      "id": "ba-kravice",
+      "puntaje": 1,
+      "justificacion": "Cascadas para bañarse y pasear; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "ba-jajce",
+      "puntaje": 2,
+      "justificacion": "El rafting en el cañón de Tijesno, en el río Vrbas, queda a unos 35 km, camino de Banja Luka, pero no se encontró la web del operador en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "ba-una-bihac",
+      "puntaje": 4,
+      "justificacion": "Es la capital del rafting en el Una: las bajadas empiezan bajo la cascada de Štrbački buk (23,5 m), a 9 km, y siguen por el cañón entre rápidos y saltos de agua hasta Loskun. Rough Guides pone este rafting entre los imprescindibles de Bosnia.",
+      "actividades": [
+        { "nombre": "Rafting en el Una desde Štrbački buk (Una Aquarius)", "tipo": "rafting", "km": 9, "lat": 44.7380, "lng": 15.8350, "temporada": "abr–oct", "url": "https://una-aquarius.com/rafting-on-una-river/" }
+      ]
+    },
+    {
+      "id": "ba-trebinje",
+      "puntaje": 1,
+      "justificacion": "Ciudad de Herzegovina oriental; no se encontró oferta de adrenalina verificable a 60 km. El rafting del Tara queda a 70 km.",
+      "actividades": []
+    },
+    {
+      "id": "ba-lukomir-rakitnica",
+      "puntaje": 3,
+      "justificacion": "Lukomir está en el macizo de Bjelašnica: la estación olímpica de Babin Do queda a 11 km y Jahorina a 32 km. Tiene tope de 3 por ser un espacio natural que se recorre a pie.",
+      "actividades": [
+        { "nombre": "Esquí en Bjelašnica (Babin Do, sede olímpica de 1984)", "tipo": "esqui", "km": 11, "lat": 43.7200, "lng": 18.2580, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" },
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 32, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" }
+      ]
+    },
+    {
+      "id": "ba-banja-luka",
+      "puntaje": 2,
+      "justificacion": "El rafting en el cañón de Tijesno, en el Vrbas, empieza a unos 15 km al sur de la ciudad, pero no se encontró la web del operador en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "ba-visegrad",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de Tornik (Zlatibor), con la Gold Gondola, queda a 32 km, al otro lado de la frontera serbia, y Jahorina, a 59 km, en el borde del radio.",
+      "actividades": [
+        { "nombre": "Esquí en Tornik y Gold Gondola (Zlatibor)", "tipo": "esqui", "km": 32, "lat": 43.6650, "lng": 19.6500, "temporada": "dic–mar", "url": "https://www.zlatibor.org.rs/eng/Gold-Gondola/" },
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 59, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" }
+      ]
+    },
+    {
+      "id": "ba-stolac",
+      "puntaje": 1,
+      "justificacion": "Pueblo con la necrópolis de Radimlja; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "ba-sutjeska",
+      "puntaje": 3,
+      "justificacion": "El rafting del Tara, que baja de Brštanovica a Šćepan Polje por el cañón más profundo de Europa, queda a 12 km, en el límite del parque. También están en el radio Jahorina, a 44 km, y el canyoning del Nevidio, a 45 km. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Rafting en el cañón del Tara (Rafting Montenegro, Šćepan Polje)", "tipo": "rafting", "km": 12, "lat": 43.3390, "lng": 18.8360, "temporada": "may–oct", "url": "https://www.raftingmontenegro.com/aranzman.php?id=1" },
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 44, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" }
+      ]
+    },
+    {
+      "id": "ba-konjic",
+      "puntaje": 3,
+      "justificacion": "La estación olímpica de Bjelašnica queda a 25 km y Jahorina a 50 km. National Geographic recomienda el rafting del Neretva, que sale del propio Konjic, pero no se encontró la web oficial de un operador; con ella podría subir a 4.",
+      "actividades": [
+        { "nombre": "Esquí en Bjelašnica (Babin Do, sede olímpica de 1984)", "tipo": "esqui", "km": 25, "lat": 43.7200, "lng": 18.2580, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" },
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 50, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" }
+      ]
+    },
+    {
+      "id": "ba-medjugorje",
+      "puntaje": 1,
+      "justificacion": "Lugar de peregrinación; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+
+    {
+      "id": "rs-belgrade",
+      "puntaje": 2,
+      "justificacion": "En la isla de Ada Ciganlija se concentran el ocio acuático y los parques de aventura de la ciudad, pero no se buscó la web de un operador en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "rs-novi-sad",
+      "puntaje": 2,
+      "justificacion": "El aquapark Petroland, en Bački Petrovac, queda a unos 23 km, pero no se buscó su web en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "rs-tara",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de Tornik, en Zlatibor, con la Gold Gondola, queda a 29 km. Rough Guides cita rafting en el Drina, pero no se buscó la web de un operador.",
+      "actividades": [
+        { "nombre": "Esquí en Tornik y Gold Gondola (Zlatibor)", "tipo": "esqui", "km": 29, "lat": 43.6650, "lng": 19.6500, "temporada": "dic–mar", "url": "https://www.zlatibor.org.rs/eng/Gold-Gondola/" }
+      ]
+    },
+    {
+      "id": "rs-zlatibor",
+      "puntaje": 3,
+      "justificacion": "La Gold Gondola, de casi 9 km y presentada como el teleférico panorámico más largo del mundo, sube desde el pueblo hasta la estación de esquí de Tornik, a 8 km en línea recta. Tornik tiene unos 7 km de pistas.",
+      "actividades": [
+        { "nombre": "Esquí en Tornik y Gold Gondola (Zlatibor)", "tipo": "esqui", "km": 8, "lat": 43.6650, "lng": 19.6500, "temporada": "dic–mar", "url": "https://www.zlatibor.org.rs/eng/Gold-Gondola/" }
+      ]
+    },
+    {
+      "id": "rs-studenica",
+      "puntaje": 2,
+      "justificacion": "Kopaonik, la mayor estación de esquí de Serbia, queda a 32 km. Tiene tope de 2 por ser un monasterio.",
+      "actividades": [
+        { "nombre": "Esquí en Kopaonik", "tipo": "esqui", "km": 32, "lat": 43.2860, "lng": 20.8070, "temporada": "dic–abr", "url": "https://www.skijalistasrbije.rs/en/node/622" }
+      ]
+    },
+    {
+      "id": "rs-uvac",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de Tornik, en Zlatibor, queda a 39 km. En la reserva solo hay paseos en barco y senderos.",
+      "actividades": [
+        { "nombre": "Esquí en Tornik y Gold Gondola (Zlatibor)", "tipo": "esqui", "km": 39, "lat": 43.6650, "lng": 19.6500, "temporada": "dic–mar", "url": "https://www.zlatibor.org.rs/eng/Gold-Gondola/" }
+      ]
+    },
+    {
+      "id": "rs-djerdap",
+      "puntaje": 1,
+      "justificacion": "Garganta del Danubio para recorrer en barco o en bici; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "rs-mokra-gora",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de Tornik, en Zlatibor, con la Gold Gondola, queda a 18 km.",
+      "actividades": [
+        { "nombre": "Esquí en Tornik y Gold Gondola (Zlatibor)", "tipo": "esqui", "km": 18, "lat": 43.6650, "lng": 19.6500, "temporada": "dic–mar", "url": "https://www.zlatibor.org.rs/eng/Gold-Gondola/" }
+      ]
+    },
+    {
+      "id": "rs-fruska-gora",
+      "puntaje": 2,
+      "justificacion": "El aquapark Petroland, en Bački Petrovac, queda a unos 25 km, pero no se buscó su web en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "rs-subotica",
+      "puntaje": 1,
+      "justificacion": "Ciudad modernista de la llanura de Voivodina, junto al lago Palić; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "rs-djavolja-varos",
+      "puntaje": 2,
+      "justificacion": "Kopaonik, la mayor estación de esquí de Serbia, queda a 58 km, en el borde del radio.",
+      "actividades": [
+        { "nombre": "Esquí en Kopaonik", "tipo": "esqui", "km": 58, "lat": 43.2860, "lng": 20.8070, "temporada": "dic–abr", "url": "https://www.skijalistasrbije.rs/en/node/622" }
+      ]
+    },
+    {
+      "id": "rs-nis",
+      "puntaje": 1,
+      "justificacion": "No se encontró oferta de adrenalina verificable a 60 km: Kopaonik queda a unos 88 km.",
+      "actividades": []
+    },
+    {
+      "id": "rs-novi-pazar",
+      "puntaje": 3,
+      "justificacion": "Kopaonik, la mayor estación de esquí de Serbia, con unos 55 km de pistas, snowpark y pista nocturna, queda a 29 km.",
+      "actividades": [
+        { "nombre": "Esquí en Kopaonik", "tipo": "esqui", "km": 29, "lat": 43.2860, "lng": 20.8070, "temporada": "dic–abr", "url": "https://www.skijalistasrbije.rs/en/node/622" }
+      ]
+    },
+    {
+      "id": "rs-kopaonik",
+      "puntaje": 4,
+      "justificacion": "Es la mayor estación de esquí de Serbia y una de las primeras de los Balcanes: unos 55 km de pistas alpinas para todos los niveles, 12 km de fondo, snowpark y la pista nocturna de Malo Jezero. En verano funciona el telesilla panorámico.",
+      "actividades": [
+        { "nombre": "Esquí en Kopaonik", "tipo": "esqui", "km": 0, "lat": 43.2860, "lng": 20.8070, "temporada": "dic–abr", "url": "https://www.skijalistasrbije.rs/en/node/622" }
+      ]
+    },
+
+    {
+      "id": "me-kotor",
+      "puntaje": 2,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, quedan a unos 21 km, pero solo se encontraron en revendedores, sin web oficial del club, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "me-ostrog",
+      "puntaje": 2,
+      "justificacion": "El canyoning en el cañón del Nevidio queda a 39 km y Kolašin 1600 a 51 km. Tiene tope de 2 por ser un monasterio.",
+      "actividades": [
+        { "nombre": "Canyoning en el cañón del Nevidio (Durmitor Adventure)", "tipo": "canyoning", "km": 39, "lat": 43.0290, "lng": 19.0240, "temporada": "jul–sep", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning" }
+      ]
+    },
+    {
+      "id": "me-durmitor",
+      "puntaje": 5,
+      "justificacion": "Es la capital de la aventura de los Balcanes. A 14 km, junto al puente Đurđevića Tara, dos ziplines de 1050 y 824 m cruzan el cañón del Tara, el más profundo de Europa. A 16 km está el canyoning en el cañón del Nevidio, con hasta 10 saltos. El rafting del Tara, de unos 18 km desde Brštanovica hasta Šćepan Polje, queda a 31 km, y Kolašin 1600 a 54 km.",
+      "actividades": [
+        { "nombre": "Zipline Tara junto al puente Đurđevića Tara (1050 m y 824 m)", "tipo": "tirolesa", "km": 14, "lat": 43.1497, "lng": 19.2944, "temporada": "abr–oct", "url": "https://www.montenegro.travel/en/explore-montenegro/nature-and-adventure/zipline-in-montenegro" },
+        { "nombre": "Canyoning en el cañón del Nevidio (Durmitor Adventure)", "tipo": "canyoning", "km": 16, "lat": 43.0290, "lng": 19.0240, "temporada": "jul–sep", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning" },
+        { "nombre": "Rafting en el cañón del Tara (Rafting Montenegro, Šćepan Polje)", "tipo": "rafting", "km": 31, "lat": 43.3390, "lng": 18.8360, "temporada": "may–oct", "url": "https://www.raftingmontenegro.com/aranzman.php?id=1" },
+        { "nombre": "Esquí en Kolašin 1600 (conectada con Kolašin 1450)", "tipo": "esqui", "km": 54, "lat": 42.8300, "lng": 19.6150, "temporada": "dic–mar", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/" }
+      ]
+    },
+    {
+      "id": "me-lake-skadar",
+      "puntaje": 2,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre la costa de Budva, quedan a unos 13 km, pero solo se encontraron en revendedores, sin web oficial del club, así que el 2 es provisional. En el lago solo hay barco y kayak tranquilo.",
+      "actividades": []
+    },
+    {
+      "id": "me-cetinje-lovcen",
+      "puntaje": 2,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, quedan a unos 15 km, pero solo se encontraron en revendedores, sin web oficial del club, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "me-budva-sveti-stefan",
+      "puntaje": 2,
+      "justificacion": "Desde las laderas de Brajići, a unos 800 m de altitud y a unos 8 km, despegan vuelos en parapente en tándem que aterrizan en las playas de Bečići y Rafailovići. Solo se encontraron en revendedores, sin web oficial del club, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "me-biogradska-gora",
+      "puntaje": 4,
+      "justificacion": "Kolašin 1600, conectada con Kolašin 1450 por un telesilla de seis plazas, queda a 7 km y es la principal estación de esquí del país. Las ziplines del puente Đurđevića Tara están a 38 km y el canyoning del Nevidio a 49 km.",
+      "actividades": [
+        { "nombre": "Esquí en Kolašin 1600 (conectada con Kolašin 1450)", "tipo": "esqui", "km": 7, "lat": 42.8300, "lng": 19.6150, "temporada": "dic–mar", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/" },
+        { "nombre": "Zipline Tara junto al puente Đurđevića Tara (1050 m y 824 m)", "tipo": "tirolesa", "km": 38, "lat": 43.1497, "lng": 19.2944, "temporada": "abr–oct", "url": "https://www.montenegro.travel/en/explore-montenegro/nature-and-adventure/zipline-in-montenegro" },
+        { "nombre": "Canyoning en el cañón del Nevidio (Durmitor Adventure)", "tipo": "canyoning", "km": 49, "lat": 43.0290, "lng": 19.0240, "temporada": "jul–sep", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning" }
+      ]
+    },
+    {
+      "id": "me-prokletije-plav",
+      "puntaje": 3,
+      "justificacion": "Las vías ferratas y la zipline de la garganta de Rugova (Peja, Kosovo) quedan a 26 km en línea recta, y Kolašin 1600 a 38 km. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Vías ferratas de la garganta de Rugova (Peja)", "tipo": "via_ferrata", "km": 26, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct", "url": "https://pejatourism.org/via-ferrata/" },
+        { "nombre": "Esquí en Kolašin 1600 (conectada con Kolašin 1450)", "tipo": "esqui", "km": 38, "lat": 42.8300, "lng": 19.6150, "temporada": "dic–mar", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/" }
+      ]
+    },
+    {
+      "id": "me-herceg-novi",
+      "puntaje": 2,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, quedan a unos 33 km, pero solo se encontraron en revendedores, sin web oficial del club, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "me-ulcinj",
+      "puntaje": 2,
+      "justificacion": "La playa de Velika Plaža y la desembocadura del Bojana son un lugar conocido de kitesurf, pero no se buscó la web de una escuela en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "me-stari-bar",
+      "puntaje": 2,
+      "justificacion": "Los vuelos en parapente desde Brajići quedan a unos 26 km y el kitesurf de Velika Plaža (Ulcinj) a unos 20 km, pero no se encontró la web oficial de ningún operador, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "me-podgorica",
+      "puntaje": 2,
+      "justificacion": "Kolašin 1600 queda a 52 km, en el borde del radio. En la ciudad no se encontró oferta de adrenalina verificable.",
+      "actividades": [
+        { "nombre": "Esquí en Kolašin 1600 (conectada con Kolašin 1450)", "tipo": "esqui", "km": 52, "lat": 42.8300, "lng": 19.6150, "temporada": "dic–mar", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/" }
+      ]
+    },
+
+    {
+      "id": "xk-prizren",
+      "puntaje": 3,
+      "justificacion": "Hay dos estaciones de esquí en el radio, en los montes Šar: Brezovica, a 23 km, y Popova Šapka (Macedonia del Norte), a 25 km.",
+      "actividades": [
+        { "nombre": "Esquí en Brezovica (montes Šar)", "tipo": "esqui", "km": 23, "lat": 42.1950, "lng": 21.0150, "temporada": "dic–mar", "url": "https://visitkosovo.rks-gov.net/page/brezovica" },
+        { "nombre": "Esquí en Popova Šapka", "tipo": "esqui", "km": 25, "lat": 42.0140, "lng": 20.8850, "temporada": "dic–mar", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" }
+      ]
+    },
+    {
+      "id": "xk-peja-rugova",
+      "puntaje": 4,
+      "justificacion": "En la garganta de Rugova, a 4 km del centro, hay cuatro vías ferratas y una zip line que las conecta. National Geographic presenta Peja como el centro de la nueva escena de aventura del sur de Kosovo.",
+      "actividades": [
+        { "nombre": "Vías ferratas de la garganta de Rugova", "tipo": "via_ferrata", "km": 4, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct", "url": "https://pejatourism.org/via-ferrata/" },
+        { "nombre": "Zip line de la garganta de Rugova", "tipo": "tirolesa", "km": 4, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct", "url": "https://pejatourism.org/zip-line" }
+      ]
+    },
+    {
+      "id": "xk-pristina",
+      "puntaje": 2,
+      "justificacion": "La estación de Brezovica queda a 53 km, en el borde del radio. En la ciudad no se encontró oferta de adrenalina verificable.",
+      "actividades": [
+        { "nombre": "Esquí en Brezovica (montes Šar)", "tipo": "esqui", "km": 53, "lat": 42.1950, "lng": 21.0150, "temporada": "dic–mar", "url": "https://visitkosovo.rks-gov.net/page/brezovica" }
+      ]
+    },
+    {
+      "id": "xk-gjakova",
+      "puntaje": 3,
+      "justificacion": "Las cuatro vías ferratas y la zip line de la garganta de Rugova, en Peja, quedan a 35 km.",
+      "actividades": [
+        { "nombre": "Vías ferratas de la garganta de Rugova (Peja)", "tipo": "via_ferrata", "km": 35, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct", "url": "https://pejatourism.org/via-ferrata/" },
+        { "nombre": "Zip line de la garganta de Rugova (Peja)", "tipo": "tirolesa", "km": 35, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct", "url": "https://pejatourism.org/zip-line" }
+      ]
+    },
+    {
+      "id": "xk-novo-brdo",
+      "puntaje": 2,
+      "justificacion": "La estación de Brezovica queda a 58 km, en el borde del radio. Tiene tope de 2 por ser una fortaleza.",
+      "actividades": [
+        { "nombre": "Esquí en Brezovica (montes Šar)", "tipo": "esqui", "km": 58, "lat": 42.1950, "lng": 21.0150, "temporada": "dic–mar", "url": "https://visitkosovo.rks-gov.net/page/brezovica" }
+      ]
+    },
+    {
+      "id": "xk-gadime",
+      "puntaje": 2,
+      "justificacion": "La estación de Brezovica, de pistas cortas e infraestructura envejecida, queda a 35 km. La cueva se visita con guía, sin espeleología deportiva.",
+      "actividades": [
+        { "nombre": "Esquí en Brezovica (montes Šar)", "tipo": "esqui", "km": 35, "lat": 42.1950, "lng": 21.0150, "temporada": "dic–mar", "url": "https://visitkosovo.rks-gov.net/page/brezovica" }
+      ]
+    },
+    {
+      "id": "xk-sharr-brezovica",
+      "puntaje": 3,
+      "justificacion": "La estación de Brezovica, la mayor de Kosovo, está en el lugar, aunque gestionada por la agencia de privatización y con infraestructura envejecida. Popova Šapka, en la otra vertiente de los montes Šar, queda a 23 km.",
+      "actividades": [
+        { "nombre": "Esquí en Brezovica (montes Šar)", "tipo": "esqui", "km": 1, "lat": 42.1950, "lng": 21.0150, "temporada": "dic–mar", "url": "https://visitkosovo.rks-gov.net/page/brezovica" },
+        { "nombre": "Esquí en Popova Šapka", "tipo": "esqui", "km": 23, "lat": 42.0140, "lng": 20.8850, "temporada": "dic–mar", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" }
+      ]
+    },
+
+    {
+      "id": "al-butrint-ksamil",
+      "puntaje": 1,
+      "justificacion": "No se encontró oferta de adrenalina verificable a 60 km: el rafting del Vjosa, en Përmet, queda a 61 km.",
+      "actividades": []
+    },
+    {
+      "id": "al-gjirokaster",
+      "puntaje": 3,
+      "justificacion": "El rafting en el Vjosa, el primer parque nacional de río salvaje de Europa, sale de Përmet, a 25 km. El rafting del cañón del Osumi queda a 48 km, solo en temporada de aguas altas.",
+      "actividades": [
+        { "nombre": "Rafting en el Vjosa (Albania Rafting Group, Përmet)", "tipo": "rafting", "km": 25, "lat": 40.2350, "lng": 20.3550, "temporada": "abr–oct", "url": "https://www.albrafting.org/node/136" },
+        { "nombre": "Rafting en el cañón del Osumi (Albania Rafting Group)", "tipo": "rafting", "km": 48, "lat": 40.5040, "lng": 20.2270, "temporada": "feb–jun", "url": "https://albrafting.org/tour/rafting-osumi-canyon-top-10-albania-tours" }
+      ]
+    },
+    {
+      "id": "al-riviera-himare",
+      "puntaje": 2,
+      "justificacion": "El paso de Llogara, a unos 20 km, es un lugar conocido de parapente sobre la Riviera, pero no se buscó la web de un operador. El rafting del Vjosa queda a 54 km, en el borde del radio.",
+      "actividades": [
+        { "nombre": "Rafting en el Vjosa (Albania Rafting Group, Përmet)", "tipo": "rafting", "km": 54, "lat": 40.2350, "lng": 20.3550, "temporada": "abr–oct", "url": "https://www.albrafting.org/node/136" }
+      ]
+    },
+    {
+      "id": "al-berat",
+      "puntaje": 3,
+      "justificacion": "El rafting en el cañón del Osumi, el «Gran Cañón de Albania», sale de Çorovodë, a 32 km. Los operadores recogen en Berat, y la temporada va de febrero a junio, cuando hay caudal.",
+      "actividades": [
+        { "nombre": "Rafting en el cañón del Osumi (Albania Rafting Group)", "tipo": "rafting", "km": 32, "lat": 40.5040, "lng": 20.2270, "temporada": "feb–jun", "url": "https://albrafting.org/tour/rafting-osumi-canyon-top-10-albania-tours" }
+      ]
+    },
+    {
+      "id": "al-theth-valbona",
+      "puntaje": 2,
+      "justificacion": "Las vías ferratas de Rugova (49 km) y Kolašin 1600 (50 km) quedan en el borde del radio y al otro lado de los Alpes Albaneses, sin carretera directa. En Theth la oferta es de senderismo.",
+      "actividades": [
+        { "nombre": "Vías ferratas de la garganta de Rugova (Peja)", "tipo": "via_ferrata", "km": 49, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct", "url": "https://pejatourism.org/via-ferrata/" },
+        { "nombre": "Esquí en Kolašin 1600 (conectada con Kolašin 1450)", "tipo": "esqui", "km": 50, "lat": 42.8300, "lng": 19.6150, "temporada": "dic–mar", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/" }
+      ]
+    },
+    {
+      "id": "al-shkoder",
+      "puntaje": 1,
+      "justificacion": "No se encontró oferta de adrenalina verificable a 60 km; la ciudad es base para el lago de Koman y los Alpes Albaneses.",
+      "actividades": []
+    },
+    {
+      "id": "al-tirana",
+      "puntaje": 2,
+      "justificacion": "El teleférico Dajti Ekspres sube al monte Dajti, sobre la ciudad, donde hay un parque de aventura, pero no se buscó su web en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "al-sarande",
+      "puntaje": 2,
+      "justificacion": "El rafting del Vjosa, en Përmet, queda a 50 km, en el borde del radio.",
+      "actividades": [
+        { "nombre": "Rafting en el Vjosa (Albania Rafting Group, Përmet)", "tipo": "rafting", "km": 50, "lat": 40.2350, "lng": 20.3550, "temporada": "abr–oct", "url": "https://www.albrafting.org/node/136" }
+      ]
+    },
+    {
+      "id": "al-korce",
+      "puntaje": 2,
+      "justificacion": "El rafting del cañón del Osumi (48 km) y el del Vjosa (56 km) quedan en el borde del radio.",
+      "actividades": [
+        { "nombre": "Rafting en el cañón del Osumi (Albania Rafting Group)", "tipo": "rafting", "km": 48, "lat": 40.5040, "lng": 20.2270, "temporada": "feb–jun", "url": "https://albrafting.org/tour/rafting-osumi-canyon-top-10-albania-tours" },
+        { "nombre": "Rafting en el Vjosa (Albania Rafting Group, Përmet)", "tipo": "rafting", "km": 56, "lat": 40.2350, "lng": 20.3550, "temporada": "abr–oct", "url": "https://www.albrafting.org/node/136" }
+      ]
+    },
+    {
+      "id": "al-permet",
+      "puntaje": 4,
+      "justificacion": "Es la base del rafting en el Vjosa, dentro del primer parque nacional de río salvaje de Europa, con varios operadores en el pueblo. El rafting del cañón del Osumi queda a 32 km, de febrero a junio.",
+      "actividades": [
+        { "nombre": "Rafting en el Vjosa (Albania Rafting Group, Përmet)", "tipo": "rafting", "km": 0, "lat": 40.2350, "lng": 20.3550, "temporada": "abr–oct", "url": "https://www.albrafting.org/node/136" },
+        { "nombre": "Rafting en el cañón del Osumi (Albania Rafting Group)", "tipo": "rafting", "km": 32, "lat": 40.5040, "lng": 20.2270, "temporada": "feb–jun", "url": "https://albrafting.org/tour/rafting-osumi-canyon-top-10-albania-tours" }
+      ]
+    },
+    {
+      "id": "al-blue-eye",
+      "puntaje": 3,
+      "justificacion": "El rafting en el Vjosa sale de Përmet, a 37 km. El manantial solo se visita a pie y tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Rafting en el Vjosa (Albania Rafting Group, Përmet)", "tipo": "rafting", "km": 37, "lat": 40.2350, "lng": 20.3550, "temporada": "abr–oct", "url": "https://www.albrafting.org/node/136" }
+      ]
+    },
+    {
+      "id": "al-apollonia",
+      "puntaje": 1,
+      "justificacion": "Yacimiento arqueológico; no se encontró oferta de adrenalina verificable a 60 km. El cañón del Osumi queda a 68 km.",
+      "actividades": []
+    },
+    {
+      "id": "al-kruja",
+      "puntaje": 1,
+      "justificacion": "Castillo y bazar; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+
+    {
+      "id": "mk-ohrid",
+      "puntaje": 2,
+      "justificacion": "Los vuelos en parapente en tándem despegan del Parque Nacional Galičica, a 1300–1700 m, sobre el lago, pero solo se encontraron en revendedores, sin web oficial del club, así que el 2 es provisional. Mavrovo queda a 64 km, fuera del radio.",
+      "actividades": []
+    },
+    {
+      "id": "mk-skopje",
+      "puntaje": 3,
+      "justificacion": "Popova Šapka, la estación más alta del país, queda a 45 km, sobre Tetovo. El parapente en el monte Vodno no se buscó.",
+      "actividades": [
+        { "nombre": "Esquí en Popova Šapka", "tipo": "esqui", "km": 45, "lat": 42.0140, "lng": 20.8850, "temporada": "dic–mar", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" }
+      ]
+    },
+    {
+      "id": "mk-mavrovo",
+      "puntaje": 4,
+      "justificacion": "La estación de Zare Lazarevski, en las laderas del monte Bistra, está dentro del parque, a 5 km (1255–1860 m); Lonely Planet la llama la mayor estación de esquí del país. Popova Šapka queda a 42 km.",
+      "actividades": [
+        { "nombre": "Esquí en Zare Lazarevski (Mavrovo)", "tipo": "esqui", "km": 5, "lat": 41.6920, "lng": 20.7470, "temporada": "dic–mar", "url": "https://npmavrovo.org.mk/%d0%b7%d0%b8%d0%bc%d1%81%d0%ba%d0%b8-%d1%82%d1%83%d1%80%d0%b8%d0%b7%d0%b0%d0%bc/" },
+        { "nombre": "Esquí en Popova Šapka", "tipo": "esqui", "km": 42, "lat": 42.0140, "lng": 20.8850, "temporada": "dic–mar", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" }
+      ]
+    },
+    {
+      "id": "mk-bitola",
+      "puntaje": 2,
+      "justificacion": "Kruševo, a unos 38 km, es el principal lugar de parapente del país, y en Pelister hay una pequeña estación de esquí, pero no se buscó la web de ninguno en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "mk-prespa",
+      "puntaje": 1,
+      "justificacion": "Lago tranquilo para observar aves y visitar Golem Grad en barco; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "mk-matka",
+      "puntaje": 3,
+      "justificacion": "Popova Šapka queda a 35 km. En el cañón se alquila kayak en aguas tranquilas, que no cuenta para este criterio. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Esquí en Popova Šapka", "tipo": "esqui", "km": 35, "lat": 42.0140, "lng": 20.8850, "temporada": "dic–mar", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" }
+      ]
+    },
+    {
+      "id": "mk-pelister",
+      "puntaje": 2,
+      "justificacion": "Tiene una pequeña estación de esquí y el parapente de Kruševo queda a unos 40 km, pero no se buscó la web de ninguno en esta ronda, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "mk-galicica",
+      "puntaje": 2,
+      "justificacion": "Los vuelos en parapente en tándem sobre el lago Ohrid despegan dentro del parque, desde Trpejca o a 1700 m, pero solo se encontraron en revendedores, sin web oficial del club, así que el 2 es provisional.",
+      "actividades": []
+    },
+    {
+      "id": "mk-prilep-treskavec",
+      "puntaje": 2,
+      "justificacion": "Kruševo, a unos 25 km, es el principal lugar de parapente de Macedonia del Norte, pero no se buscó la web de un club en esta ronda, así que el 2 es provisional. Tiene tope de 2 por el monasterio.",
+      "actividades": []
+    },
+    {
+      "id": "mk-kokino",
+      "puntaje": 1,
+      "justificacion": "Observatorio megalítico en una zona rural; no se encontró oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    }
+  ],
+  "nuevos": [
+    {
+      "id": "me-tara-rafting",
+      "nombre": "Rafting en el cañón del Tara (Šćepan Polje)",
+      "pais_iso": "ME",
+      "region": "Norte",
+      "lat": 43.3390,
+      "lng": 18.8360,
+      "tipo": "rafting",
+      "destino_propio": true,
+      "puntaje": 5,
+      "justificacion": "Es el gran rafting de los Balcanes: unos 18 km por el fondo del cañón del Tara, el más profundo de Europa, desde Brštanovica hasta Šćepan Polje, en la confluencia con el Piva. Los campamentos de Šćepan Polje ofrecen salidas de un día y de varios días. Temporada de mayo a octubre.",
+      "actividades": [
+        { "nombre": "Rafting en el cañón del Tara (Rafting Montenegro, Šćepan Polje)", "tipo": "rafting", "km": 0, "lat": 43.3390, "lng": 18.8360, "temporada": "may–oct", "url": "https://www.raftingmontenegro.com/aranzman.php?id=1" }
+      ],
+      "fuentes": [
+        { "guia": "Sitio oficial", "url": "https://www.raftingmontenegro.com/aranzman.php?id=1" },
+        { "guia": "Turismo oficial", "url": "https://montenegro.com/en/blog/scepan-polje-comprehensive-travel-guide" }
+      ]
+    },
+    {
+      "id": "me-nevidio",
+      "nombre": "Cañón del Nevidio",
+      "pais_iso": "ME",
+      "region": "Norte",
+      "lat": 43.0290,
+      "lng": 19.0240,
+      "tipo": "canyoning",
+      "destino_propio": true,
+      "puntaje": 4,
+      "justificacion": "Cañón estrecho del río Komarnica, en el Durmitor, que se recorre en canyoning guiado de un día con hasta 10 saltos (el mayor de 7–8 m, casi todos evitables). Sale desde Žabljak, a 16 km, con Durmitor Adventure. Temporada de verano.",
+      "actividades": [
+        { "nombre": "Canyoning en el cañón del Nevidio (Durmitor Adventure)", "tipo": "canyoning", "km": 0, "lat": 43.0290, "lng": 19.0240, "temporada": "jul–sep", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning" }
+      ],
+      "fuentes": [
+        { "guia": "Turismo oficial", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning" }
+      ]
+    },
+    {
+      "id": "ba-jahorina",
+      "nombre": "Jahorina",
+      "pais_iso": "BA",
+      "region": "Sarajevo",
+      "lat": 43.7380,
+      "lng": 18.5650,
+      "tipo": "esqui",
+      "destino_propio": true,
+      "puntaje": 4,
+      "justificacion": "Es la mayor estación de esquí de Bosnia y Herzegovina y fue sede del esquí alpino femenino en los Juegos Olímpicos de Invierno de 1984. Queda a 18 km de Sarajevo, y Bjelašnica, la otra sede olímpica, a 25 km.",
+      "actividades": [
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 0, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" }
+      ],
+      "fuentes": [
+        { "guia": "Turismo oficial", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" },
+        { "guia": "Turismo oficial", "url": "https://www.visitsarajevo.ba/jahorina/" }
+      ]
+    },
+    {
+      "id": "hr-omis-cetina",
+      "nombre": "Omiš y cañón del Cetina",
+      "pais_iso": "HR",
+      "region": "Dalmacia Central",
+      "lat": 43.4447,
+      "lng": 16.6886,
+      "tipo": "tirolesa",
+      "destino_propio": true,
+      "puntaje": 4,
+      "justificacion": "Es el centro de aventura de la costa dálmata, a 22 km de Split. La zipline del cañón del Cetina tiene ocho cables que suman 2,1 km, y el más largo mide 700 m y pasa a 150 m sobre el río. En el mismo cañón se hacen rafting y saltos al río.",
+      "actividades": [
+        { "nombre": "Zipline sobre el cañón del Cetina (Omiš)", "tipo": "tirolesa", "km": 4, "lat": 43.4480, "lng": 16.7300, "temporada": "abr–oct", "url": "https://www.dalmatia.hr/?p=19310" }
+      ],
+      "fuentes": [
+        { "guia": "Turismo oficial", "url": "https://www.dalmatia.hr/?p=19310" }
+      ]
+    },
+    {
+      "id": "hr-dalmaland",
+      "nombre": "Dalmaland Fun Park (Biograd na Moru)",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Norte",
+      "lat": 43.9650,
+      "lng": 15.4700,
+      "tipo": "parque_diversiones",
+      "destino_propio": true,
+      "puntaje": 3,
+      "justificacion": "Es el primer parque temático de Croacia, abierto en 2017 como Fun Park Mirnovec y luego llamado Fun Park Biograd. Tiene tres montañas rusas: Big Blue, una Looping Star de Schwarzkopf, Alien y el tren minero. Queda a 26 km de Zadar.",
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 0, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm" }
+      ],
+      "fuentes": [
+        { "guia": "RCDB", "url": "https://rcdb.com/14322.htm" }
+      ]
+    },
+    {
+      "id": "hr-istralandia",
+      "nombre": "Aquapark Istralandia (Brtonigla)",
+      "pais_iso": "HR",
+      "region": "Istria",
+      "lat": 45.3640,
+      "lng": 13.6210,
+      "tipo": "parque_acuatico",
+      "destino_propio": true,
+      "puntaje": 3,
+      "justificacion": "Abrió en 2014 como el primer parque acuático de Croacia. Tiene más de 20 toboganes, con más de 2 km de tubos, y una gran piscina de olas. Queda a 15 km de Poreč y a 17 km de Motovun, y abre de finales de mayo a septiembre.",
+      "actividades": [
+        { "nombre": "Aquapark Istralandia", "tipo": "parque_acuatico", "km": 0, "lat": 45.3640, "lng": 13.6210, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" }
+      ],
+      "fuentes": [
+        { "guia": "Turismo oficial", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" }
+      ]
+    },
+    {
+      "id": "al-osumi-canyon",
+      "nombre": "Cañón del Osumi (Çorovodë)",
+      "pais_iso": "AL",
+      "region": "Centro",
+      "lat": 40.5040,
+      "lng": 20.2270,
+      "tipo": "rafting",
+      "destino_propio": true,
+      "puntaje": 4,
+      "justificacion": "Es el «Gran Cañón de Albania»: rafting y tubing por paredes verticales desde Çorovodë, a 32 km de Berat, solo cuando hay caudal, de febrero a junio.",
+      "actividades": [
+        { "nombre": "Rafting en el cañón del Osumi (Albania Rafting Group)", "tipo": "rafting", "km": 0, "lat": 40.5040, "lng": 20.2270, "temporada": "feb–jun", "url": "https://albrafting.org/tour/rafting-osumi-canyon-top-10-albania-tours" }
+      ],
+      "fuentes": [
+        { "guia": "Sitio oficial", "url": "https://albrafting.org/tour/rafting-osumi-canyon-top-10-albania-tours" },
+        { "guia": "Sitio oficial", "url": "https://www.albrafting.org/tour/osumi-canyons-exploration-river-hike" }
+      ]
+    },
+    {
+      "id": "mk-popova-sapka",
+      "nombre": "Popova Šapka",
+      "pais_iso": "MK",
+      "region": "Polog",
+      "lat": 42.0140,
+      "lng": 20.8850,
+      "tipo": "esqui",
+      "destino_propio": true,
+      "puntaje": 3,
+      "justificacion": "Estación de los montes Šar sobre Tetovo, citada como la de pistas más altas y exigentes del país. Queda a 45 km de Skopje, a 25 km de Prizren y a 23 km de Brezovica.",
+      "actividades": [
+        { "nombre": "Esquí en Popova Šapka", "tipo": "esqui", "km": 0, "lat": 42.0140, "lng": 20.8850, "temporada": "dic–mar", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" }
+      ],
+      "fuentes": [
+        { "guia": "Turismo oficial", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" }
+      ]
+    }
+  ]
+}

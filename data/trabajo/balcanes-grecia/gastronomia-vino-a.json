@@ -1,0 +1,281 @@
+{
+  "agente": "gastronomia-vino",
+  "subregion": "balcanes-grecia",
+  "grupo": "a",
+  "ronda": 1,
+  "paises": ["HR", "BA", "RS", "ME", "XK", "AL", "MK"],
+  "estado": "en curso",
+  "notas": "En curso: Croacia hecha.",
+  "puntajes": [
+    {
+      "id": "hr-dubrovnik",
+      "puntaje": 3,
+      "justificacion": "360º, sobre las murallas, conserva su estrella en la Guía Michelin Croacia 2026. La zona de Dubrovnik tiene vinos propios (malvasía dubrovačka, plavac mali) y a 50 km quedan las ostras de Ston y los tintos de Pelješac.",
+      "platos": ["Dubrovačka rozata (flan de Dubrovnik)", "Zelena menestra (cocido de col y carnes curadas)", "Risotto negro de sepia", "Malvasía dubrovačka"],
+      "fuentes": [
+        {"guia": "Michelin (nota de prensa Guía Croacia 2026)", "url": "https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-croatia-2026"},
+        {"guia": "Turismo de Dubrovnik (vinos de la zona)", "url": "https://tzdubrovnik.hr/lang/en/news/vina_dubrovackog_kraja/index.html"}
+      ]
+    },
+    {
+      "id": "hr-plitvice",
+      "puntaje": 2,
+      "justificacion": "La cocina de Lika es de montaña: cordero y cochinillo al asador, trucha de río, queso škripavac y la patata de Lika.",
+      "platos": ["Cordero al asador", "Queso škripavac", "Lički krumpir (patata de Lika)", "Trucha"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-split",
+      "puntaje": 2,
+      "justificacion": "Cocina dálmata de mercado: el Pazar de frutas y verduras y la lonja (Ribarnica) junto a la Riva, pašticada y soparnik de Poljica. No tiene restaurante con estrella en la guía 2026.",
+      "platos": ["Pašticada", "Soparnik (Poljički soparnik)", "Pescado a la brasa (gradele)"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-hvar",
+      "puntaje": 2,
+      "justificacion": "Isla vinícola de plavac mali (laderas de Sveta Nedjelja e Ivan Dolac) y de lavanda, con la llanura de Stari Grad, viñedo y olivar griego parcelado desde la Antigüedad.",
+      "platos": ["Plavac mali de Hvar", "Hvarska gregada (guiso de pescado)", "Paprenjak (galleta con pimienta)"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-zagreb",
+      "puntaje": 4,
+      "justificacion": "Dos restaurantes con una estrella Michelin en la guía 2026 (Noel y Dubravkin put), y Nuré entró como Bib Gourmand y premio a la apertura del año. A eso se suma el mercado de Dolac, el gran mercado de la ciudad desde 1930, y la repostería de Samobor a 20 km.",
+      "platos": ["Zagorski štrukli (masa rellena de requesón)", "Purica s mlincima (pavo con mlinci)", "Kremšnita", "Sir i vrhnje (requesón con nata) en Dolac"],
+      "fuentes": [
+        {"guia": "Michelin (nota de prensa Guía Croacia 2026)", "url": "https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-croatia-2026"},
+        {"guia": "HRturizam (lista de estrellas Michelin 2026)", "url": "https://en.hrturizam.hr/michelin-guide-croatia-2026-croatia-now-has-14-restaurants-with-michelin-stars"}
+      ]
+    },
+    {
+      "id": "hr-rovinj",
+      "puntaje": 4,
+      "justificacion": "Es la mayor concentración de alta cocina del grupo: Agli Amici Rovinj es el único dos estrellas Michelin de Croacia por tercer año, y Monte (la primera estrella del país) y Cap Aureo mantienen una estrella en la guía 2026. Istria fue elegida de nuevo mejor región del mundo para el aceite de oliva virgen extra en Flos Olei 2026. Sin un tres estrellas, queda en 4 por la regla común del grupo.",
+      "platos": ["Aceite de oliva virgen extra de Istria", "Fuži con trufa", "Malvazija istarska", "Pescado del día con aceite istriano"],
+      "fuentes": [
+        {"guia": "Turismo de Istria (Guía Michelin 2026)", "url": "https://www.istra.hr/en/top-news/michelin-guide-2026-harrys-piccolo-porec-becomes-istrias-newest-star"},
+        {"guia": "Michelin (nota de prensa Guía Croacia 2026)", "url": "https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-croatia-2026"},
+        {"guia": "Turismo de Istria (Flos Olei 2026)", "url": "https://www.istra.hr/en/top-news/flos-olei-2026-istria-breaks-record"}
+      ]
+    },
+    {
+      "id": "hr-korcula",
+      "puntaje": 3,
+      "justificacion": "LD Restaurant, en el casco antiguo, mantiene su estrella Michelin en la guía 2026. La isla es tierra de blancos propios: pošip en Čara y Smokvica y grk en Lumbarda.",
+      "platos": ["Pošip de Čara", "Grk de Lumbarda", "Žrnovski makaruni (pasta hecha a mano)", "Cukarini (galletas)"],
+      "fuentes": [
+        {"guia": "Michelin (nota de prensa Guía Croacia 2026)", "url": "https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-croatia-2026"},
+        {"guia": "HRturizam (lista de estrellas Michelin 2026)", "url": "https://en.hrturizam.hr/michelin-guide-croatia-2026-croatia-now-has-14-restaurants-with-michelin-stars"}
+      ]
+    },
+    {
+      "id": "hr-istria-hill-towns",
+      "puntaje": 4,
+      "justificacion": "El interior de Istria es tierra de trufa blanca y negra (bosque de Motovun y valle del Mirna), de aceite y de vino. Flos Olei 2026 eligió Istria por novena vez como mejor región del mundo para el aceite de oliva virgen extra, y la Guía Michelin dedica un artículo a sus productos (trufa, aceite, malvazija y teran). Hay konobas con trufa y bodegas visitables alrededor de Motovun y Grožnjan.",
+      "platos": ["Fuži o pljukanci con trufa blanca", "Fritaja con trufa", "Teran", "Malvazija istarska"],
+      "fuentes": [
+        {"guia": "Turismo de Istria (Flos Olei 2026)", "url": "https://www.istra.hr/en/top-news/flos-olei-2026-istria-breaks-record"},
+        {"guia": "Michelin (los tesoros culinarios de Istria)", "url": "https://guide.michelin.com/en/article/dining-out/the-culinary-treasures-of-istria---delicious-local-produce-that-fully-respects-the-environment"}
+      ]
+    },
+    {
+      "id": "hr-zadar",
+      "puntaje": 2,
+      "justificacion": "Cuna del licor Maraschino, de guinda marasca, y puerta del queso de Pag (a 50 km). Cocina dálmata de pescado y marisco.",
+      "platos": ["Maraschino", "Queso de Pag", "Brudet (guiso de pescado)"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-krka",
+      "puntaje": 2,
+      "justificacion": "Skradin, entrada del parque, es conocido por el skradinski rižot, un risotto de ternera de cocción larga, y por su marisco del estuario.",
+      "platos": ["Skradinski rižot", "Mejillones del Krka"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-pula",
+      "puntaje": 3,
+      "justificacion": "A 11 km está Vodnjan, centro de los almazareros del sur de Istria, la región elegida mejor del mundo para el aceite virgen extra en Flos Olei 2026. El mercado cubierto de Pula, de 1903, abastece de pescado y producto istriano.",
+      "platos": ["Aceite de oliva de Vodnjan", "Istarski pršut", "Maneštra (sopa istriana)"],
+      "fuentes": [
+        {"guia": "Turismo de Istria (Flos Olei 2026)", "url": "https://www.istra.hr/en/top-news/flos-olei-2026-istria-breaks-record"}
+      ]
+    },
+    {
+      "id": "hr-mljet",
+      "puntaje": 2,
+      "justificacion": "Isla de konobas con langosta, cabrito y pescado; en Polače y Pomena se come lo que traen los pescadores.",
+      "platos": ["Langosta a la buzara", "Cabrito bajo la peka"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-sibenik",
+      "puntaje": 3,
+      "justificacion": "Pelegrini, frente a la catedral, mantiene su estrella Michelin en la guía 2026. La zona aporta el jamón de Drniš (a 25 km), el risotto de Skradin y el babić de Primošten.",
+      "platos": ["Drniški pršut (jamón de Drniš)", "Skradinski rižot", "Babić de Primošten"],
+      "fuentes": [
+        {"guia": "Michelin (nota de prensa Guía Croacia 2026)", "url": "https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-croatia-2026"},
+        {"guia": "HRturizam (lista de estrellas Michelin 2026)", "url": "https://en.hrturizam.hr/michelin-guide-croatia-2026-croatia-now-has-14-restaurants-with-michelin-stars"}
+      ]
+    },
+    {
+      "id": "hr-vis",
+      "puntaje": 2,
+      "justificacion": "Isla de vino blanco vugava y de las pogačas (Viška y Komiška), panes rellenos de pescado salado; konobas de pescado en Komiža.",
+      "platos": ["Komiška pogača", "Vugava", "Langosta"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-brac-bol",
+      "puntaje": 2,
+      "justificacion": "Cordero de Brač, aceite de oliva y plavac mali de las laderas de Bol; el vitalac (asadura de cordero al espeto) es plato propio de la isla.",
+      "platos": ["Vitalac", "Cordero de Brač", "Plavac mali de Bol"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-peljesac-ston",
+      "puntaje": 4,
+      "justificacion": "Es la región tinta más reconocida de Croacia: Dingač fue la primera zona vinícola protegida del país y Postup la segunda, ambas de plavac mali en laderas sobre el mar, con bodegas visitables entre Ston y Orebić. En la bahía de Mali Ston se crían las ostras malostonska kamenica, con protección de la UE.",
+      "platos": ["Dingač (plavac mali)", "Postup", "Ostras de Mali Ston (malostonska kamenica)", "Stonska torta (pastel de pasta de Ston)"],
+      "fuentes": [
+        {"guia": "Turismo de Dubrovnik (vinos de la zona)", "url": "https://tzdubrovnik.hr/lang/en/news/vina_dubrovackog_kraja/index.html"},
+        {"guia": "Time Out (guía de vino de Pelješac)", "url": "https://www.timeout.com/croatia/restaurants/peljesac-wine-guide"},
+        {"guia": "Croatia Week (las ostras de Mali Ston, protección UE)", "url": "https://www.croatiaweek.com/oysters-from-mali-ston-become-28th-croatian-product-awarded-eu-protection/"}
+      ]
+    },
+    {
+      "id": "hr-trogir",
+      "puntaje": 2,
+      "justificacion": "Cocina dálmata de pescado y la rafiola, el dulce de almendra de Trogir.",
+      "platos": ["Trogirska rafiola", "Pašticada"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-zagorje",
+      "puntaje": 2,
+      "justificacion": "Es la tierra de los štrukli de Zagorje, del pavo con mlinci y de vinos blancos de colina en posadas rurales.",
+      "platos": ["Zagorski štrukli", "Purica s mlincima", "Vino blanco de Zagorje"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-varazdin",
+      "puntaje": 2,
+      "justificacion": "Tiene su panecillo propio, el varaždinski klipič, y en agosto celebra el festival callejero Špancirfest con puestos de comida.",
+      "platos": ["Varaždinski klipič", "Štrukli"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-kopacki-rit",
+      "puntaje": 3,
+      "justificacion": "Baranja es zona de vino (bodegas excavadas de Zmajevac y Suza) y de embutidos eslavones como el kulen; alrededor del parque se come fiš paprikaš de pescado de río. En Osijek, a 12 km, Lulu Fusion Bistro entró como Bib Gourmand en la guía 2026.",
+      "platos": ["Kulen de Baranja", "Fiš paprikaš", "Graševina de Baranja"],
+      "fuentes": [
+        {"guia": "HRturizam (Guía Michelin Croacia 2026, nuevos Bib Gourmand)", "url": "https://en.hrturizam.hr/michelin-guide-croatia-2026-croatia-now-has-14-restaurants-with-michelin-stars"}
+      ]
+    },
+    {
+      "id": "hr-porec",
+      "puntaje": 3,
+      "justificacion": "Harry's Piccolo Poreč recibió en la guía 2026 la única estrella Michelin nueva de Croacia. La costa oeste de Istria es zona de malvazija y de aceite, con bodegas en el interior inmediato.",
+      "platos": ["Malvazija istarska", "Aceite de oliva de Istria", "Istarski pršut"],
+      "fuentes": [
+        {"guia": "Turismo de Istria (Harry's Piccolo, estrella 2026)", "url": "https://www.istra.hr/en/top-news/michelin-guide-2026-harrys-piccolo-porec-becomes-istrias-newest-star"},
+        {"guia": "Michelin (nota de prensa Guía Croacia 2026)", "url": "https://www.michelin.com/en/publications/products-and-services/the-michelin-guide-croatia-2026"}
+      ]
+    },
+    {
+      "id": "hr-opatija",
+      "puntaje": 2,
+      "justificacion": "La riviera de Opatija tiene buena cocina de marisco del Kvarner (cigala) y las castañas maruni de Lovran, con restaurantes de nivel en Volosko.",
+      "platos": ["Cigalas del Kvarner", "Lovranski maruni (castañas de Lovran)"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-rijeka",
+      "puntaje": 2,
+      "justificacion": "Nebo, del chef Deni Srdoč, tenía una estrella Michelin en 2025. El mercado de Rijeka, con su pabellón de pescado modernista, es el mejor del Kvarner.",
+      "platos": ["Cigalas del Kvarner", "Fritule"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-cres",
+      "puntaje": 2,
+      "justificacion": "El cordero de Cres, criado en libertad entre piedra y salvia, es el producto de la isla, junto con su aceite de oliva.",
+      "platos": ["Cordero de Cres", "Aceite de oliva de Cres"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-lastovo",
+      "puntaje": 1,
+      "justificacion": "Isla remota con pocas konobas de pescado y langosta, sin producto propio conocido fuera de ella.",
+      "platos": ["Langosta", "Pescado a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-makarska",
+      "puntaje": 2,
+      "justificacion": "Los šporki makaruli, pasta con salsa de carne y canela, son el plato propio de Makarska; la costa tiene cocina dálmata de pescado.",
+      "platos": ["Šporki makaruli", "Brudet"],
+      "fuentes": []
+    },
+    {
+      "id": "hr-kornati",
+      "puntaje": 1,
+      "justificacion": "Hay konobas estacionales en algunas islas para quien llega en barco, con pescado del día.",
+      "platos": ["Pescado a la brasa"],
+      "fuentes": []
+    }
+  ],
+  "nuevos": [
+    {
+      "id": "hr-pag",
+      "nombre": "Isla de Pag (queso de Pag y Boškinac)",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Norte",
+      "lat": 44.4442,
+      "lng": 15.0564,
+      "tipo": "isla",
+      "puntaje": 4,
+      "justificacion": "El paški sir, queso duro de oveja de la raza autóctona de la isla curado al menos 60 días, tiene denominación de origen protegida de la UE desde 2019, y las queserías de Kolan y Pag se pueden visitar. En Novalja, Boškinac mantiene su estrella Michelin en la guía 2026. Se completa con el cordero de Pag y la sal de la isla.",
+      "platos": ["Paški sir (DOP)", "Cordero de Pag", "Paški baškotin (bizcocho tostado)"],
+      "fuentes": [
+        {"guia": "EUR-Lex (Reglamento de Ejecución (UE) 2019/1940, DOP Paški sir)", "url": "https://eur-lex.europa.eu/eli/reg_impl/2019/1940/oj"},
+        {"guia": "Gligora (quesería, DOP Paški sir)", "url": "https://gligora.com/news/dairy/paski-sir-pdo-protected-cheese"},
+        {"guia": "HRturizam (lista de estrellas Michelin 2026)", "url": "https://en.hrturizam.hr/michelin-guide-croatia-2026-croatia-now-has-14-restaurants-with-michelin-stars"}
+      ]
+    },
+    {
+      "id": "hr-plesivica",
+      "nombre": "Ruta del vino de Plešivica",
+      "pais_iso": "HR",
+      "region": "Zagreb (condado)",
+      "lat": 45.7406,
+      "lng": 15.6286,
+      "tipo": "region",
+      "puntaje": 3,
+      "justificacion": "Colinas a unos 30 km al suroeste de Zagreb con más de cuarenta bodegas familiares en la ruta del vino, conocidas sobre todo por sus espumosos y por riesling y chardonnay. Lonely Planet la incluye en su guía de regiones vinícolas de Croacia.",
+      "platos": ["Espumoso de Plešivica", "Riesling renano", "Štrukli"],
+      "fuentes": [
+        {"guia": "Lonely Planet (regiones vinícolas de Croacia)", "url": "https://www.lonelyplanet.com/articles/guide-to-wine-regions-in-croatia"}
+      ]
+    },
+    {
+      "id": "hr-ilok",
+      "nombre": "Ilok y sus bodegas",
+      "pais_iso": "HR",
+      "region": "Eslavonia (Srijem)",
+      "lat": 45.2225,
+      "lng": 19.3764,
+      "tipo": "pueblo",
+      "puntaje": 4,
+      "justificacion": "Capital vinícola del este de Croacia, en las laderas croatas de Fruška Gora. Iločki podrumi abre al público su Stari podrum, la bodega histórica bajo el castillo Odescalchi, con visitas, catas y restaurante; el traminer llegó a la finca Principovac con los Odescalchi en el siglo XVIII y tiene festival propio.",
+      "platos": ["Traminer de Ilok", "Graševina", "Kulen", "Fiš paprikaš"],
+      "fuentes": [
+        {"guia": "Frommer's (Iločki podrumi)", "url": "https://www.frommers.com/destinations/vukovar-and-ilok/attractions/iloki-podrumi-winery"},
+        {"guia": "Fodor's (Stari Podrum)", "url": "https://www.fodors.com/world/europe/croatia/slavonia/things-to-do/sights/reviews/stari-podrum-612493"},
+        {"guia": "Gault&Millau Croacia (Iločki podrumi)", "url": "https://hr.gaultmillau.com/en/wineries/ilocki-podrumi"}
+      ]
+    }
+  ]
+}

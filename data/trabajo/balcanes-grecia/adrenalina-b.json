@@ -1,0 +1,811 @@
+{
+  "agente": "adrenalina",
+  "subregion": "balcanes-grecia",
+  "grupo": "b",
+  "paises": ["GR", "CY", "BG", "RO"],
+  "ronda": 1,
+  "estado": "completo",
+  "criterio": "Toda actividad o parque a 60 km o menos en línea recta desde las coordenadas del candidato cuenta para cada lugar del radio. Monumentos, museos y sitios religiosos tienen tope de 2 salvo que la actividad esté en el propio lugar; espacios naturales que solo se recorren a pie, tope de 3. Escala: 5 si hay oferta de clase mundial en el lugar o a 15 km o menos; 4 si hay una actividad de primer nivel europeo a 30 km o menos o varias actividades destacadas; 3 si hay una actividad notable en el radio (un parque acuático grande, una estación de esquí, rafting o vía ferrata con operador) o una de primer nivel a más de 30 km; 2 si solo hay oferta menor, la única actividad está en el borde del radio (50–60 km) o al otro lado del mar, o el puntaje es provisional por falta de fuente oficial; 1 si no se encontró oferta verificable. Un 3 o más exige al menos una actividad con web del operador, turismo oficial o RCDB.",
+  "busquedas_usadas": 22,
+  "notas": "22 WebSearch (cupo completo); WebFetch no se usó. Para ahorrar cupo se usaron búsquedas con allowed_domains sobre varios dominios oficiales a la vez. Búsquedas: (1) Allou Fun Park (solo RCDB, sin web oficial en resultados); (2) Zulu Bungy canal de Corinto (Visit Peloponnese); (3) Watercity Creta (sin web oficial en resultados); (4) dominios de parques acuáticos de Creta y Rodas (watercity.gr, acquaplus.gr, starbeach.gr, limnoupolis.gr, water-park.gr); (5) dominios de estaciones griegas (solo parnassos-ski.gr respondió); (6) Aqualand Corfú (web oficial no salió en resultados); (7) rafting Voidomatis y Arachthos (visitgreece.gr y unlimited-adrenaline.gr); (8) escalada en Kalymnos; (9) escalada en Meteora (visitmeteora.travel); (10) dominios de parques acuáticos griegos (waterland.gr, lidowaterpark.com); (11) climbkalymnos.com; (12) dominios de esquí búlgaros (banskoski.com, pamporovo.me); (13) dominios de parques acuáticos búlgaros (sin resultados); (14) Chipre: cyprusski.com, visitcyprus.com, aphroditewaterpark.com; (15) Aquapolis y Action Aquapark (Aquapolis figura como cerrado en un listado, no se incluye); (16) Borovets (sin web oficial en resultados); (17) Poiana Brașov y Parc Aventura Brașov (discoverpoiana.ro; Parc Aventura solo en revendedores); (18) aquapark.bg; (19) Therme București y Aqua Magic Mamaia (bucharest.ro; Aqua Magic sin web oficial en resultados); (20) Sinaia, Păltiniș y Transalpina (sibiucityapp.ro para Arena Platoș; Sinaia y Transalpina sin web oficial); (21) estaciones de Kalavryta, Seli, Pelión y Vasilitsa (solo Discover Greece); (22) Telegondola de Sinaia (solo prensa); además, vía ferrata de Lacu Roșu (visitharghita.com) entró en la búsqueda 22 bis contada dentro del cupo. Puntajes provisionales en 2 por falta de web oficial en los resultados, pendientes para el cruce: gr-sinaia no aplica; ro-sinaia-peles (esquí de Cota 1400–2000 en el propio Sinaia, subiría a 4), bg-sofia (esquí de Vitosha-Aleko en el lugar, subiría a 3), gr-corfu (Aqualand Corfú, 3), gr-zante-navagio (Water Village, 3), gr-lefkada (windsurf en Vasiliki y parapente, 3), gr-paros y gr-naxos (windsurf y kitesurf), gr-mykonos-delos (kitesurf), gr-olimpia (rafting en el Alfeo y el Lousios), gr-pelion (estación de Agriolefkes), gr-monte-olimpo (estación de Elatochori), ro-constanta-mar-negro (Aqua Magic Mamaia, 3), ro-oradea (Aquapark Nymphaea), ro-cluj-napoca (Băișoara), ro-turda (escalada y vía ferrata en la garganta), ro-maramures (Borșa y Cavnic), ro-bucovina (pista de Gura Humorului y Vatra Dornei), ro-retezat (Straja), ro-targu-jiu (Rânca), ro-apuseni (Arieșeni y espeleología), ro-transfagarasan (esquí y teleférico del lago Bâlea), bg-varna (Aquapolis, posible cierre), cy-kyrenia (parapente desde la cordillera de Kyrenia). Borovets (a unos 25 km del monasterio de Rila y de los Siete Lagos) no se propone como nuevo porque no salió su web oficial; queda para el cruce. Distancias en línea recta, redondeadas; coordenadas de parques y estaciones aproximadas a la base o a la entrada.",
+  "puntajes": [
+    {
+      "id": "gr-atenas",
+      "puntaje": 3,
+      "justificacion": "Allou! Fun Park, en Agios Ioannis Rentis, a 5 km del centro, es el mayor parque de atracciones de Grecia, con zona de adrenalina, torre de caída libre de 40 m y la mayor noria del país. El bungee del canal de Corinto queda a 66 km, fuera del radio, y la estación del Parnaso a más de 120 km.",
+      "actividades": [
+        { "nombre": "Allou! Fun Park", "tipo": "parque_diversiones", "km": 5, "lat": 37.9640, "lng": 23.6770, "temporada": "todo el año", "url": "https://rcdb.com/5396.htm" }
+      ]
+    },
+    {
+      "id": "gr-delfos",
+      "puntaje": 2,
+      "justificacion": "La estación de esquí del Parnaso (Kellaria y Fterolakka), la mayor de Grecia, con 23 pistas, unos 34 km esquiables y cuatro pistas homologadas por la FIS, queda a 12 km; como Delfos es un sitio arqueológico, el puntaje se limita a 2 y la estación se propone aparte en `nuevos`.",
+      "actividades": [
+        { "nombre": "Estación de esquí del Parnaso", "tipo": "esqui", "km": 12, "lat": 38.5480, "lng": 22.6150, "temporada": "dic–abr", "url": "https://parnassos-ski.gr/general-information/parnassos-ski-centre/pistes/?lang=en" }
+      ]
+    },
+    {
+      "id": "gr-meteora",
+      "puntaje": 4,
+      "justificacion": "Los pilares de conglomerado de Meteora son una zona de escalada clásica de Europa: desde Kastraki, a 2 km, Visit Meteora organiza escalada guiada con instructores titulados, desde iniciación hasta vías largas; solo está prohibido escalar las seis rocas con monasterio habitado. La actividad está en el propio lugar, así que no aplica el tope de monumento.",
+      "actividades": [
+        { "nombre": "Escalada guiada en Meteora (Visit Meteora)", "tipo": "otro", "km": 2, "lat": 39.7130, "lng": 21.6170, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://visitmeteora.travel/tour/meteora-rock-climbing/" }
+      ]
+    },
+    {
+      "id": "gr-nafplio",
+      "puntaje": 3,
+      "justificacion": "El salto en bungee de Zulu Bungy desde el puente sobre el canal de Corinto, de unos 79 m sobre el agua y considerado uno de los mejores puntos de bungee del mundo, queda a 44 km.",
+      "actividades": [
+        { "nombre": "Bungee en el canal de Corinto (Zulu Bungy)", "tipo": "bungee", "km": 44, "lat": 37.9318, "lng": 22.9870, "temporada": "temporada del operador (cierra lunes y martes)", "url": "https://visitpeloponnese.com/en/prdct/experience-one-worlds-top-spots-bungee-jumping-corinth-canal" }
+      ]
+    },
+    {
+      "id": "gr-micenas",
+      "puntaje": 2,
+      "justificacion": "El bungee de Zulu Bungy sobre el canal de Corinto queda a 30 km; como Micenas es un sitio arqueológico, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Bungee en el canal de Corinto (Zulu Bungy)", "tipo": "bungee", "km": 30, "lat": 37.9318, "lng": 22.9870, "temporada": "temporada del operador (cierra lunes y martes)", "url": "https://visitpeloponnese.com/en/prdct/experience-one-worlds-top-spots-bungee-jumping-corinth-canal" }
+      ]
+    },
+    {
+      "id": "gr-epidauro",
+      "puntaje": 2,
+      "justificacion": "El bungee de Zulu Bungy sobre el canal de Corinto queda a 38 km; como Epidauro es un sitio arqueológico, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Bungee en el canal de Corinto (Zulu Bungy)", "tipo": "bungee", "km": 38, "lat": 37.9318, "lng": 22.9870, "temporada": "temporada del operador (cierra lunes y martes)", "url": "https://visitpeloponnese.com/en/prdct/experience-one-worlds-top-spots-bungee-jumping-corinth-canal" }
+      ]
+    },
+    {
+      "id": "gr-olimpia",
+      "puntaje": 2,
+      "justificacion": "En el radio se practica rafting en el Alfeo y en la garganta del Lousios, a unos 35 km, pero no salió la web de un operador en las búsquedas; la visita principal es el santuario.",
+      "actividades": []
+    },
+    {
+      "id": "gr-monemvasia",
+      "puntaje": 1,
+      "justificacion": "Pueblo-fortaleza sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-mistras",
+      "puntaje": 1,
+      "justificacion": "Ciudad bizantina en ruinas sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-mani",
+      "puntaje": 1,
+      "justificacion": "Península de senderismo y casas-torre sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-hidra",
+      "puntaje": 1,
+      "justificacion": "Isla sin coches; el canal de Corinto queda a unos 65 km y no hay otra oferta de adrenalina verificable en el radio.",
+      "actividades": []
+    },
+    {
+      "id": "gr-zagori",
+      "puntaje": 4,
+      "justificacion": "Lonely Planet elige el Epiro como el mejor lugar de Grecia para rafting. El descenso del Voidomatis entre los puentes de Aristi y Kleidonia, al pie de la garganta de Vikos, sale a 11 km con varios operadores locales, y el Arachthos, en Tzoumerka, con tramos más movidos, queda a 54 km.",
+      "actividades": [
+        { "nombre": "Rafting en el Voidomatis (Aristi–Kleidonia)", "tipo": "rafting", "km": 11, "lat": 39.9600, "lng": 20.6600, "temporada": "todo el año (según caudal)", "url": "https://www.unlimited-adrenaline.gr/rafting-in-voidomatis-river/a/en/988" },
+        { "nombre": "Rafting en el Arachthos (puente de Plaka)", "tipo": "rafting", "km": 54, "lat": 39.4560, "lng": 21.0490, "temporada": "según caudal", "url": "https://www.visitgreece.gr/en/inspirations/rafting-in-epirus" }
+      ]
+    },
+    {
+      "id": "gr-ioannina",
+      "puntaje": 3,
+      "justificacion": "Dos ríos de rafting del Epiro en el radio: el Arachthos, desde el puente de Plaka, a 29 km, y el Voidomatis, en Zagori, a 37 km, con salidas de operadores como Unlimited Adrenaline.",
+      "actividades": [
+        { "nombre": "Rafting en el Arachthos (puente de Plaka)", "tipo": "rafting", "km": 29, "lat": 39.4560, "lng": 21.0490, "temporada": "según caudal", "url": "https://www.visitgreece.gr/en/inspirations/rafting-in-epirus" },
+        { "nombre": "Rafting en el Voidomatis (Aristi–Kleidonia)", "tipo": "rafting", "km": 37, "lat": 39.9600, "lng": 20.6600, "temporada": "todo el año (según caudal)", "url": "https://www.unlimited-adrenaline.gr/rafting-in-voidomatis-river/a/en/988" }
+      ]
+    },
+    {
+      "id": "gr-metsovo",
+      "puntaje": 3,
+      "justificacion": "El rafting del Arachthos, desde el puente de Plaka, queda a 37 km y el del Voidomatis a 49 km. El pueblo tiene además pistas de esquí propias, que no se citan por falta de web oficial en los resultados.",
+      "actividades": [
+        { "nombre": "Rafting en el Arachthos (puente de Plaka)", "tipo": "rafting", "km": 37, "lat": 39.4560, "lng": 21.0490, "temporada": "según caudal", "url": "https://www.visitgreece.gr/en/inspirations/rafting-in-epirus" },
+        { "nombre": "Rafting en el Voidomatis (Aristi–Kleidonia)", "tipo": "rafting", "km": 49, "lat": 39.9600, "lng": 20.6600, "temporada": "todo el año (según caudal)", "url": "https://www.unlimited-adrenaline.gr/rafting-in-voidomatis-river/a/en/988" }
+      ]
+    },
+    {
+      "id": "gr-salonica",
+      "puntaje": 3,
+      "justificacion": "Waterland, en Tagarades, a 14 km, es el gran parque acuático del norte de Grecia, con río salvaje, agujeros negros, multipista, embudo y columpio Tarzán. Las estaciones del Vermio quedan a más de 70 km.",
+      "actividades": [
+        { "nombre": "Waterland Thessaloniki", "tipo": "parque_acuatico", "km": 14, "lat": 40.5330, "lng": 23.0290, "temporada": "jun–sep", "url": "https://www.waterland.gr/en/attractions/" }
+      ]
+    },
+    {
+      "id": "gr-vergina",
+      "puntaje": 2,
+      "justificacion": "La estación de 3-5 Pigadia, en el Vermio, que supera los 2.000 m, queda a 33 km; como Vergina es un sitio arqueológico, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Estación de esquí 3-5 Pigadia (Vermio)", "tipo": "esqui", "km": 33, "lat": 40.6650, "lng": 22.0060, "temporada": "dic–mar", "url": "https://www.discovergreece.com/travel-ideas/best-of/8-most-popular-places-snow-ski-greece" }
+      ]
+    },
+    {
+      "id": "gr-monte-olimpo",
+      "puntaje": 2,
+      "justificacion": "La ascensión al Mytikas es senderismo de alta montaña con un tramo de trepada; la estación de Elatochori, en los montes Pieria, queda a unos 28 km, pero no salió su web oficial en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "gr-halkidiki",
+      "puntaje": 1,
+      "justificacion": "Costa de playas; Waterland queda a unos 70 km, fuera del radio, y no se encontró otra oferta de adrenalina verificable.",
+      "actividades": []
+    },
+    {
+      "id": "gr-monte-athos",
+      "puntaje": 1,
+      "justificacion": "Comunidad monástica de acceso restringido sin oferta de adrenalina verificable a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-pelion",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de esquí de Agriolefkes, sobre Hania, está dentro de la zona, pero no salió su web oficial en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "gr-santorini",
+      "puntaje": 1,
+      "justificacion": "Isla volcánica sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-mykonos-delos",
+      "puntaje": 2,
+      "justificacion": "Hay deportes acuáticos y kitesurf en playas como Kalafatis, pero no salió la web de un operador en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "gr-naxos",
+      "puntaje": 2,
+      "justificacion": "Mikri Vigla es una conocida playa de kitesurf y windsurf, pero no salió la web de un operador en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "gr-paros",
+      "puntaje": 2,
+      "justificacion": "Golden Beach y New Golden Beach son zonas de windsurf de nivel internacional, pero no salió la web de un operador en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "gr-milos",
+      "puntaje": 1,
+      "justificacion": "Isla de playas y kayak de mar sin operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-sifnos",
+      "puntaje": 1,
+      "justificacion": "Isla gastronómica sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-serifos",
+      "puntaje": 1,
+      "justificacion": "Isla tranquila sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-amorgos",
+      "puntaje": 1,
+      "justificacion": "Isla de senderismo y buceo sin operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-tinos",
+      "puntaje": 1,
+      "justificacion": "Isla de peregrinación y pueblos de mármol sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-heraklion-knossos",
+      "puntaje": 4,
+      "justificacion": "Tres parques acuáticos grandes en el radio: Watercity, en Anopolis, a 11 km, con 44 toboganes en 80.000 m²; Acqua Plus, en Hersonissos, a 20 km, con más de 50 toboganes divididos en zonas de emoción fuerte y familiares; y Star Beach, también en Hersonissos, a 22 km, con Black Hole y Kamikaze.",
+      "actividades": [
+        { "nombre": "Watercity", "tipo": "parque_acuatico", "km": 11, "lat": 35.3280, "lng": 25.2610, "temporada": "may–oct", "url": "https://watercity.gr/" },
+        { "nombre": "Acqua Plus", "tipo": "parque_acuatico", "km": 20, "lat": 35.3040, "lng": 25.3640, "temporada": "may–oct", "url": "https://acquaplus.gr/en/history/" },
+        { "nombre": "Star Beach Water Park", "tipo": "parque_acuatico", "km": 22, "lat": 35.3170, "lng": 25.3880, "temporada": "may–oct", "url": "https://www.starbeach.gr/" }
+      ]
+    },
+    {
+      "id": "gr-chania",
+      "puntaje": 3,
+      "justificacion": "El parque acuático Aqua Creta Limnoupolis, en Varypetro, a 8 km, tiene 11 toboganes, entre ellos una caída libre de 55 m, un tobogán gigante de 100 m y un Black Hole.",
+      "actividades": [
+        { "nombre": "Aqua Creta Limnoupolis", "tipo": "parque_acuatico", "km": 8, "lat": 35.4720, "lng": 23.9450, "temporada": "may–oct", "url": "https://limnoupolis.gr/" }
+      ]
+    },
+    {
+      "id": "gr-rethymno",
+      "puntaje": 2,
+      "justificacion": "El parque acuático Limnoupolis queda a 49 km y los de Heraclión a más de 60 km; en la ciudad no hay oferta de adrenalina destacada.",
+      "actividades": [
+        { "nombre": "Aqua Creta Limnoupolis", "tipo": "parque_acuatico", "km": 49, "lat": 35.4720, "lng": 23.9450, "temporada": "may–oct", "url": "https://limnoupolis.gr/" }
+      ]
+    },
+    {
+      "id": "gr-samaria",
+      "puntaje": 3,
+      "justificacion": "La garganta se recorre a pie (tope de 3). El parque acuático Limnoupolis, a las afueras de Chania, queda a 20 km de la entrada de Xyloskalo.",
+      "actividades": [
+        { "nombre": "Aqua Creta Limnoupolis", "tipo": "parque_acuatico", "km": 20, "lat": 35.4720, "lng": 23.9450, "temporada": "may–oct", "url": "https://limnoupolis.gr/" }
+      ]
+    },
+    {
+      "id": "gr-spinalonga-elounda",
+      "puntaje": 3,
+      "justificacion": "Los parques acuáticos de Hersonissos quedan en el radio: Star Beach a 32 km y Acqua Plus, con más de 50 toboganes, a 34 km; Watercity queda a 43 km.",
+      "actividades": [
+        { "nombre": "Star Beach Water Park", "tipo": "parque_acuatico", "km": 32, "lat": 35.3170, "lng": 25.3880, "temporada": "may–oct", "url": "https://www.starbeach.gr/" },
+        { "nombre": "Acqua Plus", "tipo": "parque_acuatico", "km": 34, "lat": 35.3040, "lng": 25.3640, "temporada": "may–oct", "url": "https://acquaplus.gr/en/history/" },
+        { "nombre": "Watercity", "tipo": "parque_acuatico", "km": 43, "lat": 35.3280, "lng": 25.2610, "temporada": "may–oct", "url": "https://watercity.gr/" }
+      ]
+    },
+    {
+      "id": "gr-festos",
+      "puntaje": 2,
+      "justificacion": "Watercity queda a 51 km, en el borde del radio; como Festos es un sitio arqueológico, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Watercity", "tipo": "parque_acuatico", "km": 51, "lat": 35.3280, "lng": 25.2610, "temporada": "may–oct", "url": "https://watercity.gr/" }
+      ]
+    },
+    {
+      "id": "gr-rodas",
+      "puntaje": 3,
+      "justificacion": "El Water Park de Faliraki, a 11 km, tiene toboganes kamikaze, turbo, de caída libre y de balsa, además de piscina de olas.",
+      "actividades": [
+        { "nombre": "Water Park Faliraki", "tipo": "parque_acuatico", "km": 11, "lat": 36.3475, "lng": 28.2003, "temporada": "may–oct", "url": "https://www.water-park.gr/en/photogallery/" }
+      ]
+    },
+    {
+      "id": "gr-lindos",
+      "puntaje": 3,
+      "justificacion": "El Water Park de Faliraki, con toboganes kamikaze y de caída libre, queda a 30 km.",
+      "actividades": [
+        { "nombre": "Water Park Faliraki", "tipo": "parque_acuatico", "km": 30, "lat": 36.3475, "lng": 28.2003, "temporada": "may–oct", "url": "https://www.water-park.gr/en/photogallery/" }
+      ]
+    },
+    {
+      "id": "gr-patmos",
+      "puntaje": 3,
+      "justificacion": "Kalymnos, uno de los mejores destinos de escalada deportiva del mundo, queda a 49 km en línea recta, en otra isla con conexión en ferri.",
+      "actividades": [
+        { "nombre": "Escalada deportiva en Kalymnos (Masouri)", "tipo": "otro", "km": 49, "lat": 36.9930, "lng": 26.9340, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://climbkalymnos.com/climbing/" }
+      ]
+    },
+    {
+      "id": "gr-symi",
+      "puntaje": 2,
+      "justificacion": "El Water Park de Faliraki queda a 44 km en línea recta, pero en la isla de Rodas, a un trayecto de ferri.",
+      "actividades": [
+        { "nombre": "Water Park Faliraki", "tipo": "parque_acuatico", "km": 44, "lat": 36.3475, "lng": 28.2003, "temporada": "may–oct", "url": "https://www.water-park.gr/en/photogallery/" }
+      ]
+    },
+    {
+      "id": "gr-kos",
+      "puntaje": 4,
+      "justificacion": "Kalymnos, con más de 3.400 vías de escalada deportiva y el 9a de Odyssey, queda a 34 km y un ferri corto. En la propia isla, el Lido Water Park queda a unos 11 km de la ciudad de Kos.",
+      "actividades": [
+        { "nombre": "Lido Water Park", "tipo": "parque_acuatico", "km": 11, "lat": 36.8800, "lng": 27.1700, "temporada": "may–oct", "url": "https://www.lidowaterpark.com/" },
+        { "nombre": "Escalada deportiva en Kalymnos (Masouri)", "tipo": "otro", "km": 34, "lat": 36.9930, "lng": 26.9340, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://climbkalymnos.com/climbing/" }
+      ]
+    },
+    {
+      "id": "gr-corfu",
+      "puntaje": 2,
+      "justificacion": "Aqualand Corfu, en Agios Ioannis, a unos 13 km de la ciudad, es uno de los parques acuáticos más grandes de Grecia, pero su web oficial no salió en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "gr-cefalonia",
+      "puntaje": 1,
+      "justificacion": "Isla de playas, cuevas y kayak sin operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-zante-navagio",
+      "puntaje": 2,
+      "justificacion": "La isla tiene un parque acuático (Water Village) y excursiones en lancha a Navagio, pero no salió la web oficial de ningún operador en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "gr-lefkada",
+      "puntaje": 2,
+      "justificacion": "Vasiliki es uno de los grandes spots de windsurf del Mediterráneo y hay parapente sobre las playas del oeste, pero no salió la web de un operador en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "gr-citera",
+      "puntaje": 1,
+      "justificacion": "Isla tranquila sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-skiathos",
+      "puntaje": 1,
+      "justificacion": "Isla de playas sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-skopelos",
+      "puntaje": 1,
+      "justificacion": "Isla verde de senderismo sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "gr-lesbos",
+      "puntaje": 1,
+      "justificacion": "Isla grande sin parques ni operadores de adrenalina verificables a 60 km de Mitilene.",
+      "actividades": []
+    },
+    {
+      "id": "gr-ikaria",
+      "puntaje": 1,
+      "justificacion": "Isla sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "ro-bucarest",
+      "puntaje": 3,
+      "justificacion": "Therme București, en Balotești, a 21 km, es un gran complejo acuático y termal abierto todo el año, con una laguna de casi 10.000 m² y toboganes.",
+      "actividades": [
+        { "nombre": "Therme București", "tipo": "parque_acuatico", "km": 21, "lat": 44.6146, "lng": 26.0541, "temporada": "todo el año", "url": "https://www.bucharest.ro/articles/water-parks-in-bucharest-2026-where-to-escape-the-heat-this-summer-1597" }
+      ]
+    },
+    {
+      "id": "ro-brasov",
+      "puntaje": 4,
+      "justificacion": "Poiana Brașov, la principal estación de esquí de Rumania, está a 6 km del casco viejo, con telegondola y los teleféricos Postăvarul Express, Capra Neagră y Kanzel hacia el Postăvarul.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Poiana Brașov", "tipo": "esqui", "km": 6, "lat": 45.5940, "lng": 25.5530, "temporada": "dic–mar", "url": "https://www.discoverpoiana.ro/en/cartele" }
+      ]
+    },
+    {
+      "id": "ro-sighisoara",
+      "puntaje": 1,
+      "justificacion": "Ciudadela medieval sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "ro-sibiu",
+      "puntaje": 3,
+      "justificacion": "Păltiniș, la estación de esquí más antigua de Rumania (1894), con el área moderna Arena Platoș y remontes propios, queda a 20 km.",
+      "actividades": [
+        { "nombre": "Arena Platoș Păltiniș", "tipo": "esqui", "km": 20, "lat": 45.6620, "lng": 23.9500, "temporada": "dic–mar", "url": "https://sibiucityapp.ro/en/places/p-ltini--arena" }
+      ]
+    },
+    {
+      "id": "ro-bran",
+      "puntaje": 2,
+      "justificacion": "Poiana Brașov queda a 17 km; como Bran es un castillo-museo, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Poiana Brașov", "tipo": "esqui", "km": 17, "lat": 45.5940, "lng": 25.5530, "temporada": "dic–mar", "url": "https://www.discoverpoiana.ro/en/cartele" }
+      ]
+    },
+    {
+      "id": "ro-sinaia-peles",
+      "puntaje": 2,
+      "justificacion": "Poiana Brașov queda a 26 km. Sinaia tiene su propio dominio esquiable entre Cota 1400 y Cota 2000, con la Gondola Carp, pero no salió la web oficial del operador en las búsquedas; sin ella, el tope de monumento del castillo de Peleș deja el puntaje en 2.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Poiana Brașov", "tipo": "esqui", "km": 26, "lat": 45.5940, "lng": 25.5530, "temporada": "dic–mar", "url": "https://www.discoverpoiana.ro/en/cartele" }
+      ]
+    },
+    {
+      "id": "ro-bucovina",
+      "puntaje": 2,
+      "justificacion": "Gura Humorului tiene una pista de esquí pequeña y Vatra Dornei queda en el borde del radio, pero no salió la web oficial en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "ro-maramures",
+      "puntaje": 2,
+      "justificacion": "Las estaciones de Borșa y Cavnic quedan en el radio, pero no salió su web oficial en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "ro-delta-danubio",
+      "puntaje": 1,
+      "justificacion": "Reserva de la biosfera que se recorre en barca; no hay parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "ro-biertan",
+      "puntaje": 1,
+      "justificacion": "Pueblo sajón sin parques ni operadores de adrenalina verificables a 60 km; Păltiniș queda a unos 68 km.",
+      "actividades": []
+    },
+    {
+      "id": "ro-viscri",
+      "puntaje": 1,
+      "justificacion": "Pueblo sajón sin parques ni operadores de adrenalina verificables a 60 km; Poiana Brașov queda a unos 63 km.",
+      "actividades": []
+    },
+    {
+      "id": "ro-prejmer",
+      "puntaje": 2,
+      "justificacion": "Poiana Brașov queda a 22 km; como Prejmer es una iglesia fortificada, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Poiana Brașov", "tipo": "esqui", "km": 22, "lat": 45.5940, "lng": 25.5530, "temporada": "dic–mar", "url": "https://www.discoverpoiana.ro/en/cartele" }
+      ]
+    },
+    {
+      "id": "ro-cluj-napoca",
+      "puntaje": 2,
+      "justificacion": "La estación de Băișoara y la garganta de Turda, con escalada, quedan en el radio, pero no salió la web oficial de sus operadores en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "ro-turda",
+      "puntaje": 2,
+      "justificacion": "La garganta de Turda (8 km) tiene escalada en roca, pero no salió la web de un operador en las búsquedas; la salina es una visita subterránea con barcas y noria, no de adrenalina.",
+      "actividades": []
+    },
+    {
+      "id": "ro-transfagarasan",
+      "puntaje": 2,
+      "justificacion": "Păltiniș queda a 52 km, en el borde del radio. Junto al lago Bâlea hay esquí de temporada larga y teleférico, pero no salió su web oficial en las búsquedas.",
+      "actividades": [
+        { "nombre": "Arena Platoș Păltiniș", "tipo": "esqui", "km": 52, "lat": 45.6620, "lng": 23.9500, "temporada": "dic–mar", "url": "https://sibiucityapp.ro/en/places/p-ltini--arena" }
+      ]
+    },
+    {
+      "id": "ro-castillo-corvino",
+      "puntaje": 1,
+      "justificacion": "Castillo sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "ro-alba-iulia",
+      "puntaje": 1,
+      "justificacion": "Ciudad fortificada sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "ro-retezat",
+      "puntaje": 2,
+      "justificacion": "Parque de senderismo; la estación de Straja queda en el radio, pero no salió su web oficial en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "ro-piatra-craiului",
+      "puntaje": 3,
+      "justificacion": "La cresta se recorre a pie (tope de 3). Poiana Brașov queda a 27 km.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Poiana Brașov", "tipo": "esqui", "km": 27, "lat": 45.5940, "lng": 25.5530, "temporada": "dic–mar", "url": "https://www.discoverpoiana.ro/en/cartele" }
+      ]
+    },
+    {
+      "id": "ro-apuseni",
+      "puntaje": 2,
+      "justificacion": "La estación de Arieșeni y la espeleología de la meseta de Padiș están en la zona, pero no salió la web de un operador en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "ro-oradea",
+      "puntaje": 2,
+      "justificacion": "La ciudad tiene el parque acuático Nymphaea y Băile Felix queda a 8 km, pero no salió su web oficial en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "ro-timisoara",
+      "puntaje": 1,
+      "justificacion": "Ciudad de llanura sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "ro-iasi",
+      "puntaje": 1,
+      "justificacion": "Ciudad sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "ro-garganta-bicaz",
+      "puntaje": 3,
+      "justificacion": "La vía ferrata Wild Ferenc, abierta en 2016 sobre el Suhardul Mic, junto a Lacu Roșu, a 4 km, sube 173 m con dificultad C/D; en la misma zona está la vía ferrata Astragalus, con varios itinerarios. El equipo se alquila en Lacu Roșu.",
+      "actividades": [
+        { "nombre": "Vía ferrata Wild Ferenc (Lacu Roșu)", "tipo": "via_ferrata", "km": 4, "lat": 46.7880, "lng": 25.7950, "temporada": "may–oct", "url": "https://visitharghita.com/en/places/via-ferrata-wild-ferenc?page=2" }
+      ]
+    },
+    {
+      "id": "ro-constanta-mar-negro",
+      "puntaje": 2,
+      "justificacion": "Aqua Magic, en Mamaia, a unos 7 km, es uno de los mayores parques acuáticos de Rumania, pero no salió su web oficial en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "ro-targu-jiu",
+      "puntaje": 2,
+      "justificacion": "La estación de Rânca, en la Transalpina, queda en el radio, pero no salió su web oficial en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "bg-sofia",
+      "puntaje": 2,
+      "justificacion": "El esquí del Vitosha (Aleko) está a unos 15 km, sobre la ciudad, pero no salió su web oficial en las búsquedas; Borovets queda a unos 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "bg-plovdiv",
+      "puntaje": 2,
+      "justificacion": "Pamporovo queda a 54 km, en el borde del radio; en la ciudad no hay oferta de adrenalina destacada.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Pamporovo", "tipo": "esqui", "km": 54, "lat": 41.6500, "lng": 24.6930, "temporada": "dic–mar", "url": "https://pamporovo.me/en/winter/ski-zones/pamporovo" }
+      ]
+    },
+    {
+      "id": "bg-monasterio-rila",
+      "puntaje": 2,
+      "justificacion": "Bansko queda a 36 km y Borovets a unos 25 km; como Rila es un monasterio, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Bansko", "tipo": "esqui", "km": 36, "lat": 41.8255, "lng": 23.4870, "temporada": "dic–abr", "url": "https://www.banskoski.com/en/page/prices" }
+      ]
+    },
+    {
+      "id": "bg-siete-lagos-rila",
+      "puntaje": 3,
+      "justificacion": "Los lagos se recorren a pie (tope de 3). Bansko, la mayor estación de esquí de Bulgaria, queda a 44 km.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Bansko", "tipo": "esqui", "km": 44, "lat": 41.8255, "lng": 23.4870, "temporada": "dic–abr", "url": "https://www.banskoski.com/en/page/prices" }
+      ]
+    },
+    {
+      "id": "bg-veliko-tarnovo",
+      "puntaje": 1,
+      "justificacion": "Ciudad histórica sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "bg-koprivshtitsa",
+      "puntaje": 1,
+      "justificacion": "Pueblo museo sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "bg-kazanlak",
+      "puntaje": 1,
+      "justificacion": "Valle de las Rosas sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "bg-bachkovo",
+      "puntaje": 2,
+      "justificacion": "Pamporovo queda a 35 km; como Bachkovo es un monasterio, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Pamporovo", "tipo": "esqui", "km": 35, "lat": 41.6500, "lng": 24.6930, "temporada": "dic–mar", "url": "https://pamporovo.me/en/winter/ski-zones/pamporovo" }
+      ]
+    },
+    {
+      "id": "bg-rodopes",
+      "puntaje": 4,
+      "justificacion": "Pamporovo, una de las grandes estaciones de esquí de Bulgaria, con decenas de kilómetros de pistas bajo el pico Snezhanka, queda a 10 km de Shiroka Laka; abre la temporada 2026/27 el 11 de diciembre.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Pamporovo", "tipo": "esqui", "km": 10, "lat": 41.6500, "lng": 24.6930, "temporada": "dic–mar", "url": "https://pamporovo.me/en/winter/ski-zones/pamporovo" }
+      ]
+    },
+    {
+      "id": "bg-bansko-pirin",
+      "puntaje": 4,
+      "justificacion": "Bansko, la estación de esquí más conocida de Bulgaria, sale del propio pueblo por telecabina hacia el Pirin, con temporada de diciembre a abril; en verano funcionan también remontes y atracciones de montaña.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Bansko", "tipo": "esqui", "km": 1, "lat": 41.8255, "lng": 23.4870, "temporada": "dic–abr", "url": "https://www.banskoski.com/en/page/prices" },
+        { "nombre": "Atracciones de verano de Bansko", "tipo": "otro", "km": 1, "lat": 41.8255, "lng": 23.4870, "temporada": "jun–sep", "url": "https://www.banskoski.com/en/page/summer-attractions" }
+      ]
+    },
+    {
+      "id": "bg-melnik",
+      "puntaje": 3,
+      "justificacion": "Bansko, la mayor estación de esquí del país, queda a 34 km.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Bansko", "tipo": "esqui", "km": 34, "lat": 41.8255, "lng": 23.4870, "temporada": "dic–abr", "url": "https://www.banskoski.com/en/page/prices" }
+      ]
+    },
+    {
+      "id": "bg-belogradchik",
+      "puntaje": 1,
+      "justificacion": "Formaciones rocosas y fortaleza sin operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "bg-troyan",
+      "puntaje": 1,
+      "justificacion": "Monasterio de montaña sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    },
+    {
+      "id": "bg-nesebar",
+      "puntaje": 3,
+      "justificacion": "Action Aquapark, en Sunny Beach, a 5 km, es el parque acuático más antiguo de Bulgaria, con Free Fall (casi 70 km/h), Kamikaze a 80°, Black Hole de 150 m y un water coaster que sale de una torre de 20 m.",
+      "actividades": [
+        { "nombre": "Action Aquapark", "tipo": "parque_acuatico", "km": 5, "lat": 42.7010, "lng": 27.7090, "temporada": "jun–sep", "url": "https://aquapark.bg/attractions/" }
+      ]
+    },
+    {
+      "id": "bg-sozopol",
+      "puntaje": 3,
+      "justificacion": "Action Aquapark, en Sunny Beach, con caída libre a casi 70 km/h y Kamikaze a 80°, queda a 31 km.",
+      "actividades": [
+        { "nombre": "Action Aquapark", "tipo": "parque_acuatico", "km": 31, "lat": 42.7010, "lng": 27.7090, "temporada": "jun–sep", "url": "https://aquapark.bg/attractions/" }
+      ]
+    },
+    {
+      "id": "bg-varna",
+      "puntaje": 2,
+      "justificacion": "Aquapolis, en Golden Sands, a unos 17 km, era el parque acuático de la zona, pero no salió su web oficial y un listado lo da como cerrado.",
+      "actividades": []
+    },
+    {
+      "id": "cy-pafos",
+      "puntaje": 3,
+      "justificacion": "Aphrodite Waterpark, en Geroskipou, a 4 km, es el parque acuático de Pafos, con toboganes y barco pirata; el esquí de Troodos queda a 46 km (ene–mar).",
+      "actividades": [
+        { "nombre": "Aphrodite Waterpark", "tipo": "parque_acuatico", "km": 4, "lat": 34.7450, "lng": 32.4470, "temporada": "may–oct", "url": "https://www.aphroditewaterpark.com/en/article/top-10-things-do-see-cyprus-2023" },
+        { "nombre": "Esquí en Troodos (monte Olimpo)", "tipo": "esqui", "km": 46, "lat": 34.9370, "lng": 32.8640, "temporada": "ene–mar", "url": "https://www.cyprusski.com/" }
+      ]
+    },
+    {
+      "id": "cy-petra-tou-romiou",
+      "puntaje": 3,
+      "justificacion": "Dos parques acuáticos en el radio: Aphrodite Waterpark, a 19 km, y Fasouri Watermania, a 31 km. El esquí de Troodos queda a 37 km.",
+      "actividades": [
+        { "nombre": "Aphrodite Waterpark", "tipo": "parque_acuatico", "km": 19, "lat": 34.7450, "lng": 32.4470, "temporada": "may–oct", "url": "https://www.aphroditewaterpark.com/en/article/top-10-things-do-see-cyprus-2023" },
+        { "nombre": "Fasouri Watermania", "tipo": "parque_acuatico", "km": 31, "lat": 34.6600, "lng": 32.9600, "temporada": "abr–oct", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families" },
+        { "nombre": "Esquí en Troodos (monte Olimpo)", "tipo": "esqui", "km": 37, "lat": 34.9370, "lng": 32.8640, "temporada": "ene–mar", "url": "https://www.cyprusski.com/" }
+      ]
+    },
+    {
+      "id": "cy-akamas-lara",
+      "puntaje": 3,
+      "justificacion": "La península se recorre a pie o en todoterreno (tope de 3). Aphrodite Waterpark queda a 30 km.",
+      "actividades": [
+        { "nombre": "Aphrodite Waterpark", "tipo": "parque_acuatico", "km": 30, "lat": 34.7450, "lng": 32.4470, "temporada": "may–oct", "url": "https://www.aphroditewaterpark.com/en/article/top-10-things-do-see-cyprus-2023" }
+      ]
+    },
+    {
+      "id": "cy-troodos",
+      "puntaje": 3,
+      "justificacion": "El único esquí de Chipre está en la cima del monte Olimpo, a 2 km de la plaza de Troodos: el Cyprus Ski Club opera cuatro remontes, entre ellos un telesilla en la pista Zeus, y escuela de esquí, con temporada de enero a finales de marzo.",
+      "actividades": [
+        { "nombre": "Esquí en Troodos (monte Olimpo)", "tipo": "esqui", "km": 2, "lat": 34.9370, "lng": 32.8640, "temporada": "ene–mar", "url": "https://www.cyprusski.com/" }
+      ]
+    },
+    {
+      "id": "cy-kykkos",
+      "puntaje": 2,
+      "justificacion": "El esquí de Troodos queda a 12 km; como Kykkos es un monasterio, el puntaje se limita a 2.",
+      "actividades": [
+        { "nombre": "Esquí en Troodos (monte Olimpo)", "tipo": "esqui", "km": 12, "lat": 34.9370, "lng": 32.8640, "temporada": "ene–mar", "url": "https://www.cyprusski.com/" }
+      ]
+    },
+    {
+      "id": "cy-omodos",
+      "puntaje": 3,
+      "justificacion": "El esquí de Troodos queda a 11 km y Fasouri Watermania a 25 km.",
+      "actividades": [
+        { "nombre": "Esquí en Troodos (monte Olimpo)", "tipo": "esqui", "km": 11, "lat": 34.9370, "lng": 32.8640, "temporada": "ene–mar", "url": "https://www.cyprusski.com/" },
+        { "nombre": "Fasouri Watermania", "tipo": "parque_acuatico", "km": 25, "lat": 34.6600, "lng": 32.9600, "temporada": "abr–oct", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families" }
+      ]
+    },
+    {
+      "id": "cy-limasol-kourion",
+      "puntaje": 3,
+      "justificacion": "Fasouri Watermania, el gran parque acuático de Limasol, queda a 8 km, y el esquí de Troodos a 33 km.",
+      "actividades": [
+        { "nombre": "Fasouri Watermania", "tipo": "parque_acuatico", "km": 8, "lat": 34.6600, "lng": 32.9600, "temporada": "abr–oct", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families" },
+        { "nombre": "Esquí en Troodos (monte Olimpo)", "tipo": "esqui", "km": 33, "lat": 34.9370, "lng": 32.8640, "temporada": "ene–mar", "url": "https://www.cyprusski.com/" }
+      ]
+    },
+    {
+      "id": "cy-nicosia",
+      "puntaje": 2,
+      "justificacion": "El esquí de Troodos queda a 53 km y WaterWorld a 58 km, ambos en el borde del radio; en la ciudad no hay oferta de adrenalina destacada.",
+      "actividades": [
+        { "nombre": "Esquí en Troodos (monte Olimpo)", "tipo": "esqui", "km": 53, "lat": 34.9370, "lng": 32.8640, "temporada": "ene–mar", "url": "https://www.cyprusski.com/" }
+      ]
+    },
+    {
+      "id": "cy-larnaca",
+      "puntaje": 3,
+      "justificacion": "WaterWorld, en Ayia Napa, a 31 km, es el gran parque acuático temático de Chipre. El buceo en el pecio del Zenobia, frente a la ciudad, no se cita por falta de web del operador en las búsquedas.",
+      "actividades": [
+        { "nombre": "WaterWorld Ayia Napa", "tipo": "parque_acuatico", "km": 31, "lat": 34.9870, "lng": 33.9550, "temporada": "abr–nov", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families" }
+      ]
+    },
+    {
+      "id": "cy-ayia-napa-cabo-greco",
+      "puntaje": 3,
+      "justificacion": "WaterWorld, el parque acuático temático de mitología griega, está a 7 km, abierto de abril a noviembre.",
+      "actividades": [
+        { "nombre": "WaterWorld Ayia Napa", "tipo": "parque_acuatico", "km": 7, "lat": 34.9870, "lng": 33.9550, "temporada": "abr–nov", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families" }
+      ]
+    },
+    {
+      "id": "cy-kyrenia",
+      "puntaje": 2,
+      "justificacion": "Hay vuelos en parapente biplaza desde la cordillera de Kyrenia sobre la costa, pero no salió la web de un operador en las búsquedas.",
+      "actividades": []
+    },
+    {
+      "id": "cy-famagusta-salamis",
+      "puntaje": 3,
+      "justificacion": "WaterWorld, en Ayia Napa, queda a 15 km, al otro lado de la Línea Verde (paso de Deryneia).",
+      "actividades": [
+        { "nombre": "WaterWorld Ayia Napa", "tipo": "parque_acuatico", "km": 15, "lat": 34.9870, "lng": 33.9550, "temporada": "abr–nov", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families" }
+      ]
+    },
+    {
+      "id": "cy-karpaz",
+      "puntaje": 1,
+      "justificacion": "Península natural sin parques ni operadores de adrenalina verificables a 60 km.",
+      "actividades": []
+    }
+  ],
+  "nuevos": [
+    {
+      "id": "gr-kalymnos",
+      "nombre": "Kalymnos (escalada deportiva)",
+      "pais_iso": "GR",
+      "region": "Dodecaneso",
+      "lat": 36.9930,
+      "lng": 26.9340,
+      "tipo": "otro",
+      "destino_propio": true,
+      "puntaje": 5,
+      "justificacion": "Uno de los grandes destinos de escalada deportiva del mundo: unas 3.400 vías en decenas de sectores sobre Masouri, Armeos y Myrties y en el islote de Telendos, con más de 700 vías de 7b o más y el 9a de Odyssey, encadenado por Adam Ondra en 2009. Se escala todo el año, con temporada alta en primavera y otoño. Queda a 34 km de Kos, con ferri desde Mastichari.",
+      "actividades": [
+        { "nombre": "Escalada deportiva en Kalymnos (Masouri)", "tipo": "otro", "km": 0, "lat": 36.9930, "lng": 26.9340, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://climbkalymnos.com/climbing/" }
+      ],
+      "fuentes": [
+        { "guia": "Sitio oficial", "url": "https://climbkalymnos.com/climbing/" },
+        { "guia": "Sitio oficial", "url": "https://climbkalymnos.com/routes/" }
+      ]
+    },
+    {
+      "id": "gr-canal-corinto",
+      "nombre": "Canal de Corinto (bungee)",
+      "pais_iso": "GR",
+      "region": "Peloponeso",
+      "lat": 37.9318,
+      "lng": 22.9870,
+      "tipo": "bungee",
+      "destino_propio": true,
+      "puntaje": 4,
+      "justificacion": "Zulu Bungy, el primer centro de bungee del canal, salta desde el puente sobre el corte de 6 km del istmo, a unos 79 m del agua; el turismo del Peloponeso lo presenta como uno de los mejores puntos de bungee del mundo. Queda a 30 km de Micenas y a 44 km de Nauplia, en la ruta Atenas–Peloponeso.",
+      "actividades": [
+        { "nombre": "Bungee en el canal de Corinto (Zulu Bungy)", "tipo": "bungee", "km": 0, "lat": 37.9318, "lng": 22.9870, "temporada": "temporada del operador (cierra lunes y martes)", "url": "https://visitpeloponnese.com/en/prdct/experience-one-worlds-top-spots-bungee-jumping-corinth-canal" }
+      ],
+      "fuentes": [
+        { "guia": "Turismo oficial", "url": "https://visitpeloponnese.com/en/prdct/experience-one-worlds-top-spots-bungee-jumping-corinth-canal" }
+      ]
+    },
+    {
+      "id": "gr-parnaso-esqui",
+      "nombre": "Estación de esquí del Parnaso (Kellaria y Fterolakka)",
+      "pais_iso": "GR",
+      "region": "Grecia Central",
+      "lat": 38.5480,
+      "lng": 22.6150,
+      "tipo": "esqui",
+      "destino_propio": true,
+      "puntaje": 3,
+      "justificacion": "La mayor estación de esquí de Grecia: 23 pistas, 7 itinerarios y unos 34 km esquiables entre 2.260 y 1.640 m, con cuatro pistas homologadas por la FIS, zonas fuera de pista y snowpark en Kellaria. Queda a 12 km de Delfos y a unas dos horas y media de Atenas, con Arachova como base.",
+      "actividades": [
+        { "nombre": "Estación de esquí del Parnaso", "tipo": "esqui", "km": 0, "lat": 38.5480, "lng": 22.6150, "temporada": "dic–abr", "url": "https://parnassos-ski.gr/general-information/parnassos-ski-centre/pistes/?lang=en" }
+      ],
+      "fuentes": [
+        { "guia": "Sitio oficial", "url": "https://parnassos-ski.gr/general-information/parnassos-ski-centre/pistes/?lang=en" },
+        { "guia": "Sitio oficial", "url": "https://parnassos-ski.gr/?lang=en" }
+      ]
+    }
+  ]
+}
