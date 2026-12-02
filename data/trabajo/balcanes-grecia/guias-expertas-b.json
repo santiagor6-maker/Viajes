@@ -1,0 +1,827 @@
+{
+  "agente": "guias-expertas",
+  "subregion": "balcanes-grecia",
+  "grupo": "b",
+  "ronda": 1,
+  "estado": "en curso",
+  "notas": "Grupo b: GR, CY, BG, RO. WebFetch bloqueado (lonelyplanet.com, roughguides.com, timeout.com no resuelven); todas las URL salieron tal cual en resultados de WebSearch. No cuentan foros (community.ricksteves.com, fodors.com/community), librerías ni contenido pagado de NatGeo. Varias páginas del mismo sello cuentan como una sola guía. GR: 31 búsquedas. Guías consultadas en GR: Lonely Planet, Rough Guides, Time Out, Rick Steves, Fodor's, Frommer's, Michelin (ViaMichelin «Worth the trip» = ★★★), National Geographic. No se encontraron páginas públicas de DK Eyewitness, Condé Nast (dominio bloqueado) ni Moon para Grecia. Rick Steves no tiene guía editorial del norte de Grecia (solo foros), por eso Salónica y Halcídica no lo citan. Sin ficha ViaMichelin «Worth the trip» encontrada para Olimpia, Cnosos, Monemvasía, Hidra ni el monte Athos.",
+  "candidatos": [
+    {
+      "id": "gr-atenas",
+      "nombre": "Atenas y la Acrópolis",
+      "pais_iso": "GR",
+      "region": "Ática",
+      "lat": 37.9755,
+      "lng": 23.7348,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out", "Rick Steves", "Fodor's", "Frommer's", "Michelin"],
+      "justificacion": "Top pick en todas las guías consultadas. Lonely Planet la pone en el número 1 de sus 10 mejores lugares de Grecia (historia antigua). Rough Guides dice que la Acrópolis merece su sitio en todo itinerario. Time Out abre con ella su lista de mejores lugares del país. Rick Steves la pone como primera parada (2-3 días) de su itinerario. Fodor's abre con la Acrópolis sus 29 imprescindibles de Grecia y Frommer's la incluye en sus experiencias favoritas del país y en sus 13 experiencias favoritas de Atenas. ViaMichelin marca la Acrópolis y el Partenón como «Worth the trip» (★★★).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-places-to-visit/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/travel/best-places-to-visit-in-greece" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/slideshows/817641-13-favorite-athens-experiences/" },
+        { "guia": "Michelin", "url": "https://www.viamichelin.co.uk/maps/greece/attica" }
+      ]
+    },
+    {
+      "id": "gr-delfos",
+      "nombre": "Delfos",
+      "pais_iso": "GR",
+      "region": "Grecia Central",
+      "lat": 38.4824,
+      "lng": 22.5010,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rough Guides", "Rick Steves", "Fodor's", "Time Out"],
+      "justificacion": "ViaMichelin le da «Worth the trip» (★★★) al santuario de Apolo en las laderas del Parnaso. Rough Guides lo pone primero en sus mejores lugares de Grecia y en su lista de 18 imprescindibles. Rick Steves lo incluye en su itinerario de 7 días. Fodor's lo destaca en sus 29 imprescindibles del país y Time Out entre sus 21 mejores cosas que hacer en Grecia.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/delfoi-33054-f4105dffe9ef" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/destinations/europe/greece/things-not-to-miss" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-things-to-do-in-greece" }
+      ]
+    },
+    {
+      "id": "gr-meteora",
+      "nombre": "Meteora y Kalambaka",
+      "pais_iso": "GR",
+      "region": "Tesalia",
+      "lat": 39.7217,
+      "lng": 21.6306,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rough Guides", "Lonely Planet", "Fodor's", "Time Out", "National Geographic"],
+      "justificacion": "Se fusiona con Kalambaka (3 km). ViaMichelin le da «Worth the trip» (★★★). Rough Guides lo pone en el número 3 de sus 18 imprescindibles de Grecia. Lonely Planet lo incluye en sus mejores cosas que hacer en el país. Fodor's le dedica su ficha de lugar (seis monasterios Patrimonio de la Humanidad, senderismo al atardecer). Time Out lo incluye en sus 21 mejores cosas que hacer en Grecia y National Geographic en sus 10 maravillas históricas de la Grecia continental.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/kalampaka-42200-e9443f12ab81" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/destinations/europe/greece/things-not-to-miss" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/epirus-and-thessaly/places/the-meteora" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-things-to-do-in-greece" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/greek-historic-wonders-to-see-mainland-greece" }
+      ]
+    },
+    {
+      "id": "gr-nafplio",
+      "nombre": "Nauplia (Nafplio)",
+      "pais_iso": "GR",
+      "region": "Peloponeso",
+      "lat": 37.5673,
+      "lng": 22.8015,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Lonely Planet", "Fodor's", "Frommer's", "Rough Guides", "Time Out"],
+      "justificacion": "Rick Steves la usa como base del Peloponeso en su itinerario de 10 días. Lonely Planet le dedica un artículo de sus 7 mejores cosas que hacer (fortalezas venecianas, Palamidi). Fodor's la presenta como base para Micenas y Tirinto. Frommer's la llama la ciudad más encantadora del Peloponeso. Rough Guides la considera la mejor base de la Argólida y Time Out la incluye en sus mejores lugares de Grecia.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-nafplio-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/the-peloponnese/places" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/nafplion/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/the-peloponnese/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/travel/best-places-to-visit-in-greece" }
+      ]
+    },
+    {
+      "id": "gr-micenas",
+      "nombre": "Micenas",
+      "pais_iso": "GR",
+      "region": "Peloponeso",
+      "lat": 37.7308,
+      "lng": 22.7561,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rick Steves", "Lonely Planet", "Fodor's"],
+      "justificacion": "A 21 km de Nauplia, por eso va aparte. ViaMichelin da «Worth the trip» (★★★) al sitio y a la Puerta de los Leones. Rick Steves lo pone en su itinerario de 10 días como excursión desde Nauplia. Lonely Planet y Fodor's lo recomiendan como la gran excursión desde Nauplia.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/mykines-212_00-a581f54eaed3" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-nafplio-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/the-peloponnese/places" }
+      ]
+    },
+    {
+      "id": "gr-epidauro",
+      "nombre": "Epidauro",
+      "pais_iso": "GR",
+      "region": "Peloponeso",
+      "lat": 37.5961,
+      "lng": 23.0792,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rick Steves", "Lonely Planet"],
+      "justificacion": "A 25 km de Nauplia. ViaMichelin da «Worth the trip» (★★★) al sitio y a su teatro de 12.000 plazas. Rick Steves lo incluye en su itinerario de 10 días (excursión desde Nauplia). Lonely Planet lo recomienda como excursión desde Nauplia. ★★★ Michelin + top pick en Rick Steves = 5.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/epidavros-_-c16f650fff4a" },
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/asklipieio-210_52-2838bf9059da" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-nafplio-greece" }
+      ]
+    },
+    {
+      "id": "gr-olimpia",
+      "nombre": "Olimpia",
+      "pais_iso": "GR",
+      "region": "Peloponeso",
+      "lat": 37.6383,
+      "lng": 21.6300,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Fodor's", "Rough Guides"],
+      "justificacion": "Rick Steves lo incluye en su itinerario de 12 días. Fodor's lo llama una visita obligada del Peloponeso (santuario de Zeus y museo, al menos tres horas). Rough Guides lo destaca como el santuario que acogió los Juegos durante un milenio. No se encontró ficha ViaMichelin con ★★★.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/the-peloponnese/places" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/the-peloponnese/" }
+      ]
+    },
+    {
+      "id": "gr-monemvasia",
+      "nombre": "Monemvasía",
+      "pais_iso": "GR",
+      "region": "Peloponeso",
+      "lat": 36.6872,
+      "lng": 23.0569,
+      "tipo": "pueblo",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Fodor's", "Frommer's", "Rough Guides", "National Geographic"],
+      "justificacion": "Rick Steves lo incluye en su itinerario de 12 días y en su episodio del Peloponeso. Fodor's lo pone en sus 29 imprescindibles de Grecia (pueblo-fortaleza sin coches) y en su ficha del Peloponeso. Frommer's lo destaca entre lo mejor de la Grecia bizantina y medieval. Rough Guides lo incluye en sus lugares más bonitos de Grecia y National Geographic en sus maravillas históricas de la Grecia continental.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/video/tv-show/greeces-peloponnese" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-of-byzantine--medieval-greece" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/most-beautiful-places-to-visit-in-greece" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/greek-historic-wonders-to-see-mainland-greece" }
+      ]
+    },
+    {
+      "id": "gr-mistras",
+      "nombre": "Mistrás",
+      "pais_iso": "GR",
+      "region": "Peloponeso",
+      "lat": 37.0733,
+      "lng": 22.3672,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rough Guides", "Frommer's", "Fodor's"],
+      "justificacion": "ViaMichelin le da «Worth the trip» (★★★) a la ciudad bizantina en terrazas bajo la ciudadela. Rough Guides la pone en el número 8 de sus 18 imprescindibles de Grecia. Frommer's la destaca entre lo mejor de la Grecia bizantina y Fodor's la resalta en su guía del Peloponeso.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/mystra-_-ac80cdc5b437" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/destinations/europe/greece/things-not-to-miss" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-of-byzantine--medieval-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/the-peloponnese" }
+      ]
+    },
+    {
+      "id": "gr-mani",
+      "nombre": "Península de Mani (Kardamyli y Areópoli)",
+      "pais_iso": "GR",
+      "region": "Peloponeso",
+      "lat": 36.6669,
+      "lng": 22.3836,
+      "tipo": "region",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Lonely Planet", "Rough Guides"],
+      "justificacion": "Rick Steves cierra su itinerario de 14 días con Kardamyli y la península de Mani. Lonely Planet la describe como una región salvaje con senderismo en su página de destino. Rough Guides destaca sus casas-torre y pueblos como Vathia en su guía del Peloponeso. Punto en Areópoli.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Lonely Planet", "url": "https://lonelyplanet.com/greece/the-mani" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/the-peloponnese/" }
+      ]
+    },
+    {
+      "id": "gr-hidra",
+      "nombre": "Hidra",
+      "pais_iso": "GR",
+      "region": "Islas Sarónicas",
+      "lat": 37.3497,
+      "lng": 23.4636,
+      "tipo": "isla",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Fodor's", "Frommer's", "Rough Guides", "Time Out"],
+      "justificacion": "Rick Steves la pone como segunda parada de su itinerario (5 días). Fodor's la incluye en sus 29 imprescindibles de Grecia (pueblo sin coches). Frommer's la nombra entre sus mejores islas. Rough Guides la incluye en sus 15 mejores islas y Time Out en sus 10 mejores islas griegas.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-islands" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-zagori",
+      "nombre": "Zagori y garganta de Vikos",
+      "pais_iso": "GR",
+      "region": "Epiro",
+      "lat": 39.8870,
+      "lng": 20.7480,
+      "tipo": "region",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Fodor's", "Time Out", "National Geographic", "Rough Guides", "Lonely Planet"],
+      "justificacion": "Fodor's le dedica su ficha de lugar (46 pueblos, puente de Kipi, Monodendri, Papingo). Time Out lo incluye en sus 21 mejores cosas que hacer en Grecia (ruta por carretera, paisaje cultural UNESCO). National Geographic le dedica un artículo como paraíso del senderismo. Rough Guides pone la garganta de Vikos en sus lugares más bonitos de Grecia. Lonely Planet elige el Epiro como lo mejor para rafting y senderismo en sus 10 mejores lugares del país. Punto en Monodendri.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/epirus-and-thessaly/places/zagorohoria-region" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-things-to-do-in-greece" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/hiking-in-greece-zagori" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/most-beautiful-places-to-visit-in-greece" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" }
+      ]
+    },
+    {
+      "id": "gr-ioannina",
+      "nombre": "Ioánina",
+      "pais_iso": "GR",
+      "region": "Epiro",
+      "lat": 39.6650,
+      "lng": 20.8537,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's"],
+      "justificacion": "Lonely Planet le dedica página de destino y recomienda dos o tres días (castillo Its Kale, museo de la platería, lago Pamvotis). Fodor's le dedica ficha de lugar (Kastro, barrio viejo, isla de Nissi, museo de Alí Pachá).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/destinations/greece/ioannina" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/epirus-and-thessaly/places/ioannina" }
+      ]
+    },
+    {
+      "id": "gr-metsovo",
+      "nombre": "Métsovo",
+      "pais_iso": "GR",
+      "region": "Epiro",
+      "lat": 39.7707,
+      "lng": 21.1828,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Frommer's", "Fodor's"],
+      "justificacion": "Frommer's lo recomienda como pueblo de montaña del Pindo con caminatas y el monasterio de Ayios Nikolaos. Fodor's lo lista entre los destinos principales de Epiro y Tesalia.",
+      "fuentes": [
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/regions-in-brief/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/epirus-and-thessaly" }
+      ]
+    },
+    {
+      "id": "gr-salonica",
+      "nombre": "Salónica",
+      "pais_iso": "GR",
+      "region": "Macedonia Central",
+      "lat": 40.6401,
+      "lng": 22.9444,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Frommer's"],
+      "justificacion": "Lonely Planet la llama la ciudad más animada del norte de Grecia en sus mejores cosas que hacer del norte (barrio alto, iglesias bizantinas). Fodor's incluye su escena de rebetiko en sus 29 imprescindibles de Grecia y tiene página de lo mejor de Salónica. Frommer's dice que sus iglesias bizantinas son las mejores del mundo.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-northern-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/thessaloniki-and-central-macedonia/things-to-do" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-of-byzantine--medieval-greece" }
+      ]
+    },
+    {
+      "id": "gr-monte-olimpo",
+      "nombre": "Monte Olimpo y Litójoro",
+      "pais_iso": "GR",
+      "region": "Macedonia Central",
+      "lat": 40.0870,
+      "lng": 22.4000,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Fodor's", "Lonely Planet"],
+      "justificacion": "Fodor's incluye sus senderos en sus 29 imprescindibles de Grecia. Lonely Planet lo destaca en sus mejores caminatas de Grecia (ascenso de 2-3 días con refugios) y en sus parques nacionales (el primero del país, 1938).",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-hikes-in-greece" }
+      ]
+    },
+    {
+      "id": "gr-halkidiki",
+      "nombre": "Halcídica (Kassandra y Sithonia)",
+      "pais_iso": "GR",
+      "region": "Macedonia Central",
+      "lat": 40.1500,
+      "lng": 23.7000,
+      "tipo": "costa",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet le dedica un artículo de cosas que hacer y un itinerario de 4 días (playas de Kassandra y Sithonia, cueva de Petralona). No se encontró cobertura editorial en otras guías con el cupo disponible.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-halkidiki-greece" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/halkidiki-four-day-itinerary" }
+      ]
+    },
+    {
+      "id": "gr-monte-athos",
+      "nombre": "Monte Athos",
+      "pais_iso": "GR",
+      "region": "Macedonia Central (Athos)",
+      "lat": 40.2580,
+      "lng": 24.2160,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet lo destaca en sus mejores cosas que hacer del norte de Grecia como comunidad monástica autónoma, segundo lugar santo de la ortodoxia. Acceso restringido: solo hombres con permiso (diamonitirion); las mujeres solo pueden verlo en crucero desde Ouranoupoli. Punto en Karyes.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-northern-greece" }
+      ]
+    },
+    {
+      "id": "gr-pelion",
+      "nombre": "Pelión (Makrinitsa y Tsagarada)",
+      "pais_iso": "GR",
+      "region": "Tesalia",
+      "lat": 39.4000,
+      "lng": 23.0500,
+      "tipo": "region",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Fodor's"],
+      "justificacion": "Rough Guides lo destaca en su guía de la Grecia central (bosques, fuentes, pueblos de Tsagarada, Makrinitsa y Vizitsa, tren de vía estrecha). Fodor's incluye la playa de Damouchari del Pelión en sus 29 imprescindibles de Grecia.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/the-central-mainland/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" }
+      ]
+    },
+    {
+      "id": "gr-santorini",
+      "nombre": "Santorini",
+      "pais_iso": "GR",
+      "region": "Cícladas",
+      "lat": 36.4166,
+      "lng": 25.4318,
+      "tipo": "isla",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rick Steves", "Fodor's", "Frommer's", "Rough Guides", "Time Out"],
+      "justificacion": "ViaMichelin la marca como sitio natural «Worth the trip» (★★★). Rick Steves la llama la isla griega geológicamente más interesante. Fodor's incluye sus atardeceres en sus 29 imprescindibles de Grecia. Frommer's dice que es sin duda una de las islas más espectaculares del mundo. Rough Guides destaca sus atardeceres en la caldera y Time Out la pone en sus 10 mejores islas.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/greece" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-islands" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/most-beautiful-places-to-visit-in-greece" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-mykonos-delos",
+      "nombre": "Mykonos y Delos",
+      "pais_iso": "GR",
+      "region": "Cícladas",
+      "lat": 37.4467,
+      "lng": 25.3289,
+      "tipo": "isla",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Fodor's", "Time Out", "Rough Guides", "Frommer's"],
+      "justificacion": "Delos (a 10 km) se fusiona con Mykonos. Lonely Planet la elige la mejor para vida nocturna en sus 10 mejores lugares de Grecia. Rick Steves la cuenta entre las dos islas más famosas de las Cícladas y recomienda la excursión a Delos. Fodor's incluye Delos en sus 29 imprescindibles. Time Out la abre en sus 10 mejores islas, Rough Guides la incluye en sus lugares más bonitos y Frommer's elige su playa de Agios Sostis entre sus escapadas costeras.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/most-beautiful-places-to-visit-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/coastal-area/" }
+      ]
+    },
+    {
+      "id": "gr-naxos",
+      "nombre": "Naxos",
+      "pais_iso": "GR",
+      "region": "Cícladas",
+      "lat": 37.1036,
+      "lng": 25.3766,
+      "tipo": "isla",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out", "Frommer's"],
+      "justificacion": "Lonely Planet la recomienda como una de las Cícladas más variadas (Hora, pueblos, playas) en sus mejores cosas que hacer en Grecia. Rough Guides la incluye en sus 15 mejores islas y Time Out en sus 10 mejores islas griegas. Frommer's elige la Portara de Naxos entre sus mejores escapadas costeras.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-greece" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/coastal-area/" }
+      ]
+    },
+    {
+      "id": "gr-paros",
+      "nombre": "Paros",
+      "pais_iso": "GR",
+      "region": "Cícladas",
+      "lat": 37.0853,
+      "lng": 25.1500,
+      "tipo": "isla",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Time Out", "Lonely Planet"],
+      "justificacion": "Time Out la pone en lo alto de sus mejores lugares de Grecia (2025). Lonely Planet la recomienda para buceo en su guía de qué islas griegas visitar.",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/travel/best-places-to-visit-in-greece" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-of-the-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-milos",
+      "nombre": "Milos",
+      "pais_iso": "GR",
+      "region": "Cícladas",
+      "lat": 36.7260,
+      "lng": 24.4470,
+      "tipo": "isla",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet la pone en el número 2 de sus 10 mejores lugares de Grecia (exploración submarina). Rough Guides la elige como la mejor para playas en sus 15 mejores islas. Punto en Adamas.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" }
+      ]
+    },
+    {
+      "id": "gr-sifnos",
+      "nombre": "Sifnos",
+      "pais_iso": "GR",
+      "region": "Cícladas",
+      "lat": 36.9770,
+      "lng": 24.7190,
+      "tipo": "isla",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Time Out"],
+      "justificacion": "Time Out la incluye en sus 10 mejores islas griegas por su gastronomía. Fodor's solo la cubre en foros (no cuentan).",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-serifos",
+      "nombre": "Serifos",
+      "pais_iso": "GR",
+      "region": "Cícladas",
+      "lat": 37.1500,
+      "lng": 24.4900,
+      "tipo": "isla",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet la incluye en sus 10 mejores lugares de Grecia junto a Kythnos. Rough Guides la elige como la isla para una estancia tranquila en sus 15 mejores islas.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" }
+      ]
+    },
+    {
+      "id": "gr-amorgos",
+      "nombre": "Amorgos",
+      "pais_iso": "GR",
+      "region": "Cícladas",
+      "lat": 36.8333,
+      "lng": 25.9000,
+      "tipo": "isla",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides la incluye en sus 15 mejores islas griegas (monasterio de Hozoviotissa, acantilados).",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" }
+      ]
+    },
+    {
+      "id": "gr-tinos",
+      "nombre": "Tinos",
+      "pais_iso": "GR",
+      "region": "Cícladas",
+      "lat": 37.5378,
+      "lng": 25.1617,
+      "tipo": "isla",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Frommer's", "Fodor's"],
+      "justificacion": "Frommer's la nombra entre sus mejores islas griegas. Fodor's incluye la iglesia de la Evangelistria de Tinos en sus 29 imprescindibles de Grecia.",
+      "fuentes": [
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-islands" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" }
+      ]
+    },
+    {
+      "id": "gr-heraklion-knossos",
+      "nombre": "Heraclión y Cnosos",
+      "pais_iso": "GR",
+      "region": "Creta",
+      "lat": 35.3387,
+      "lng": 25.1442,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Fodor's", "Michelin", "Rick Steves", "Lonely Planet", "Rough Guides"],
+      "justificacion": "Cnosos (5 km) se fusiona con Heraclión. Fodor's incluye el palacio minoico de Cnosos en sus 29 imprescindibles de Grecia. ViaMichelin da «Worth the trip» (★★★) al Museo Arqueológico de Heraclión. Rick Steves destaca las ruinas minoicas de Creta en su guía de islas. Lonely Planet elige Creta como lo mejor para arqueología en sus 10 mejores lugares y Rough Guides pone Creta en el número 1 de sus mejores islas (arqueología).",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Michelin", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/greece" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" }
+      ]
+    },
+    {
+      "id": "gr-chania",
+      "nombre": "Chania (La Canea)",
+      "pais_iso": "GR",
+      "region": "Creta",
+      "lat": 35.5138,
+      "lng": 24.0180,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Frommer's"],
+      "justificacion": "Lonely Planet le dedica sus 9 mejores cosas que hacer (puerto veneciano, faro, barrio de Topanas, sinagoga Etz Hayyim). Frommer's la llama una de las ciudades más bonitas de Grecia en su guía de Chania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-chania-crete" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/chania/planning-a-trip/" }
+      ]
+    },
+    {
+      "id": "gr-rethymno",
+      "nombre": "Rétimo (Rethymno)",
+      "pais_iso": "GR",
+      "region": "Creta",
+      "lat": 35.3693,
+      "lng": 24.4737,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Fodor's", "Frommer's"],
+      "justificacion": "Fodor's incluye su Fortezza veneciana en sus 12 mejores cosas que hacer en Creta. Frommer's le dedica guía y paseo a pie por el casco viejo (logia veneciana, Porta Guora, mezquita de Kara Pasha).",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/crete/experiences/news/photos/best-things-to-do-in-crete-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/rethymnon/walking-tours/" }
+      ]
+    },
+    {
+      "id": "gr-samaria",
+      "nombre": "Garganta de Samaria",
+      "pais_iso": "GR",
+      "region": "Creta",
+      "lat": 35.2967,
+      "lng": 23.9617,
+      "tipo": "parque",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Fodor's", "Rick Steves"],
+      "justificacion": "Rough Guides la pone en el número 9 de sus 18 imprescindibles de Grecia (descenso de 18 km, cerrada de noviembre a abril). Fodor's la destaca en sus 12 mejores cosas que hacer en Creta. Rick Steves la nombra entre los atractivos de Creta en su guía de islas.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://roughguides.com/destinations/europe/greece/things-not-to-miss" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/crete/experiences/news/photos/best-things-to-do-in-crete-greece" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics" }
+      ]
+    },
+    {
+      "id": "gr-spinalonga-elounda",
+      "nombre": "Spinalonga, Elounda y meseta de Lasithi",
+      "pais_iso": "GR",
+      "region": "Creta",
+      "lat": 35.2975,
+      "lng": 25.7383,
+      "tipo": "costa",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Frommer's"],
+      "justificacion": "Frommer's incluye Spinalonga en lo mejor de Grecia con niños y la meseta de Lasithi (molinos, huertos) en sus experiencias favoritas del país. Una sola guía.",
+      "fuentes": [
+        { "guia": "Frommer's", "url": "https://www.frommers.com/slideshows/833181-best-of-greece-with-kids/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/frommers-favorite-experiences" }
+      ]
+    },
+    {
+      "id": "gr-festos",
+      "nombre": "Festos",
+      "pais_iso": "GR",
+      "region": "Creta",
+      "lat": 35.0513,
+      "lng": 24.8136,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Michelin"],
+      "justificacion": "ViaMichelin le da «Worth the trip» (★★★) al palacio minoico de Festos. No se encontró top pick en otra guía, así que queda en 2.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/greece" }
+      ]
+    },
+    {
+      "id": "gr-rodas",
+      "nombre": "Rodas (ciudad medieval)",
+      "pais_iso": "GR",
+      "region": "Dodecaneso",
+      "lat": 36.4441,
+      "lng": 28.2263,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Lonely Planet", "Fodor's", "Time Out", "Rough Guides"],
+      "justificacion": "ViaMichelin da «Worth the trip» (★★★) a la isla de Rodas y al barrio de los Caballeros. Lonely Planet la elige como lo mejor para historia medieval en sus 10 mejores lugares de Grecia. Fodor's incluye su ciudad vieja en sus 29 imprescindibles. Time Out y Rough Guides la incluyen en sus mejores islas griegas.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/greece" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" }
+      ]
+    },
+    {
+      "id": "gr-lindos",
+      "nombre": "Lindos",
+      "pais_iso": "GR",
+      "region": "Dodecaneso",
+      "lat": 36.0917,
+      "lng": 28.0883,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Fodor's"],
+      "justificacion": "A 47 km de la ciudad de Rodas. Fodor's destaca la acrópolis de Lindos entre los atractivos de Rodas y el Dodecaneso.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://fodors.com/world/europe/greece/rhodes-and-the-dodecanese/things-to-do" }
+      ]
+    },
+    {
+      "id": "gr-patmos",
+      "nombre": "Patmos",
+      "pais_iso": "GR",
+      "region": "Dodecaneso",
+      "lat": 37.3089,
+      "lng": 26.5467,
+      "tipo": "isla",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rough Guides", "Fodor's"],
+      "justificacion": "ViaMichelin le da «Worth the trip» (★★★) 2026 (cueva del Apocalipsis y monasterio de San Juan). Rough Guides la elige como la isla de interés espiritual en sus 15 mejores islas. Fodor's le dedica su ficha de lugar. ★★★ Michelin + top pick en Rough Guides = 5.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/patmos-85500-69b01e63c2dd" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/rhodes-and-the-dodecanese/places/patmos" }
+      ]
+    },
+    {
+      "id": "gr-symi",
+      "nombre": "Symi",
+      "pais_iso": "GR",
+      "region": "Dodecaneso",
+      "lat": 36.6167,
+      "lng": 27.8383,
+      "tipo": "isla",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Fodor's"],
+      "justificacion": "Fodor's le dedica ficha de lugar (puerto de Yialos, Chorio neoclásico) y marca el monasterio de Panormitis como Fodor's Choice.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/rhodes-and-the-dodecanese/places/symi" }
+      ]
+    },
+    {
+      "id": "gr-kos",
+      "nombre": "Kos",
+      "pais_iso": "GR",
+      "region": "Dodecaneso",
+      "lat": 36.8930,
+      "lng": 27.2880,
+      "tipo": "isla",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Fodor's", "Frommer's"],
+      "justificacion": "Fodor's le dedica ficha de Kos ciudad (Asclepeion, Casa Romana, plátano de Hipócrates). Frommer's elige las aguas termales de Bros Therma entre sus mejores escapadas costeras.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/rhodes-and-the-dodecanese/places/kos/kos-town" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/coastal-area/" }
+      ]
+    },
+    {
+      "id": "gr-corfu",
+      "nombre": "Corfú",
+      "pais_iso": "GR",
+      "region": "Islas Jónicas",
+      "lat": 39.6243,
+      "lng": 19.9217,
+      "tipo": "isla",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Lonely Planet", "Frommer's", "Rough Guides", "Time Out"],
+      "justificacion": "ViaMichelin le da «Worth the trip» (★★★) 2026 (ciudad vieja UNESCO). Lonely Planet la elige como lo mejor para navegar en sus 10 mejores lugares de Grecia. Frommer's la recomienda como la mejor de las Jónicas para una visita corta. Rough Guides y Time Out la incluyen en sus mejores islas griegas. Punto en la ciudad de Corfú.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/_-_-035764cab0f8" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/ionian-islands/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-cefalonia",
+      "nombre": "Cefalonia",
+      "pais_iso": "GR",
+      "region": "Islas Jónicas",
+      "lat": 38.1754,
+      "lng": 20.4890,
+      "tipo": "isla",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Time Out", "Frommer's"],
+      "justificacion": "Lonely Planet la incluye en sus 12 mejores islas griegas. Time Out la incluye en sus mejores lugares de Grecia. Frommer's la recomienda para salir de lo trillado (pueblos, acantilados, playas, vino). Punto en Argostoli.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-greek-islands" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/travel/best-places-to-visit-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/kefalonia/planning-a-trip/" }
+      ]
+    },
+    {
+      "id": "gr-zante-navagio",
+      "nombre": "Zante y playa de Navagio",
+      "pais_iso": "GR",
+      "region": "Islas Jónicas",
+      "lat": 37.7900,
+      "lng": 20.7800,
+      "tipo": "isla",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Fodor's", "Time Out"],
+      "justificacion": "Rough Guides destaca la playa de Navagio en sus lugares más bonitos de Grecia y elige Zante para familias en sus mejores islas. Fodor's incluye Navagio (en barco) en sus 29 imprescindibles. Time Out la incluye en sus 10 mejores islas griegas.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/most-beautiful-places-to-visit-in-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-lefkada",
+      "nombre": "Léucade (Lefkada)",
+      "pais_iso": "GR",
+      "region": "Islas Jónicas",
+      "lat": 38.7067,
+      "lng": 20.6400,
+      "tipo": "isla",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides la elige como la mejor para deportes acuáticos en sus 15 mejores islas. La encuesta de lectores de Time Out (segunda) no cuenta como recomendación editorial.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" }
+      ]
+    },
+    {
+      "id": "gr-citera",
+      "nombre": "Citera (Kythira)",
+      "pais_iso": "GR",
+      "region": "Islas Jónicas",
+      "lat": 36.2500,
+      "lng": 22.9800,
+      "tipo": "isla",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet la incluye en sus 12 mejores islas griegas y Rough Guides en sus 15 mejores islas (fuera de las rutas habituales).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-greek-islands" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" }
+      ]
+    },
+    {
+      "id": "gr-skiathos",
+      "nombre": "Skiathos",
+      "pais_iso": "GR",
+      "region": "Espóradas",
+      "lat": 39.1630,
+      "lng": 23.4900,
+      "tipo": "isla",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Time Out", "Lonely Planet"],
+      "justificacion": "Rough Guides la incluye en sus 15 mejores islas (relax y vida nocturna). Time Out la incluye en sus 10 mejores islas griegas. Lonely Planet la recomienda para playas en su guía de qué islas visitar.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-of-the-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-skopelos",
+      "nombre": "Skopelos",
+      "pais_iso": "GR",
+      "region": "Espóradas",
+      "lat": 39.1210,
+      "lng": 23.7270,
+      "tipo": "isla",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides la elige como la isla más verde en sus 15 mejores islas griegas.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" }
+      ]
+    },
+    {
+      "id": "gr-lesbos",
+      "nombre": "Lesbos",
+      "pais_iso": "GR",
+      "region": "Egeo Septentrional",
+      "lat": 39.1047,
+      "lng": 26.5547,
+      "tipo": "isla",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet"],
+      "justificacion": "Rough Guides la elige por su variedad en sus 15 mejores islas. Lonely Planet la recomienda por comida y bebida (ouzo) en su guía de qué islas visitar. Punto en Mitilene.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-of-the-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-ikaria",
+      "nombre": "Icaria",
+      "pais_iso": "GR",
+      "region": "Egeo Septentrional",
+      "lat": 37.6000,
+      "lng": 26.1500,
+      "tipo": "isla",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet la incluye en sus 12 mejores islas griegas (una de las cinco Zonas Azules del mundo).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-greek-islands" }
+      ]
+    }
+  ]
+}

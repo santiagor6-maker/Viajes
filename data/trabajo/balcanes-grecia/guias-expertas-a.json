@@ -1,0 +1,1581 @@
+{
+  "agente": "guias-expertas",
+  "subregion": "balcanes-grecia",
+  "grupo": "a",
+  "ronda": 1,
+  "estado": "completo",
+  "notas": "Grupo a: HR (26), BA (14), RS (14), ME (12), XK (7), AL (13), MK (10) = 96 candidatos. Búsquedas usadas: 66 de 85 (HR 18, BA 9, RS 8, ME 7, XK 7, AL 11, MK 6). WebFetch bloqueado (www.lonelyplanet.com no resuelve); todas las URL salieron tal cual en resultados de WebSearch. No cuentan foros (community.ricksteves.com, fodors.com/community), librerías ni copias espejo (nonprod LP, imagizer, cdn.fodors.com, fodors.fodors.com). Las páginas de producto de bradtguides.com y los PDF de muestra de media.lonelyplanet.com solo respaldan cobertura y nunca sostienen solos un puntaje de 4 o 5. Guías no encontradas por país: HR: ViaMichelin solo mostró «Worth the trip» para Dubrovnik (murallas y monasterio dominico); hay ficha ViaMichelin de Plitvice con valoración del Guide Vert, pero sin las estrellas visibles; sin ficha ★★★ para Split. Condé Nast no se buscó por cupo. Trogir no apareció en LP, Rick Steves ni Rough Guides. BA: no hay páginas de Frommer's ni Fodor's; NatGeo solo tiene el fin de semana Sarajevo-Mostar-Konjic. RS: no hay páginas de Rick Steves, Fodor's ni Frommer's; NatGeo solo tiene una ficha vacía. ME: Frommer's no apareció; Fodor's sí tiene guía con Fodor's Choice. XK: solo Bradt, LP (fichas), NatGeo y una nota breve de Rough Guides; la página de LP de las cascadas de Mirusha solo existe en nonprod, así que Mirusha queda fuera. AL: no hay Fodor's, Rick Steves (solo foro) ni Condé Nast. MK: no hay Rick Steves, Frommer's, Fodor's ni Time Out; las páginas de Rough Guides son casi vacías. Kratovo y Tikveš no aparecieron en ninguna guía. El Michelin Guide Vert no cubre BA, RS, ME, XK, AL ni MK. Kosovo queda en 7 porque la oferta en guías es limitada.",
+  "candidatos": [
+    {
+      "id": "hr-dubrovnik",
+      "nombre": "Dubrovnik",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Sur",
+      "lat": 42.6410,
+      "lng": 18.1080,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Rough Guides", "Fodor's", "Michelin", "Frommer's"],
+      "justificacion": "Top pick en todas las guías. Lonely Planet la llama, con razón, el destino más popular de Croacia (recorrer las murallas). Rick Steves la usa como ancla sur de su itinerario y de su tour del Adriático. Rough Guides la nombra entre los mejores lugares del planeta (la «Perla del Adriático»). Fodor's la abre en sus 12 mejores experiencias del país. ViaMichelin califica las murallas y el monasterio dominico como «Worth the trip» (★★★). Frommer's le dedica una página de planificación y recomienda el kayak por las islas Elafiti, que se fusionan aquí.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/slovenia-croatia-itinerary" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/experiences/news/photos/croatias-top-12-experiences" },
+        { "guia": "Michelin", "url": "https://www.viamichelin.com/maps/tourist-attractions/croatia/_/county_of_dubrovnik_neretva/zaton-20235" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/dubrovnik/planning-a-trip/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/croatia/frommers-favorite-experiences/" }
+      ]
+    },
+    {
+      "id": "hr-plitvice",
+      "nombre": "Parque Nacional de los Lagos de Plitvice",
+      "pais_iso": "HR",
+      "region": "Lika",
+      "lat": 44.8654,
+      "lng": 15.5820,
+      "tipo": "parque",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Rough Guides", "Fodor's", "Frommer's", "National Geographic", "Time Out", "Michelin"],
+      "justificacion": "Lonely Planet lo elige como el mejor lugar de lagos y pide reservar porque la entrada tiene cupo. Rick Steves lo recorre en su episodio de TV y lo sitúa entre Zagreb y Split en su itinerario. Rough Guides lo pone primero entre sus cosas que hacer y lo llama la maravilla natural más famosa del país. Fodor's lo incluye en sus 12 mejores experiencias (16 lagos unidos por cascadas). Frommer's, National Geographic y Time Out le dedican guías propias. ViaMichelin lo describe como una de las principales atracciones de Croacia, aunque no se ve la estrella.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/video/tv-show/croatia-adriatic-delights" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/croatia/inland-croatia/plitvice-lakes-national-park/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/experiences/news/photos/croatias-top-12-experiences" },
+        { "guia": "Frommer's", "url": "https://frommers.com/destinations/plitvice-lakes-national-park" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/everything-you-should-know-about-plitvice-lakes-national-park-croatia" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/croatia/attractions/plitvice-overview" },
+        { "guia": "Michelin", "url": "https://viamichelin.pl/web/Atrakcja-Turystyczna/-_-National_park_of_the_lakes_of_Plitvice-cc5e916391fe" }
+      ]
+    },
+    {
+      "id": "hr-split",
+      "nombre": "Split y el Palacio de Diocleciano",
+      "pais_iso": "HR",
+      "region": "Dalmacia Central",
+      "lat": 43.5081,
+      "lng": 16.4402,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Rough Guides", "Fodor's"],
+      "justificacion": "Lonely Planet la recomienda para perderse en el laberinto del casco antiguo y como puerto hacia las islas. Rick Steves, que la llamaba el destino más infravalorado de Croacia, la incluye en su itinerario de 5 días. Rough Guides la presenta como la segunda ciudad del país, donde la grandeza romana convive con la vida moderna. Fodor's pone el Palacio de Diocleciano (siglo III) en sus 12 mejores experiencias. ViaMichelin lista el palacio y la catedral de San Duje, sin estrella visible.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/slovenia-croatia-itinerary" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/experiences/news/photos/croatias-top-12-experiences" },
+        { "guia": "Michelin", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/croatia/_/county_of_split_dalmatia/split-21000" }
+      ]
+    },
+    {
+      "id": "hr-hvar",
+      "nombre": "Hvar",
+      "pais_iso": "HR",
+      "region": "Dalmacia Central",
+      "lat": 43.1729,
+      "lng": 16.4413,
+      "tipo": "isla",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Rough Guides", "Rick Steves", "National Geographic"],
+      "justificacion": "Lonely Planet incluye la ciudad de Hvar en sus 16 mejores lugares (vida nocturna y famosos). Fodor's la pone en sus 12 mejores experiencias como capital de la noche y le dedica una galería propia. Rough Guides la nombra entre las islas dálmatas imprescindibles. Rick Steves la propone en su itinerario de dos semanas (Hvar o Korčula). National Geographic recomienda visitarla fuera de temporada.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/gallery/hvar-croatia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/slovenia-croatia-itinerary" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/destinations/europe/croatia/underrated-places-to-go/" }
+      ]
+    },
+    {
+      "id": "hr-zagreb",
+      "nombre": "Zagreb",
+      "pais_iso": "HR",
+      "region": "Zagreb",
+      "lat": 45.8150,
+      "lng": 15.9819,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Rough Guides", "Fodor's", "Lonely Planet"],
+      "justificacion": "Rick Steves la llama la capital infravalorada (museos de arte naíf y de las relaciones rotas, parques) y la incluye en su episodio de TV. Rough Guides la destaca como la principal parada del interior. Fodor's pone sus museos en las 12 mejores experiencias del país. Lonely Planet la incluye en su lista de 16 mejores lugares.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/croatia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/experiences/news/photos/croatias-top-12-experiences" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" }
+      ]
+    },
+    {
+      "id": "hr-rovinj",
+      "nombre": "Rovinj",
+      "pais_iso": "HR",
+      "region": "Istria",
+      "lat": 45.0812,
+      "lng": 13.6387,
+      "tipo": "pueblo",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Fodor's"],
+      "justificacion": "Lonely Planet lo llama visita obligada (fachadas pastel sobre una península). Rick Steves cierra con él su episodio de TV y le da dos noches en su itinerario y en su tour. Fodor's lo incluye en sus 12 mejores experiencias de Croacia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/video/tv-show/croatia-adriatic-delights" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/experiences/news/photos/croatias-top-12-experiences" }
+      ]
+    },
+    {
+      "id": "hr-korcula",
+      "nombre": "Korčula",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Sur",
+      "lat": 42.9606,
+      "lng": 17.1355,
+      "tipo": "isla",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Rough Guides"],
+      "justificacion": "Lonely Planet la incluye entre los imprescindibles de Croacia (murallas, torres y una catedral extraordinaria). Rick Steves la pone en su itinerario de dos semanas y en su tour Best of the Adriatic. Rough Guides la cita junto a Hvar y Brač entre las islas principales y mejor conectadas.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-10-croatian-highlights" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/tours/croatia/adriatic-tour" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-croatia/" }
+      ]
+    },
+    {
+      "id": "hr-istria-hill-towns",
+      "nombre": "Pueblos de colina de Istria (Motovun, Grožnjan, Hum)",
+      "pais_iso": "HR",
+      "region": "Istria",
+      "lat": 45.3367,
+      "lng": 13.8283,
+      "tipo": "region",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Lonely Planet", "Rough Guides"],
+      "justificacion": "Rick Steves dedica un artículo y una página a la Istria interior (Motovun con su paseo por las murallas, Grožnjan como pueblo de artistas). Lonely Planet abre en Motovun su itinerario por el interior de Istria. Rough Guides tiene ficha propia de Hum y recomienda los pueblos de colina para evitar multitudes. Punto en Motovun.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/idyllic-istria" },
+        { "guia": "Rick Steves", "url": "https://ricksteves.com/europe/croatia/istria" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-croatia-itineraries" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/istria/inland-istria/hum" }
+      ]
+    },
+    {
+      "id": "hr-zadar",
+      "nombre": "Zadar",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Norte",
+      "lat": 44.1194,
+      "lng": 15.2314,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Rough Guides"],
+      "justificacion": "Lonely Planet la elige como el mejor lugar para ver atardeceres (casco antiguo con ruinas romanas e iglesias bizantinas). Fodor's la cubre en su página de lugares de Dalmacia del Norte. Rough Guides la incluye en sus 23 mejores cosas que hacer, con consejos sobre la mejor época.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/northern-dalmatia/things-to-do/sights" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-croatia/" }
+      ]
+    },
+    {
+      "id": "hr-krka",
+      "nombre": "Parque Nacional de Krka",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Norte",
+      "lat": 43.8040,
+      "lng": 15.9620,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Fodor's", "Rough Guides"],
+      "justificacion": "Fodor's lo marca como Fodor's Choice en Dalmacia del Norte (se llega por Skradin y se sube en barco). Rough Guides lo pone entre sus imprescindibles (cascadas, lagos y bosques). Punto en Skradinski buk, a unos 10 km de Šibenik; se deja aparte por ser un parque nacional con acceso propio.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/northern-dalmatia/things-to-do/sights" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" }
+      ]
+    },
+    {
+      "id": "hr-pula",
+      "nombre": "Pula",
+      "pais_iso": "HR",
+      "region": "Istria",
+      "lat": 44.8666,
+      "lng": 13.8496,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves"],
+      "justificacion": "Lonely Planet incluye su anfiteatro romano (el sexto mayor conservado del mundo) entre los 16 mejores lugares del país. Rick Steves la describe como la gran ciudad portuaria de Istria, con ruinas que recuerdan a Roma.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/idyllic-istria" }
+      ]
+    },
+    {
+      "id": "hr-mljet",
+      "nombre": "Isla de Mljet",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Sur",
+      "lat": 42.7720,
+      "lng": 17.3700,
+      "tipo": "isla",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet la elige como el mejor lugar para desconectar. Rough Guides la recomienda como la isla más natural (parque nacional con lagos salados). Punto en el parque nacional, entre Pomena y Polače.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" }
+      ]
+    },
+    {
+      "id": "hr-sibenik",
+      "nombre": "Šibenik",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Norte",
+      "lat": 43.7350,
+      "lng": 15.8952,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "National Geographic"],
+      "justificacion": "Lonely Planet la elige como la mejor ciudad poco conocida (casco antiguo muy bien conservado y catedral de Santiago, UNESCO). National Geographic propone desde ella excursiones en ferry por las islas.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/best-things-to-do-in-croatia" }
+      ]
+    },
+    {
+      "id": "hr-vis",
+      "nombre": "Isla de Vis",
+      "pais_iso": "HR",
+      "region": "Dalmacia Central",
+      "lat": 43.0617,
+      "lng": 16.1836,
+      "tipo": "isla",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out"],
+      "justificacion": "Lonely Planet la incluye en su top 10 de Croacia (paseos en barco a calas). Rough Guides la describe como la isla más remota y tradicional. Time Out abre con la playa de Komiža su guía de adónde ir en Croacia. Como en Rough Guides y Time Out solo son menciones breves, se queda en 3.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-10-croatian-highlights" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" },
+        { "guia": "Time Out", "url": "https://timeout.com/croatia/travel/where-to-go-in-croatia" }
+      ]
+    },
+    {
+      "id": "hr-brac-bol",
+      "nombre": "Brač y la playa de Zlatni Rat (Bol)",
+      "pais_iso": "HR",
+      "region": "Dalmacia Central",
+      "lat": 43.2560,
+      "lng": 16.6550,
+      "tipo": "playa",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Fodor's", "Rough Guides"],
+      "justificacion": "Fodor's pone la playa de Zlatni Rat en sus 12 mejores experiencias de Croacia. Rough Guides cita Brač entre las islas principales y más fáciles de alcanzar en ferry.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/experiences/news/photos/croatias-top-12-experiences" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-croatia/" }
+      ]
+    },
+    {
+      "id": "hr-peljesac-ston",
+      "nombre": "Península de Pelješac (Ston y Orebić)",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Sur",
+      "lat": 42.8378,
+      "lng": 17.6967,
+      "tipo": "region",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Time Out", "Lonely Planet"],
+      "justificacion": "Time Out la propone en su lista de 43 cosas que hacer como escapada dálmata sin multitudes. Lonely Planet tiene ficha de Orebić. Punto en Ston (murallas y salinas); la península también es zona de vinos de Dingač.",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://timeout.com/croatia/things-to-do/things-to-do-in-croatia-guide" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/croatia/dalmatia/orebic" }
+      ]
+    },
+    {
+      "id": "hr-trogir",
+      "nombre": "Trogir",
+      "pais_iso": "HR",
+      "region": "Dalmacia Central",
+      "lat": 43.5170,
+      "lng": 16.2510,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Fodor's"],
+      "justificacion": "Fodor's lo muestra en su galería de Dalmacia Central como casco medieval UNESCO sobre un islote. Se buscó en LP, Rick Steves y Rough Guides sin resultado. Está a 25 km de Split.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://fodors.com/world/europe/croatia/central-dalmatia/gallery" }
+      ]
+    },
+    {
+      "id": "hr-zagorje",
+      "nombre": "Zagorje (Veliki Tabor y Trakošćan)",
+      "pais_iso": "HR",
+      "region": "Zagorje",
+      "lat": 46.1000,
+      "lng": 15.8800,
+      "tipo": "region",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet elige Zagorje como el mejor lugar para ver castillos (Veliki Tabor) entre sus 16 mejores lugares de Croacia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" }
+      ]
+    },
+    {
+      "id": "hr-varazdin",
+      "nombre": "Varaždin",
+      "pais_iso": "HR",
+      "region": "Croacia del Norte",
+      "lat": 46.3057,
+      "lng": 16.3366,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides la destaca como una ciudad barroca de postal en el interior.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" }
+      ]
+    },
+    {
+      "id": "hr-kopacki-rit",
+      "nombre": "Parque Natural Kopački Rit",
+      "pais_iso": "HR",
+      "region": "Eslavonia",
+      "lat": 45.6000,
+      "lng": 18.8500,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet lo incluye entre sus 16 mejores lugares como visita obligada para observar aves. Es el único candidato de Eslavonia; Osijek queda a 12 km.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" }
+      ]
+    },
+    {
+      "id": "hr-porec",
+      "nombre": "Poreč",
+      "pais_iso": "HR",
+      "region": "Istria",
+      "lat": 45.2270,
+      "lng": 13.5947,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Time Out"],
+      "justificacion": "Time Out le dedica una guía de 20 cosas que hacer, con la Basílica Eufrasiana (UNESCO) como pieza central.",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://www.timeout.com/croatia/things-to-do/20-great-things-to-do-in-porec" }
+      ]
+    },
+    {
+      "id": "hr-opatija",
+      "nombre": "Opatija",
+      "pais_iso": "HR",
+      "region": "Kvarner",
+      "lat": 45.3376,
+      "lng": 14.3052,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Time Out"],
+      "justificacion": "Time Out la incluye entre las tres ciudades croatas que más vale la pena visitar (balneario austrohúngaro).",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://timeout.com/croatia/things-to-do/three-brilliant-cities-to-visit-in-croatia" }
+      ]
+    },
+    {
+      "id": "hr-rijeka",
+      "nombre": "Rijeka",
+      "pais_iso": "HR",
+      "region": "Kvarner",
+      "lat": 45.3271,
+      "lng": 14.4422,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Time Out"],
+      "justificacion": "Time Out la incluye en su guía de escapadas urbanas por Croacia. Está a 11 km de Opatija; el curador puede fusionarlas.",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://timeout.com/croatia/travel/croatia-city-breaks" }
+      ]
+    },
+    {
+      "id": "hr-cres",
+      "nombre": "Isla de Cres",
+      "pais_iso": "HR",
+      "region": "Kvarner",
+      "lat": 44.9600,
+      "lng": 14.4100,
+      "tipo": "isla",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Time Out"],
+      "justificacion": "Time Out la destaca como una de las islas más grandes y menos desarrolladas de Croacia.",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://timeout.com/croatia/things-to-do/things-to-do-in-croatia-guide" }
+      ]
+    },
+    {
+      "id": "hr-lastovo",
+      "nombre": "Isla de Lastovo",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Sur",
+      "lat": 42.7500,
+      "lng": 16.8800,
+      "tipo": "isla",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Time Out"],
+      "justificacion": "Time Out la incluye en sus 43 cosas que hacer como un rincón mediterráneo remoto y poco turístico (parque natural).",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://timeout.com/croatia/things-to-do/things-to-do-in-croatia-guide" }
+      ]
+    },
+    {
+      "id": "hr-makarska",
+      "nombre": "Riviera de Makarska",
+      "pais_iso": "HR",
+      "region": "Dalmacia Central",
+      "lat": 43.2969,
+      "lng": 17.0178,
+      "tipo": "costa",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides recomienda las playas de los alrededores de Makarska, bajo el macizo de Biokovo, para huir de las multitudes.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/croatia/best-places-to-visit/" }
+      ]
+    },
+    {
+      "id": "hr-kornati",
+      "nombre": "Parque Nacional Kornati",
+      "pais_iso": "HR",
+      "region": "Dalmacia del Norte",
+      "lat": 43.8200,
+      "lng": 15.3000,
+      "tipo": "parque",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet lo menciona de pasada como un archipiélago de difícil acceso que vale la pena descubrir en barco. Es una mención menor.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-10-croatian-highlights" }
+      ]
+    },
+
+    {
+      "id": "ba-mostar",
+      "nombre": "Mostar (con Blagaj)",
+      "pais_iso": "BA",
+      "region": "Herzegovina",
+      "lat": 43.3438,
+      "lng": 17.8078,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Lonely Planet", "Rough Guides", "National Geographic"],
+      "justificacion": "Rick Steves le dedica una página, un artículo sobre el Puente Viejo y un episodio de TV, y la incluye en su tour del Adriático y en su plan de 5 días. Lonely Planet tiene ficha propia y abre su lista de cosas que hacer con el tren Mostar-Sarajevo. Rough Guides la pone entre los imprescindibles y aconseja dormir allí para evitar las multitudes. National Geographic la pone en el centro de su fin de semana perfecto en Bosnia (Stari Most). Se fusiona Blagaj, con su tekke derviche, a 12 km.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/bosnia-herzegovina/mostar" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/mostar-bridge" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/bosnia-and-hercegovina/mostar" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/bosnia-herzegovina-things-not-to-miss/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/bunkers-adventure-weekend-bosnia-herzegovina" }
+      ]
+    },
+    {
+      "id": "ba-sarajevo",
+      "nombre": "Sarajevo",
+      "pais_iso": "BA",
+      "region": "Sarajevo",
+      "lat": 43.8563,
+      "lng": 18.4131,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet", "National Geographic", "Rick Steves"],
+      "justificacion": "Rough Guides la llama una de las capitales más simpáticas de Europa y uno de los dos grandes atractivos del país. Lonely Planet abre su lista de cosas que hacer con el tren Sarajevo-Mostar. National Geographic la incluye en su fin de semana perfecto (Baščaršija y el túnel). El blog de Rick Steves (Cameron Hewitt) le dedica una categoría propia (la calle Ferhadija y las «rosas de Sarajevo»).",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/bosnia-herzegovina-things-not-to-miss/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-bosnia-hercegovina" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/bunkers-adventure-weekend-bosnia-herzegovina" },
+        { "guia": "Rick Steves", "url": "https://blog.ricksteves.com/cameron/category/bosnia-herzegovina/sarajevo" }
+      ]
+    },
+    {
+      "id": "ba-pocitelj",
+      "nombre": "Počitelj",
+      "pais_iso": "BA",
+      "region": "Herzegovina",
+      "lat": 43.1340,
+      "lng": 17.7310,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Rough Guides"],
+      "justificacion": "Rick Steves lo lista entre las excursiones desde Mostar (pueblo de colina). Rough Guides lo destaca por su ciudadela y su mezquita del siglo XV. Está a 25 km de Mostar.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/bosnia-herzegovina" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/bosnia-herzegovina-things-not-to-miss/" }
+      ]
+    },
+    {
+      "id": "ba-kravice",
+      "nombre": "Cascadas de Kravice",
+      "pais_iso": "BA",
+      "region": "Herzegovina",
+      "lat": 43.1567,
+      "lng": 17.6086,
+      "tipo": "naturaleza",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Rough Guides"],
+      "justificacion": "Rick Steves las lista entre las excursiones desde Mostar. Rough Guides las incluye en sus imprescindibles (cerca de Ljubuški). Lonely Planet las propone como excursión desde Mostar en su capítulo de muestra.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/bosnia-herzegovina" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/bosnia-herzegovina-things-not-to-miss/" },
+        { "guia": "Lonely Planet", "url": "https://media.lonelyplanet.com/shop/pdfs/europe-2-bosnia-hercegovina-preview.pdf" }
+      ]
+    },
+    {
+      "id": "ba-jajce",
+      "nombre": "Jajce",
+      "pais_iso": "BA",
+      "region": "Bosnia Central",
+      "lat": 44.3420,
+      "lng": 17.2700,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet"],
+      "justificacion": "Rough Guides tiene ficha propia y la incluye en sus imprescindibles por la cascada de 21 m en pleno pueblo. Lonely Planet la cubre como destino y la cita en su sección de cuándo ir. Bradt destaca su fortaleza medieval.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/bosnia-herzegovina/bosnia/jajce" },
+        { "guia": "Lonely Planet", "url": "https://media.lonelyplanet.com/shop/pdfs/europe-2-bosnia-hercegovina-preview.pdf" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/bosnia-herzegovina-6" }
+      ]
+    },
+    {
+      "id": "ba-una-bihac",
+      "nombre": "Bihać y Parque Nacional del Una",
+      "pais_iso": "BA",
+      "region": "Krajina",
+      "lat": 44.8169,
+      "lng": 15.8708,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet"],
+      "justificacion": "Rough Guides incluye entre sus imprescindibles el Parque Nacional del Una y el rafting en Bihać, al que dedica una ficha propia. Lonely Planet cubre Bihać y el castillo de Ostrožac sobre el valle del Una. Punto en Bihać; la cascada de Štrbački buk queda a unos 25 km.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/bosnia-herzegovina/bosnia/biha%C4%87" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-bosnia-herzegovina/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/bosnia-and-hercegovina/attractions?page=2" }
+      ]
+    },
+    {
+      "id": "ba-trebinje",
+      "nombre": "Trebinje",
+      "pais_iso": "BA",
+      "region": "Herzegovina",
+      "lat": 42.7110,
+      "lng": 18.3440,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet"],
+      "justificacion": "Rough Guides la llama, de lejos, la mejor ciudad de la República Srpska e incluye el monasterio de Tvrdoš, a 5 km, que se fusiona aquí. Lonely Planet la cubre en su guía de Bosnia y en la sección de cuándo ir. Bradt incluye un plano propio de la ciudad.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/bosnia-herzegovina-things-not-to-miss/" },
+        { "guia": "Lonely Planet", "url": "https://media.lonelyplanet.com/shop/pdfs/europe-2-bosnia-hercegovina-preview.pdf" }
+      ]
+    },
+    {
+      "id": "ba-lukomir-rakitnica",
+      "nombre": "Lukomir y cañón del Rakitnica (Bjelašnica)",
+      "pais_iso": "BA",
+      "region": "Sarajevo",
+      "lat": 43.6380,
+      "lng": 18.1910,
+      "tipo": "naturaleza",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Bradt"],
+      "justificacion": "Rough Guides incluye el cañón del Rakitnica entre sus imprescindibles. Bradt destaca en su guía Lukomir, el pueblo más alto y aislado del país. Ambos lugares son vecinos en el macizo de Bjelašnica.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-bosnia-herzegovina/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/bosnia-herzegovina-6" }
+      ]
+    },
+    {
+      "id": "ba-banja-luka",
+      "nombre": "Banja Luka",
+      "pais_iso": "BA",
+      "region": "Krajina",
+      "lat": 44.7722,
+      "lng": 17.1910,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides incluye sus mezquitas (Ferhadija) y sus mercados entre las cosas que hacer en el país.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/bosnia-herzegovina-things-not-to-miss/" }
+      ]
+    },
+    {
+      "id": "ba-visegrad",
+      "nombre": "Višegrad",
+      "pais_iso": "BA",
+      "region": "Bosnia Oriental",
+      "lat": 43.7820,
+      "lng": 19.2920,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet y Bradt, que le dedica un plano propio, cubren el puente otomano de Mehmed Paša Sokolović (UNESCO). Es cobertura de guía, no un top pick.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://media.lonelyplanet.com/shop/pdfs/europe-2-bosnia-hercegovina-preview.pdf" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/bosnia-herzegovina-6" }
+      ]
+    },
+    {
+      "id": "ba-stolac",
+      "nombre": "Stolac (necrópolis de Radimlja)",
+      "pais_iso": "BA",
+      "region": "Herzegovina",
+      "lat": 43.0840,
+      "lng": 17.9590,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves"],
+      "justificacion": "Lonely Planet tiene ficha propia; Rick Steves lo cita de pasada entre las excursiones desde Mostar. Las stećci de Radimlja (UNESCO) quedan a 3 km.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/bosnia-and-hercegovina/herzegovina/stolac" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/bosnia-herzegovina" }
+      ]
+    },
+    {
+      "id": "ba-sutjeska",
+      "nombre": "Parque Nacional Sutjeska",
+      "pais_iso": "BA",
+      "region": "Bosnia Oriental",
+      "lat": 43.3500,
+      "lng": 18.6900,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Bradt"],
+      "justificacion": "Bradt lo destaca en su guía (bosque primario de Perućica y monte Maglić). Punto en Tjentište.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/bosnia-herzegovina-6" }
+      ]
+    },
+    {
+      "id": "ba-konjic",
+      "nombre": "Konjic (búnker de Tito)",
+      "pais_iso": "BA",
+      "region": "Herzegovina",
+      "lat": 43.6510,
+      "lng": 17.9610,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["National Geographic"],
+      "justificacion": "National Geographic Traveller incluye en su fin de semana perfecto en Bosnia el búnker atómico de Tito en Konjic y el rafting por el Neretva.",
+      "fuentes": [
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/bunkers-adventure-weekend-bosnia-herzegovina" }
+      ]
+    },
+    {
+      "id": "ba-medjugorje",
+      "nombre": "Međugorje",
+      "pais_iso": "BA",
+      "region": "Herzegovina",
+      "lat": 43.1890,
+      "lng": 17.6780,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rick Steves"],
+      "justificacion": "Rick Steves lo lista como lugar de peregrinación católica entre las excursiones desde Mostar. Está a 7 km de Kravice; el curador puede fusionarlos.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/bosnia-herzegovina" }
+      ]
+    },
+
+    {
+      "id": "rs-belgrade",
+      "nombre": "Belgrado",
+      "pais_iso": "RS",
+      "region": "Belgrado",
+      "lat": 44.8125,
+      "lng": 20.4612,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out"],
+      "justificacion": "Lonely Planet la pone en el centro de su guía para primerizos (escena urbana, Museo Tesla). Rough Guides la abre en sus imprescindibles de Serbia (hedonismo urbano, Zemun). Time Out le dedica una guía completa (comida, splavovi y vida nocturna). Rick Steves, Fodor's y Frommer's no cubren Serbia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-serbia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/serbia/things-not-to-miss" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/serbia/belgrade" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/things-to-do/essential-belgrade" }
+      ]
+    },
+    {
+      "id": "rs-novi-sad",
+      "nombre": "Novi Sad (Petrovaradin y Sremski Karlovci)",
+      "pais_iso": "RS",
+      "region": "Voivodina",
+      "lat": 45.2551,
+      "lng": 19.8452,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet la destaca entre los imprescindibles de Serbia (fortaleza de Petrovaradin, festival EXIT) y recomienda dedicarle un día. Rough Guides la incluye en sus imprescindibles con ficha propia (arquitectura austrohúngara y excursión a Sremski Karlovci, a 10 km, que se fusiona aquí).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/news/discover-highlights-serbia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/serbia/northern-serbia/novi-sad-around" }
+      ]
+    },
+    {
+      "id": "rs-tara",
+      "nombre": "Parque Nacional Tara",
+      "pais_iso": "RS",
+      "region": "Serbia Occidental",
+      "lat": 43.8800,
+      "lng": 19.4500,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Bradt"],
+      "justificacion": "Rough Guides lo incluye en sus imprescindibles (senderismo, rafting en el Drina, observación de osos, monasterio de Rača). Bradt lo cubre en su guía de Serbia junto con la región de Zlatibor.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-serbia/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/serbia-6/" }
+      ]
+    },
+    {
+      "id": "rs-zlatibor",
+      "nombre": "Zlatibor (Sirogojno)",
+      "pais_iso": "RS",
+      "region": "Serbia Occidental",
+      "lat": 43.7290,
+      "lng": 19.6990,
+      "tipo": "montana",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet tiene ficha propia (museo al aire libre de Sirogojno). Bradt cubre la región de Zlatibor en su guía.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/serbia/southern-serbia/zlatibor/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/serbia-6/" }
+      ]
+    },
+    {
+      "id": "rs-studenica",
+      "nombre": "Monasterio de Studenica",
+      "pais_iso": "RS",
+      "region": "Serbia Central",
+      "lat": 43.4860,
+      "lng": 20.5310,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet lo destaca (muros de mármol blanco y frescos bizantinos, UNESCO, fundado en 1196). Bradt lo nombra entre los monasterios y fortalezas escondidos del valle del Ibar.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-serbia" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/serbia-6/" }
+      ]
+    },
+    {
+      "id": "rs-uvac",
+      "nombre": "Reserva del cañón del Uvac",
+      "pais_iso": "RS",
+      "region": "Serbia Occidental",
+      "lat": 43.3780,
+      "lng": 19.9200,
+      "tipo": "naturaleza",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet abre con él sus 15 mejores cosas que hacer en Serbia: un paseo en barco por los meandros para ver buitres leonados.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-serbia" }
+      ]
+    },
+    {
+      "id": "rs-djerdap",
+      "nombre": "Parque Nacional Đerdap (Puertas de Hierro y Golubac)",
+      "pais_iso": "RS",
+      "region": "Serbia Oriental",
+      "lat": 44.5570,
+      "lng": 22.0260,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet recomienda recorrer en bici o en barco la garganta de las Puertas de Hierro y destaca la fortaleza de Golubac (siglo XIV), a su entrada. Punto en Lepenski Vir, en el centro del parque.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/news/discover-highlights-serbia" }
+      ]
+    },
+    {
+      "id": "rs-mokra-gora",
+      "nombre": "Mokra Gora (Šargan Eight y Drvengrad)",
+      "pais_iso": "RS",
+      "region": "Serbia Occidental",
+      "lat": 43.7880,
+      "lng": 19.5070,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet destaca el tren histórico Šargan Eight y Drvengrad, el pueblo de madera de Kusturica.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-serbia" }
+      ]
+    },
+    {
+      "id": "rs-fruska-gora",
+      "nombre": "Parque Nacional Fruška Gora",
+      "pais_iso": "RS",
+      "region": "Voivodina",
+      "lat": 45.1550,
+      "lng": 19.7100,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides lo recomienda junto a Novi Sad: dieciséis monasterios ortodoxos en colinas de senderismo, la «Montaña Santa».",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/serbia/northern-serbia" }
+      ]
+    },
+    {
+      "id": "rs-subotica",
+      "nombre": "Subotica (y lago Palić)",
+      "pais_iso": "RS",
+      "region": "Voivodina",
+      "lat": 46.1003,
+      "lng": 19.6656,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides la incluye en sus imprescindibles por su arquitectura modernista (ayuntamiento, sinagoga). Palić, a 8 km, se fusiona aquí.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/serbia/things-not-to-miss" }
+      ]
+    },
+    {
+      "id": "rs-djavolja-varos",
+      "nombre": "Đavolja Varoš",
+      "pais_iso": "RS",
+      "region": "Serbia Meridional",
+      "lat": 42.9950,
+      "lng": 21.4040,
+      "tipo": "naturaleza",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides lo incluye en sus imprescindibles: más de 200 chimeneas de hadas de 2 a 15 m.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/serbia-things-not-to-miss" }
+      ]
+    },
+    {
+      "id": "rs-nis",
+      "nombre": "Niš",
+      "pais_iso": "RS",
+      "region": "Serbia Meridional",
+      "lat": 43.3209,
+      "lng": 21.8958,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet tiene ficha propia (fortaleza, Torre de las Calaveras y cuna de Constantino).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/serbia/nis" }
+      ]
+    },
+    {
+      "id": "rs-novi-pazar",
+      "nombre": "Novi Pazar (Sopoćani y Stari Ras)",
+      "pais_iso": "RS",
+      "region": "Sandžak",
+      "lat": 43.1367,
+      "lng": 20.5122,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet tiene ficha propia. Se fusionan el monasterio de Sopoćani y Stari Ras (UNESCO), a 15 km o menos.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/serbia/novi-pazar" }
+      ]
+    },
+    {
+      "id": "rs-kopaonik",
+      "nombre": "Kopaonik",
+      "pais_iso": "RS",
+      "region": "Serbia Central",
+      "lat": 43.2850,
+      "lng": 20.8100,
+      "tipo": "montana",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Bradt"],
+      "justificacion": "Bradt cubre en su guía de Serbia el parque nacional de Kopaonik, que alberga la principal estación de esquí del país.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/serbia-6/" }
+      ]
+    },
+
+    {
+      "id": "me-kotor",
+      "nombre": "Kotor y la Bahía de Kotor (con Perast)",
+      "pais_iso": "ME",
+      "region": "Bahía de Kotor",
+      "lat": 42.4247,
+      "lng": 18.7712,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Fodor's", "National Geographic"],
+      "justificacion": "Lonely Planet la incluye en sus 12 mejores lugares (UNESCO, Gospa od Škrpjela) y le dedica una lista de 11 cosas que hacer. Rick Steves la llama el tramo más dramático de la costa y le dedica varios artículos (murallas, Perast, Nuestra Señora de las Rocas). Fodor's marca la catedral de San Trifón como Fodor's Choice y lista los sitios de Kotor y Perast. National Geographic le dedica una guía de aventura por la bahía. Se fusiona Perast, a 12 km.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-montenegro" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-kotor" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/tms/montenegros-bay-of-kotor" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/montenegro/places/kotor/things-to-do/sights" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/what-to-do-montenegro-bay-of-kotor-adventure" }
+      ]
+    },
+    {
+      "id": "me-ostrog",
+      "nombre": "Monasterio de Ostrog",
+      "pais_iso": "ME",
+      "region": "Montenegro Central",
+      "lat": 42.6750,
+      "lng": 19.0290,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Fodor's", "Lonely Planet", "Rough Guides"],
+      "justificacion": "Fodor's lo marca como Fodor's Choice y lo llama el lugar más mágico de Montenegro. Lonely Planet lo incluye en sus 12 mejores lugares (encajado en un acantilado). Rough Guides lo pone en sus imprescindibles (guarda las reliquias de San Basilio).",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/montenegro/things-to-do/sights/fodors-choice" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-montenegro" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-montenegro/" }
+      ]
+    },
+    {
+      "id": "me-durmitor",
+      "nombre": "Parque Nacional Durmitor y cañón del Tara (Žabljak)",
+      "pais_iso": "ME",
+      "region": "Norte",
+      "lat": 43.1550,
+      "lng": 19.1230,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet lo incluye en sus 12 mejores lugares (UNESCO, rafting en el Tara, senderismo; Žabljak como base y estación de esquí). Rough Guides lo pone en sus imprescindibles (kayak por el cañón más grande de Europa). Punto en Žabljak.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-montenegro" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-montenegro/" }
+      ]
+    },
+    {
+      "id": "me-lake-skadar",
+      "nombre": "Parque Nacional del Lago Skadar",
+      "pais_iso": "ME",
+      "region": "Sur",
+      "lat": 42.2460,
+      "lng": 19.0920,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet lo incluye en sus 12 mejores lugares (el lago más grande de los Balcanes, para recorrer en barco o kayak). Rough Guides lo pone en sus imprescindibles como uno de los mejores lugares de Europa para observar aves. Punto en Virpazar.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-montenegro" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-montenegro/" }
+      ]
+    },
+    {
+      "id": "me-cetinje-lovcen",
+      "nombre": "Cetinje y Parque Nacional Lovćen",
+      "pais_iso": "ME",
+      "region": "Montenegro Central",
+      "lat": 42.3906,
+      "lng": 18.9142,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's"],
+      "justificacion": "Lonely Planet incluye Cetinje (antigua capital real, museos) y Lovćen entre sus 12 mejores lugares. Fodor's lista el Mausoleo de Njegoš, en Jezerski vrh, entre sus mejores sitios. Lovćen y la cueva de Lipa quedan a menos de 15 km y se fusionan aquí.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-montenegro" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/montenegro/cetinje" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/montenegro/places/podgorica/things-to-do/sights" }
+      ]
+    },
+    {
+      "id": "me-budva-sveti-stefan",
+      "nombre": "Budva y Sveti Stefan",
+      "pais_iso": "ME",
+      "region": "Costa",
+      "lat": 42.2864,
+      "lng": 18.8400,
+      "tipo": "costa",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Time Out", "Lonely Planet", "Rick Steves"],
+      "justificacion": "Time Out abre su lista de mejores lugares de Montenegro con la Riviera de Budva. Lonely Planet incluye Sveti Stefan en sus 12 mejores lugares y recomienda el casco antiguo de Budva. Rick Steves la trata con reservas (costa muy construida, Sveti Stefan cerrado al público), así que no cuenta como top pick. Sveti Stefan, a 6 km, se fusiona aquí.",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/travel/best-places-to-visit-montenegro" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-montenegro" },
+        { "guia": "Rick Steves", "url": "https://ricksteves.com/watch-read-listen/read/tms/intriguing-montenegro" }
+      ]
+    },
+    {
+      "id": "me-biogradska-gora",
+      "nombre": "Parque Nacional Biogradska Gora (Kolašin)",
+      "pais_iso": "ME",
+      "region": "Norte",
+      "lat": 42.8970,
+      "lng": 19.6020,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "National Geographic"],
+      "justificacion": "Lonely Planet lo incluye entre las mejores experiencias de las tierras altas del norte (bosque virgen y katuns, las cabañas de pastores). National Geographic lo pone en su ruta épica por Montenegro (paseo en barca por el lago Biograd).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-experiences-in-montenegros-northern-highlands" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/plan-epic-road-trip-montenegro-jewel-balkans" }
+      ]
+    },
+    {
+      "id": "me-prokletije-plav",
+      "nombre": "Prokletije y Plav",
+      "pais_iso": "ME",
+      "region": "Norte",
+      "lat": 42.5960,
+      "lng": 19.9450,
+      "tipo": "montana",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet propone, en su artículo sobre las tierras altas del norte, la caminata de 27 km de Plav a Vusanje por los Alpes Albaneses.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-experiences-in-montenegros-northern-highlands" }
+      ]
+    },
+    {
+      "id": "me-herceg-novi",
+      "nombre": "Herceg Novi",
+      "pais_iso": "ME",
+      "region": "Bahía de Kotor",
+      "lat": 42.4531,
+      "lng": 18.5375,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet recomienda su compacto casco antiguo (Stari Grad) y su paseo marítimo como base para la entrada de la bahía de Kotor.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-montenegro" }
+      ]
+    },
+    {
+      "id": "me-ulcinj",
+      "nombre": "Ulcinj",
+      "pais_iso": "ME",
+      "region": "Costa",
+      "lat": 41.9294,
+      "lng": 19.2244,
+      "tipo": "costa",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Time Out"],
+      "justificacion": "Time Out la incluye entre los mejores lugares de Montenegro (casco antiguo, la larga playa de Velika Plaža y ambiente albanés).",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://timeout.com/europe/travel/best-places-to-visit-montenegro" }
+      ]
+    },
+    {
+      "id": "me-stari-bar",
+      "nombre": "Stari Bar",
+      "pais_iso": "ME",
+      "region": "Costa",
+      "lat": 42.0930,
+      "lng": 19.1360,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet cubre Bar, con su ciudad vieja en ruinas (Stari Bar) y su olivo milenario.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/montenegro/bar" }
+      ]
+    },
+    {
+      "id": "me-podgorica",
+      "nombre": "Podgorica",
+      "pais_iso": "ME",
+      "region": "Montenegro Central",
+      "lat": 42.4410,
+      "lng": 19.2627,
+      "tipo": "ciudad",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["Fodor's"],
+      "justificacion": "Fodor's le dedica una página con solo tres sitios. Es una mención menor; sirve sobre todo como base de transporte.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/montenegro/places/podgorica/things-to-do/sights" }
+      ]
+    },
+
+    {
+      "id": "xk-prizren",
+      "nombre": "Prizren",
+      "pais_iso": "XK",
+      "region": "Prizren",
+      "lat": 42.2139,
+      "lng": 20.7397,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt", "National Geographic", "Rough Guides"],
+      "justificacion": "Es el destino número uno de Kosovo en todas las guías que lo cubren. Lonely Planet tiene ficha propia con sus atractivos (fortaleza, mezquita de Sinan Pasha, puente de piedra). Bradt destaca su conjunto otomano conservado. National Geographic la presenta como puerta de entrada a las montañas del sur en su fin de semana de aventura. Rough Guides la llama la capital cultural del país.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/kosovo/prizren/attractions" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/kosovo-4" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/weekend-southern-kosovo-europe-newest-adventure-scene" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/article/nine-things-to-know-about-kosovo" }
+      ]
+    },
+    {
+      "id": "xk-peja-rugova",
+      "nombre": "Peja, garganta de Rugova y Visoki Dečani",
+      "pais_iso": "XK",
+      "region": "Peja",
+      "lat": 42.6593,
+      "lng": 20.2887,
+      "tipo": "region",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt", "National Geographic"],
+      "justificacion": "Lonely Planet destaca el Patriarcado de Peć (UNESCO), en las afueras de la ciudad. Bradt la cubre con Rugova y Dečani, y llama al monasterio de Visoki Dečani quizá el monumento más pacífico e impresionante del país. National Geographic presenta Peja como base para los paisajes salvajes del sur (vía ferrata y senderos de Rugova). Dečani, a 13 km, y la entrada de la garganta de Rugova se fusionan aquí.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/kosovo/attractions" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/kosovo-4" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/weekend-southern-kosovo-europe-newest-adventure-scene" }
+      ]
+    },
+    {
+      "id": "xk-pristina",
+      "nombre": "Pristina (con Gračanica y el santuario de osos)",
+      "pais_iso": "XK",
+      "region": "Pristina",
+      "lat": 42.6629,
+      "lng": 21.1655,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet tiene ficha propia de la capital (mezquita de Jashar Pasha, Galería Nacional), destaca el monasterio de Gračanica (UNESCO, a 9 km) y marca como Top Choice el santuario de osos de Mramor; ambos se fusionan aquí. Rough Guides la trata junto con Prizren como base del viaje.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/kosovo/prishtina" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/bear-sanctuary/1506286" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/article/nine-things-to-know-about-kosovo" }
+      ]
+    },
+    {
+      "id": "xk-gjakova",
+      "nombre": "Gjakova",
+      "pais_iso": "XK",
+      "region": "Gjakova",
+      "lat": 42.3803,
+      "lng": 20.4308,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Bradt"],
+      "justificacion": "Bradt la cubre en su capítulo del sur de Kosovo; su bazar otomano restaurado es el más antiguo y grande del país.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/kosovo-4" }
+      ]
+    },
+    {
+      "id": "xk-novo-brdo",
+      "nombre": "Fortaleza de Novo Brdo",
+      "pais_iso": "XK",
+      "region": "Pristina",
+      "lat": 42.6150,
+      "lng": 21.4320,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Bradt"],
+      "justificacion": "Bradt destaca esta fortaleza medieval sobre una colina, antiguo gran centro minero de plata. Está a unos 23 km de Pristina.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=18674" }
+      ]
+    },
+    {
+      "id": "xk-gadime",
+      "nombre": "Cueva de mármol de Gadime",
+      "pais_iso": "XK",
+      "region": "Pristina",
+      "lat": 42.4790,
+      "lng": 21.2000,
+      "tipo": "naturaleza",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["National Geographic"],
+      "justificacion": "National Geographic le dedica un artículo sobre las cuevas de Kosovo (laberinto de estalactitas y cristales, mejor con guía). Está a unos 20 km de Pristina.",
+      "fuentes": [
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/kosovos-sleeping-beauty-caves" }
+      ]
+    },
+    {
+      "id": "xk-sharr-brezovica",
+      "nombre": "Montes Sharr (Brezovica y Prevalla)",
+      "pais_iso": "XK",
+      "region": "Prizren",
+      "lat": 42.2050,
+      "lng": 21.0040,
+      "tipo": "montana",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["National Geographic"],
+      "justificacion": "National Geographic menciona de pasada los paisajes montañosos del sur a los que se llega desde Prizren. Es una mención menor; Brezovica es la principal estación de esquí del país.",
+      "fuentes": [
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/weekend-southern-kosovo-europe-newest-adventure-scene" }
+      ]
+    },
+
+    {
+      "id": "al-butrint-ksamil",
+      "nombre": "Butrint y Ksamil",
+      "pais_iso": "AL",
+      "region": "Riviera del Sur",
+      "lat": 39.7456,
+      "lng": 20.0203,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Time Out", "National Geographic", "Lonely Planet"],
+      "justificacion": "Rough Guides destaca las ruinas aisladas del Parque Nacional de Butrint, con más de 2500 años de historia, la acrópolis y el museo. Time Out lo llama probablemente el sitio histórico más impresionante de Albania y encabeza su lista con Ksamil. National Geographic incluye el acueducto romano del lago Butrint en su ruta por la Riviera, que termina en Ksamil. Lonely Planet tiene ficha de Ksamil (playas de arena blanca), que está a 3 km y se fusiona aquí.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-albania/" },
+        { "guia": "Time Out", "url": "https://timeout.com/europe/travel/albania-best-places-to-visit" },
+        { "guia": "National Geographic", "url": "https://nationalgeographic.com/travel/article/why-the-albanian-riviera-is-the-perfect-roadtrip" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/albania/ksamil-1342636" }
+      ]
+    },
+    {
+      "id": "al-gjirokaster",
+      "nombre": "Gjirokastër",
+      "pais_iso": "AL",
+      "region": "Sur",
+      "lat": 40.0758,
+      "lng": 20.1389,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out"],
+      "justificacion": "Lonely Planet la incluye en sus 9 mejores lugares de Albania (Ciudad de Piedra, UNESCO, la mejor para tradiciones). Rough Guides tiene ficha propia y la llama una de las ciudades más atractivas del país. Time Out la recomienda por su centro, bonito aunque turístico.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-albania" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/albania/southern-albania/gjirokastra" },
+        { "guia": "Time Out", "url": "https://timeout.com/europe/travel/albania-best-places-to-visit" }
+      ]
+    },
+    {
+      "id": "al-riviera-himare",
+      "nombre": "Riviera albanesa (Himarë y Dhërmi)",
+      "pais_iso": "AL",
+      "region": "Riviera del Sur",
+      "lat": 40.1010,
+      "lng": 19.7450,
+      "tipo": "costa",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Time Out", "National Geographic"],
+      "justificacion": "Lonely Planet tiene fichas de Himarë y Dhërmi y menciona los festivales de verano de Dhërmi. Time Out incluye Himarë entre sus mejores lugares. National Geographic propone la Riviera como el viaje por carretera perfecto, de Vlorë a Ksamil. Punto en Himarë; Dhërmi queda a 12 km.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/albania/himara" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/albania/dhermi" },
+        { "guia": "Time Out", "url": "https://timeout.com/europe/travel/albania-best-places-to-visit" },
+        { "guia": "National Geographic", "url": "https://nationalgeographic.com/travel/article/why-the-albanian-riviera-is-the-perfect-roadtrip" }
+      ]
+    },
+    {
+      "id": "al-berat",
+      "nombre": "Berat",
+      "pais_iso": "AL",
+      "region": "Centro",
+      "lat": 40.7058,
+      "lng": 19.9522,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet tiene ficha propia y la presenta en su lista de cosas que hacer como ciudad de piedra UNESCO, la «ciudad de las mil ventanas». Rough Guides tiene ficha propia y destaca la ciudadela restaurada de Kalasa. Se buscó en Time Out, Fodor's, Rick Steves y Condé Nast sin encontrar páginas.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/albania/central-albania/berat" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-albania" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/albania/southern-albania/berat" }
+      ]
+    },
+    {
+      "id": "al-theth-valbona",
+      "nombre": "Alpes Albaneses: Theth y Valbona",
+      "pais_iso": "AL",
+      "region": "Norte",
+      "lat": 42.3950,
+      "lng": 19.7750,
+      "tipo": "montana",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet incluye Theth en sus 9 mejores lugares (el mejor para senderismo y aventura, por el paso de Valbona a 1795 m) y tiene ficha propia de Valbona. Rough Guides dedica una página a las montañas del norte (picos kársticos de hasta 2690 m en Valbona). Valbona está a unos 11 km y se fusiona aquí.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-albania" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/albania/valbona" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/albania/the-northern-mountains/" }
+      ]
+    },
+    {
+      "id": "al-shkoder",
+      "nombre": "Shkodër",
+      "pais_iso": "AL",
+      "region": "Norte",
+      "lat": 42.0683,
+      "lng": 19.5126,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Time Out"],
+      "justificacion": "Lonely Planet recomienda recorrerla en bici y la presenta como puerta de los Alpes. Time Out la incluye entre sus mejores lugares de Albania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/news/best-places-to-visit-in-albania" },
+        { "guia": "Time Out", "url": "https://timeout.com/europe/travel/albania-best-places-to-visit" }
+      ]
+    },
+    {
+      "id": "al-tirana",
+      "nombre": "Tirana",
+      "pais_iso": "AL",
+      "region": "Centro",
+      "lat": 41.3275,
+      "lng": 19.8187,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Time Out", "Lonely Planet"],
+      "justificacion": "Time Out la incluye entre sus mejores lugares y la puso primera en su lista de destinos asequibles de Europa para 2026. Lonely Planet la cubre en su guía para primerizos y entre sus cosas que hacer (plaza Skanderbeg).",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://timeout.com/europe/travel/albania-best-places-to-visit" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/first-time-guide-to-albania" }
+      ]
+    },
+    {
+      "id": "al-sarande",
+      "nombre": "Sarandë",
+      "pais_iso": "AL",
+      "region": "Riviera del Sur",
+      "lat": 39.8756,
+      "lng": 20.0053,
+      "tipo": "costa",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet la elige como el mejor lugar para el verano entre sus 9 mejores (restaurantes, vida nocturna, cerca de Ksamil). Está a 15 km de Ksamil y a 18 km de Butrint.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-albania" }
+      ]
+    },
+    {
+      "id": "al-korce",
+      "nombre": "Korçë",
+      "pais_iso": "AL",
+      "region": "Sudeste",
+      "lat": 40.6186,
+      "lng": 20.7808,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet la incluye en sus 9 mejores lugares por su antiguo bazar, de calles empedradas y arquitectura otomana.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-albania" }
+      ]
+    },
+    {
+      "id": "al-permet",
+      "nombre": "Përmet y el valle del Vjosa",
+      "pais_iso": "AL",
+      "region": "Sur",
+      "lat": 40.2336,
+      "lng": 20.3517,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet lo destaca por el rafting y la bici de montaña en un meandro del Vjosa.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-albania" }
+      ]
+    },
+    {
+      "id": "al-blue-eye",
+      "nombre": "Ojo Azul (Syri i Kaltër)",
+      "pais_iso": "AL",
+      "region": "Sur",
+      "lat": 39.9236,
+      "lng": 20.1925,
+      "tipo": "naturaleza",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet lo incluye en sus cosas que hacer: una poza hipnótica de agua azul profunda en la carretera de Sarandë a Gjirokastër.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-albania" }
+      ]
+    },
+    {
+      "id": "al-apollonia",
+      "nombre": "Apolonia",
+      "pais_iso": "AL",
+      "region": "Centro",
+      "lat": 40.7230,
+      "lng": 19.4720,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet describe las ruinas de esta polis griega en una colina azotada por el viento, a 12 km de Fier.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/albania/attractions" }
+      ]
+    },
+    {
+      "id": "al-kruja",
+      "nombre": "Krujë",
+      "pais_iso": "AL",
+      "region": "Centro",
+      "lat": 41.5090,
+      "lng": 19.7930,
+      "tipo": "pueblo",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Es una mención menor: el castillo de Skanderbeg y el Museo Etnográfico aparecen en las atracciones de Albania. Está a 35 km de Tirana.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/albania/attractions" }
+      ]
+    },
+
+    {
+      "id": "mk-ohrid",
+      "nombre": "Ohrid y su lago",
+      "pais_iso": "MK",
+      "region": "Sudoeste",
+      "lat": 41.1172,
+      "lng": 20.8016,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "National Geographic", "Rough Guides", "Bradt"],
+      "justificacion": "Lonely Planet la llama el destino más seductor del país y uno de los lugares más bellos de los Balcanes (iglesia de San Juan de Kaneo). National Geographic la incluye en sus 10 mejores cosas que hacer en Macedonia. Rough Guides la propone como la base que eligen la mayoría de los viajeros. Bradt le dedica un capítulo (Ohrid, Struga y la orilla del lago). Struga, a 14 km, se fusiona aquí.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/macedonia/southern-macedonia/ohrid" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-north-macedonia" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/top-10-things-to-do-in-macedonia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/macedonia" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/north-macedonia-6/" }
+      ]
+    },
+    {
+      "id": "mk-skopje",
+      "nombre": "Skopje",
+      "pais_iso": "MK",
+      "region": "Skopje",
+      "lat": 41.9981,
+      "lng": 21.4254,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "National Geographic", "Bradt"],
+      "justificacion": "Lonely Planet destaca su barrio otomano lleno de mezquitas, iglesias y museos en su guía para primerizos. National Geographic la incluye en sus 10 mejores cosas que hacer (estatua de Alejandro Magno). Bradt le dedica un capítulo propio.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-north-macedonia" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/top-10-things-to-do-in-macedonia" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/north-macedonia-6/" }
+      ]
+    },
+    {
+      "id": "mk-mavrovo",
+      "nombre": "Parque Nacional Mavrovo (y Sveti Jovan Bigorski)",
+      "pais_iso": "MK",
+      "region": "Oeste",
+      "lat": 41.6500,
+      "lng": 20.7300,
+      "tipo": "parque",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Bradt"],
+      "justificacion": "Lonely Planet tiene ficha propia: gargantas, pinares, cascadas y la mayor estación de esquí del país, y en verano el parque luce espléndido. Rough Guides destaca el monasterio de Sveti Jovan Bigorski, dentro del parque, entre los mejores de la ruta Skopje-Ohrid. Bradt le dedica capítulo (Polog y Mavrovo). Bigorski está a 11 km y se fusiona aquí.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/macedonia/western-macedonia/mavrovo-national-park" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/macedonia" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/north-macedonia-6/" }
+      ]
+    },
+    {
+      "id": "mk-bitola",
+      "nombre": "Bitola y Heraclea Lyncestis",
+      "pais_iso": "MK",
+      "region": "Pelagonia",
+      "lat": 41.0297,
+      "lng": 21.3292,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet sitúa Heraclea Lyncestis, a 1 km del centro, entre los mejores sitios arqueológicos del país. Bradt la cubre en su capítulo sobre Pelagonia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/macedonia/attractions" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/north-macedonia-6/" }
+      ]
+    },
+    {
+      "id": "mk-prespa",
+      "nombre": "Lago Prespa (isla de Golem Grad)",
+      "pais_iso": "MK",
+      "region": "Sudoeste",
+      "lat": 40.9500,
+      "lng": 21.0300,
+      "tipo": "naturaleza",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet recomienda el lago Prespa, con sus pelícanos y las ruinas de la isla de Golem Grad, como broche del viaje. Bradt le dedica un capítulo junto con Pelagonia y Pelister.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-north-macedonia" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/north-macedonia-6/" }
+      ]
+    },
+    {
+      "id": "mk-matka",
+      "nombre": "Cañón de Matka",
+      "pais_iso": "MK",
+      "region": "Skopje",
+      "lat": 41.9500,
+      "lng": 21.2970,
+      "tipo": "naturaleza",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet recomienda alquilar un kayak en el cañón y visitar sus iglesias del siglo XIV (San Andrés, 1389). Está a unos 16 km de Skopje.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-north-macedonia" }
+      ]
+    },
+    {
+      "id": "mk-pelister",
+      "nombre": "Parque Nacional Pelister",
+      "pais_iso": "MK",
+      "region": "Pelagonia",
+      "lat": 41.0000,
+      "lng": 21.2000,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Bradt"],
+      "justificacion": "Bradt lo cubre en su capítulo de Pelagonia, Prespa y Pelister (lagos glaciares y bosques de pino molika). Está a unos 11 km de Bitola; se deja aparte por ser un parque de montaña con acceso propio.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/north-macedonia-6/" }
+      ]
+    },
+    {
+      "id": "mk-galicica",
+      "nombre": "Parque Nacional Galičica (y Sveti Naum)",
+      "pais_iso": "MK",
+      "region": "Sudoeste",
+      "lat": 40.9500,
+      "lng": 20.8300,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Bradt"],
+      "justificacion": "Bradt lo cubre en su capítulo del lago Ohrid (miradores entre los lagos Ohrid y Prespa). El monasterio de Sveti Naum queda en su extremo sur. Está a 18 km de Ohrid.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/north-macedonia-6/" }
+      ]
+    },
+    {
+      "id": "mk-prilep-treskavec",
+      "nombre": "Prilep y monasterio de Treskavec",
+      "pais_iso": "MK",
+      "region": "Pelagonia",
+      "lat": 41.3464,
+      "lng": 21.5542,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet destaca el monasterio de Treskavec (siglo XIII), sobre el monte Zlato, a 6 km de Prilep.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/macedonia/attractions" }
+      ]
+    },
+    {
+      "id": "mk-kokino",
+      "nombre": "Observatorio megalítico de Kokino",
+      "pais_iso": "MK",
+      "region": "Noreste",
+      "lat": 42.2630,
+      "lng": 21.9540,
+      "tipo": "monumento",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["Bradt"],
+      "justificacion": "Es una mención menor: una ficha de una edición anterior de Bradt destaca este observatorio de la Edad del Bronce.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=56202" }
+      ]
+    }
+  ]
+}
