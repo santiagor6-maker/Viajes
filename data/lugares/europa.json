@@ -846,7 +846,7 @@
   },
   {
     "id": "al-theth-valbona",
-    "nombre": "Alpes Albaneses: Theth y Valbona",
+    "nombre": "Alpes Albaneses: Theth, Valbona y lago Koman",
     "pais_iso": "AL",
     "pais": "Albania",
     "region": "Norte",
@@ -871,16 +871,16 @@
       8,
       9
     ],
-    "dias_sugeridos": 3,
+    "dias_sugeridos": 4,
     "costo": "$",
-    "acceso": "Theth por carretera desde Shkodër (furgonetas en temporada, unas 2 h 30); Valbona por Bajram Curri (23 km), al que se llega por carretera o con el ferri del lago Komani; entre ambos, la travesía a pie de 7-9 h.",
-    "alerta": "Minas sin explotar en zonas remotas junto a la frontera con Kosovo (FCDO): no salir de los senderos; montaña remota con capacidad de rescate limitada (EE. UU.).",
+    "acceso": "Circuito clásico Shkodër–Koman–Fierzë–Valbona–Theth–Shkodër: minibús del operador desde Shkodër (sobre las 6:30-6:45, delante del hotel Rozafa) al embarcadero de Koman, ferri a Fierzë a las 9:00 y furgoneta a Valbona por Bajram Curri (23 km); al día siguiente, travesía a pie Valbona–Theth (7-9 h); vuelta de Theth a Shkodër en furgoneta por carretera (unas 2 h 30). Con coche, se puede subir al ferri (se cobra por m², con reserva en línea) o hacer el circuito sin él.",
+    "alerta": "Reservar el ferri y el minibús en julio y agosto. El horario del ferri puede cambiar por el tiempo o el nivel del agua del embalse: confirmarlo con el operador. Minas sin explotar en zonas remotas junto a la frontera con Kosovo (FCDO): no salir de los senderos. Montaña remota con capacidad de rescate limitada (EE. UU.).",
     "platos": [
       "Flija",
       "Queso de montaña",
       "Raki"
     ],
-    "por_que": "Valles glaciares de los Alpes Albaneses bajo el Jezerca (2694 m), unidos por el paso de Valbona: la travesía a pie de un valle a otro lleva unos 17 km y 7-9 horas, y Lonely Planet elige Theth como el mejor lugar de Albania para senderismo y aventura. En Theth están la cascada de Grunas, el Ojo Azul de Kaprre y la torre de encierro del Kanun, y las casas de huéspedes sirven flija y queso propios. Junto a la frontera con Kosovo quedan minas en zonas remotas: no hay que salir de los senderos.",
+    "por_que": "Valles glaciares de los Alpes Albaneses bajo el Jezerca (2694 m), unidos por el paso de Valbona: la travesía a pie de un valle a otro lleva unos 17 km y 7-9 horas, y Lonely Planet elige Theth como el mejor lugar de Albania para senderismo y aventura. La forma clásica de llegar es el ferry de Koman a Fierzë, unas dos horas y media por un embalse encajado entre paredes de roca, que permite hacer el circuito Shkodër–Koman–Valbona–Theth. En Theth están la cascada de Grunas, el Ojo Azul de Kaprre y la torre de encierro del Kanun, y las casas de huéspedes sirven flija y queso propios. Junto a la frontera con Kosovo quedan minas en zonas remotas: no hay que salir de los senderos.",
     "fuentes": [
       {
         "guia": "Lonely Planet",
@@ -921,6 +921,26 @@
       {
         "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)",
         "url": "https://akt.gov.al/en/tourist_areas/valbone-valley/"
+      },
+      {
+        "guia": "Ferry Berisha (operador, horarios y precios Koman–Fierzë)",
+        "url": "https://komanilakeferry.com/timetables-and-prices/"
+      },
+      {
+        "guia": "Ferry Berisha (operador, minibús Shkodër–Koman y transporte del norte)",
+        "url": "https://komanilakeferry.com/public-transport-north-albania/"
+      },
+      {
+        "guia": "Departamento de Estado EE. UU. (Albania)",
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/albania.html"
+      },
+      {
+        "guia": "Agjencia Kombëtare e Turizmit (turismo oficial de Albania)",
+        "url": "https://akt.gov.al/en/attractions/lumi-i-shales/"
+      },
+      {
+        "guia": "Bradt Guides",
+        "url": "https://www.bradtguides.com/destinations/europe/albania/"
       }
     ],
     "adrenalina_cerca": [
@@ -44549,6 +44569,105 @@
     "investigado_en": "2026-12-02"
   },
   {
+    "id": "gr-samaria",
+    "nombre": "Garganta de Samaria",
+    "pais_iso": "GR",
+    "pais": "Grecia",
+    "region": "Creta",
+    "lat": 35.2967,
+    "lng": 23.9617,
+    "categorias": [
+      "naturaleza"
+    ],
+    "puntajes": {
+      "guias": 5,
+      "cultura": 1,
+      "naturaleza": 5,
+      "gastronomia": 2,
+      "adrenalina": 3,
+      "logistica": 3
+    },
+    "global": 4.7,
+    "nivel": "imprescindible",
+    "mejor_epoca": [
+      5,
+      6,
+      9,
+      10
+    ],
+    "dias_sugeridos": 1,
+    "costo": "$$",
+    "acceso": "Bus KTEL o tour desde Chania a Xyloskalo (unos 45 km); descenso de unos 16 km hasta Agia Roumeli, sin carretera: barco a Sfakia (Hora Sfakion) o Sougia y bus de vuelta; entrada con billete en línea del organismo de áreas protegidas (NECCA).",
+    "alerta": "Cierra días sueltos por riesgo alto de incendio, calor extremo o tormenta; rescates frecuentes por golpes de calor y caídas; calzado de montaña y salir temprano.",
+    "platos": [
+      "Sfakiani pita con miel",
+      "Cordero de Sfakiá"
+    ],
+    "por_que": "Garganta de los Montes Blancos de Creta, en parque nacional: se baja de Xyloskalo (1250 m) hasta la playa de Agia Roumeli, sin carretera, en 16 km y 6-7 horas, pasando por el pueblo abandonado de Samaria. Se vuelve en barco y se repone fuerzas con sfakiani pita con miel. Abre de mayo a octubre y cierra los días de riesgo alto de incendio o calor extremo; hacen falta calzado de montaña y salir temprano.",
+    "fuentes": [
+      {
+        "guia": "Rough Guides",
+        "url": "https://roughguides.com/destinations/europe/greece/things-not-to-miss"
+      },
+      {
+        "guia": "Fodor's",
+        "url": "https://www.fodors.com/world/europe/greece/crete/experiences/news/photos/best-things-to-do-in-crete-greece"
+      },
+      {
+        "guia": "Rick Steves",
+        "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics"
+      },
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/samaria-gorge/1026663"
+      },
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/planning-hike-samaria-gorge-crete-greece"
+      },
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-hikes-in-crete"
+      },
+      {
+        "guia": "Rick Steves",
+        "url": "https://www.ricksteves.com/watch-read-listen/read/articles/samaria-gorge"
+      },
+      {
+        "guia": "National Geographic",
+        "url": "https://www.nationalgeographic.com/travel/article/hiking-crete-monasteries-mountains"
+      },
+      {
+        "guia": "NECCA (billetes oficiales de Samaria)",
+        "url": "https://samaria-tickets.necca.gov.gr/"
+      },
+      {
+        "guia": "FCDO Reino Unido (incendios y rescate)",
+        "url": "https://www.gov.uk/foreign-travel-advice/greece/natural-disasters"
+      },
+      {
+        "guia": "Visit Greece (Organización Nacional de Turismo de Grecia)",
+        "url": "https://www.visitgreece.gr/en/experiences/nature/gorges/samaria-gorge"
+      },
+      {
+        "guia": "AllTrails",
+        "url": "https://www.alltrails.com/parks/greece/crete/samaria-gorge-national-park"
+      }
+    ],
+    "adrenalina_cerca": [
+      {
+        "nombre": "Aqua Creta Limnoupolis",
+        "tipo": "parque_acuatico",
+        "km": 20,
+        "lat": 35.472,
+        "lng": 23.945,
+        "temporada": "may–oct",
+        "url": "https://limnoupolis.gr/"
+      }
+    ],
+    "investigado_en": "2026-12-02"
+  },
+  {
     "id": "gr-zagori",
     "nombre": "Zagori y garganta de Vikos",
     "pais_iso": "GR",
@@ -45190,85 +45309,6 @@
     "investigado_en": "2026-12-02"
   },
   {
-    "id": "gr-samaria",
-    "nombre": "Garganta de Samaria",
-    "pais_iso": "GR",
-    "pais": "Grecia",
-    "region": "Creta",
-    "lat": 35.2967,
-    "lng": 23.9617,
-    "categorias": [
-      "naturaleza"
-    ],
-    "puntajes": {
-      "guias": 4,
-      "cultura": 1,
-      "naturaleza": 5,
-      "gastronomia": 2,
-      "adrenalina": 3,
-      "logistica": 3
-    },
-    "global": 4.3,
-    "nivel": "imprescindible",
-    "mejor_epoca": [
-      5,
-      6,
-      9,
-      10
-    ],
-    "dias_sugeridos": 1,
-    "costo": "$$",
-    "acceso": "Bus KTEL o tour desde Chania a Xyloskalo (unos 45 km); descenso de unos 16 km hasta Agia Roumeli, sin carretera: barco a Sfakia (Hora Sfakion) o Sougia y bus de vuelta; entrada con billete en línea del organismo de áreas protegidas (NECCA).",
-    "alerta": "Cierra días sueltos por riesgo alto de incendio, calor extremo o tormenta; rescates frecuentes por golpes de calor y caídas; calzado de montaña y salir temprano.",
-    "platos": [
-      "Sfakiani pita con miel",
-      "Cordero de Sfakiá"
-    ],
-    "por_que": "Garganta de los Montes Blancos de Creta, en parque nacional: se baja de Xyloskalo (1250 m) hasta la playa de Agia Roumeli, sin carretera, en 16 km y 6-7 horas, pasando por el pueblo abandonado de Samaria. Se vuelve en barco y se repone fuerzas con sfakiani pita con miel. Abre de mayo a octubre y cierra los días de riesgo alto de incendio o calor extremo; hacen falta calzado de montaña y salir temprano.",
-    "fuentes": [
-      {
-        "guia": "Rough Guides",
-        "url": "https://roughguides.com/destinations/europe/greece/things-not-to-miss"
-      },
-      {
-        "guia": "Fodor's",
-        "url": "https://www.fodors.com/world/europe/greece/crete/experiences/news/photos/best-things-to-do-in-crete-greece"
-      },
-      {
-        "guia": "Rick Steves",
-        "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics"
-      },
-      {
-        "guia": "NECCA (billetes oficiales de Samaria)",
-        "url": "https://samaria-tickets.necca.gov.gr/"
-      },
-      {
-        "guia": "FCDO Reino Unido (incendios y rescate)",
-        "url": "https://www.gov.uk/foreign-travel-advice/greece/natural-disasters"
-      },
-      {
-        "guia": "Visit Greece (Organización Nacional de Turismo de Grecia)",
-        "url": "https://www.visitgreece.gr/en/experiences/nature/gorges/samaria-gorge"
-      },
-      {
-        "guia": "AllTrails",
-        "url": "https://www.alltrails.com/parks/greece/crete/samaria-gorge-national-park"
-      }
-    ],
-    "adrenalina_cerca": [
-      {
-        "nombre": "Aqua Creta Limnoupolis",
-        "tipo": "parque_acuatico",
-        "km": 20,
-        "lat": 35.472,
-        "lng": 23.945,
-        "temporada": "may–oct",
-        "url": "https://limnoupolis.gr/"
-      }
-    ],
-    "investigado_en": "2026-12-02"
-  },
-  {
     "id": "gr-monemvasia",
     "nombre": "Monemvasía",
     "pais_iso": "GR",
@@ -45413,6 +45453,140 @@
         "lng": 26.934,
         "temporada": "todo el año (mejor primavera y otoño)",
         "url": "https://climbkalymnos.com/climbing/"
+      }
+    ],
+    "investigado_en": "2026-12-02"
+  },
+  {
+    "id": "gr-sounion",
+    "nombre": "Cabo Sunión y templo de Poseidón",
+    "pais_iso": "GR",
+    "pais": "Grecia",
+    "region": "Ática",
+    "lat": 37.6503,
+    "lng": 24.0244,
+    "categorias": [
+      "cultura"
+    ],
+    "puntajes": {
+      "guias": 4,
+      "cultura": 4,
+      "naturaleza": 3,
+      "gastronomia": 0,
+      "adrenalina": 2,
+      "logistica": 4
+    },
+    "sin_evaluar": [
+      "gastronomia"
+    ],
+    "global": 4,
+    "nivel": "imprescindible",
+    "mejor_epoca": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "dias_sugeridos": 1,
+    "costo": "$$",
+    "acceso": "Bus KTEL Ática de la línea de la costa (paralía) desde la calle Mavromateon, junto al Pedion tou Areos (cerca de la estación Victoria), unas 2 h por Vouliagmeni, Varkiza y Anávyssos; en coche, unos 70 km por la costa (1 h 15 sin tráfico). Muchas excursiones organizadas salen de Atenas por la tarde para el atardecer. Entradas en taquilla o en la tienda en línea Hellenic Heritage.",
+    "alerta": "Comprobar en ktelattikis.gr la hora del último bus de vuelta, porque al ponerse el sol puede no quedar ninguno, sobre todo en invierno. Promontorio sin sombra: agua y sombrero en verano. Riesgo de incendios forestales de abril a octubre (FCDO).",
+    "platos": [],
+    "por_que": "El templo de Poseidón, del siglo V a. C., corona un promontorio sobre el Egeo en el extremo sur del Ática, y a unos 400 m quedan los restos del santuario de Atenea Suniada. Es la excursión clásica del atardecer desde Atenas, a unos 70 km por la costa, y alrededor se extiende el Parque Nacional de Sunión, con pinares y una ruta circular a pie. El sitio cierra a la puesta de sol: conviene mirar antes la hora del último bus KTEL de vuelta.",
+    "fuentes": [
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/greece/attractions/temple-of-poseidon/a/poi-sig/1289777/359417"
+      },
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/greece/around-athens/attractions/temple-of-poseidon/a/poi-sig/1289777/1324715"
+      },
+      {
+        "guia": "Frommer's",
+        "url": "https://www.frommers.com/destinations/athens/attractions/temple-of-poseidon"
+      },
+      {
+        "guia": "Time Out",
+        "url": "https://www.timeout.com/athens/attractions/temple-of-poseidon"
+      },
+      {
+        "guia": "Ministerio de Cultura de Grecia (templo de Poseidón)",
+        "url": "http://odysseus.culture.gr/h/2/eh251.jsp?obj_id=22067"
+      },
+      {
+        "guia": "Ministerio de Cultura de Grecia (santuarios de Sunión)",
+        "url": "http://odysseus.culture.gr/h/3/eh352.jsp?obj_id=19829"
+      },
+      {
+        "guia": "Visit Greece (oficial)",
+        "url": "https://www.visitgreece.gr/en/mainland/attica/sounio"
+      },
+      {
+        "guia": "Visit Greece (oficial)",
+        "url": "https://www.visitgreece.gr/en/experiences/nature/culture/temple-of-poseidon"
+      },
+      {
+        "guia": "Visit Greece (oficial)",
+        "url": "https://www.visitgreece.gr/fr/islands/attica"
+      },
+      {
+        "guia": "Hellenic Heritage (venta oficial de entradas, Sunión)",
+        "url": "https://www.hh.gr/en/destinations/sounion/"
+      },
+      {
+        "guia": "GTP (directorio, estación de KTEL Ática en Pedion tou Areos)",
+        "url": "https://gtp.gr/TDirectoryDetails.asp?id=18503"
+      },
+      {
+        "guia": "Odigos tou Politi (las líneas a Sunión por la costa siguen saliendo de Pedion tou Areos)",
+        "url": "https://www.odigostoupoliti.eu/metafora-tis-afetirias-ton-ktel-attikis-apo-to-pedion-tou-areos/"
+      },
+      {
+        "guia": "FCDO Reino Unido (Grecia)",
+        "url": "https://www.gov.uk/foreign-travel-advice/greece/safety-and-security"
+      },
+      {
+        "guia": "Departamento de Estado EE. UU. (Grecia)",
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/greece.html"
+      },
+      {
+        "guia": "Visit Greece (Organización Nacional de Turismo de Grecia)",
+        "url": "https://www.visitgreece.gr/en/experiences/nature/gorges/sounio-national-park"
+      },
+      {
+        "guia": "AllTrails",
+        "url": "https://www.alltrails.com/parks/greece/attica--4/sounio-national-park"
+      }
+    ],
+    "adrenalina_cerca": [
+      {
+        "nombre": "Windsurf y kitesurf en la bahía de Anavyssos",
+        "tipo": "otro",
+        "km": 11,
+        "lat": 37.725,
+        "lng": 23.94,
+        "temporada": "may–oct (según viento)",
+        "url": "https://www.thisisathens.org/activities/sports-outdoors/windsurfing-kitesurfing"
+      },
+      {
+        "nombre": "Windsurf y kitesurf en Varkiza (Athens Watersports Club)",
+        "tipo": "otro",
+        "km": 27,
+        "lat": 37.816,
+        "lng": 23.805,
+        "temporada": "may–oct (según viento)",
+        "url": "https://www.thisisathens.org/activities/sports-outdoors/windsurfing-kitesurfing"
+      },
+      {
+        "nombre": "Windsurf y kitesurf en Loutsa (Nissakia)",
+        "tipo": "otro",
+        "km": 35,
+        "lat": 37.965,
+        "lng": 24.012,
+        "temporada": "may–oct (según viento)",
+        "url": "https://www.thisisathens.org/activities/sports-outdoors/windsurfing-kitesurfing"
       }
     ],
     "investigado_en": "2026-12-02"
@@ -49062,6 +49236,120 @@
     "investigado_en": "2026-12-02"
   },
   {
+    "id": "hr-pula",
+    "nombre": "Pula",
+    "pais_iso": "HR",
+    "pais": "Croacia",
+    "region": "Istria",
+    "lat": 44.8666,
+    "lng": 13.8496,
+    "categorias": [
+      "cultura",
+      "ciudad"
+    ],
+    "puntajes": {
+      "guias": 4,
+      "cultura": 4,
+      "naturaleza": 3,
+      "gastronomia": 3,
+      "adrenalina": 2,
+      "logistica": 5
+    },
+    "global": 4.2,
+    "nivel": "imprescindible",
+    "mejor_epoca": [
+      5,
+      6,
+      7,
+      9,
+      10
+    ],
+    "dias_sugeridos": 1,
+    "costo": "$$",
+    "acceso": "Aeropuerto de Pula a 5 km, con lanzadera a la estación central de autobuses (6 €, 30 min después de cada aterrizaje); buses desde Zagreb, Rijeka y Trieste y tren istriano hacia Pazin y Buzet.",
+    "alerta": null,
+    "platos": [
+      "Aceite de oliva de Vodnjan",
+      "Istarski pršut",
+      "Maneštra (sopa istriana)"
+    ],
+    "por_que": "La Arena, el sexto anfiteatro romano más grande del mundo y sede del Festival de Cine de Pula, más el templo de Augusto y el Arco de los Sergios. A 11 km, Vodnjan concentra los almazareros del sur de Istria, y el mercado cubierto de 1903 vende pescado y producto istriano. Desde Fažana salen los barcos al Parque Nacional de Brijuni, y el cabo Kamenjak tiene calas salvajes a 10 km.",
+    "fuentes": [
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia"
+      },
+      {
+        "guia": "Rick Steves",
+        "url": "https://www.ricksteves.com/watch-read-listen/read/articles/idyllic-istria"
+      },
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/croatia/pula/attractions/roman-amphitheatre/a/poi-sig/470814/358781"
+      },
+      {
+        "guia": "Fodor's",
+        "url": "https://www.fodors.com/world/europe/croatia/istria/places/pula/things-to-do/sights"
+      },
+      {
+        "guia": "Fodor's",
+        "url": "https://www.fodors.com/world/europe/croatia/istria/things-to-do/sights"
+      },
+      {
+        "guia": "Frommer's",
+        "url": "https://www.frommers.com/destinations/pula/attractions/arena"
+      },
+      {
+        "guia": "Frommer's",
+        "url": "https://www.frommers.com/destinations/pula/things-to-do/"
+      },
+      {
+        "guia": "Rough Guides",
+        "url": "https://www.roughguides.com/destinations/europe/croatia/istria/pula"
+      },
+      {
+        "guia": "Time Out",
+        "url": "https://www.timeout.com/croatia/attractions/pula-amphitheatre"
+      },
+      {
+        "guia": "Croatia.hr (oficial)",
+        "url": "https://croatia.hr/en-gb/culture-and-arts/legends/a-magical-night-in-pula-when-the-arena-was-built"
+      },
+      {
+        "guia": "Visit Pula (oficial)",
+        "url": "https://visitpula.croatia.hr/en-gb"
+      },
+      {
+        "guia": "Turismo de Istria (Flos Olei 2026)",
+        "url": "https://www.istra.hr/en/top-news/flos-olei-2026-istria-breaks-record"
+      },
+      {
+        "guia": "Aeropuerto de Pula (oficial, lanzadera)",
+        "url": "https://airport-pula.hr/en/passenger-info/shuttle-bus/"
+      },
+      {
+        "guia": "Istra.hr (oficial, llegar en avión)",
+        "url": "https://www.istra.hr/en/information/planning-your-travel/travel-to-istria/by-plane"
+      },
+      {
+        "guia": "Parks of Croatia (asociación oficial de parques, PDF de Učka)",
+        "url": "https://www.pp-ucka.hr/2020/wp-content/uploads/PARKS-OF-CROATIA_ENG.pdf"
+      }
+    ],
+    "adrenalina_cerca": [
+      {
+        "nombre": "Aquapark Istralandia",
+        "tipo": "parque_acuatico",
+        "km": 58,
+        "lat": 45.364,
+        "lng": 13.621,
+        "temporada": "jun–sep",
+        "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark"
+      }
+    ],
+    "investigado_en": "2026-12-02"
+  },
+  {
     "id": "hr-zadar",
     "nombre": "Zadar",
     "pais_iso": "HR",
@@ -49237,6 +49525,106 @@
         "lng": 17.099,
         "temporada": "may–oct",
         "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/"
+      }
+    ],
+    "investigado_en": "2026-12-02"
+  },
+  {
+    "id": "hr-krka",
+    "nombre": "Parque Nacional de Krka",
+    "pais_iso": "HR",
+    "pais": "Croacia",
+    "region": "Dalmacia del Norte",
+    "lat": 43.804,
+    "lng": 15.962,
+    "categorias": [
+      "naturaleza"
+    ],
+    "puntajes": {
+      "guias": 4,
+      "cultura": 2,
+      "naturaleza": 4,
+      "gastronomia": 2,
+      "adrenalina": 3,
+      "logistica": 4
+    },
+    "global": 4,
+    "nivel": "imprescindible",
+    "mejor_epoca": [
+      4,
+      5,
+      6,
+      9,
+      10
+    ],
+    "dias_sugeridos": 1,
+    "costo": "$$",
+    "acceso": "Bus o coche desde Šibenik a Skradin (unos 15 km) y barco del parque, o entrada de Lozovac (aparcamiento gratis y bus del parque); sendero de 3,4 km desde el puente de Skradin.",
+    "alerta": "Prohibido el baño en Skradinski buk; aparcamiento de pago privado en Skradin; con entrada en línea se evita la cola de recepción.",
+    "platos": [
+      "Skradinski rižot",
+      "Mejillones del Krka"
+    ],
+    "por_que": "Barreras de toba y cascadas en el cañón del Krka: en Skradinski buk un sendero de 1,9 km recorre las cascadas por pasarelas, y en barco se sube a Roški slap y al monasterio franciscano del islote de Visovac. Se entra por Skradin, a unos 10 km de Šibenik, donde se come el skradinski rižot de ternera. El baño en Skradinski buk ya no está permitido.",
+    "fuentes": [
+      {
+        "guia": "Fodor's",
+        "url": "https://www.fodors.com/world/europe/croatia/northern-dalmatia/things-to-do/sights"
+      },
+      {
+        "guia": "Rough Guides",
+        "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss"
+      },
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/croatia/krka-national-park/attractions/krka-national-park/a/poi-sig/1273223/1318910"
+      },
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/articles/best-national-parks-croatia"
+      },
+      {
+        "guia": "Rough Guides",
+        "url": "https://www.roughguides.com/croatia/northern-dalmatia/krka-national-park/"
+      },
+      {
+        "guia": "Frommer's",
+        "url": "https://frommers.com/destinations/sibenik/attractions/krka-national-park"
+      },
+      {
+        "guia": "Fodor's",
+        "url": "https://www.fodors.com/world/europe/croatia/central-dalmatia/places/krka-national-park"
+      },
+      {
+        "guia": "NP Krka (oficial, entrada de Skradin)",
+        "url": "https://www.npkrka.hr/en_US/posjeti/sadrzaji/skradinski-buk/ulaz-skradin/"
+      },
+      {
+        "guia": "NP Krka (oficial, entrada de Lozovac)",
+        "url": "https://npkrka.hr/en_us/posjeti/ulazi-u-park/ulaz-lozovac/"
+      },
+      {
+        "guia": "NP Krka (oficial, tarifas 2026)",
+        "url": "https://www.npkrka.hr/wp-content/uploads/CJENIK-2026-ENG.pdf"
+      },
+      {
+        "guia": "Nacionalni park Krka (oficial)",
+        "url": "https://www.npkrka.hr/wp-content/uploads/NPKrka_iBrosura_2025_EN.pdf"
+      },
+      {
+        "guia": "Nacionalni park Krka (oficial)",
+        "url": "https://npkrka.hr/en_us/posjeti/sadrzaji/roski-slap/"
+      }
+    ],
+    "adrenalina_cerca": [
+      {
+        "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)",
+        "tipo": "parque_diversiones",
+        "km": 43,
+        "lat": 43.965,
+        "lng": 15.47,
+        "temporada": "jun–sep",
+        "url": "https://rcdb.com/14322.htm"
       }
     ],
     "investigado_en": "2026-12-02"
@@ -49516,92 +49904,6 @@
     "investigado_en": "2026-12-02"
   },
   {
-    "id": "hr-pula",
-    "nombre": "Pula",
-    "pais_iso": "HR",
-    "pais": "Croacia",
-    "region": "Istria",
-    "lat": 44.8666,
-    "lng": 13.8496,
-    "categorias": [
-      "cultura",
-      "ciudad"
-    ],
-    "puntajes": {
-      "guias": 3,
-      "cultura": 4,
-      "naturaleza": 3,
-      "gastronomia": 3,
-      "adrenalina": 2,
-      "logistica": 5
-    },
-    "global": 3.8,
-    "nivel": "muy_recomendado",
-    "mejor_epoca": [
-      5,
-      6,
-      7,
-      9,
-      10
-    ],
-    "dias_sugeridos": 1,
-    "costo": "$$",
-    "acceso": "Aeropuerto de Pula a 5 km, con lanzadera a la estación central de autobuses (6 €, 30 min después de cada aterrizaje); buses desde Zagreb, Rijeka y Trieste y tren istriano hacia Pazin y Buzet.",
-    "alerta": null,
-    "platos": [
-      "Aceite de oliva de Vodnjan",
-      "Istarski pršut",
-      "Maneštra (sopa istriana)"
-    ],
-    "por_que": "La Arena, el sexto anfiteatro romano más grande del mundo y sede del Festival de Cine de Pula, más el templo de Augusto y el Arco de los Sergios. A 11 km, Vodnjan concentra los almazareros del sur de Istria, y el mercado cubierto de 1903 vende pescado y producto istriano. Desde Fažana salen los barcos al Parque Nacional de Brijuni, y el cabo Kamenjak tiene calas salvajes a 10 km.",
-    "fuentes": [
-      {
-        "guia": "Lonely Planet",
-        "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia"
-      },
-      {
-        "guia": "Rick Steves",
-        "url": "https://www.ricksteves.com/watch-read-listen/read/articles/idyllic-istria"
-      },
-      {
-        "guia": "Croatia.hr (oficial)",
-        "url": "https://croatia.hr/en-gb/culture-and-arts/legends/a-magical-night-in-pula-when-the-arena-was-built"
-      },
-      {
-        "guia": "Visit Pula (oficial)",
-        "url": "https://visitpula.croatia.hr/en-gb"
-      },
-      {
-        "guia": "Turismo de Istria (Flos Olei 2026)",
-        "url": "https://www.istra.hr/en/top-news/flos-olei-2026-istria-breaks-record"
-      },
-      {
-        "guia": "Aeropuerto de Pula (oficial, lanzadera)",
-        "url": "https://airport-pula.hr/en/passenger-info/shuttle-bus/"
-      },
-      {
-        "guia": "Istra.hr (oficial, llegar en avión)",
-        "url": "https://www.istra.hr/en/information/planning-your-travel/travel-to-istria/by-plane"
-      },
-      {
-        "guia": "Parks of Croatia (asociación oficial de parques, PDF de Učka)",
-        "url": "https://www.pp-ucka.hr/2020/wp-content/uploads/PARKS-OF-CROATIA_ENG.pdf"
-      }
-    ],
-    "adrenalina_cerca": [
-      {
-        "nombre": "Aquapark Istralandia",
-        "tipo": "parque_acuatico",
-        "km": 58,
-        "lat": 45.364,
-        "lng": 13.621,
-        "temporada": "jun–sep",
-        "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark"
-      }
-    ],
-    "investigado_en": "2026-12-02"
-  },
-  {
     "id": "hr-omis-cetina",
     "nombre": "Omiš y cañón del Cetina",
     "pais_iso": "HR",
@@ -49673,86 +49975,6 @@
         "lng": 16.73,
         "temporada": "abr–oct",
         "url": "https://www.dalmatia.hr/?p=19310"
-      }
-    ],
-    "investigado_en": "2026-12-02"
-  },
-  {
-    "id": "hr-krka",
-    "nombre": "Parque Nacional de Krka",
-    "pais_iso": "HR",
-    "pais": "Croacia",
-    "region": "Dalmacia del Norte",
-    "lat": 43.804,
-    "lng": 15.962,
-    "categorias": [
-      "naturaleza"
-    ],
-    "puntajes": {
-      "guias": 3,
-      "cultura": 2,
-      "naturaleza": 4,
-      "gastronomia": 2,
-      "adrenalina": 3,
-      "logistica": 4
-    },
-    "global": 3.6,
-    "nivel": "muy_recomendado",
-    "mejor_epoca": [
-      4,
-      5,
-      6,
-      9,
-      10
-    ],
-    "dias_sugeridos": 1,
-    "costo": "$$",
-    "acceso": "Bus o coche desde Šibenik a Skradin (unos 15 km) y barco del parque, o entrada de Lozovac (aparcamiento gratis y bus del parque); sendero de 3,4 km desde el puente de Skradin.",
-    "alerta": "Prohibido el baño en Skradinski buk; aparcamiento de pago privado en Skradin; con entrada en línea se evita la cola de recepción.",
-    "platos": [
-      "Skradinski rižot",
-      "Mejillones del Krka"
-    ],
-    "por_que": "Barreras de toba y cascadas en el cañón del Krka: en Skradinski buk un sendero de 1,9 km recorre las cascadas por pasarelas, y en barco se sube a Roški slap y al monasterio franciscano del islote de Visovac. Se entra por Skradin, a unos 10 km de Šibenik, donde se come el skradinski rižot de ternera. El baño en Skradinski buk ya no está permitido.",
-    "fuentes": [
-      {
-        "guia": "Fodor's",
-        "url": "https://www.fodors.com/world/europe/croatia/northern-dalmatia/things-to-do/sights"
-      },
-      {
-        "guia": "Rough Guides",
-        "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss"
-      },
-      {
-        "guia": "NP Krka (oficial, entrada de Skradin)",
-        "url": "https://www.npkrka.hr/en_US/posjeti/sadrzaji/skradinski-buk/ulaz-skradin/"
-      },
-      {
-        "guia": "NP Krka (oficial, entrada de Lozovac)",
-        "url": "https://npkrka.hr/en_us/posjeti/ulazi-u-park/ulaz-lozovac/"
-      },
-      {
-        "guia": "NP Krka (oficial, tarifas 2026)",
-        "url": "https://www.npkrka.hr/wp-content/uploads/CJENIK-2026-ENG.pdf"
-      },
-      {
-        "guia": "Nacionalni park Krka (oficial)",
-        "url": "https://www.npkrka.hr/wp-content/uploads/NPKrka_iBrosura_2025_EN.pdf"
-      },
-      {
-        "guia": "Nacionalni park Krka (oficial)",
-        "url": "https://npkrka.hr/en_us/posjeti/sadrzaji/roski-slap/"
-      }
-    ],
-    "adrenalina_cerca": [
-      {
-        "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)",
-        "tipo": "parque_diversiones",
-        "km": 43,
-        "lat": 43.965,
-        "lng": 15.47,
-        "temporada": "jun–sep",
-        "url": "https://rcdb.com/14322.htm"
       }
     ],
     "investigado_en": "2026-12-02"
@@ -81564,6 +81786,73 @@
     "investigado_en": "2026-12-02"
   },
   {
+    "id": "ro-rosia-montana",
+    "nombre": "Paisaje minero de Roșia Montană",
+    "pais_iso": "RO",
+    "pais": "Rumania",
+    "region": "Transilvania (montes Apuseni)",
+    "lat": 46.307,
+    "lng": 23.13,
+    "categorias": [
+      "cultura"
+    ],
+    "puntajes": {
+      "guias": 0,
+      "cultura": 4,
+      "naturaleza": 2,
+      "gastronomia": 1,
+      "adrenalina": 1,
+      "logistica": 3
+    },
+    "global": 2.3,
+    "nivel": "si_hay_tiempo",
+    "mejor_epoca": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "dias_sugeridos": 1,
+    "costo": "$",
+    "acceso": "Coche desde Alba Iulia (unos 80 km por Abrud) o Cluj-Napoca; galerías romanas de Cătălina-Monulești con visita guiada.",
+    "alerta": "Galerías mineras solo con guía; carreteras de montaña.",
+    "platos": [
+      "Balmoș",
+      "Pălincă"
+    ],
+    "por_que": "Paisaje minero de los Apuseni que la UNESCO describe como el ejemplo más destacado del mundo de minería romana de oro subterránea: más de 7 km de galerías de época de Trajano, con escaleras talladas y tablillas de cera, junto a pueblos mineros de los siglos XVIII y XIX. Se visitan las galerías romanas de Cătălina-Monuleşti desde el museo del pueblo. Desde 2025 figura en la lista del Patrimonio Mundial en peligro.",
+    "fuentes": [
+      {
+        "guia": "UNESCO",
+        "url": "https://whc.unesco.org/en/statesparties/ro/"
+      },
+      {
+        "guia": "Romania Travel (patrimonio UNESCO)",
+        "url": "https://www.romania.travel/en/category/unesco-heritage"
+      },
+      {
+        "guia": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/1552/maps/"
+      },
+      {
+        "guia": "UNESCO",
+        "url": "https://whc.unesco.org/en/decisions/7945/"
+      },
+      {
+        "guia": "UNESCO",
+        "url": "https://whc.unesco.org/en/list/1552/"
+      },
+      {
+        "guia": "UNESCO",
+        "url": "https://whc.unesco.org/en/decisions/8689/"
+      }
+    ],
+    "adrenalina_cerca": [],
+    "investigado_en": "2026-12-02"
+  },
+  {
     "id": "rs-belgrade",
     "nombre": "Belgrado",
     "pais_iso": "RS",
@@ -89683,15 +89972,15 @@
       "ciudad"
     ],
     "puntajes": {
-      "guias": 2,
+      "guias": 3,
       "cultura": 2,
       "naturaleza": 1,
       "gastronomia": 2,
       "adrenalina": 3,
       "logistica": 4
     },
-    "global": 2.8,
-    "nivel": "si_hay_tiempo",
+    "global": 3.2,
+    "nivel": "muy_recomendado",
     "mejor_epoca": [
       5,
       6,
@@ -89711,6 +90000,10 @@
       {
         "guia": "Bradt",
         "url": "https://www.bradtguides.com/product/kosovo-4"
+      },
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/carsija-e-madhe/1545885"
       },
       {
         "guia": "Departamento de Estado EE. UU. (Kosovo)",
@@ -89735,6 +90028,100 @@
         "lng": 20.242,
         "temporada": "may–oct",
         "url": "https://pejatourism.org/zip-line"
+      }
+    ],
+    "investigado_en": "2026-12-02"
+  },
+  {
+    "id": "xk-mirusha",
+    "nombre": "Cascadas de Mirusha",
+    "pais_iso": "XK",
+    "pais": "Kosovo",
+    "region": "Prizren (Malisheva)",
+    "lat": 42.5239,
+    "lng": 20.5831,
+    "categorias": [
+      "naturaleza"
+    ],
+    "puntajes": {
+      "guias": 2,
+      "cultura": 0,
+      "naturaleza": 3,
+      "gastronomia": 0,
+      "adrenalina": 3,
+      "logistica": 3
+    },
+    "sin_evaluar": [
+      "gastronomia"
+    ],
+    "global": 2.6,
+    "nivel": "si_hay_tiempo",
+    "mejor_epoca": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "dias_sugeridos": 1,
+    "costo": "$",
+    "acceso": "En coche, aprox. 1 h desde Pristina (unos 60 km) y unos 40 km desde Prizren, hasta Llapçevë (Malisheva) y por un camino de unos 3 km hasta el aparcamiento; los últimos metros a las cascadas son a pie. Sin transporte público práctico hasta el parque: taxi desde Rahovec (14 km) o Klina. Se combina en el día con las bodegas de Rahovec.",
+    "alerta": "El camino de acceso está en obras de asfaltado (proyecto firmado en 2024 y empezado con retraso): puede haber tramos de tierra. Rocas resbaladizas y saltos a las pozas bajo responsabilidad propia; el tramo alto del cañón no se recorre sin guía. Poca sombra: llevar agua. Minas residuales en zonas de montaña con vegetación en Kosovo: no salir de los caminos (FCDO).",
+    "platos": [],
+    "por_que": "Un cañón con una docena de cascadas y lagos encadenados en pleno centro de Kosovo. La cascada principal tiene una poza para bañarse en verano, y queda a 14 km de las bodegas de Rahovec, con las que se suele combinar. Se llega en coche o taxi desde Rahovec o Klina; en el monte quedan minas residuales, así que no hay que salir de los senderos.",
+    "fuentes": [
+      {
+        "guia": "Lonely Planet",
+        "url": "https://www.lonelyplanet.com/points-of-interest/mirusha-waterfalls/1609810"
+      },
+      {
+        "guia": "VisitKosovo (turismo oficial de Kosovo, cascadas de Mirusha)",
+        "url": "https://visitkosovo.rks-gov.net/blog/Uj%C3%ABvara"
+      },
+      {
+        "guia": "Telegrafi (asfaltado del camino a las cascadas)",
+        "url": "https://telegrafi.com/nis-asfaltimi-i-rruges-drejt-ujevarave-te-mirushes-theksohen-vonesa-prej-dy-vitesh-ne-nisje-te-projektit/"
+      },
+      {
+        "guia": "FCDO Reino Unido (Kosovo, riesgos regionales)",
+        "url": "https://www.gov.uk/foreign-travel-advice/kosovo/regional-risks"
+      },
+      {
+        "guia": "Departamento de Estado EE. UU. (Kosovo)",
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/kosovo.html"
+      },
+      {
+        "guia": "Ministria e Mjedisit dhe Planifikimit Hapësinor de Kosovo (plan espacial del monumento natural)",
+        "url": "https://mmphi.rks-gov.net/DivisionDocs/0913_IPH_-_Plani_Hapësinor_UM_720623_opt.pdf"
+      }
+    ],
+    "adrenalina_cerca": [
+      {
+        "nombre": "Parapente en tándem sobre Peja (Balkan Natural Adventure)",
+        "tipo": "parapente",
+        "km": 28,
+        "lat": 42.66,
+        "lng": 20.29,
+        "temporada": "todo el año (según tiempo; mejor may–oct)",
+        "url": "https://bnadventure.com/products/paragliding-above-peja/"
+      },
+      {
+        "nombre": "Zip line de la garganta de Rugova (Balkan Natural Adventure)",
+        "tipo": "tirolesa",
+        "km": 32,
+        "lat": 42.668,
+        "lng": 20.242,
+        "temporada": "may–oct (cierra los lunes)",
+        "url": "https://bnadventure.com/products/zip-line-kosovo/"
+      },
+      {
+        "nombre": "Estación de esquí de Bogë (Rugova)",
+        "tipo": "esqui",
+        "km": 44,
+        "lat": 42.729,
+        "lng": 20.127,
+        "temporada": "dic–mar (según nieve)",
+        "url": "https://pejatourism.org/sr/?p=1712"
       }
     ],
     "investigado_en": "2026-12-02"
@@ -89838,7 +90225,7 @@
     "nombre": "Montes Sharr (Brezovica y Prevalla)",
     "pais_iso": "XK",
     "pais": "Kosovo",
-    "region": "Prizren",
+    "region": "Ferizaj (Štrpce)",
     "lat": 42.205,
     "lng": 21.004,
     "categorias": [

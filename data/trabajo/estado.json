@@ -1,8 +1,8 @@
 {
   "pausado": false,
   "subregion": "balcanes-grecia",
-  "paso": "huecos",
-  "ronda": 3,
+  "paso": "revisor",
+  "ronda": 1,
   "orden_subregiones": [
     "iberica-italia",
     "francia-alpes",
@@ -324,6 +324,12 @@
       "subregion": "balcanes-grecia",
       "paso": "cobertura",
       "resultado": "Cumplen BA, RS, ME, MK, CY y BG. Kosovo con excepción justificada (9 con Mirusha). 2 nuevos (xk-mirusha, gr-sounion), 5 correcciones (guías de Pula, Krka, Gjakova y Samaria; cultura de Roșia Montană), lago Koman en Theth-Valbona, Brezovica en Ferizaj. 12 búsquedas. Se lanza la ronda de huecos."
+    },
+    {
+      "fecha": "2026-12-02",
+      "subregion": "balcanes-grecia",
+      "paso": "curador",
+      "resultado": "Tras huecos r3: 240 lugares (XK 9 con Mirusha, GR 64 con Sunión, RO 31 con Roșia Montană). Destacados: entran Pula, Krka (HR) y Samaria (GR), sale Patmos. Siguiente: revisor r1."
     }
   ],
   "ronda_revisor": 0,
