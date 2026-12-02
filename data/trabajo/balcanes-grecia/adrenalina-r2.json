@@ -2,13 +2,21 @@
   "agente": "adrenalina",
   "subregion": "balcanes-grecia",
   "ronda": 2,
-  "estado": "en_curso",
-  "notas": "Guardado intermedio tras 14 búsquedas.",
+  "estado": "completo",
+  "busquedas_usadas": 20,
+  "notas": "Búsquedas: 20 de 20 (se cuenta también una que cortó el límite de uso). WebFetch no se usó; todas las URL nuevas salieron en los resultados de WebSearch y las demás vienen de la ronda 1. (1) Nuevos de otros agentes: los 43 puntuados con sus ids exactos (16 del grupo a y 27 del b); los de cultura y vino lejos de toda oferta quedan en 1 sin buscar, y los monumentos con oferta en el radio tienen tope de 2. (2) Provisionales subidos con fuente: parapente de Brajići (Paragliding Montenegro y montenegro.travel) para Budva, Kotor, Cetinje, Skadar, Herceg Novi, Podgorica, Stari Bar, Ulcinj y Ostrog; parapente de Galičica y Kruševo (northmacedonia-timeless.com) para Ohrid, Galičica, Bitola, Pelister, Prilep (4), Prespa, Mavrovo y Korçë; rafting del Neretva (raftingneretva.ba) para Konjic (4), Mostar, Sarajevo, Lukomir y Međugorje; rafting del Vrbas en Tijesno (turismo de Banja Luka, sede del Europeo de 2026) para Banja Luka (4) y Jajce; Sljeme (sljeme.hr) para Zagreb, Zagorje, Varaždin y Plešivica; Platak (platak.hr) para Rijeka, Opatija y Cres; Viganj (turismo de Orebić) para Korčula (4), Pelješac, Mljet, Lastovo, Makarska, Hvar, Brač, Kravice, Počitelj y Međugorje; Petroland (petroland.rs) para Novi Sad, Fruška Gora e Ilok; Dajti Ekspres y su parque de aventura para Tirana, Durrës y Krujë; escalada de Paklenica (np-paklenica.hr) para Paklenica (4), Zadar, Pag, Telašćica y Kornati; dominio de Sinaia (gondolasinaia.ro) para Sinaia (4), Bran, Brașov, Prejmer y Piatra Craiului; Aqualand Corfu; Club Vass en Vasiliki para Léucade (4) y Cefalonia; Aleko en el Vitosha (visitsofia.bg) para Sofía, Rila y Siete Lagos; Aqua Magic Mamaia para Constanța; rafting del Lousios (Trekking Hellas) para Lousios, Basas y Olimpia; kitesurf de Mikri Vigla (Flisvos) para Naxos y Paros. (3) Quedan en 2 provisional por cupo: Mykonos (kitesurf), Zante (Water Village), Pelión (Agriolefkes), Olimpo (Elatochori), Maramureș, Bucovina, Cluj, Turda, Apuseni, Retezat, Târgu Jiu, Oradea, Transfăgărășan, Kyrenia, Varna e Himarë (Llogara). Borovets no se buscó. Coordenadas aproximadas de actividades nuevas: despegue de Brajići, despegue de Baba en Galičica, Mečkin Kamen, base de Rafting Neretva en Konjic, cañón de Tijesno, pistas de Sljeme y Platak, Ponta Liberan (Viganj), Petroland, estación alta del Dajti, Velika Paklenica, Cota 1400 de Sinaia, Aqualand Corfu, Vasiliki, Aleko, Aqua Magic, Atsicholos (Lousios) y Mikri Vigla. Ninguna URL de la ronda 1 se detectó equivocada, así que no hay correcciones de fuente.",
   "puntajes": [
     { "id": "rs-gamzigrad-romuliana", "puntaje": 1, "justificacion": "Palacio romano en el valle del Timok, sin parques ni operadores de adrenalina verificables a 60 km; Kopaonik queda a más de 100 km.", "actividades": [] },
     { "id": "rs-viminacium", "puntaje": 1, "justificacion": "Yacimiento romano junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     { "id": "rs-smederevo", "puntaje": 1, "justificacion": "Fortaleza medieval junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
-    { "id": "al-durres", "puntaje": 1, "justificacion": "Ciudad portuaria con anfiteatro romano, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "al-durres",
+      "puntaje": 2,
+      "justificacion": "Solo hay oferta menor: el parque de aventura con tirolinas y circuitos en altura de la cima del Dajti, al que sube el teleférico Dajti Ekspres desde Tirana, queda a 40 km.",
+      "actividades": [
+        { "nombre": "Dajti Adventure Park y teleférico Dajti Ekspres", "tipo": "tirolesa", "km": 40, "lat": 41.3650, "lng": 19.9150, "temporada": "may–oct", "url": "https://dajtiekspres.com/what-to-do-at-dajti-mountain/" }
+      ]
+    },
     { "id": "mk-stobi", "puntaje": 1, "justificacion": "Yacimiento arqueológico en el valle del Vardar, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     {
       "id": "hr-pag",
@@ -54,7 +62,7 @@
         { "nombre": "Esquí en Popova Šapka", "tipo": "esqui", "km": 47, "lat": 42.0140, "lng": 20.8850, "temporada": "dic–mar", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/skiing-snowbording" }
       ]
     },
-    { "id": "al-mrizi-i-zanave", "puntaje": 1, "justificacion": "Agroturismo rural en la llanura de Lezhë, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    { "id": "al-mrizi-i-zanave", "puntaje": 1, "justificacion": "Agroturismo rural en la llanura de Lezhë, sin parques ni operadores de adrenalina verificables a 60 km; el parque de aventura del Dajti queda a unos 66 km.", "actividades": [] },
     { "id": "mk-tikves", "puntaje": 1, "justificacion": "Región de viñedos en torno a Kavadarci, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     {
       "id": "hr-paklenica",
@@ -93,7 +101,14 @@
         { "nombre": "Bungee en el canal de Corinto (Zulu Bungy)", "tipo": "bungee", "km": 56, "lat": 37.9318, "lng": 22.9870, "temporada": "temporada del operador (cierra lunes y martes)", "url": "https://visitpeloponnese.com/en/prdct/experience-one-worlds-top-spots-bungee-jumping-corinth-canal" }
       ]
     },
-    { "id": "gr-basas", "puntaje": 1, "justificacion": "Templo aislado en las montañas de Arcadia y Mesenia, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
+    {
+      "id": "gr-basas",
+      "puntaje": 2,
+      "justificacion": "El rafting del Lousios y el Alfeo, desde el puente de Atsicholos, junto a Karytaina, queda a 14 km. Tiene tope de 2 por ser un templo.",
+      "actividades": [
+        { "nombre": "Rafting en el Lousios y el Alfeo (Trekking Hellas Arcadia)", "tipo": "rafting", "km": 14, "lat": 37.5000, "lng": 22.0350, "temporada": "según caudal", "url": "https://trekking.gr/en/excursions/rafting-and-hiking-experience-in-arcadia-self-drive" }
+      ]
+    },
     { "id": "gr-filipos", "puntaje": 1, "justificacion": "Yacimiento arqueológico y ciudad costera de Kavala, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     { "id": "gr-quios-nea-moni", "puntaje": 1, "justificacion": "Monasterio y pueblos del interior de Quíos, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     {
@@ -189,7 +204,14 @@
         { "nombre": "Parapente en tándem en Galičica (despegue de Baba)", "tipo": "parapente", "km": 24, "lat": 40.9700, "lng": 20.8100, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }
       ]
     },
-    { "id": "gr-lousios-menalon", "puntaje": 2, "justificacion": "En la garganta del Lousios y en el Alfeo se hace rafting en temporada de caudal, pero no se encontró la web de un operador.", "actividades": [] },
+    {
+      "id": "gr-lousios-menalon",
+      "puntaje": 3,
+      "justificacion": "El rafting del Lousios y el Alfeo, de grado 2–3, va desde el puente de Atsicholos, a 11 km, hasta el puente de piedra de Koukos, junto a Karytaina, con salidas de Trekking Hellas Arcadia. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Rafting en el Lousios y el Alfeo (Trekking Hellas Arcadia)", "tipo": "rafting", "km": 11, "lat": 37.5000, "lng": 22.0350, "temporada": "según caudal", "url": "https://trekking.gr/en/excursions/rafting-and-hiking-experience-in-arcadia-self-drive" }
+      ]
+    },
     { "id": "bg-srebarna", "puntaje": 1, "justificacion": "Lago y reserva de aves junto al Danubio, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     { "id": "bg-kaliakra", "puntaje": 1, "justificacion": "Cabo de acantilados sobre el mar Negro, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
     { "id": "ro-cazanele-dunarii", "puntaje": 1, "justificacion": "Garganta del Danubio que se recorre en barco, sin parques ni operadores de adrenalina verificables a 60 km.", "actividades": [] },
@@ -216,6 +238,90 @@
       "justificacion": "La pequeña estación de Sljeme, sobre Zagreb, queda a 54 km, en el borde del radio. En la ciudad no se encontró otra oferta de adrenalina verificable.",
       "actividades": [
         { "nombre": "Estación de esquí de Sljeme (Medvednica)", "tipo": "esqui", "km": 54, "lat": 45.9020, "lng": 15.9480, "temporada": "dic–mar", "url": "https://www.sljeme.hr/news/ski-resort/276" }
+      ]
+    },
+    {
+      "id": "hr-rijeka",
+      "puntaje": 3,
+      "justificacion": "La pequeña estación de Platak, en el macizo de Risnjak, a 14 km, tiene un telesilla de cuatro plazas y otro de dos, pistas rojas como Radeševo y una pista turística de casi 3 km, y abre esquí nocturno algunas tardes.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Platak", "tipo": "esqui", "km": 14, "lat": 45.4140, "lng": 14.5650, "temporada": "dic–mar", "url": "https://platak.hr/en/informacije-o-stazama-i-zicarama/" }
+      ]
+    },
+    {
+      "id": "hr-opatija",
+      "puntaje": 2,
+      "justificacion": "Solo hay oferta menor o en el borde del radio: la pequeña estación de Platak queda a 22 km y el Aquapark Istralandia a 54 km.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Platak", "tipo": "esqui", "km": 22, "lat": 45.4140, "lng": 14.5650, "temporada": "dic–mar", "url": "https://platak.hr/en/informacije-o-stazama-i-zicarama/" },
+        { "nombre": "Aquapark Istralandia", "tipo": "parque_acuatico", "km": 54, "lat": 45.3640, "lng": 13.6210, "temporada": "jun–sep", "url": "https://www.istra.hr/en/experience/sun-and-sea/water-parks/istralandia-aquapark" }
+      ]
+    },
+    {
+      "id": "hr-cres",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de Platak, sobre Rijeka, queda a 52 km en línea recta, en el borde del radio y al otro lado del mar.",
+      "actividades": [
+        { "nombre": "Estación de esquí de Platak", "tipo": "esqui", "km": 52, "lat": 45.4140, "lng": 14.5650, "temporada": "dic–mar", "url": "https://platak.hr/en/informacije-o-stazama-i-zicarama/" }
+      ]
+    },
+    {
+      "id": "hr-korcula",
+      "puntaje": 4,
+      "justificacion": "Al otro lado del canal, a 4 km, la playa de Ponta Liberan, en Viganj, es el gran lugar de windsurf y kitesurf de Croacia: el estrechamiento del canal de Pelješac da el viento más fuerte del Adriático, con térmico casi diario en verano, y hay varias escuelas con alquiler de material. La zipline de Omiš queda a 63 km, fuera del radio.",
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 4, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }
+      ]
+    },
+    {
+      "id": "hr-peljesac-ston",
+      "puntaje": 3,
+      "justificacion": "En el extremo occidental de la propia península, junto a Orebić, la playa de Ponta Liberan, en Viganj, es el gran lugar de windsurf y kitesurf de Croacia, con el viento más fuerte del Adriático; queda a 51 km del punto de Ston.",
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 51, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }
+      ]
+    },
+    {
+      "id": "hr-mljet",
+      "puntaje": 3,
+      "justificacion": "El windsurf y el kitesurf de Viganj, en Pelješac, el lugar de viento más fuerte del Adriático, quedan a 32 km en línea recta, al otro lado del canal. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 32, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }
+      ]
+    },
+    {
+      "id": "hr-lastovo",
+      "puntaje": 3,
+      "justificacion": "El windsurf y el kitesurf de Viganj, en Pelješac, el lugar de viento más fuerte del Adriático, quedan a 31 km en línea recta, pasando por Korčula. Tiene tope de 3 por ser un espacio natural.",
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 31, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }
+      ]
+    },
+    {
+      "id": "hr-makarska",
+      "puntaje": 3,
+      "justificacion": "La zipline del cañón del Cetina, en Omiš, queda a 29 km, y el windsurf y el kitesurf de Viganj, en Pelješac, a 36 km.",
+      "actividades": [
+        { "nombre": "Zipline sobre el cañón del Cetina (Omiš)", "tipo": "tirolesa", "km": 29, "lat": 43.4480, "lng": 16.7300, "temporada": "abr–oct", "url": "https://www.dalmatia.hr/?p=19310" },
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 36, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }
+      ]
+    },
+    {
+      "id": "hr-hvar",
+      "puntaje": 3,
+      "justificacion": "La zipline del cañón del Cetina, en Omiš, queda a 38 km en línea recta: son ocho cables, con un tramo de 700 m a 150 m de altura. El windsurf de Viganj queda a 58 km. Para llegar a ambos hay que cruzar en ferry.",
+      "actividades": [
+        { "nombre": "Zipline sobre el cañón del Cetina (Omiš)", "tipo": "tirolesa", "km": 38, "lat": 43.4480, "lng": 16.7300, "temporada": "abr–oct", "url": "https://www.dalmatia.hr/?p=19310" },
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 58, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }
+      ]
+    },
+    {
+      "id": "hr-brac-bol",
+      "puntaje": 3,
+      "justificacion": "La zipline del cañón del Cetina, en Omiš, queda a 22 km, al otro lado del canal de Brač, y el windsurf y el kitesurf de Viganj a 48 km.",
+      "actividades": [
+        { "nombre": "Zipline sobre el cañón del Cetina (Omiš)", "tipo": "tirolesa", "km": 22, "lat": 43.4480, "lng": 16.7300, "temporada": "abr–oct", "url": "https://www.dalmatia.hr/?p=19310" },
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 48, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }
       ]
     },
     {
@@ -278,9 +384,26 @@
     {
       "id": "ba-medjugorje",
       "puntaje": 2,
-      "justificacion": "El rafting en el Neretva, que sale de Konjic, queda a 56 km, en el borde del radio. Tiene tope de 2 por ser un lugar de peregrinación.",
+      "justificacion": "El windsurf y el kitesurf de Viganj, en Pelješac (Croacia), quedan a 53 km y el rafting en el Neretva, que sale de Konjic, a 56 km, ambos en el borde del radio. Tiene tope de 2 por ser un lugar de peregrinación.",
       "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 53, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" },
         { "nombre": "Rafting en el Neretva (Rafting Neretva, Glavatičevo–Konjic)", "tipo": "rafting", "km": 56, "lat": 43.6530, "lng": 17.9620, "temporada": "mar–nov", "url": "https://raftingneretva.ba/rafting-neretva-3/" }
+      ]
+    },
+    {
+      "id": "ba-kravice",
+      "puntaje": 2,
+      "justificacion": "El windsurf y el kitesurf de Viganj, en Pelješac (Croacia), quedan a 46 km en línea recta. Las cascadas solo se visitan para pasear y bañarse.",
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 46, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }
+      ]
+    },
+    {
+      "id": "ba-pocitelj",
+      "puntaje": 2,
+      "justificacion": "El windsurf y el kitesurf de Viganj, en Pelješac (Croacia), quedan a 54 km, en el borde del radio. Tiene tope de 2 por ser un pueblo-fortaleza.",
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 54, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }
       ]
     },
     {
@@ -463,6 +586,22 @@
         { "nombre": "Rafting en el Vjosa (Albania Rafting Group, Përmet)", "tipo": "rafting", "km": 56, "lat": 40.2350, "lng": 20.3550, "temporada": "abr–oct", "url": "https://www.albrafting.org/node/136" }
       ]
     },
+    {
+      "id": "al-tirana",
+      "puntaje": 3,
+      "justificacion": "El teleférico Dajti Ekspres, de unos 4,4 km, sube en 15 minutos al monte Dajti, donde hay un parque de aventura con tirolinas y circuitos en altura, de nivel fácil a muy exigente; la estación alta queda a 9 km del centro.",
+      "actividades": [
+        { "nombre": "Dajti Adventure Park y teleférico Dajti Ekspres", "tipo": "tirolesa", "km": 9, "lat": 41.3650, "lng": 19.9150, "temporada": "may–oct", "url": "https://dajtiekspres.com/what-to-do-at-dajti-mountain/" }
+      ]
+    },
+    {
+      "id": "al-kruja",
+      "puntaje": 2,
+      "justificacion": "Solo hay oferta menor: el parque de aventura con tirolinas de la cima del Dajti, sobre Tirana, queda a 19 km.",
+      "actividades": [
+        { "nombre": "Dajti Adventure Park y teleférico Dajti Ekspres", "tipo": "tirolesa", "km": 19, "lat": 41.3650, "lng": 19.9150, "temporada": "may–oct", "url": "https://dajtiekspres.com/what-to-do-at-dajti-mountain/" }
+      ]
+    },
 
     {
       "id": "ro-sinaia-peles",
@@ -539,6 +678,30 @@
       "justificacion": "El windsurf de Vasiliki, en el sur de Léucade, queda a 51 km en línea recta, en el borde del radio y al otro lado del mar.",
       "actividades": [
         { "nombre": "Windsurf en Vasiliki (Club Vass)", "tipo": "otro", "km": 51, "lat": 38.6280, "lng": 20.6080, "temporada": "abr–oct", "url": "https://clubvass.com/the-club/" }
+      ]
+    },
+    {
+      "id": "gr-naxos",
+      "puntaje": 3,
+      "justificacion": "Mikri Vigla, a 9 km de la ciudad, es el gran lugar de kitesurf de Naxos: el viento sopla casi todos los días de la mañana a la puesta de sol, y escuelas como Flisvos Kitecentre enseñan con el estándar IKO de mayo a octubre.",
+      "actividades": [
+        { "nombre": "Kitesurf en Mikri Vigla (Flisvos Kitecentre)", "tipo": "otro", "km": 9, "lat": 37.0230, "lng": 25.3790, "temporada": "may–oct", "url": "https://www.flisvos-kitecentre.com/" }
+      ]
+    },
+    {
+      "id": "gr-paros",
+      "puntaje": 2,
+      "justificacion": "El kitesurf de Mikri Vigla, en Naxos, queda a 21 km en línea recta, al otro lado del estrecho. El windsurf de Golden Beach no se cita por falta de web oficial de un centro.",
+      "actividades": [
+        { "nombre": "Kitesurf en Mikri Vigla (Flisvos Kitecentre)", "tipo": "otro", "km": 21, "lat": 37.0230, "lng": 25.3790, "temporada": "may–oct", "url": "https://www.flisvos-kitecentre.com/" }
+      ]
+    },
+    {
+      "id": "gr-olimpia",
+      "puntaje": 2,
+      "justificacion": "El rafting del Lousios y el Alfeo, desde el puente de Atsicholos, junto a Karytaina, queda a 39 km. La visita principal es el santuario, con tope de 2.",
+      "actividades": [
+        { "nombre": "Rafting en el Lousios y el Alfeo (Trekking Hellas Arcadia)", "tipo": "rafting", "km": 39, "lat": 37.5000, "lng": 22.0350, "temporada": "según caudal", "url": "https://trekking.gr/en/excursions/rafting-and-hiking-experience-in-arcadia-self-drive" }
       ]
     },
     {
