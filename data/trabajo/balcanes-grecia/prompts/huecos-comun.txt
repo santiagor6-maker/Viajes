@@ -1,0 +1,17 @@
+Ronda de huecos (ronda 3) de la subregión `balcanes-grecia`. Repo: /home/user/Viajes.
+
+Lee primero:
+- `data/trabajo/balcanes-grecia/cobertura.json`: los pedidos del evaluador (huecos[] con el agente responsable, y correcciones_puntaje[]). Los pedidos ya traen URLs que salieron en búsquedas del evaluador; úsalas si las confirmas en tus propios resultados.
+- `data/trabajo/balcanes-grecia/pendientes-huecos.json`: los dos lugares nuevos, con ids fijos `xk-mirusha` y `gr-sounion`.
+- `data/lugares/europa.json` para ver los lugares actuales y no duplicar.
+- Como modelo de formato, tu archivo `-r3.json` en `data/trabajo/centroeuropa/`.
+
+Reglas:
+- Escribe `data/trabajo/balcanes-grecia/<tu-agente>-r3.json` con `agente`, `"subregion": "balcanes-grecia"`, `"ronda": 3`, `estado`, `notas` (búsquedas usadas) y `puntajes` (y `nuevos` solo si te toca crear un lugar; en logística, el bloque `logistica`). Con ronda 3, cada entrada reemplaza la anterior del mismo id: pon la entrada completa, solo de los ids que te tocan.
+- Usa exactamente los ids `xk-mirusha` y `gr-sounion`.
+- Toda URL tiene que haber salido en tus resultados de WebSearch. Fuentes oficiales primero; nada de foros, blogs, revendedores, Wikipedia ni copias espejo (nonprod, imagizer, cdn.fodors.com).
+- Coordenadas con 4 decimales. Un puntaje no se baja sin buscar. No quites fuentes de guías que sostienen el puntaje de guías.
+- Nada de coletillas ni notas internas en las justificaciones.
+- Guarda temprano, porque los cortes por límite de uso son frecuentes. No edites otros archivos.
+
+Devuelve un resumen corto: qué hiciste, puntajes y búsquedas usadas.
