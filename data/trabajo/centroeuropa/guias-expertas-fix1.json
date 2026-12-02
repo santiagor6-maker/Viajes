@@ -2,10 +2,609 @@
   "agente": "guias-expertas",
   "subregion": "centroeuropa",
   "ronda": 4,
-  "estado": "en_curso",
-  "notas": "Corrección de la ronda 1 del revisor, grupos a y b. En curso.",
-  "puntajes": [],
+  "estado": "completo",
+  "notas": [
+    "Corrección de la ronda 1 del revisor (grupos a y b) y de los pendientes de guías del curador. Escala oficial de criterios.json con un único criterio: una guía 'destaca' un lugar si lo pone en una lista de imprescindibles (nacional o regional), lo marca como Fodor's Choice o Top Choice de Lonely Planet, le da ★★ de ViaMichelin ('Well worth the diversion') o lo pone como parada fija de un itinerario. Una página de destino o una ficha sin esa marca cuenta como recomendación. 5 = top pick en 4 guías o ★★★ ('Worth the trip') + top pick en otra; 4 = destacado en 3; 3 = recomendado en 2; 2 = una guía. Se usaron las 35 WebSearch del cupo; no se usó WebFetch. Todas las URL nuevas salieron en esas búsquedas; no se citan nonprod.lonelyplanet.com, imagizer, Expedia, Wanderlog ni foros.",
+    "Búsquedas: (1) Fodor's ultimate things to do in Germany; (2) ViaMichelin Sanssouci; (3) ViaMichelin tesoro de Aquisgrán; (4) ViaMichelin Rothenburg; (5) ViaMichelin Holstentor y Marienkirche; (6) ViaMichelin Porta Nigra; (7) ViaMichelin Residenz de Wurzburgo; (8) ViaMichelin catedral de Bamberg; (9) Lonely Planet Rothenburg; (10) ViaMichelin Holstentor en inglés; (11) ViaMichelin Porta Nigra 'Worth the trip'; (12) Fodor's Núremberg; (13) Fodor's Heidelberg; (14) Fodor's Weimar; (15) Fodor's Berchtesgaden; (16) ViaMichelin Königssee; (17) Rough Guides 'things not to miss' de Alemania; (18) Frommer's Goslar; (19) Frommer's Bremen; (20) Fodor's 'Driving the German Wine Road'; (21) Rick Steves Polonia; (22) Lonely Planet top 10 de Polonia; (23) Rick Steves itinerario de Hungría; (24) Lonely Planet Szentendre y Esztergom; (25) Fodor's Visegrád; (26) Lonely Planet excursiones desde Budapest; (27) Lonely Planet Pilsner Urquell; (28) Lonely Planet Malá Fatra; (29) Lonely Planet Malá Fatra (sección del parque); (30) cuarta guía de los Altos Tatras (Fodor's, Bradt, Time Out); (31) Rick Steves Predjama; (32) Rough Guides lago Jasna; (33) Lonely Planet Goriška Brda y Bohinj; (34) Lonely Planet estatua de Jánošík; (35) National Geographic Altos Tatras.",
+    "Revisor a, comentario 2 (Fodor's 'ultimate things to do in Germany'): la lista no aparece; solo sale el directorio '937 Best Sights in Germany' y la sección '25 Ultimate Experiences' del libro. Se quita la URL de los 6 lugares que la citaban y se sustituye por la ficha Fodor's Choice de cada lugar: muralla de Rothenburg (directorio nacional, la marca el revisor), Kaiserburg de Núremberg, Schloss Heidelberg y Goethe Nationalmuseum de Weimar. Para Berchtesgaden no hay ficha Fodor's Choice (solo el listado de sitios de los Alpes bávaros), así que pasa de 5 a 4. En Dresde se quita la frase de la Bóveda Verde; el 5 se sostiene con las demás guías. En pl-auschwitz-birkenau, pl-malbork y pl-torun se cambia la ruta de Rick Steves por ricksteves.com/tv-programmers/poland, que nombra Toruń, Malbork y Auschwitz-Birkenau. En pl-malbork se añade el top 10 de Lonely Planet (n.º 6) y la ficha Top Choice del castillo.",
+    "Revisor a, comentario 1 (Rough Guides): la ruta /destinations/europe/germany/things-not-to-miss/ se sustituye por /articles/germany-things-not-to-miss/ ('20 best things to do in Germany | Our Top Picks') en de-munich, de-neuschwanstein, de-selva-negra, de-valle-del-rin y de-colonia. En de-dresden, como el extracto no nombra el Zwinger, se cita la página de mejores lugares de Rough Guides (/germany/best-places-to-visit/), que nombra Dresde junto a Leipzig.",
+    "Revisor a, comentario 3 (ViaMichelin): era un error decir que no había ninguna ficha 'Worth the trip' en Alemania. Se confirman 'Worth the trip' (★★★) en el palacio y el parque de Sanssouci y en el tesoro de la catedral de Aquisgrán: de-potsdam pasa de 4 a 5 y de-aquisgran de 3 a 5 (★★★ + top pick de Rough Guides y Top Choice de Lonely Planet). En los demás monumentos de primera la ficha es 'Well worth the diversion' (★★), no ★★★: Residencia de Wurzburgo, catedral de Bamberg, Holstentor y Marienkirche de Lübeck, Porta Nigra y Königssee. La versión neerlandesa ('Een bezoek waard') corresponde a ese mismo nivel, como muestra la ficha de la Porta Nigra en inglés. En Rothenburg, la muralla y el ayuntamiento tienen el nivel 'Interesting'.",
+    "Revisor a, comentario 4 (coherencia): con el criterio único, de-rothenburg-ob-der-tauber pasa de 5 a 4 (Rick Steves, Fodor's Choice y Frommer's lo destacan; Lonely Planet tiene página de destino y lo incluye en una ruta en coche, que no es top pick). de-trier pasa de 3 a 4 (Fodor's Choice, Top Choice de Lonely Planet y ★★ de la Porta Nigra, más el itinerario de Rick Steves). de-lubeck se queda en 4, ahora con tres guías que lo destacan: la lista de Rough Guides, el Fodor's Choice del Holstentor y su Top Choice de Lonely Planet, más el ★★ de ViaMichelin. Se quita la frase 'ficha de destino, no top pick'. de-bamberg y de-wurzburg se quedan en 4 y suman el ★★ de ViaMichelin (y Bamberg, el Top Choice de Lonely Planet de su catedral).",
+    "Revisor a, comentario 5 (texto): se reescriben sin notas de proceso las justificaciones de de-rugen y pl-pieniny. Por el mismo motivo se limpian hu-sopron, hu-szeged y hu-fertod (r3), con el mismo puntaje y las mismas fuentes.",
+    "Pendientes del curador: de-goslar pasa de 0 a 2 (página de destino de Frommer's). de-bremen pasa de 2 a 3 (Fodor's y Frommer's; Lonely Planet tiene además página de atracciones de Bremen). de-deidesheim pasa de 2 a 3: la página 'Driving the German Wine Road' de Fodor's no nombra Deidesheim en el extracto (termina en Bockenheim), pero Fodor's tiene página propia de los sitios de Deidesheim y reseña de su fiesta del vino. pl-wolin: la etiqueta pasa a 'Lonely Planet'; es la URL canónica de la ficha. sk-mala-fatra pasa de 0 a 2: Lonely Planet tiene sección propia del Parque Nacional Malá Fatra en su guía de Eslovaquia Central.",
+    "Revisor b, comentario 1 (Rick Steves, Hungría): la clase 'monday-night-travel/hungary' no aparece. Se sustituye por ricksteves.com/europe/hungary/itinerary (Eger, Pécs y Sopron; el revisor confirma que también nombra Szentendre) y, en Eger, por el artículo 'Enchanting Eger'. En hu-balaton se quita Rick Steves porque la página de itinerario no lo nombra en mis resultados; el 5 se sostiene con Lonely Planet, Rough Guides, Time Out y National Geographic. hu-sopron suma Rick Steves, pero se queda en 4: tres guías lo destacan (Top Choice de Lonely Planet, Fodor's Choice e itinerario de Rick Steves) y Rough Guides lo trata en su guía regional, sin lista de imprescindibles.",
+    "Revisor b, comentario 2 (Altos Tatras): no aparece ninguna página de National Geographic, Fodor's, Bradt ni Time Out sobre los Tatras eslovacos. Se quita National Geographic y sk-altos-tatras baja de 5 a 4 (Lonely Planet, Rough Guides y Frommer's).",
+    "Revisor b, comentario 3 (páginas regionales del Recodo del Danubio): cada lugar cita ahora su propia página. Szentendre: página de destino de Lonely Planet y su artículo de excursiones desde Budapest. Visegrád: página propia de Fodor's y el mismo artículo de Lonely Planet. Esztergom: página propia de Lonely Planet. La página regional de Frommer's se mantiene como fuente de apoyo, sin ser la única de ningún lugar. Puntajes sin cambio: Szentendre 5, Visegrád 4 y Esztergom 4.",
+    "Revisor b, comentario 4: en si-ljubljana se quita Time Out (premio de terceros); el 5 se sostiene con Lonely Planet, Rick Steves, Rough Guides y National Geographic. En si-postojna-predjama, Predjama se cita con el vídeo de Rick Steves sobre el Karst ('photogenic', encajado en una cueva del Karst) en lugar del episodio 'The Best of Slovenia'. El itinerario de Frommer's, sin confirmar, se cambia por su ficha del castillo de Predjama.",
+    "Revisor b, comentario 5: cz-plzen pasa de 3 a 4. La URL top-things-to-do-in-czechia no salió en mis búsquedas, pero sí la ficha Top Choice de Lonely Planet de la cervecería Pilsner Urquell, que la llama la atracción más popular de Plzeň.",
+    "Revisor b, comentario 6: Goriška Brda (n.º 8, 'best for wine') y Bohinj (n.º 3, 'best for local culture') se confirman en la lista de Lonely Planet de Eslovenia. El lago Jasna no sale en la lista de Rough Guides: si-kranjska-gora cita ahora la ficha de Lonely Planet del lago Jasna y se queda en 2. Se quita la URL de Rough Guides, cuyo extracto solo menciona el paso de Vršič, que ya está en si-triglav-vrsic.",
+    "Revisor b, comentario 7 (coordenadas): cz-sumava pasa a Kvilda; sk-tokaj, a Malá Tŕňa; si-ptuj, a la plaza de Ptuj, todas con 4 decimales.",
+    "Sin resolver: no se encontró la ficha de Lonely Planet del Bastión de la Pescadores ni nada parecido que haga falta; las URL pendientes del revisor quedan todas resueltas o retiradas. No hay ninguna URL de Fodor's 'ultimate things to do in Germany' en las fuentes finales."
+  ],
+  "puntajes": [
+    {
+      "id": "de-rothenburg-ob-der-tauber",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Fodor's", "Frommer's", "Lonely Planet"],
+      "justificacion": "Rick Steves lo pone en el centro de su itinerario por Alemania, lo llama el pueblo amurallado mejor conservado del país y le dedica un episodio de televisión con el vigilante nocturno y el paseo por las murallas. Fodor's marca la muralla como Fodor's Choice y lo nombra el pueblo mejor conservado de la Ruta Romántica. Frommer's lo llama uno de los pueblos medievales mejor conservados de Europa. Lonely Planet le dedica página de destino y ficha de la muralla, y lo presenta como la gran parada de la Ruta Romántica en su selección de rutas en coche.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/germany/itinerary" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/plan/destinations/germany/rothbd.htm" },
+        { "guia": "Rick Steves", "url": "https://www.pbs.org/video/rick-steves-europe-germanys-romantic-rhine-and-rothenburg" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/things-to-do/sights" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/the-romantic-road/experiences/news/photos/beautiful-places-on-germanys-romantic-road" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/the-romantic-road/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/Rothenburg-ob-der-Tauber" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/germany/bavaria/rothenburg-ob-der-tauber" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/germany/bavaria/rothenburg-ob-der-tauber/attractions/stadtmauer/a/poi-sig/1208978/359362" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-road-trips-in-germany" }
+      ]
+    },
+    {
+      "id": "de-nuremberg",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Fodor's", "Rough Guides", "Frommer's", "Lonely Planet"],
+      "justificacion": "Rick Steves la incluye en su itinerario de tres semanas y le dedica un artículo sobre su casco de arenisca y el Centro de Documentación del antiguo campo de concentraciones nazi, que analiza el fenómeno nazi con franqueza. Fodor's marca el castillo imperial (Kaiserburg) como Fodor's Choice, con su museo de armaduras y la torre Sinwell. Rough Guides la propone en su ruta norte-sur entre Hamburgo, Bamberg y los Alpes. Frommer's y Lonely Planet tienen páginas de sus atracciones y ficha del Kaiserburg.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/germany/itinerary" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/pondering-german-history-in-nuernberg" },
+        { "guia": "Fodor's", "url": "https://cdn.fodors.com/world/europe/germany/franconia-and-the-german-danube/places/nurnberg-nuremberg/things-to-do/sights" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/germany/how-to-plan-a-trip/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/nuremberg/attractions/overview" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/germany/nuremberg/attractions/kaiserburg/a/poi-sig/1206435/359358" }
+      ]
+    },
+    {
+      "id": "de-berchtesgaden",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Time Out", "Michelin", "Frommer's", "Fodor's"],
+      "justificacion": "Lonely Planet lo elige el mejor parque nacional de Alemania para vistas, con el Watzmann y el Königssee, y marca el lago como Top Choice. Rick Steves lo destaca en sus Alpes bávaros por el lago con aspecto de fiordo y el Nido del Águila. Time Out propone bañarse en el Königssee entre sus mejores cosas que hacer en el país. ViaMichelin da al Königssee 'Well worth the diversion' (★★), enmarcado por el Watzmann y el Steinernes Meer, con la capilla de San Bartolomé. Frommer's le dedica página de excursiones y Fodor's recoge los cruceros de verano por el lago con concierto en San Bartolomé.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-national-parks-germany" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/konigssee/1208385" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/germany/bavarian-alps" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/germany/things-to-do/best-things-to-do-in-germany" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/poi/berchtesgaden-83471-f8670c409edf" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/berchtesgaden/side-trips/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/the-bavarian-alps/things-to-do/sights/body-of-water" }
+      ]
+    },
+    {
+      "id": "de-heidelberg",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Fodor's", "Frommer's"],
+      "justificacion": "Lonely Planet destaca su castillo renacentista en ruinas en sus mejores rutas en coche por Alemania y lo marca como Top Choice. Rough Guides le dedica página de destino. Fodor's marca el Schloss Heidelberg como Fodor's Choice por la variedad arquitectónica del conjunto, al que se sube en funicular desde el Kornmarkt. Frommer's tiene ficha propia del castillo.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-road-trips-in-germany" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/schloss-heidelberg/1210182" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/germany/baden-wurttemberg/heidelberg/" },
+        { "guia": "Fodor's", "url": "https://fodors.com/world/europe/germany/heidelberg-and-the-neckar-valley/things-to-do/sights" },
+        { "guia": "Fodor's", "url": "https://cdn.fodors.com/world/europe/germany/heidelberg-and-the-neckar-valley/places/heidelberg/things-to-do/sights" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/heidelberg/attractions/heidelberg-castle/" }
+      ]
+    },
+    {
+      "id": "de-selva-negra",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Time Out", "Rough Guides", "Lonely Planet", "Frommer's", "National Geographic", "Rick Steves"],
+      "justificacion": "Time Out la incluye en sus 7 mejores lugares de Alemania (Titisee, Schluchsee, Friburgo). Rough Guides la pone entre sus 20 mejores cosas que hacer en el país, para senderismo, bicicleta y rutas en moto. Lonely Planet elige su parque nacional como el mejor de Alemania para senderismo. Frommer's le dedica una guía regional, National Geographic un reportaje sobre su artesanía (relojes de cuco) y Rick Steves la incluye en su itinerario junto con Baden-Baden.",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://www.timeout.com/germany/travel/best-places-to-visit-in-germany" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/germany-things-not-to-miss/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-national-parks-germany" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/the-black-forest/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/photo-story-germanys-black-forest-craft-heritage" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/germany/itinerary" }
+      ]
+    },
+    {
+      "id": "de-weimar",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Fodor's", "National Geographic", "Frommer's"],
+      "justificacion": "Lonely Planet la incluye en sus 8 mejores lugares de Alemania por Goethe, Schiller y la Bauhaus. Rough Guides la pone en sus 5 cascos antiguos más románticos por el Weimar clásico, Patrimonio Mundial. Fodor's marca como Fodor's Choice el Goethe Nationalmuseum, con la casa donde Goethe vivió 47 años, su escritorio para escribir de pie y la cama donde murió. National Geographic le dedica un reportaje y Frommer's una página de qué hacer.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-germany" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/germany-most-romantic-town-centres/" },
+        { "guia": "Fodor's", "url": "https://fodors.fodors.com/world/europe/germany/saxony-saxony-anhalt-and-thuringia/places/weimar/things-to-do/sights" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/the-wunderbar-world-of-weimar" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/weimar/things-to-do/" }
+      ]
+    },
+    {
+      "id": "de-dresden",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Fodor's", "Rick Steves", "National Geographic", "Lonely Planet", "Rough Guides"],
+      "justificacion": "Fodor's marca la Frauenkirche y el Zwinger como Fodor's Choice. Rick Steves la suma a su itinerario y le dedica un episodio con Leipzig. National Geographic le dedica una guía de ciudad como obra maestra cultural reconstruida, y Lonely Planet la incluye en sus mejores cosas que hacer en Alemania. Rough Guides la cita entre sus mejores lugares del país, junto a Leipzig, como destino cultural sin multitudes.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/saxony-saxony-anhalt-and-thuringia/places/dresden" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/video/tv-show/germany-dresden-leipzig" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/city-guide-dresden-eastern-germanys-rebuilt-cultural-masterpiece" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-germany" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/germany/best-places-to-visit/" }
+      ]
+    },
+    {
+      "id": "de-munich",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Time Out", "Rough Guides", "Frommer's", "Fodor's"],
+      "justificacion": "Rick Steves la usa como base de su itinerario por Baviera (centro peatonal, museos, cervecerías). Time Out la incluye en sus 7 mejores lugares de Alemania. Rough Guides pone la Pinakothek der Moderne y el Oktoberfest entre sus 20 mejores cosas que hacer en el país. Frommer's le dedica su página de experiencias favoritas (biergarten, Viktualienmarkt, Nymphenburg) y Fodor's la abre en su itinerario de 10 días por Alemania.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/germany/itinerary" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/germany/travel/best-places-to-visit-in-germany" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/germany-things-not-to-miss/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/munich/frommers-favorite-experiences" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/experiences/news/10-day-germany-itinerary-munich-neuschwanstein-freiburg-hamburg-berlin-and-potsdam" }
+      ]
+    },
+    {
+      "id": "de-neuschwanstein",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Fodor's", "Rick Steves", "Lonely Planet"],
+      "justificacion": "Rough Guides lo pone en el número 1 de sus 20 mejores cosas que hacer en Alemania. Fodor's marca el Schloss Neuschwanstein como Fodor's Choice y lo incluye en su itinerario de 10 días. Rick Steves lo llama el destino más popular del sur de Baviera y recomienda Füssen, a 4 km, como base. Lonely Planet lo incluye en su itinerario de 9 días por los Alpes bávaros.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/germany-things-not-to-miss/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/the-romantic-road/places/hohenschwangau-and-neuschwanstein" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/fuessen-oberammergau-castles-bavaria-germany" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/germany/bavarian-alps" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/ultimate-9-day-itinerary-germany-alps" }
+      ]
+    },
+    {
+      "id": "de-valle-del-rin",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Rough Guides", "Fodor's", "Frommer's"],
+      "justificacion": "Lonely Planet lo pone en el número 1 de sus mejores lugares de Alemania (tramo Patrimonio Mundial entre Coblenza y Rüdesheim). Rick Steves lo tiene como pilar de su itinerario, con Bacharach de base y el crucero de St. Goar a Bacharach. Rough Guides lo incluye entre sus 20 mejores cosas que hacer en el país, con los viñedos de Rüdesheim. Fodor's propone rutas de 3, 5 y 7 días por el Rin y el Mosela, y Frommer's elige el crucero de Rüdesheim a Coblenza entre sus experiencias favoritas.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-germany" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/germany/itinerary" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/germany-things-not-to-miss/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/the-rhineland/experiences/news/how-to-see-the-rhine-mosel-in-3-5-or-7-days" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/germany/frommers-favorite-experiences/" }
+      ]
+    },
+    {
+      "id": "de-colonia",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Time Out", "Fodor's", "Rick Steves"],
+      "justificacion": "Rough Guides la incluye en sus 20 mejores cosas que hacer en Alemania por el carnaval, la Kölsch y la subida a la catedral. Time Out la pone en sus 7 mejores lugares del país y le dedica una guía local. Fodor's marca la catedral como Fodor's Choice y añade la ciudad a su ruta de 7 días por el Rin. Rick Steves la incluye como excursión en su itinerario del Rin.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/germany-things-not-to-miss/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/germany/travel/best-places-to-visit-in-germany" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/germany/things-to-do/best-things-to-do-in-cologne" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/the-rhineland/experiences/news/how-to-see-the-rhine-mosel-in-3-5-or-7-days" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/germany/itinerary" }
+      ]
+    },
+    {
+      "id": "de-potsdam",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Frommer's", "Rough Guides", "Fodor's", "National Geographic"],
+      "justificacion": "ViaMichelin da 'Worth the trip' (★★★) al palacio de Sanssouci, con la Sala de Voltaire decorada con flores pintadas y frutas esculpidas, y al parque de Sanssouci. Frommer's le dedica una guía propia y la llama la mejor excursión desde Berlín. Rough Guides le dedica página de destino y la propone a 40 minutos de Berlín por sus palacios y parques. Fodor's cierra con ella su itinerario de 10 días por Alemania y National Geographic le dedica un reportaje como alternativa a Versalles.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/potsdam-14469-58dacc993bbc" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/potsdam-14469-0b7308d550ed" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/potsdam/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/germany/berlin-and-brandenburg/potsdam" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/germany/how-to-plan-a-trip/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/experiences/news/10-day-germany-itinerary-munich-neuschwanstein-freiburg-hamburg-berlin-and-potsdam" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/potsdam-germany-sanssouci-palace-alternative-versailles-france" }
+      ]
+    },
+    {
+      "id": "de-aquisgran",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rough Guides", "Lonely Planet", "Fodor's"],
+      "justificacion": "ViaMichelin da 'Worth the trip' (★★★) al tesoro de la catedral (Domschatzkammer), con doce siglos de arte sacro desde la época de Carlomagno. Rough Guides incluye la catedral de Carlomagno, con su capilla Palatina octogonal y el tesoro, entre sus mejores cosas que hacer en Alemania. Lonely Planet marca el tesoro como Top Choice. Fodor's añade la ciudad a su ruta de 7 días por el Rin y el Mosela.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/aachen-52062-b2828796111e" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/germany-things-not-to-miss/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/domschatzkammer/1205440" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/germany/north-rhine-westphalia/aachen/attractions/domschatzkammer/a/poi-sig/1205440/359390" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/the-rhineland/experiences/news/how-to-see-the-rhine-mosel-in-3-5-or-7-days" }
+      ]
+    },
+    {
+      "id": "de-trier",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Fodor's", "Lonely Planet", "Michelin", "Rick Steves"],
+      "justificacion": "Fodor's marca la Porta Nigra como Fodor's Choice y cierra en Tréveris su ruta de 5 días por el Rin y el Mosela. Lonely Planet marca la Porta Nigra como Top Choice. ViaMichelin le da 'Well worth the diversion' (★★) como el mayor edificio romano en suelo alemán, una puerta militar de finales del siglo II. Rick Steves añade la ciudad a su itinerario a partir de los 17 días como la más antigua de Alemania.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/the-rhineland/experiences/news/how-to-see-the-rhine-mosel-in-3-5-or-7-days" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/germany/rhineland-palatinate/trier/attractions/porta-nigra/a/poi-sig/1065471/359400" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/trier-54290-403fe7b8511b" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/germany/itinerary" }
+      ]
+    },
+    {
+      "id": "de-lubeck",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Fodor's", "Lonely Planet", "Michelin", "Frommer's"],
+      "justificacion": "Rough Guides la incluye en sus 5 cascos antiguos más románticos de Alemania como ciudad hanseática Patrimonio Mundial. Fodor's marca el Holstentor como Fodor's Choice y tiene página con los 8 mejores sitios de Lübeck. Lonely Planet marca el Holstentor como Top Choice, con su museo sobre el esplendor mercantil medieval, y le dedica página de destino. ViaMichelin da 'Well worth the diversion' (★★) al Holstentor y a la Marienkirche, una de las mayores iglesias de ladrillo del mundo. Frommer's tiene página de atracciones de Lübeck y ficha del Holstentor.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/germany-most-romantic-town-centres/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/things-to-do/sights" },
+        { "guia": "Fodor's", "url": "https://cdn.fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/places/lubeck/things-to-do/sights" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/holstentor/1206213" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/destinations/germany/schleswig-holstein/lubeck" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://nl.viamichelin.be/kaarten-plattegronden/toeristische-bezienswaardigheden/poi/lubeck-23552-1cc8d751cf7c" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://nl.viamichelin.be/kaarten-plattegronden/toeristische-bezienswaardigheden/poi/lubeck-23552-37d00d28bc36" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/lubeck/things-to-do/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/lubeck/attractions/holstentor-holsten-gate/" }
+      ]
+    },
+    {
+      "id": "de-bamberg",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Fodor's", "Rough Guides", "Lonely Planet", "Michelin"],
+      "justificacion": "Fodor's lo llama visita obligada, con un casco antiguo Patrimonio Mundial casi intacto tras la guerra, y marca la catedral como Fodor's Choice. Rough Guides lo pone primero en sus 5 cascos antiguos más románticos de Alemania (Altes Rathaus sobre una isla, cerveza ahumada). Lonely Planet le dedica página de destino ('la Roma de Franconia', Klein Venedig) y marca la catedral como Top Choice, con el Jinete de Bamberg y la tumba de Riemenschneider. ViaMichelin da a la catedral 'Well worth the diversion' (★★) por su mezcla de románico y gótico, sus dos ábsides enfrentados y sus cuatro torres.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/franconia-and-the-german-danube/places/bamberg" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/germany-most-romantic-town-centres/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/destinations/germany/bavaria/bamberg" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/bamberger-dom/1206738" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/bamberg-96049-e15462bac790" }
+      ]
+    },
+    {
+      "id": "de-wurzburg",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Lonely Planet", "Fodor's", "Michelin"],
+      "justificacion": "Rick Steves la suma a su itinerario de tres semanas por la Residenz y los bares de vino. Lonely Planet la destaca en sus mejores cosas que hacer en Baviera por la Residenz, Patrimonio Mundial, y la fortaleza de Marienberg, y como inicio de la Ruta Romántica. Fodor's la llama la perla barroca de la Ruta Romántica en su ruta clásica en coche. ViaMichelin da a la Residenz 'Well worth the diversion' (★★) por sus salas de ceremonia rococó restauradas, obra de Balthasar Neumann.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/germany/itinerary" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/things-to-do-in-bavaria" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/itineraries/classic-trips-driving-germanys-romantic-road-13/wurzburg-2/" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/wurzburg-97070-de7f0662fd59" }
+      ]
+    },
+    {
+      "id": "de-rugen",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Rough Guides"],
+      "justificacion": "Lonely Planet elige Jasmund como el mejor parque nacional de Alemania para aventuras costeras y pone Rügen entre sus 10 mejores cosas que hacer en el norte del país. Además le dedica página de destino y ficha del Nationalpark-Zentrum Königsstuhl, la entrada al parque. Fodor's tiene una sección propia, 'Rügen Island', con 11 sitios: el Königsstuhl con su pasarela a 42 m, el centro de visitantes del parque, Binz como mayor balneario de la costa este, Sassnitz y el cabo Arkona. Rough Guides la cubre en su guía de Mecklemburgo-Pomerania Occidental y llama al Königsstuhl la parte más célebre de los acantilados de Jasmund.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-national-parks-germany" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/the-10-best-things-to-do-in-northern-germany" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/germany/jasmund-national-park/attractions/nationalpark-zentrum-konigsstuhl/a/poi-sig/1207480/1320753" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/germany/mecklenburg-western-pomerania/rugen-island" },
+        { "guia": "Fodor's", "url": "https://cdn.fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/places/rugen-island/things-to-do/sights" },
+        { "guia": "Fodor's", "url": "https://cdn.fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/places/rugen-island" },
+        { "guia": "Fodor's", "url": "https://fodors.fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/things-to-do/sights/reviews/sassnitz-454949" },
+        { "guia": "Fodor's", "url": "https://fodors.fodors.com/world/europe/germany/schleswig-holstein-and-the-baltic-coast/things-to-do/sights/reviews/kap-arkona-455721" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/germany/mecklenburg-western-pomerania/" }
+      ]
+    },
+    {
+      "id": "de-goslar",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Frommer's"],
+      "justificacion": "Frommer's le dedica una guía de destino con página de qué hacer y de planificación. Dice que el casco antiguo conserva el aspecto de hace siglos y que es una buena base para excursiones al Harz.",
+      "fuentes": [
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/goslar/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/goslar/things-to-do/" }
+      ]
+    },
+    {
+      "id": "de-bremen",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Fodor's", "Frommer's", "Lonely Planet"],
+      "justificacion": "Fodor's tiene una página de los sitios de Bremen en su capítulo de la Ruta de los Cuentos de Hadas. Frommer's le dedica guía de destino: la mayoría de sus grandes monumentos se agrupan en la Marktplatz y las calles que salen de ella, con la estatua del porquero y su piara. Lonely Planet tiene página de atracciones de la ciudad.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://cdn.fodors.com/world/europe/germany/the-fairy-tale-road/places/bremen/things-to-do/sights" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/bremen/attractions/overview" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/bremen/things-to-do/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/germany/bremen-city/attractions" }
+      ]
+    },
+    {
+      "id": "de-deidesheim",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Frommer's", "Fodor's"],
+      "justificacion": "Frommer's la elige como la mejor base para catar vino en la Ruta del Vino Alemana y destaca la bodega Bassermann-Jordan. Fodor's le dedica una página propia de sitios, con el Schloss Deidesheim, castillo de los obispos de Espira del siglo XIII, y una reseña de su fiesta del vino (Weinkerwe), dos fines de semana de agosto con puestos de vino y bodegas abiertas hasta tarde.",
+      "fuentes": [
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/worms/driving-tours/" },
+        { "guia": "Fodor's", "url": "https://cdn.fodors.com/world/europe/germany/the-pfalz-and-rhine-terrace/places/deidesheim/things-to-do/sights" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/germany/the-pfalz-and-rhine-terrace/things-to-do/performing-arts/reviews/deidesheim-weinkerwe-4775731" }
+      ]
+    },
+    {
+      "id": "pl-auschwitz-birkenau",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Frommer's", "Rick Steves", "Lonely Planet"],
+      "justificacion": "Memorial a unos 50 km de Cracovia. Rough Guides lo incluye entre sus 16 imprescindibles de Polonia. Frommer's lo llama la excursión más importante desde Cracovia. Rick Steves visita el memorial de Auschwitz-Birkenau en su especial de una hora sobre Polonia. Lonely Planet lo incluye en sus 14 mejores cosas que hacer en Cracovia.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-poland/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/outside-krakow/" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/tv-programmers/poland" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-krakow" }
+      ]
+    },
+    {
+      "id": "pl-malbork",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Rick Steves", "Frommer's"],
+      "justificacion": "A unos 45 km de Gdańsk. Lonely Planet lo pone en el n.º 6 de sus 10 cosas más memorables que hacer en Polonia, como el mayor castillo de Europa, empezado por los caballeros teutónicos en el siglo XIII, y lo marca como Top Choice. Rough Guides lo incluye entre sus 16 imprescindibles. Rick Steves lo visita en su especial sobre Polonia, camino de Gdańsk. Frommer's lo califica de visita obligada.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-10-things-to-do-in-poland" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/malbork-castle/1278435" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-poland" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-poland/" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/tv-programmers/poland" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/malbork/things-to-do/" }
+      ]
+    },
+    {
+      "id": "pl-torun",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Rick Steves"],
+      "justificacion": "Lonely Planet la incluye en sus 13 mejores lugares de Polonia por su gótico y su pan de jengibre. Rough Guides la incluye en sus imprescindibles de Polonia como cuna de Copérnico. Rick Steves prueba su pan de jengibre en su especial sobre Polonia, en la ruta de Varsovia a Gdańsk.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-poland" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/poland-things-not-to-miss/" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/tv-programmers/poland" }
+      ]
+    },
+    {
+      "id": "pl-pieniny",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "La guía de Polonia de Lonely Planet tiene fichas propias en Niedzica, en su capítulo de los Cárpatos. El castillo de Niedzica (Zamek Dunajec) es la fortaleza de la antigua frontera húngara sobre el lago Czorsztyn, con una sección etnográfica del Spisz en el granero del siglo XVIII. En la orilla opuesta están las ruinas del castillo de Czorsztyn, con una exposición sobre los Pieniny y un ferry entre las dos orillas. Su artículo sobre actividades de montaña en los Cárpatos polacos recomienda las balsas por el Dunajec como plan de verano.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/poland/niedzica/attractions/niedzica-castle-museum/a/poi-sig/1421299/360307" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/poland/niedzica/attractions/czorsztyn-castle/a/poi-sig/1549189/360307" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/polands-playground-high-altitude-activities-in-the-carpathian-mountains" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/poland/the-carpathian-mountains/attractions" }
+      ]
+    },
+    {
+      "id": "pl-wolin",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet tiene ficha propia del Parque Nacional de Wolin en su guía de Polonia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/wolin-national-park/1424798" }
+      ]
+    },
+    {
+      "id": "hu-eger",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Rick Steves", "Time Out", "Frommer's"],
+      "justificacion": "Lonely Planet la incluye entre los 10 mejores lugares de Hungría por su barroco, su castillo y el vino Sangre de Toro. Rough Guides la pone en su lista de lo mejor del país, con el castillo que resistió a los otomanos en 1552 y las bodegas del Valle de la Bella Mujer. Rick Steves la propone en su itinerario de Hungría como una de las tres ciudades del circuito por el país y le dedica el artículo 'Enchanting Eger'. Time Out la incluye en sus excursiones desde Budapest y Frommer's la trata en su guía del nordeste de Hungría.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-hungary" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-hungary/" },
+        { "guia": "Rick Steves", "url": "https://ricksteves.com/europe/hungary/itinerary" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/enchanting-eger" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/budapest/things-to-do/day-trips-from-budapest" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/northeastern-hungary/" }
+      ]
+    },
+    {
+      "id": "hu-pecs",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Rick Steves", "Time Out"],
+      "justificacion": "Lonely Planet la incluye entre los 10 mejores lugares de Hungría (mezquita otomana, barrio cultural Zsolnay) y le dedica página de destino. Rough Guides la llama la segunda ciudad favorita de todos después de Budapest. Rick Steves la añade a su itinerario de Hungría desde los 7 días por su historia, sus museos y sus edificios cubiertos de cerámica local. Time Out la pone primera en su lista de las mejores ciudades de Hungría que no son Budapest.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/south-central-hungary/pecs" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-hungary/" },
+        { "guia": "Rick Steves", "url": "https://ricksteves.com/europe/hungary/itinerary" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/hungary/travel/best-hungary-cities-to-visit" }
+      ]
+    },
+    {
+      "id": "hu-szentendre",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Time Out", "Rick Steves", "Frommer's"],
+      "justificacion": "Lonely Planet le dedica página de destino como puerta sur del Recodo del Danubio, a un corto trayecto en tren desde Budapest, con museos de arte, galerías e iglesias que justifican el viaje, y la destaca en sus mejores excursiones desde Budapest. Fodor's tiene página propia de sus sitios: pueblo barroco con colonia de artistas y el mayor museo al aire libre del país. Time Out la abre en sus excursiones desde Budapest por sus iglesias ortodoxas serbias y sus galerías. Rick Steves la incluye en su itinerario de Hungría y Frommer's la trata en su guía del Recodo del Danubio.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/the-danube-bend/szentendre" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-day-trips-from-budapest" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/hungary/the-danube-bend/places/szentendre/things-to-do/sights" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/budapest/things-to-do/day-trips-from-budapest" },
+        { "guia": "Rick Steves", "url": "https://ricksteves.com/europe/hungary/itinerary" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/danube-bend/" }
+      ]
+    },
+    {
+      "id": "hu-visegrad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Fodor's", "Time Out", "Lonely Planet", "Frommer's"],
+      "justificacion": "Fodor's le dedica página propia: recomienda subir a la ciudadela (Fellegvár) por las vistas del Danubio y recorrer el pueblo, sede de los reyes de Hungría en el siglo XIV. Time Out lo incluye en sus excursiones desde Budapest por su ciudadela medieval. Lonely Planet lo destaca en sus mejores excursiones desde Budapest, a poco más de una hora en coche, con su pequeño museo de la pálinka. Frommer's lo trata en su guía del Recodo del Danubio.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/hungary/the-danube-bend/places/visegrad" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/budapest/things-to-do/day-trips-from-budapest" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-day-trips-from-budapest" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/danube-bend/" }
+      ]
+    },
+    {
+      "id": "hu-esztergom",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Time Out", "Frommer's"],
+      "justificacion": "Lonely Planet le dedica página de destino, con la enorme basílica, la mayor catedral del país, sobre el pueblo y el Danubio, y la incluye en el Recodo del Danubio de sus 10 mejores lugares de Hungría. Fodor's destaca la basílica reflejada en el Danubio. Time Out la incluye en sus excursiones desde Budapest, con la basílica y el Museo del Castillo. Frommer's la trata en su guía del Recodo del Danubio.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/destinations/hungary/the-danube-bend/esztergom" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-hungary" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/hungary/the-danube-bend" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/budapest/things-to-do/day-trips-from-budapest" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/danube-bend/" }
+      ]
+    },
+    {
+      "id": "hu-balaton",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out", "National Geographic"],
+      "justificacion": "Lonely Planet incluye el Balaton entre los 10 mejores lugares de Hungría como el gran destino de baño del verano. Rough Guides lo pone en su lista de lo mejor del país como 'mar húngaro'. Time Out propone Tihany, Badacsony y Siófok en sus excursiones desde Budapest. National Geographic le dedicó un reportaje en su revista.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-hungary" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-hungary/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/budapest/things-to-do/day-trips-from-budapest" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/magazine/article/in-landlocked-hungary-this-sea-is-all-some-tourists-need" }
+      ]
+    },
+    {
+      "id": "hu-sopron",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Rick Steves", "Rough Guides"],
+      "justificacion": "Lonely Planet marca la Torre del Fuego (Tűztorony) como Top Choice: 60 m, 116 escalones de caracol, vistas sobre la Ciudad Interior y, en el sótano, restos de la Vía del Ámbar y de la puerta romana. Además le dedica página de destino y de atracciones. Fodor's pone la Torre del Fuego como Fodor's Choice en sus 8 mejores sitios de Sopron. Rick Steves la añade a su itinerario de Hungría a partir de los 10 días y la propone, con Eger y Pécs, en el circuito por las ciudades del país. Rough Guides destaca en su guía de Hungría Occidental el trazado medieval intacto y sus 240 edificios protegidos.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/firewatch-tower/488176" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/northwestern-hungary/sopron/attractions/firewatch-tower/a/poi-sig/488176/359543" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/northwestern-hungary/sopron" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/northwestern-hungary/sopron/attractions" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/hungary/places/sopron/things-to-do/sights" },
+        { "guia": "Rick Steves", "url": "https://ricksteves.com/europe/hungary/itinerary" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/hungary/western-hungary/" }
+      ]
+    },
+    {
+      "id": "hu-szeged",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's"],
+      "justificacion": "Lonely Planet tiene una página de atracciones imprescindibles de Szeged y fichas de la Iglesia Votiva (órgano de 9.040 tubos, cúpula con frescos y subida de 287 escalones a una de las torres), de la Nueva Sinagoga de Lipót Baumhorn (1903), a la que llama la sinagoga más bella de Hungría, de la torre románica de San Demetrio y de la iglesia ortodoxa serbia, con un iconostasio de 70 iconos. Rough Guides la llama la ciudad más sofisticada de la Gran Llanura, a orillas del Tisza, reconstruida en estilo modernista tras la riada de 1879, y tiene ficha de su Gran Sinagoga. Frommer's le dedica una guía de destino (historia, cómo llegar en tren desde Budapest-Nyugati y qué ver) y una reseña de la Iglesia Votiva.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/southeastern-hungary/szeged/attractions" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/southeastern-hungary/szeged/attractions/votive-church/a/poi-sig/489632/359549" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/hungary/southeastern-hungary/szeged/attractions/new-synagogue/a/poi-sig/489618/359549" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/hungary/great-plain/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/hungary/great-plain/szeged/great-synagogue" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/szeged/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/szeged/attractions/votive-church/" }
+      ]
+    },
+    {
+      "id": "hu-fertod",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Fodor's"],
+      "justificacion": "Fodor's tiene una reseña propia del Esterházy-kastély de Fertőd, a unos 30 minutos al este de Sopron, al que llama el 'Versalles húngaro', un palacio barroco y rococó amarillo. Destaca la sala de conciertos de tres pisos, con los conciertos del Festival Internacional Haydn en verano, y los jardines a la francesa, y avisa de que no hay que confundirlo con el Schloss Esterházy de Eisenstadt, en Austria.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/austria/vienna-woods-lake-neusiedler-and-the-danube-river/things-to-do/sights/reviews/esterhazy-kastely-314152480" }
+      ]
+    },
+    {
+      "id": "sk-altos-tatras",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's"],
+      "justificacion": "Lonely Planet los pone segundos en su lista de los mejores lugares de Eslovaquia y les dedica un artículo de siete cosas que hacer (lago Popradské Pleso, esquí). Rough Guides los presenta como el gran atractivo del país, con la ruta de Štrbské Pleso a Popradské Pleso y la subida al Kriváň. Frommer's les dedica guía propia y los llama la principal atracción turística de Eslovaquia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-slovakia" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/out-on-a-high-exploring-slovakias-high-tatras" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/slovakia/central-slovakia/tatras" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/the-high-tatras/" }
+      ]
+    },
+    {
+      "id": "sk-mala-fatra",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet tiene una sección propia del Parque Nacional Malá Fatra en su guía de Eslovaquia Central. Incluye la ficha de la estatua de Juraj Jánošík, el Robin Hood eslovaco: una figura de hierro de 7,5 m sobre Terchová, de la que salen senderos hacia los prados del parque. También tiene ficha del pequeño Museo del Považie de Terchová, dedicado a la vida de Jánošík.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/slovakia/central-slovakia/mala-fatra-national-park/attractions/juraj-janosik-statue/a/poi-sig/1253199/360692" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/povazke-museum/1253203" }
+      ]
+    },
+    {
+      "id": "si-ljubljana",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Rough Guides", "National Geographic"],
+      "justificacion": "Lonely Planet la abre como primer lugar de Eslovenia y le dedica sus 8 mejores cosas que hacer. Rick Steves la presenta en 'The Best of Slovenia' como una capital relajada, con su paseo junto al río. Rough Guides pone su casco antiguo en su lista de lo mejor del país y National Geographic le dedica una guía local.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-ljubljana" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/video/tv-show/slovenia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-slovenia/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/where-the-locals-go/europe/slovenia/city-local-travel-tips-ljubljana-slovenia" }
+      ]
+    },
+    {
+      "id": "si-postojna-predjama",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Rick Steves", "Fodor's", "Frommer's", "Lonely Planet"],
+      "justificacion": "Rough Guides incluye la cueva de Postojna y el castillo de Predjama en su lista de lo mejor de Eslovenia. Rick Steves, en su vídeo sobre el Karst, describe Predjama como un castillo fotogénico encajado en una cueva. Fodor's señala Postojna como una de las dos cuevas más notables del Karst. Frommer's tiene ficha propia del castillo de Predjama, a unos 10 km de la cueva. Lonely Planet tiene ficha de la cueva, la mayor atracción subterránea del país.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-slovenia/" },
+        { "guia": "Rick Steves", "url": "https://classroom.ricksteves.com/videos/slovenia-s-karst-region-and-skocjan-caves" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/slovenia/places/the-karst-region-and-the-adriatic-coast" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/postojna/attractions/predjama-castle/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/slovenia/karst-and-coast/postojna/attractions/expo-postojna-cave-karst/a/poi-sig/1525176/360719" }
+      ]
+    },
+    {
+      "id": "cz-plzen",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Fodor's", "Lonely Planet"],
+      "justificacion": "Rough Guides incluye la cervecería Pilsner Urquell entre lo mejor que hacer en el país. Fodor's la marca como Fodor's Choice en Bohemia Occidental. Lonely Planet marca la cervecería como Top Choice y la llama la atracción más popular de Plzeň: funciona desde 1842 y solo se visita con guía, con al menos tres visitas diarias en inglés.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-the-czech-republic/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/czech-republic/western-bohemia/things-to-do/sights?pois=796481" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/pilsner-urquell-brewery/1095166" }
+      ]
+    },
+    {
+      "id": "si-kranjska-gora",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet tiene ficha del lago Jasna, en su sección de Kranjska Gora dentro de los Alpes Julianos: un pequeño lago glaciar azul con un borde de arena blanca, a la salida del pueblo y primera parada de la carretera del paso de Vršič.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/slovenia/julian-alps/kranjska-gora/attractions/jasna-lake/a/poi-sig/1524415/360714" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/jasna-lake/1524415" }
+      ]
+    },
+    {
+      "id": "si-goriska-brda",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet la pone en el n.º 8 de sus 8 mejores lugares de Eslovenia, como el mejor para el vino: colinas de viñedos y huertos frutales a caballo de la frontera italiana, paraíso para ciclistas y amantes del vino. Además le dedica página de destino.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-slovenia" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/slovenia/goriska-brda" }
+      ]
+    },
+    {
+      "id": "si-bohinj",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's", "Fodor's"],
+      "justificacion": "Lonely Planet lo pone en el n.º 3 de sus 8 mejores lugares de Eslovenia, como el mejor para la cultura local: el mayor lago natural del país, dentro del Parque Nacional del Triglav, con pueblos de fuerte identidad regional. Rough Guides lo pone en su lista de lo mejor del país como el lago hermano de Bled, más grande y salvaje. Frommer's lo trata junto a Bled como el segundo lago más popular, sin urbanizar. Fodor's lo incluye en sus lugares de Eslovenia, con el teleférico del monte Vogel.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-slovenia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-slovenia/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/bled-and-bohinj/things-to-do/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/slovenia/things-to-do/sights" }
+      ]
+    }
+  ],
   "nuevos": [],
-  "fuentes_quitar": [],
-  "correcciones_base": []
+  "fuentes_quitar": [
+    { "id": "de-rothenburg-ob-der-tauber", "url": "https://www.fodors.com/world/europe/germany/experiences/news/photos/ultimate-things-to-do-in-germany", "motivo": "No aparece en dos rondas de búsqueda; Fodor's queda respaldado por su ficha Fodor's Choice de la muralla y su artículo de la Ruta Romántica." },
+    { "id": "de-nuremberg", "url": "https://www.fodors.com/world/europe/germany/experiences/news/photos/ultimate-things-to-do-in-germany", "motivo": "No aparece; se sustituye por la página de sitios de Núremberg (Kaiserburg, Fodor's Choice)." },
+    { "id": "de-berchtesgaden", "url": "https://www.fodors.com/world/europe/germany/experiences/news/photos/ultimate-things-to-do-in-germany", "motivo": "No aparece; Fodor's queda como mención en su listado de los Alpes bávaros y el puntaje baja a 4." },
+    { "id": "de-heidelberg", "url": "https://www.fodors.com/world/europe/germany/experiences/news/photos/ultimate-things-to-do-in-germany", "motivo": "No aparece; se sustituye por la página de sitios con el Schloss Heidelberg como Fodor's Choice." },
+    { "id": "de-selva-negra", "url": "https://www.fodors.com/world/europe/germany/experiences/news/photos/ultimate-things-to-do-in-germany", "motivo": "No aparece; el 5 se sostiene con las otras seis guías." },
+    { "id": "de-weimar", "url": "https://www.fodors.com/world/europe/germany/experiences/news/photos/ultimate-things-to-do-in-germany", "motivo": "No aparece; se sustituye por la página de sitios de Weimar (Goethe Nationalmuseum, Fodor's Choice)." },
+    { "id": "de-munich", "url": "https://www.roughguides.com/destinations/europe/germany/things-not-to-miss/", "motivo": "Ruta no confirmada; se cita la versión /articles/germany-things-not-to-miss/." },
+    { "id": "de-neuschwanstein", "url": "https://www.roughguides.com/destinations/europe/germany/things-not-to-miss/", "motivo": "Ruta no confirmada; se cita la versión /articles/germany-things-not-to-miss/." },
+    { "id": "de-selva-negra", "url": "https://www.roughguides.com/destinations/europe/germany/things-not-to-miss/", "motivo": "Ruta no confirmada; se cita la versión /articles/germany-things-not-to-miss/." },
+    { "id": "de-dresden", "url": "https://www.roughguides.com/destinations/europe/germany/things-not-to-miss/", "motivo": "Ruta no confirmada y el extracto no nombra el Zwinger; se cita la página de mejores lugares de Rough Guides." },
+    { "id": "de-valle-del-rin", "url": "https://www.roughguides.com/destinations/europe/germany/things-not-to-miss/", "motivo": "Ruta no confirmada; se cita la versión /articles/germany-things-not-to-miss/." },
+    { "id": "de-colonia", "url": "https://www.roughguides.com/destinations/europe/germany/things-not-to-miss/", "motivo": "Ruta no confirmada; se cita la versión /articles/germany-things-not-to-miss/." },
+    { "id": "pl-auschwitz-birkenau", "url": "https://www.ricksteves.com/watch-read-listen/read/travel-news/march-2025/poland-special", "motivo": "Ruta no confirmada; se sustituye por ricksteves.com/tv-programmers/poland." },
+    { "id": "pl-malbork", "url": "https://www.ricksteves.com/watch-read-listen/read/travel-news/march-2025/poland-special", "motivo": "Ruta no confirmada; se sustituye por ricksteves.com/tv-programmers/poland." },
+    { "id": "pl-torun", "url": "https://www.ricksteves.com/watch-read-listen/read/travel-news/march-2025/poland-special", "motivo": "Ruta no confirmada; se sustituye por ricksteves.com/tv-programmers/poland." },
+    { "id": "hu-eger", "url": "https://www.ricksteves.com/travel-tips/travel-classes/monday-night-travel/hungary", "motivo": "No aparece; se sustituye por el itinerario de Hungría y el artículo 'Enchanting Eger'." },
+    { "id": "hu-pecs", "url": "https://www.ricksteves.com/travel-tips/travel-classes/monday-night-travel/hungary", "motivo": "No aparece; se sustituye por el itinerario de Hungría." },
+    { "id": "hu-szentendre", "url": "https://www.ricksteves.com/travel-tips/travel-classes/monday-night-travel/hungary", "motivo": "No aparece; se sustituye por el itinerario de Hungría." },
+    { "id": "hu-szentendre", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-hungary", "motivo": "Página regional del Recodo del Danubio; se sustituye por la página de destino de Szentendre y el artículo de excursiones de Lonely Planet." },
+    { "id": "hu-visegrad", "url": "https://www.fodors.com/world/europe/hungary/the-danube-bend", "motivo": "Página regional; se sustituye por la página propia de Visegrád." },
+    { "id": "hu-visegrad", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-hungary", "motivo": "Página regional; se sustituye por el artículo de excursiones desde Budapest, que destaca Visegrád." },
+    { "id": "hu-balaton", "url": "https://www.ricksteves.com/travel-tips/travel-classes/monday-night-travel/hungary", "motivo": "No aparece y el itinerario de Rick Steves no nombra el Balaton en los resultados; el 5 se sostiene con las otras cuatro guías." },
+    { "id": "sk-altos-tatras", "url": "https://www.nationalgeographic.com/travel/article/alternative-winter-experiences-in-europe-ice-climbing-camping", "motivo": "El artículo no nombra los Tatras; no se encontró otra página de National Geographic sobre ellos y el puntaje baja a 4." },
+    { "id": "si-ljubljana", "url": "https://www.timeout.com/news/the-underrated-capital-named-europes-best-creative-city-destination-for-2026-031726", "motivo": "Informa de un premio del Creative Tourism Network, no es una recomendación de Time Out." },
+    { "id": "si-postojna-predjama", "url": "https://www.ricksteves.com/watch-read-listen/video/tv-show/slovenia", "motivo": "Las descripciones del episodio no nombran Predjama; se sustituye por el vídeo de Rick Steves sobre el Karst." },
+    { "id": "si-postojna-predjama", "url": "https://www.frommers.com/destinations/slovenia/suggested-itineraries/", "motivo": "El extracto no muestra Postojna; se sustituye por la ficha de Frommer's del castillo de Predjama." },
+    { "id": "si-kranjska-gora", "url": "https://www.roughguides.com/articles/best-things-to-do-in-slovenia/", "motivo": "El extracto no nombra el lago Jasna (solo el paso de Vršič, que está en si-triglav-vrsic); el 2 se sostiene con la ficha de Lonely Planet del lago Jasna." }
+  ],
+  "correcciones_base": [
+    { "id": "cz-sumava", "lat": 49.0195, "lng": 13.5797, "punto": "Kvilda, centro de visitantes del parque" },
+    { "id": "sk-tokaj", "lat": 48.4296, "lng": 21.6745, "punto": "Malá Tŕňa" },
+    { "id": "si-ptuj", "lat": 46.4199, "lng": 15.8701, "punto": "Plaza mayor de Ptuj" }
+  ]
 }
