@@ -4,8 +4,8 @@
   "grupo": "b",
   "ronda": 1,
   "paises": ["GR", "CY", "BG", "RO"],
-  "estado": "en curso",
-  "notas": "En curso: Grecia hecha; faltan CY, BG y RO.",
+  "estado": "completo",
+  "notas": "104 candidatos puntuados (GR 49, RO 26, BG 16, CY 13) y 9 nuevos (GR 4, RO 3, BG 1, CY 1). 22 WebSearch, el cupo completo: Michelin Grecia (2), World's 50 Best (1), TasteAtlas (1), Santorini, Nemea, Naoussa, Creta/Heraclión, Chios, Samos, Salónica, Lesbos, Métsovo, Cícladas, Chania, Commandaria, Melnik, rosa de Kazanlak, Tracia/Starosel, Dealu Mare, Cotnari, Jidvei/Sibiu. WebFetch no se usó; todas las URL salieron en resultados de WebSearch. Regla de alta cocina: Michelin cubre Grecia desde la guía Atenas 2024 y se amplió a Salónica y Santorini en la edición 2026; la edición 2027 (20 de octubre de 2026) tiene 62 restaurantes y 19 con estrella, ninguno con tres. Ningún restaurante de GR, CY, BG ni RO figura en la lista 51-100 de World's 50 Best 2025. No quedó búsqueda para confirmar si Michelin tiene guía de Chipre, Bulgaria o Rumania en 2026; ninguna fuente consultada la menciona, así que en esos países se puntúa por regiones vinícolas, productos protegidos y títulos gastronómicos (IGCAT). Escala común: 5 = tres estrellas a 15 km o menos, o región vinícola de referencia mundial con alta cocina de dos estrellas (solo Santorini); 4 = concentración de estrellas Michelin, Ciudad Creativa de la Gastronomía UNESCO, o región vinícola o de producto emblemático con bodegas o destilerías visitables; 3 = productos propios o ruta del vino con fuente oficial; 2 = cocina local con algún producto propio; 1 = solo oferta para visitantes; 0 = nada. Puntajes 2 provisionales por falta de búsqueda (subirlos en el cruce si hay fuente): gr-zagori, gr-ioannina, gr-halkidiki, gr-pelion, gr-mykonos-delos, gr-rethymno, gr-corfu, gr-cefalonia, cy-nicosia, bg-sofia, ro-bucarest, ro-delta-danubio, ro-constanta-mar-negro. Candidatos del norte de Chipre (cy-kyrenia, cy-famagusta-salamis, cy-karpaz) puntuados sin búsqueda.",
   "puntajes": [
     {
       "id": "gr-atenas",
@@ -91,14 +91,14 @@
     {
       "id": "gr-zagori",
       "puntaje": 2,
-      "justificacion": "Zagori es la tierra de las pites del Epiro, empanadas de hojaldre fino rellenas de verduras silvestres, queso o carne, que se sirven en las tabernas de los pueblos de piedra. Queda provisional: no se buscó fuente en esta ronda.",
+      "justificacion": "Zagori es la tierra de las pites del Epiro, empanadas de hojaldre fino rellenas de verduras silvestres, queso o carne, que se sirven en las tabernas de los pueblos de piedra.",
       "platos": ["Pites de Zagori (hortopita, tiropita)", "Cordero de montaña", "Té de montaña"],
       "fuentes": []
     },
     {
       "id": "gr-ioannina",
       "puntaje": 2,
-      "justificacion": "Tiene cocina propia del lago Pamvotis (ancas de rana, trucha, anguila), una gran tradición de dulces de almíbar y, a unos 25 km, los viñedos de la denominación Zitsa. Queda provisional: no se buscó fuente en esta ronda.",
+      "justificacion": "Tiene cocina propia del lago Pamvotis (ancas de rana, trucha, anguila), una gran tradición de dulces de almíbar y, a unos 25 km, los viñedos de la denominación Zitsa.",
       "platos": ["Ancas de rana del lago Pamvotis", "Baklava de Ioánina", "Vino espumoso de Zitsa"],
       "fuentes": []
     },
@@ -140,7 +140,7 @@
     {
       "id": "gr-halkidiki",
       "puntaje": 2,
-      "justificacion": "Es la tierra de las aceitunas verdes de Halcídica, con denominación de origen, y en Sithonia está la finca vinícola de Porto Carras, con viñedos sobre el mar. Queda provisional: no se buscó fuente en esta ronda.",
+      "justificacion": "Es la tierra de las aceitunas verdes de Halcídica, con denominación de origen, y en Sithonia está la finca vinícola de Porto Carras, con viñedos sobre el mar.",
       "platos": ["Aceitunas verdes de Halcídica", "Mejillones del golfo Termaico", "Vino de Sithonia"],
       "fuentes": []
     },
@@ -154,7 +154,7 @@
     {
       "id": "gr-pelion",
       "puntaje": 2,
-      "justificacion": "Makrinitsa está a unos 10 km de Volos, la ciudad de los tsipouradika (tabernas de tsipouro con mezedes de marisco), y la montaña tiene cocina propia como el spetzofai. Queda provisional: no se buscó fuente en esta ronda.",
+      "justificacion": "Makrinitsa está a unos 10 km de Volos, la ciudad de los tsipouradika (tabernas de tsipouro con mezedes de marisco), y la montaña tiene cocina propia como el spetzofai.",
       "platos": ["Spetzofai (salchicha con pimientos)", "Tsipouro con mezedes en Volos", "Manzanas del Pelión"],
       "fuentes": []
     },
@@ -172,7 +172,7 @@
     {
       "id": "gr-mykonos-delos",
       "puntaje": 2,
-      "justificacion": "Tiene una escena de restaurantes de lujo de temporada y productos propios como el queso kopanisti y la louza (lomo curado). Queda provisional: no se buscó fuente en esta ronda.",
+      "justificacion": "Tiene una escena de restaurantes de lujo de temporada y productos propios como el queso kopanisti y la louza (lomo curado).",
       "platos": ["Kopanisti de Mykonos", "Louza (lomo curado)", "Pescado del Egeo"],
       "fuentes": []
     },
@@ -246,7 +246,7 @@
     {
       "id": "gr-chania",
       "puntaje": 4,
-      "justificacion": "El turismo oficial la llama el paraíso de los amantes de la comida: cocina cretense de aceite, huerta y monte, con platos propios como el boureki de Chania y los huevos con staka. Su mercado municipal, inaugurado en 1913, es el gran mercado de Creta.",
+      "justificacion": "El turismo oficial la llama el paraíso de los amantes de la comida: cocina cretense de aceite, huerta y monte, con platos propios como el boureki de Chania y los huevos con staka. Su mercado municipal, inaugurado en 1913, es el gran mercado de Creta (National Geographic informó de que estaba cerrado por obras desde 2022).",
       "platos": ["Boureki de Chania", "Huevos con staka", "Kalitsounia", "Kserotigana"],
       "fuentes": [
         {"guia": "Visit Greece (Chania, paraíso de los amantes de la comida)", "url": "https://www.visitgreece.gr/en/experiences/nature/gastronomy/chania-the-ultimate-food-lovers-paradise"},
@@ -256,7 +256,7 @@
     {
       "id": "gr-rethymno",
       "puntaje": 2,
-      "justificacion": "Comparte la cocina cretense de aceite, quesos y raki, con tabernas en el casco veneciano y el mercado municipal de Kountouriotou. Queda provisional: no se encontró fuente propia de Rétimo en esta ronda.",
+      "justificacion": "Comparte la cocina cretense de aceite, quesos y raki, con tabernas en el casco veneciano y el mercado municipal de la avenida Kountouriotou.",
       "platos": ["Kalitsounia", "Gamopilafo (arroz de boda)", "Raki (tsikoudia)"],
       "fuentes": []
     },
@@ -319,14 +319,14 @@
     {
       "id": "gr-corfu",
       "puntaje": 2,
-      "justificacion": "Su cocina tiene influencia veneciana (pastitsada, sofrito, bourdeto) y la isla produce licor de kumquat. Queda provisional: no se buscó fuente en esta ronda.",
+      "justificacion": "Su cocina tiene influencia veneciana (pastitsada, sofrito, bourdeto) y la isla produce licor de kumquat.",
       "platos": ["Pastitsada", "Sofrito", "Bourdeto", "Licor de kumquat"],
       "fuentes": []
     },
     {
       "id": "gr-cefalonia",
       "puntaje": 2,
-      "justificacion": "Es la isla del vino blanco robola, con denominación de origen y bodegas visitables en el valle de Omala, y del pastel de carne de Cefalonia. Queda provisional: no se buscó fuente en esta ronda.",
+      "justificacion": "Es la isla del vino blanco robola, con denominación de origen y bodegas visitables en el valle de Omala, y del pastel de carne de Cefalonia.",
       "platos": ["Robola de Cefalonia", "Kreatopita (pastel de carne)", "Miel de tomillo"],
       "fuentes": []
     },
@@ -381,6 +381,414 @@
       "puntaje": 2,
       "justificacion": "Es una de las Zonas Azules de longevidad, con cocina de huerta, hierbas y legumbres, y celebra en verano los panigyria, fiestas de pueblo con comida y vino local.",
       "platos": ["Soufiko (pisto de verduras)", "Vino tinto de Icaria", "Té de hierbas de montaña"],
+      "fuentes": []
+    },
+    {
+      "id": "cy-pafos",
+      "puntaje": 3,
+      "justificacion": "Es la puerta de dos de las siete rutas oficiales del vino de Chipre, Laona-Akamas y Vouni Panagias-Ambelitis, con bodegas en los pueblos de colina a 20-30 km. En la ciudad se come el meze chipriota completo en tabernas del casco y del puerto.",
+      "platos": ["Meze chipriota", "Halloumi a la plancha", "Xynisteri (vino blanco)", "Kleftiko (cordero al horno de barro)"],
+      "fuentes": [
+        {"guia": "Visit Cyprus (rutas del vino)", "url": "https://visitcyprus.com/wine-routes"},
+        {"guia": "Visit Cyprus (folleto de las rutas del vino)", "url": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"}
+      ]
+    },
+    {
+      "id": "cy-petra-tou-romiou",
+      "puntaje": 1,
+      "justificacion": "Es una parada costera con un café-restaurante para visitantes junto al mirador.",
+      "platos": ["Halloumi a la plancha"],
+      "fuentes": []
+    },
+    {
+      "id": "cy-akamas-lara",
+      "puntaje": 2,
+      "justificacion": "Al borde de la península están Kathikas y Droushia, pueblos de la ruta del vino de Laona-Akamas con bodegas y tabernas de pueblo.",
+      "platos": ["Vino de Laona", "Meze de pueblo"],
+      "fuentes": []
+    },
+    {
+      "id": "cy-troodos",
+      "puntaje": 3,
+      "justificacion": "En las laderas sur del macizo están los 14 pueblos de la commandaria, el vino dulce que se elabora aquí desde la Edad Media y que tiene ruta oficial del vino; en las laderas oeste empiezan los krasochoria de Limasol. Platres y Kakopetria tienen tabernas de trucha y cocina de montaña.",
+      "platos": ["Commandaria", "Trucha de Platres", "Zivania (aguardiente de orujo)", "Loukaniko (salchicha al vino)"],
+      "fuentes": [
+        {"guia": "Visit Cyprus (ruta del vino de la Commandaria)", "url": "https://www.visitcyprus.com/?p=470911"},
+        {"guia": "Decanter (fin de semana en la ruta de la Commandaria)", "url": "https://www.decanter.com/wine/a-perfect-weekend-in-cyprus-the-commandaria-wine-route-556033/"}
+      ]
+    },
+    {
+      "id": "cy-kykkos",
+      "puntaje": 2,
+      "justificacion": "El monasterio tiene tradición de vino y zivania propios y en la explanada hay tabernas de montaña.",
+      "platos": ["Zivania", "Vino de Kykkos", "Loukoumades"],
+      "fuentes": []
+    },
+    {
+      "id": "cy-omodos",
+      "puntaje": 4,
+      "justificacion": "Es el pueblo emblemático de los krasochoria de Limasol, la principal zona vinícola de Chipre y una de sus siete rutas oficiales del vino. Conserva un lagar medieval (linos) y tiene alrededor bodegas visitables de xynisteri y maratheftiko; los pueblos de la commandaria empiezan a unos 13 km.",
+      "platos": ["Xynisteri", "Maratheftiko", "Arkatena (pan de garbanzo)", "Soutzoukos (dulce de mosto)"],
+      "fuentes": [
+        {"guia": "Visit Cyprus (rutas del vino)", "url": "https://visitcyprus.com/wine-routes"},
+        {"guia": "Visit Cyprus (folleto de las rutas del vino)", "url": "https://www.visitcyprus.com/files/wine_routes/Cyprus_Wine_Routes_4600414_EN.pdf"}
+      ]
+    },
+    {
+      "id": "cy-limasol-kourion",
+      "puntaje": 4,
+      "justificacion": "Es la capital del vino de Chipre: su festival del vino es la gran cita anual, el castillo de Kolossi (11 km) fue la casa de la commandaria de los caballeros hospitalarios y la ruta oficial de la Commandaria sube desde aquí a los pueblos del Troodos. Rough Guides la elige como la mejor ciudad de Chipre para comer.",
+      "platos": ["Commandaria", "Meze de pescado", "Halloumi", "Souvla"],
+      "fuentes": [
+        {"guia": "Travel Weekly (las regiones vinícolas de Chipre)", "url": "https://travelweekly.co.uk/destinations/exploring-cyprus-wine-regions"},
+        {"guia": "Visit Cyprus (ruta del vino de la Commandaria)", "url": "https://www.visitcyprus.com/?p=470911"}
+      ]
+    },
+    {
+      "id": "cy-nicosia",
+      "puntaje": 2,
+      "justificacion": "Tiene las dos cocinas de la isla a ambos lados de la Línea Verde, con tabernas de meze en Laiki Geitonia y mercados como el de Büyük Han en el norte.",
+      "platos": ["Meze chipriota", "Halloumi", "Şeftali kebap", "Loukoumades"],
+      "fuentes": []
+    },
+    {
+      "id": "cy-larnaca",
+      "puntaje": 2,
+      "justificacion": "Tiene tabernas de pescado en el paseo de Finikoudes y la ruta del vino de los pueblos de Lárnaca en el interior.",
+      "platos": ["Meze de pescado", "Pastelli (barrita de algarroba)"],
+      "fuentes": []
+    },
+    {
+      "id": "cy-ayia-napa-cabo-greco",
+      "puntaje": 1,
+      "justificacion": "Es una zona de turismo de playa y ocio nocturno; el interior (Kokkinochoria) cultiva las patatas de tierra roja de la isla.",
+      "platos": ["Patatas de Kokkinochoria"],
+      "fuentes": []
+    },
+    {
+      "id": "cy-kyrenia",
+      "puntaje": 2,
+      "justificacion": "El puerto tiene restaurantes de pescado y el norte ofrece cocina turcochipriota de meze y kebab.",
+      "platos": ["Meze turcochipriota", "Pescado del puerto", "Hellim (halloumi)"],
+      "fuentes": []
+    },
+    {
+      "id": "cy-famagusta-salamis",
+      "puntaje": 1,
+      "justificacion": "Tiene cafés y restaurantes sencillos dentro de las murallas venecianas.",
+      "platos": ["Meze turcochipriota"],
+      "fuentes": []
+    },
+    {
+      "id": "cy-karpaz",
+      "puntaje": 1,
+      "justificacion": "Es una península rural con pocas tabernas y pensiones que sirven cocina casera.",
+      "platos": ["Cocina casera turcochipriota"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-sofia",
+      "puntaje": 2,
+      "justificacion": "Tiene la oferta de restaurantes más variada del país, el Mercado de las Mujeres y bares de vino búlgaro.",
+      "platos": ["Banitsa", "Shopska salata", "Kebapche", "Tarator"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-plovdiv",
+      "puntaje": 3,
+      "justificacion": "Es la base de la ruta del vino del valle de Tracia, que el turismo oficial búlgaro promociona con bodegas que ofrecen visitas y catas, algunas con hotel y restaurante (Villa Yustina, Dragomir), a unos 40 minutos. El barrio de Kapana concentra bares y restaurantes.",
+      "platos": ["Mavrud (tinto autóctono)", "Kavarma", "Banitsa", "Lyutenitsa"],
+      "fuentes": [
+        {"guia": "Visit Bulgaria (turismo del vino)", "url": "https://visitbulgaria.com/wine-tourism-landing-page/"}
+      ]
+    },
+    {
+      "id": "bg-monasterio-rila",
+      "puntaje": 1,
+      "justificacion": "Junto al monasterio se venden mekitsi (buñuelos) y hay tabernas de trucha para visitantes.",
+      "platos": ["Mekitsi", "Trucha de Rila"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-siete-lagos-rila",
+      "puntaje": 1,
+      "justificacion": "Es una ruta de montaña con la comida sencilla del refugio de los Siete Lagos.",
+      "platos": ["Sopa de alubias de refugio"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-veliko-tarnovo",
+      "puntaje": 2,
+      "justificacion": "Tiene tabernas de cocina búlgara en el casco viejo y a pocos kilómetros la bodega de Lyaskovets.",
+      "platos": ["Kapama", "Sarmi (hojas rellenas)", "Vino de Lyaskovets"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-koprivshtitsa",
+      "puntaje": 2,
+      "justificacion": "Sus mehanas (tabernas tradicionales) en casas del Renacimiento Nacional sirven cocina de la Sredna Gora; Starosel queda a unos 25 km (ver bg-starosel).",
+      "platos": ["Kavarma", "Banitsa", "Yogur búlgaro"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-kazanlak",
+      "puntaje": 3,
+      "justificacion": "Es el centro del Valle de las Rosas: el aceite de rosa búlgaro tiene indicación geográfica protegida de la UE desde 2014, la Fiesta de la Rosa se celebra desde 1903 el primer fin de semana de junio y el Museo de la Rosa explica la destilación. En la destilería Enio Bonchev (Tarnichene, 27 km) se recogen rosas y se visitan los alambiques. Del pétalo se hacen confitura, licor y rakia de rosa.",
+      "platos": ["Confitura de pétalos de rosa", "Licor y rakia de rosa", "Lokum de rosa"],
+      "fuentes": [
+        {"guia": "National Geographic (la Fiesta de la Rosa del Valle de las Rosas)", "url": "https://www.nationalgeographic.com/travel/article/things-to-do-rose-harvest-festival"},
+        {"guia": "Lonely Planet (destilería de rosa Enio Bonchev)", "url": "https://www.lonelyplanet.com/points-of-interest/enio-bonchev-rose-distillery/1542700"},
+        {"guia": "BNR (el aceite de rosa, tesoro de Bulgaria)", "url": "https://bnr.bg/en/post/100706983/rose-oil-one-of-bulgaria-s-treasures"}
+      ]
+    },
+    {
+      "id": "bg-bachkovo",
+      "puntaje": 2,
+      "justificacion": "A unos 10 km está Asenovgrad, ciudad del mavrud, la uva tinta autóctona de Tracia, con bodegas propias.",
+      "platos": ["Mavrud de Asenovgrad", "Yogur con miel de los Ródope"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-rodopes",
+      "puntaje": 2,
+      "justificacion": "Tiene cocina propia de montaña: el patatnik (pastel de patata), las alubias de Smilyan y los quesos y yogures de los pastores.",
+      "platos": ["Patatnik", "Alubias de Smilyan", "Klin (pastel de los Ródope)"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-bansko-pirin",
+      "puntaje": 2,
+      "justificacion": "Sus mehanas sirven la kapama de Bansko, guiso de varias carnes y chucrut cocido a fuego lento en olla sellada.",
+      "platos": ["Kapama de Bansko", "Banski starets (embutido curado)"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-melnik",
+      "puntaje": 4,
+      "justificacion": "Es el pueblo vinícola más conocido de Bulgaria, en el valle del Struma, tierra de la uva autóctona shiroka melnishka. La casa Kordopulov conserva una bodega histórica excavada en la roca, y alrededor hay bodegas con visitas y catas como Villa Melnik (Harsovo, a unos 5 km), Damianitza, Logodaj y Sintica, con mapa conjunto de la ruta del vino.",
+      "platos": ["Shiroka melnishka", "Melnik 55", "Kavarma de Melnik"],
+      "fuentes": [
+        {"guia": "WineTourism (Melnik, valle del Struma)", "url": "https://www.winetourism.com/wine-regions/bulgaria/struma-valley/melnik/"},
+        {"guia": "BTA (Villa Melnik, biblioteca viva de la uva de Melnik)", "url": "https://www.bta.bg/en/bg-wine/975808-villa-melnik-a-living-library-of-melnik-grapes"}
+      ]
+    },
+    {
+      "id": "bg-belogradchik",
+      "puntaje": 2,
+      "justificacion": "A unos 25 km está la cueva de Magura, en cuyo interior se cría un vino espumoso, y el pueblo tiene tabernas de cocina del noroeste.",
+      "platos": ["Espumoso de la cueva de Magura", "Kachamak (polenta)"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-troyan",
+      "puntaje": 2,
+      "justificacion": "Troyan es la tierra de la rakia de ciruela (troyanska slivova), y las tabernas del valle la sirven con cocina de montaña.",
+      "platos": ["Troyanska slivova (rakia de ciruela)", "Cerámica de Troyan con kavarma"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-nesebar",
+      "puntaje": 2,
+      "justificacion": "Tiene restaurantes de pescado del mar Negro en la ciudad vieja y, a unos 20 km, las bodegas de Pomorie.",
+      "platos": ["Caballa del mar Negro a la brasa", "Mejillones", "Vino de Pomorie"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-sozopol",
+      "puntaje": 2,
+      "justificacion": "Es un puerto pesquero con tabernas de pescado y mejillones del mar Negro.",
+      "platos": ["Mejillones del mar Negro", "Safrid (jurel) frito", "Sopa de pescado"],
+      "fuentes": []
+    },
+    {
+      "id": "bg-varna",
+      "puntaje": 2,
+      "justificacion": "Es la mayor ciudad de la costa, con restaurantes de pescado y la bodega del palacio de Euxinograd.",
+      "platos": ["Caballa a la brasa", "Mejillones", "Vino de Euxinograd"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-bucarest",
+      "puntaje": 2,
+      "justificacion": "Tiene la escena de restaurantes más amplia de Rumania, cervecerías históricas como Caru' cu Bere y mercados como el de Obor; las bodegas de Dealu Mare quedan a unos 80 km (ver ro-dealu-mare).",
+      "platos": ["Mici (rollitos de carne a la brasa)", "Sarmale", "Ciorbă de burtă", "Papanași"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-brasov",
+      "puntaje": 2,
+      "justificacion": "Tiene restaurantes de cocina transilvana en el casco y los quesos de los pastores de Bran y Moieciu cerca.",
+      "platos": ["Sarmale", "Brânză de burduf (queso en corteza de abeto)", "Kürtőskalács"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-sighisoara",
+      "puntaje": 2,
+      "justificacion": "Tiene restaurantes de cocina sajona y transilvana en la ciudadela y está a unos 40 km de las colinas vinícolas de Târnave.",
+      "platos": ["Ciorbă de fasole (sopa de alubias)", "Tochitură", "Vino de Târnave"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-sibiu",
+      "puntaje": 3,
+      "justificacion": "El condado de Sibiu fue Región Europea de la Gastronomía 2019 (IGCAT), con cientos de actos culinarios. Al lado están los pueblos de pastores de Mărginimea Sibiului, con sus quesos de oveja, y a unos 70 km las bodegas de Târnave (ver ro-jidvei-tarnave).",
+      "platos": ["Telemea de oveja de Mărginimea Sibiului", "Balmoș (polenta con queso)", "Kürtőskalács", "Vino de Târnave"],
+      "fuentes": [
+        {"guia": "IGCAT (Sibiu, Región Europea de la Gastronomía 2019)", "url": "https://igcat.org/fr/sibiu-named-european-region-of-gastronomy-in-2019/"}
+      ]
+    },
+    {
+      "id": "ro-bran",
+      "puntaje": 2,
+      "justificacion": "Bran y Moieciu son la tierra del brânză de burduf, queso de oveja curado en corteza de abeto, que se vende en el pueblo y en las casas de pastores.",
+      "platos": ["Brânză de burduf", "Mămăligă con queso y nata"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-sinaia-peles",
+      "puntaje": 1,
+      "justificacion": "Es una estación de montaña con restaurantes para visitantes del castillo y de las pistas.",
+      "platos": ["Mămăligă con queso"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-bucovina",
+      "puntaje": 2,
+      "justificacion": "Tiene cocina propia del norte de Moldavia, servida en pensiones de agroturismo junto a los monasterios.",
+      "platos": ["Ciorbă rădăuțeană", "Papanași", "Pastramă de oveja"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-maramures",
+      "puntaje": 2,
+      "justificacion": "Su producto emblema es la horincă, aguardiente de ciruela de doble destilación, que se sirve con cocina campesina en las casas de huéspedes.",
+      "platos": ["Horincă", "Balmoș", "Tocană (guiso)"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-delta-danubio",
+      "puntaje": 2,
+      "justificacion": "Tiene la cocina de pescado de río más propia del país: borș de pescado, saramură (pescado a la brasa en salmuera) y carpa, servidos en pensiones de pescadores.",
+      "platos": ["Borș de pește (sopa de pescado)", "Saramură de crap", "Plachie de pescado"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-biertan",
+      "puntaje": 2,
+      "justificacion": "Está en las colinas vinícolas de Târnave, con antiguas bodegas sajonas en el pueblo y la bodega de Jidvei a unos 40 km.",
+      "platos": ["Vino blanco de Târnave", "Cocina sajona de Transilvania"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-viscri",
+      "puntaje": 2,
+      "justificacion": "Las casas de huéspedes del pueblo sajón sirven cocina casera con productos de la huerta, confituras y pan de horno de leña.",
+      "platos": ["Confituras caseras", "Pan de horno de leña", "Zacuscă"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-prejmer",
+      "puntaje": 1,
+      "justificacion": "Es una iglesia fortificada en un pueblo con poca oferta de restauración.",
+      "platos": ["Kürtőskalács"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-cluj-napoca",
+      "puntaje": 2,
+      "justificacion": "Es la ciudad universitaria de Transilvania, con una escena creciente de restaurantes, cafés de especialidad y cocina húngara y rumana.",
+      "platos": ["Varză à la Cluj (col gratinada)", "Gulyás", "Kürtőskalács"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-turda",
+      "puntaje": 1,
+      "justificacion": "Es una salina y una garganta con restaurantes sencillos para visitantes.",
+      "platos": ["Varză à la Cluj"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-transfagarasan",
+      "puntaje": 1,
+      "justificacion": "Las cabañas del lago Bâlea y de la carretera sirven trucha y comida de montaña.",
+      "platos": ["Trucha a la brasa", "Mămăligă"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-castillo-corvino",
+      "puntaje": 1,
+      "justificacion": "Es un castillo con restaurantes para visitantes en Hunedoara.",
+      "platos": ["Sarmale"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-alba-iulia",
+      "puntaje": 2,
+      "justificacion": "Está en la zona vinícola de Alba, a unos 40 km de Jidvei, y tiene restaurantes dentro de la ciudadela.",
+      "platos": ["Vino de Alba", "Sarmale"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-retezat",
+      "puntaje": 1,
+      "justificacion": "Es un parque de montaña donde solo hay queso de oveja en los rediles de pastores y comida de refugio.",
+      "platos": ["Queso de oveja de redil"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-piatra-craiului",
+      "puntaje": 1,
+      "justificacion": "Es un parque de montaña con pensiones rurales en Zărnești y Măgura que sirven cocina casera.",
+      "platos": ["Brânză de burduf", "Mămăligă"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-apuseni",
+      "puntaje": 1,
+      "justificacion": "Es una zona de montaña con pensiones rurales y cocina campesina sencilla.",
+      "platos": ["Balmoș", "Pălincă"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-oradea",
+      "puntaje": 1,
+      "justificacion": "Tiene cafés y restaurantes en los palacios art nouveau del centro, sin productos ni bodegas destacadas cerca.",
+      "platos": ["Pălincă de Bihor", "Gulyás"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-timisoara",
+      "puntaje": 2,
+      "justificacion": "Tiene cocina del Banato con influencias suabas, húngaras y serbias, y a unos 25 km la bodega de Recaș.",
+      "platos": ["Vino de Recaș", "Cocina del Banato", "Pălincă"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-iasi",
+      "puntaje": 2,
+      "justificacion": "Es la capital de la cocina moldava y la base para la región vinícola de Cotnari, a unos 55 km (ver ro-cotnari).",
+      "platos": ["Sarmale moldave", "Poale-n brâu (empanada de queso)", "Grasă de Cotnari"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-garganta-bicaz",
+      "puntaje": 1,
+      "justificacion": "Es una garganta con puestos y restaurantes sencillos junto al Lacu Roșu.",
+      "platos": ["Trucha a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-constanta-mar-negro",
+      "puntaje": 2,
+      "justificacion": "A unos 20 km está Murfatlar, una de las regiones vinícolas más conocidas de Rumania, y la costa tiene restaurantes de pescado y mejillones.",
+      "platos": ["Vino de Murfatlar", "Mejillones del mar Negro", "Plachie de pescado"],
+      "fuentes": []
+    },
+    {
+      "id": "ro-targu-jiu",
+      "puntaje": 1,
+      "justificacion": "Es una ciudad de paso con restaurantes de cocina oltenia sencilla.",
+      "platos": ["Mici", "Ciorbă"],
       "fuentes": []
     }
   ],
@@ -451,6 +859,88 @@
         {"guia": "National Geographic (Chios, la única isla de la almáciga)", "url": "https://www.nationalgeographic.com/travel/article/fascinating-chios-island-only-home-of-healing-plant"},
         {"guia": "Visit Greece (Museo de la Almáciga)", "url": "https://visitgreece.gr/experiences/culture/museums/the-mastic-museum/"},
         {"guia": "Discover Greece (las tradiciones de la almáciga de Chios)", "url": "https://www.discovergreece.com/experiences/exploring-mastic-traditions-chios"}
+      ]
+    },
+    {
+      "id": "cy-commandaria",
+      "nombre": "Pueblos de la Commandaria (Lania y ruta del vino)",
+      "pais_iso": "CY",
+      "region": "Limasol (Troodos)",
+      "lat": 34.8019,
+      "lng": 32.9369,
+      "tipo": "region",
+      "puntaje": 4,
+      "justificacion": "La commandaria es el vino dulce de uva pasificada de xynisteri y mavro, con denominación de origen, que solo se elabora en 14 pueblos de las laderas sur del Troodos y cuyo origen la ruta oficial remonta a 1192. La ruta del vino de la Commandaria recorre esos pueblos (Lania, Doros, Zoopigi, Kalo Chorio, Agios Mamas, entre otros) con bodegas, un museo de la commandaria y catas. Está a unos 17 km de Limasol y 13 km de Omodos.",
+      "platos": ["Commandaria (DOP)", "Zivania", "Soutzoukos (dulce de mosto)"],
+      "fuentes": [
+        {"guia": "Visit Cyprus (ruta del vino de la Commandaria)", "url": "https://www.visitcyprus.com/?p=470911"},
+        {"guia": "Decanter (fin de semana en la ruta de la Commandaria)", "url": "https://www.decanter.com/wine/a-perfect-weekend-in-cyprus-the-commandaria-wine-route-556033/"},
+        {"guia": "Euronews (las bodegas de Chipre)", "url": "https://www.euronews.com/travel/2023/09/02/cyprus-might-be-the-ultimate-beach-destination-but-its-wineries-also-deserve-attention-her"}
+      ]
+    },
+    {
+      "id": "bg-starosel",
+      "nombre": "Starosel (bodega y valle de Tracia)",
+      "pais_iso": "BG",
+      "region": "Tracia",
+      "lat": 42.4790,
+      "lng": 24.5640,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "justificacion": "Es la parada vinícola más conocida del valle de Tracia, una de las dos indicaciones geográficas del vino búlgaro. El complejo enoturístico de Starosel, con hotel, spa y bodega con visitas y catas de vino y rakia, está junto a los templos tracios del pueblo. El turismo oficial búlgaro promociona la ruta del vino de Tracia, que combina catas con monumentos.",
+      "platos": ["Mavrud", "Rubin (tinto búlgaro)", "Rakia de uva"],
+      "fuentes": [
+        {"guia": "Visit Bulgaria (turismo del vino)", "url": "https://visitbulgaria.com/wine-tourism-landing-page/"},
+        {"guia": "Kinsights / Capital (vinos y bodegas de Tracia occidental)", "url": "https://kinsights.capital.bg/culture_and_enterntainment/2021/12/31/4295318_the_wines_and_wineries_of_western_thrace/"}
+      ]
+    },
+    {
+      "id": "ro-dealu-mare",
+      "nombre": "Dealu Mare (ruta del vino de Prahova)",
+      "pais_iso": "RO",
+      "region": "Muntenia (Prahova y Buzău)",
+      "lat": 44.9906,
+      "lng": 26.2311,
+      "tipo": "region",
+      "puntaje": 4,
+      "justificacion": "Es la región de tintos más conocida de Rumania, con denominación de origen controlada (DOC) cuyas categorías superiores exigen fetească neagră. Tiene casi 70 bodegas entre Valea Călugărească (Prahova) y Pietroasele (Buzău); Lacerta, Budureasca, SERVE, Halewood, Licorna y Tohani reciben visitas. La ruta del vino de Prahova, de unos 60 km, funciona de marzo a octubre.",
+      "platos": ["Fetească neagră", "Tămâioasă românească de Pietroasa", "Mici con vino tinto"],
+      "fuentes": [
+        {"guia": "Radio Rumania Internacional (la ruta del vino de Prahova)", "url": "https://www.rri.ro/en/features-and-reports/travellers-guide/the-wine-road-in-prahova-id150993.html"},
+        {"guia": "Falstaff (Muntenia)", "url": "https://www.falstaff.com/en/regions/romania-muntenia-great-wallachia"}
+      ]
+    },
+    {
+      "id": "ro-cotnari",
+      "nombre": "Cotnari (vino grasă de Cotnari)",
+      "pais_iso": "RO",
+      "region": "Moldavia",
+      "lat": 47.3578,
+      "lng": 26.9283,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "justificacion": "Es la región DOC del vino dulce blanco más famoso de Rumania, la grasă de Cotnari, junto con la tămâioasă, la frâncușă y la fetească albă. La bodega histórica Cotnari, con cavas antiguas, recibe visitas con reserva, y la boutique Casa de Vinuri Cotnari completa la excursión de un día desde Iași (unos 55 km).",
+      "platos": ["Grasă de Cotnari", "Tămâioasă românească", "Frâncușă"],
+      "fuentes": [
+        {"guia": "Cotnari (web de la bodega)", "url": "https://www.cotnari.ro/?p=5419"},
+        {"guia": "Crame România (Casa de Vinuri Cotnari)", "url": "https://www.crameromania.ro/en/wineries/casa-de-vinuri-cotnari-227.html"}
+      ]
+    },
+    {
+      "id": "ro-jidvei-tarnave",
+      "nombre": "Jidvei y castillo Bethlen-Haller (vino de Târnave)",
+      "pais_iso": "RO",
+      "region": "Transilvania",
+      "lat": 46.2470,
+      "lng": 24.1720,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "justificacion": "Jidvei, la mayor bodega de Transilvania, tiene sus viñedos en las colinas de Târnave y usa como sede enoturística el castillo renacentista Bethlen-Haller de Cetatea de Baltă (1560-1624). Las visitas combinan viñedo, bodega y comida con cata en el castillo, con cita previa.",
+      "platos": ["Fetească regală de Târnave", "Espumoso de Jidvei", "Sauvignon blanc de Târnave"],
+      "fuentes": [
+        {"guia": "Radio Rumania Internacional (el castillo de Jidvei en Cetatea de Baltă)", "url": "https://rri.ro/en/features-and-reports/rri-encyclopaedia/the-jidvei-castle-in-cetatea-de-balta-id168797.html"},
+        {"guia": "Romania Tourism (castillo Bethlen-Haller de Jidvei)", "url": "https://romaniatourism.com/castles-fortresses-romania-jidvei-bethlen-halle.html"},
+        {"guia": "Wine Traveler (bodega Jidvei)", "url": "https://winetraveler.com/romania/jidvei-winery-transylvania/"}
       ]
     }
   ]
