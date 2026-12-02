@@ -1,7 +1,7 @@
 {
   "pausado": false,
   "subregion": "balcanes-grecia",
-  "paso": "guias",
+  "paso": "especialistas",
   "ronda": 1,
   "orden_subregiones": [
     "iberica-italia",
@@ -288,6 +288,12 @@
       "subregion": "balcanes-grecia",
       "paso": "guias",
       "resultado": "Se lanzan guias-expertas a (HR, BA, RS, ME, XK, AL, MK) y b (GR, CY, BG, RO), 85 búsquedas cada uno. Los prompts quedan en data/trabajo/balcanes-grecia/prompts/ para sobrevivir a los reinicios."
+    },
+    {
+      "fecha": "2026-12-02",
+      "subregion": "balcanes-grecia",
+      "paso": "guias",
+      "resultado": "Guías: grupo a 97 candidatos (HR 26, BA 14, RS 14, ME 12, XK 7, AL 13, MK 10), grupo b 104 (GR 49, RO 26, BG 16, CY 13). Se lanzan los 8 especialistas (168 búsquedas)."
     }
   ],
   "ronda_revisor": 0,
