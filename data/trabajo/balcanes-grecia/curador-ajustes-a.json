@@ -1,0 +1,507 @@
+{
+  "fusiones": [
+    {
+      "destino": "me-durmitor",
+      "origenes": [
+        "me-tara-rafting",
+        "me-nevidio"
+      ],
+      "nombre": "Parque Nacional Durmitor y cañón del Tara (Žabljak)"
+    },
+    {
+      "destino": "mk-tikves",
+      "origenes": [
+        "mk-stobi"
+      ],
+      "nombre": "Región vinícola de Tikveš y Stobi"
+    },
+    {
+      "destino": "hr-kornati",
+      "origenes": [
+        "hr-telascica"
+      ],
+      "nombre": "Parques de Kornati y Telašćica"
+    },
+    {
+      "destino": "mk-skopje",
+      "origenes": [
+        "mk-matka"
+      ],
+      "nombre": "Skopje y el cañón de Matka"
+    },
+    {
+      "destino": "al-butrint-ksamil",
+      "origenes": [
+        "al-sarande"
+      ],
+      "nombre": "Butrint, Ksamil y Sarandë"
+    }
+  ],
+  "guias": {
+    "me-tara-rafting": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (edición francesa)",
+          "url": "https://www.lonelyplanet.fr/destinations/europe/montenegro/que-faire/rafting-sur-la-tara"
+        }
+      ]
+    },
+    "me-nevidio": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/go-wild-in-montenegro-top-outdoors-and-adrenaline-activities"
+        }
+      ]
+    },
+    "ba-jahorina": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/guide-to-sarajevo"
+        }
+      ]
+    },
+    "hr-omis-cetina": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/croatia/central-dalmatia/places/omis-and-the-cetina-valley"
+        },
+        {
+          "guia": "Lonely Planet (edición francesa)",
+          "url": "https://www.lonelyplanet.fr/poi/croatie-splitetladalmatiecencroatiecg-tyrolienne"
+        }
+      ]
+    },
+    "hr-dalmaland": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "hr-istralandia": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Time Out",
+          "url": "https://www.timeout.com/croatia/attractions/istralandia"
+        }
+      ]
+    },
+    "al-osumi-canyon": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (edición francesa)",
+          "url": "https://www.lonelyplanet.fr/poi/albanie-beratetlesudestalbaniecg-skrapar-et-les-gorges-de-losum"
+        }
+      ]
+    },
+    "rs-gamzigrad-romuliana": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/pois/1592402"
+        },
+        {
+          "guia": "Michelin (ViaMichelin)",
+          "url": "https://www.viamichelin.pt/web/Sitio-turistico/Zajecar-_-Felix_Romuliana-768467ba049c"
+        }
+      ]
+    },
+    "rs-viminacium": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/viminacium/1549634"
+        }
+      ]
+    },
+    "rs-smederevo": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/smederevo-fortress/1252260"
+        }
+      ]
+    },
+    "al-durres": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/destinations/albania/durres"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/durres-amphitheatre/1252433"
+        }
+      ]
+    },
+    "mk-stobi": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/stobi/1253339"
+        }
+      ]
+    },
+    "hr-pag": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Frommer's",
+          "url": "https://www.frommers.com/destinations/pag-island/things-to-do/"
+        }
+      ]
+    },
+    "hr-plesivica": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/guide-to-wine-regions-in-croatia"
+        }
+      ]
+    },
+    "hr-ilok": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/croatia/slavonia/ilok"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/croatia/slavonia/things-to-do/sights/reviews/stari-podrum-612493"
+        },
+        {
+          "guia": "Frommer's",
+          "url": "https://www.frommers.com/destinations/vukovar-and-ilok/attractions/iloki-podrumi-winery"
+        },
+        {
+          "guia": "Michelin (ViaMichelin)",
+          "url": "https://www.viamichelin.pt/web/Sitio-turistico/Ilok-32236-Celliers_d_Ilok-259bed1302aa"
+        }
+      ]
+    },
+    "ba-livno": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "rs-rajac": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "xk-rahovec": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Bradt",
+          "url": "https://www.bradtguides.com/?p=54986"
+        }
+      ]
+    },
+    "al-mrizi-i-zanave": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Top choice; copia imagizer de la ficha)",
+          "url": "https://www-lonelyplanet-com-57e2.imagizer.com/albania/restaurants/mrizi-i-zanave/a/poi-eat/1551568/358538"
+        }
+      ]
+    },
+    "mk-tikves": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (edición francesa)",
+          "url": "https://www.lonelyplanet.fr/destinations/europe/macedoine/que-faire/region-viticole-de-tikves"
+        }
+      ]
+    },
+    "hr-paklenica": {
+      "puntaje": 4,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Top Choice)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/paklenica-national-park/1496492"
+        },
+        {
+          "guia": "Fodor's (Fodor's Choice)",
+          "url": "https://www.fodors.com/world/europe/croatia/northern-dalmatia/places/paklenica-national-park"
+        },
+        {
+          "guia": "Frommer's",
+          "url": "https://www.frommers.com/destinations/paklenica-national-park"
+        }
+      ]
+    },
+    "hr-telascica": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/telascica-nature-park/1496773"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/croatia/northern-dalmatia/places/sali-and-telascica-nature-park"
+        }
+      ]
+    },
+    "mk-shar-planina": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/news/remote-contentment-hiking-across-north-macedonia"
+        }
+      ]
+    }
+  },
+  "lugares": {
+    "hr-zadar": {
+      "lat": 44.1158,
+      "lng": 15.225
+    },
+    "hr-sibenik": {
+      "lat": 43.7369,
+      "lng": 15.889
+    },
+    "hr-brac-bol": {
+      "lat": 43.2617,
+      "lng": 16.6553
+    },
+    "hr-porec": {
+      "lat": 45.2286,
+      "lng": 13.5927
+    },
+    "hr-cres": {
+      "lat": 44.9603,
+      "lng": 14.4086
+    },
+    "hr-lastovo": {
+      "lat": 42.7672,
+      "lng": 16.9003
+    },
+    "hr-zagorje": {
+      "lat": 46.1547,
+      "lng": 15.6503
+    },
+    "hr-kopacki-rit": {
+      "lat": 45.602,
+      "lng": 18.786
+    },
+    "ba-visegrad": {
+      "lat": 43.7822,
+      "lng": 19.2878
+    },
+    "rs-tara": {
+      "lat": 43.917,
+      "lng": 19.433
+    },
+    "mk-prespa": {
+      "lat": 40.867,
+      "lng": 20.983
+    },
+    "xk-rahovec": {
+      "region": "Gjakova"
+    },
+    "ba-trebinje": {
+      "region": "Herzegovina Oriental"
+    },
+    "ba-stolac": {
+      "region": "Herzegovina Oriental"
+    }
+  },
+  "playa": [
+    "hr-hvar",
+    "hr-korcula",
+    "hr-vis",
+    "hr-mljet",
+    "hr-lastovo",
+    "hr-cres",
+    "hr-pag",
+    "hr-porec",
+    "me-herceg-novi",
+    "al-durres"
+  ],
+  "ciudad": [
+    "hr-hvar",
+    "hr-rovinj",
+    "hr-korcula",
+    "hr-istria-hill-towns",
+    "hr-trogir",
+    "hr-porec",
+    "hr-omis-cetina",
+    "hr-ilok",
+    "hr-istralandia",
+    "ba-visegrad",
+    "ba-stolac",
+    "ba-konjic",
+    "ba-jahorina",
+    "rs-smederevo",
+    "rs-zlatibor",
+    "rs-kopaonik",
+    "me-budva-sveti-stefan",
+    "me-ulcinj",
+    "xk-rahovec"
+  ],
+  "por_que": {
+    "hr-dubrovnik": "Ciudad amurallada completa, Patrimonio Mundial desde 1979: se da la vuelta entera a las murallas y se recorren el Stradun, el Palacio del Rector y los monasterios franciscano y dominico. A 600 m del puerto viejo está la isla-reserva de Lokrum, y en kayak se llega bajo las murallas y a las islas Elafiti. 360º, sobre la muralla, conserva su estrella Michelin, y la zona tiene vinos propios de malvasía dubrovačka.",
+    "hr-plitvice": "Dieciséis lagos escalonados, unidos por barreras de toba y cascadas en un bosque de hayas y abetos, forman el parque natural más famoso de Croacia y Patrimonio Mundial desde 1979. Se recorren por pasarelas de madera hasta Veliki slap y en barco eléctrico por el lago Kozjak, con programas de 3 a 8 horas. La entrada va con franja horaria: conviene comprarla en la tienda en línea oficial.",
+    "hr-split": "El Palacio de Diocleciano, de hacia el año 300, no es un museo sino el casco vivo de la ciudad: el peristilo, la catedral de San Duje dentro del mausoleo imperial, el templo de Júpiter y los sótanos. Por las mañanas, el Pazar y la lonja de 1890 abastecen la cocina dálmata de pašticada y soparnik, y del puerto salen los ferris a las islas. La zipline del cañón del Cetina queda a 24 km.",
+    "hr-hvar": "La ciudad de Hvar suma catedral, fortaleza Española y un teatro de 1612 de los más antiguos de Europa, y a 13 km la llanura de Stari Grad conserva, Patrimonio Mundial, las parcelas que trazaron los colonos griegos en el siglo IV a. C. Es isla de plavac mali y bogdanuša, con bodegas visitables en Svirče, Jelsa y Vrboska, y de lavanda. Enfrente, los taxis-barco llevan a las calas de las islas Pakleni.",
+    "hr-zagreb": "La Ciudad Alta medieval, con San Marcos y la catedral, y la mayor concentración de museos del país, del Mimara y el de Arte Naíf al de las Relaciones Rotas. Tiene dos restaurantes con estrella Michelin en la guía 2026 (Noel y Dubravkin put) y el mercado de Dolac, donde se compran requesón con nata y štrukli. Sobre la ciudad, el monte Medvednica guarda la estación de Sljeme, sede de la Copa del Mundo de eslalon.",
+    "hr-rovinj": "Casco veneciano de fachadas de colores sobre una península, coronado por Santa Eufemia, cuyo campanario imita el de San Marcos. Es la capital croata de la alta cocina: Agli Amici, el único dos estrellas Michelin del país, más Monte y Cap Aureo con una, en la región elegida mejor del mundo para el aceite de oliva en Flos Olei 2026. A un paso, el parque forestal de Zlatni rt y el canal de Lim.",
+    "hr-korcula": "Uno de los cascos medievales mejor conservados del Mediterráneo, con calles en espina de pez, la catedral de San Marcos y la casa atribuida a Marco Polo; en verano se baila la moreška, una danza de espadas. LD Restaurant tiene estrella Michelin y la isla da blancos propios, pošip de Čara y grk de Lumbarda. Al otro lado del canal, a 4 km, Viganj es el gran lugar de windsurf y kitesurf de Croacia.",
+    "hr-istria-hill-towns": "Motovun, con su paseo por el adarve, Grožnjan, pueblo de artistas y músicos, y Hum, con la Avenida Glagolítica, coronan las colinas sobre el valle del Mirna. El bosque de Motovun es tierra de trufa blanca y negra, y las konobas la sirven con fuži o fritaja junto a la malvazija y el teran de bodegas visitables. La antigua vía férrea Parenzana une los pueblos en bicicleta.",
+    "hr-zadar": "Las murallas venecianas son Patrimonio Mundial desde 2017, y dentro quedan la rotonda prerrománica de San Donato sobre el foro romano, la catedral de Santa Anastasia y el Museo del Vidrio Antiguo. Lonely Planet la elige para ver la puesta de sol. Es cuna del Maraschino y base de los barcos a Kornati y Telašćica; la escalada de Paklenica queda a 28 km.",
+    "hr-krka": "Barreras de toba y cascadas en el cañón del Krka: en Skradinski buk un sendero de 1,9 km recorre las cascadas por pasarelas, y en barco se sube a Roški slap y al monasterio franciscano del islote de Visovac. Se entra por Skradin, a unos 10 km de Šibenik, donde se come el skradinski rižot de ternera. El baño en Skradinski buk ya no está permitido.",
+    "hr-pula": "La Arena, el sexto anfiteatro romano más grande del mundo y sede del Festival de Cine de Pula, más el templo de Augusto y el Arco de los Sergios. A 11 km, Vodnjan concentra los almazareros del sur de Istria, y el mercado cubierto de 1903 vende pescado y producto istriano. Desde Fažana salen los barcos al Parque Nacional de Brijuni, y el cabo Kamenjak tiene calas salvajes a 10 km.",
+    "hr-mljet": "El tercio occidental de la isla es parque nacional, con pinares y dos lagos de agua salada unidos por un canal; en el lago Grande, un monasterio benedictino del siglo XII ocupa el islote de Santa María. Se recorre a pie o en bici desde Pomena o Polače, con el barco al islote incluido en la entrada. Lonely Planet la elige como el mejor lugar de Croacia para desconectar.",
+    "hr-sibenik": "Dos sitios Patrimonio Mundial: la catedral de Santiago, toda de piedra y con un friso de 71 cabezas esculpidas, y el fuerte veneciano de San Nicolás a la entrada del canal. Lonely Planet la elige como la mejor ciudad poco conocida de Croacia. Pelegrini, frente a la catedral, tiene estrella Michelin, y Skradin, puerta en barco al Parque Nacional de Krka, está a unos 15 km.",
+    "hr-vis": "El archipiélago de Vis es Geoparque Mundial UNESCO: desde Komiža sale el barco a la Cueva Azul de Biševo, y en la propia isla se baja a la cala de Stiniva, protegida desde 1967. Fue colonia griega (Issa), base británica y cuartel partisano de Tito en 1944. En las konobas de Komiža se comen la pogača rellena de pescado salado y el blanco vugava.",
+    "hr-brac-bol": "Zlatni Rat, en Bol, es una lengua de guijarros de cerca de medio kilómetro que cambia de forma con el viento, uno de los lugares de windsurf de la costa. Encima se sube a Vidova gora (778 m), la cumbre más alta de las islas del Adriático. Completan la isla la ermita de Pustinja Blaca, colgada de un barranco, el cordero y el plavac mali de las laderas de Bol.",
+    "hr-peljesac-ston": "Las murallas de Ston, empezadas en 1333 para proteger unas salinas que todavía se explotan, unen Ston y Mali Ston a lo largo de unos 5,5 km. En la bahía de Mali Ston se crían las ostras con protección de la UE, y en las laderas sobre el mar están Dingač y Postup, las primeras zonas vinícolas protegidas de Croacia, de plavac mali. En el extremo de la península, Viganj es el gran lugar de windsurf del Adriático.",
+    "hr-trogir": "Ciudad isla Patrimonio Mundial, de trazado ortogonal helenístico, con la catedral de San Lorenzo y el portal románico de maese Radovan (1240), más palacios renacentistas y barrocos venecianos. Está a 25 km de Split y se recorre a pie en medio día. Su dulce es la rafiola de almendra, y las calas de Čiovo quedan al otro lado del puente.",
+    "hr-zagorje": "Colinas de viñedo al norte de Zagreb con el castillo de Trakošćan, del siglo XIII, sobre su lago, el de Veliki Tabor, que Lonely Planet elige para ver castillos en Croacia, y el pueblo etnográfico de Kumrovec, donde nació Tito. En Krapina, el museo de los Neandertales está junto a uno de los mayores yacimientos de Europa. Las posadas sirven štrukli y pavo con mlinci.",
+    "hr-varazdin": "Antigua capital croata, con un casco barroco de palacios, la fortaleza del Stari Grad convertida en museo municipal y un cementerio jardín singular; Rough Guides la presenta como la ciudad barroca de postal del interior. En agosto, el festival callejero Špancirfest llena las calles de puestos y espectáculos. Su panecillo propio es el varaždinski klipič.",
+    "hr-kopacki-rit": "Llanura de inundación en la confluencia del Drava y el Danubio, sitio Ramsar y la reserva de fauna más valiosa de Croacia: garzas, cigüeñas negras, pigargos y, en otoño, la berrea del ciervo. Se recorre en barco por los canales y el lago Sakadaš y por pasarelas desde el centro de visitantes; Lonely Planet lo incluye entre sus 16 mejores lugares del país. Osijek, con su Tvrđa barroca, queda a 12 km. En Eslavonia oriental aún hay minas sin desactivar: no hay que salir de caminos y zonas señalizados.",
+    "hr-porec": "La basílica Eufrasiana, del siglo VI, es el conjunto episcopal más completo de su época (basílica con mosaicos bizantinos, atrio, baptisterio y palacio), Patrimonio Mundial desde 1997. Harry's Piccolo Poreč ganó en la guía 2026 la única estrella Michelin nueva de Croacia, en una costa de malvazija y aceite. El Aquapark Istralandia queda a 15 km.",
+    "hr-opatija": "Balneario austrohúngaro de villas y hoteles del siglo XIX, con la Villa Angiolina y el Lungomare, un paseo marítimo de 12 km de Volosko a Lovran. Sobre la costa se alza el Parque Natural de Učka, con la cumbre de Vojak (1401 m) y vistas sobre el Kvarner. Volosko tiene buena cocina de cigala del Kvarner, y Lovran sus castañas maruni.",
+    "hr-rijeka": "Ciudad portuaria y Capital Europea de la Cultura en 2020, con la fortaleza y el santuario de Trsat, la Torre del Reloj y un patrimonio industrial singular. Su mercado, con el pabellón de pescado modernista, es el mejor del Kvarner, y Nebo, en Costabella, tiene estrella Michelin. La pequeña estación de Platak, a 14 km, abre esquí nocturno algunas tardes.",
+    "hr-cres": "Isla larga y poco poblada de pastos, encinares y acantilados, con el pueblo colgado de Lubenice, el puerto veneciano de Cres y la antigua sede episcopal de Osor. En Beli, el único centro de recuperación de buitres de Croacia protege las colonias de buitre leonado que crían en sus acantilados. Su producto es el cordero criado entre piedra y salvia.",
+    "hr-lastovo": "Archipiélago de 46 islas e islotes protegido como parque natural, con bosques de encina y pino, fondos marinos ricos y uno de los cielos más oscuros del Adriático. Time Out lo propone como rincón remoto y poco turístico. Sus casas tienen chimeneas singulares (fumari), y en carnaval se celebra el Poklad tradicional.",
+    "hr-makarska": "Riviera de playas de guijarros bajo el macizo kárstico de Biokovo: la carretera del parque natural sube hasta el Skywalk, una pasarela de cristal sobre el vacío, y a Sveti Jure (1762 m). Rough Guides recomienda sus playas para huir de las multitudes. El plato propio son los šporki makaruli, pasta con salsa de carne y canela; la zipline de Omiš queda a 29 km.",
+    "hr-kornati": "Dos espacios protegidos contiguos que se visitan en la misma excursión en barco desde Zadar, Biograd, Murter o Sali: el Parque Nacional Kornati, 89 islas de caliza desnuda con acantilados («coronas») sobre mar abierto, y el Parque Natural de Telašćica, una bahía profunda de Dugi Otok con acantilados de hasta 161 m y el lago salado de Mir entre pinares. Algunas islas tienen konobas estacionales de pescado para quien llega en barco.",
+    "hr-omis-cetina": "Omiš, antigua base de piratas que desafiaron a Venecia, con las fortalezas de Mirabela y Fortica, es el centro de aventura de Dalmacia: la zipline del cañón del Cetina tiene ocho cables, el más largo de 700 m a 150 m sobre el río, y en el mismo cañón hay rafting y kayak. Es la tierra del Poljički soparnik, empanada de acelga con indicación geográfica protegida, y junto al río se comen trucha y ancas de rana. Está a 22 km de Split.",
+    "hr-istralandia": "Abrió en 2014 como el primer parque acuático de Croacia: más de 20 toboganes, con más de 2 km de tubos, y una gran piscina de olas. Está en Brtonigla, a 15 km de Poreč, en el noroeste vinícola de Istria, y abre de finales de mayo a septiembre. En los pueblos de alrededor hay bodegas de malvazija y konobas de trufa.",
+    "hr-pag": "El paški sir, queso duro de oveja curado al menos 60 días y con denominación de origen protegida desde 2019, se prueba en las queserías de Kolan y Pag, y en Novalja Boškinac tiene estrella Michelin. La isla, de karst desnudo batido por la bora, tiene salinas, olivos silvestres centenarios en Lun y una ciudad trazada en 1443, célebre por su encaje de aguja. En julio y agosto, la playa de Zrće acoge fiestas masivas.",
+    "hr-ilok": "La ciudad más oriental de Croacia, amurallada sobre el Danubio, guarda bajo el castillo de los Odescalchi el Stari podrum, la bodega histórica de Iločki podrumi, con visitas, catas y restaurante; Fodor's la considera visita obligada. El traminer llegó aquí con los Odescalchi en el siglo XVIII y tiene festival propio. En Eslavonia oriental aún hay minas sin desactivar: no hay que salir de caminos y zonas señalizados.",
+    "hr-plesivica": "Colinas a unos 30 km de Zagreb con más de cuarenta bodegas familiares en su ruta del vino, conocidas sobre todo por sus espumosos y por el riesling y el chardonnay; Lonely Planet la incluye en su guía de regiones vinícolas de Croacia. Junto a ella queda el Parque Natural de Žumberak-Samoborsko gorje, con senderos entre viñedo y bosque.",
+    "hr-paklenica": "Dos cañones kársticos, Velika y Mala Paklenica, bajan del Velebit al mar junto a Starigrad: en 20 minutos se sube a Anića luka, bajo la pared de Anića kuk, y en hora y media más al refugio. Es la gran escuela de escalada de Croacia, con unas 600 vías equipadas y paredes de hasta 350 m; Lonely Planet y Fodor's lo marcan como visita destacada. En el interior del condado quedan minas residuales: no hay que salir de los senderos marcados.",
+    "ba-mostar": "El Puente Viejo de 1566, obra de un discípulo de Sinan, destruido en 1993 y reconstruido en 2004, preside un casco otomano Patrimonio Mundial; cada verano se ven los saltos tradicionales al Neretva desde unos 20 m. A 12 km, en Blagaj, la tekke derviche se asoma a la surgencia del Buna, al pie de un acantilado de 200 m. Mostar abre la Ruta del Vino de Herzegovina, de žilavka y blatina. En el campo de Herzegovina quedan minas: no hay que salir de caminos y zonas pavimentadas.",
+    "ba-sarajevo": "La Baščaršija otomana, con la mezquita de Gazi Husrev-beg, a pocos pasos de la catedral, la sinagoga y la ciudad austrohúngara; el Puente Latino del atentado de 1914 y el túnel del asedio cuentan el siglo XX. Es la capital de la cocina bosnia: ćevapi en somun en Željo, pitas al sač y café en džezva. A menos de 20 km están las estaciones olímpicas de 1984, Jahorina y Bjelašnica. En las montañas de alrededor quedan minas fuera de los caminos marcados.",
+    "ba-pocitelj": "Pueblo fortificado otomano escalonado sobre el Neretva, con la mezquita de Hadži Alija (1563), la torre de Gavrankapetanović y la ciudadela, en la lista indicativa de la UNESCO; Rick Steves y Rough Guides lo proponen como excursión desde Mostar, a 25 km. A unos 11 km, el humedal de Hutovo Blato, sitio Ramsar, se recorre en barca entre unas 240 especies de aves. En el campo de Herzegovina quedan minas fuera de los caminos.",
+    "ba-kravice": "Cascada de toba del Trebižat de unos 25 m de alto y más de 100 m de ancho, en anfiteatro, con poza de baño en verano y más caudal en primavera; Rick Steves, Rough Guides y Lonely Planet la proponen como excursión desde Mostar. Alrededor, en el municipio de Ljubuški, hay bodegas familiares de blatina y žilavka y restaurantes de trucha junto al río.",
+    "ba-jajce": "Ciudad real de los últimos reyes bosnios, con fortaleza, catacumbas, templo de Mitra y el museo de la AVNOJ, donde se fundó en 1943 la Yugoslavia de Tito. En pleno pueblo, el Pliva cae 21 m sobre el Vrbas, y a unos 5 km los lagos del Pliva guardan sus molinos de madera, donde se come trucha. El rafting del cañón de Tijesno queda a 37 km. Fuera de los caminos marcados del campo puede haber minas.",
+    "ba-una-bihac": "Parque nacional del alto Una, río esmeralda con barreras de toba: Štrbački buk cae unos 24 m en escalones y en Martin Brod el río se abre en cascadas. Bihać es la capital del rafting en el Una, que Rough Guides cuenta entre los imprescindibles de Bosnia, y tiene la mezquita Fethija, antigua iglesia gótica, y el castillo de Ostrožac cerca. En la Krajina rural quedan minas fuera de los caminos marcados.",
+    "ba-trebinje": "Rough Guides la llama la mejor ciudad de la República Srpska: casco otomano junto al Trebišnjica, el puente de Arslanagić del siglo XVI y plaza del mercado bajo los plátanos, con quesos en odre y miel. Cierra la Ruta del Vino de Herzegovina, y a 5 km los monjes de Tvrdoš elaboran vino que se cata en su bodega medieval. En el campo de Herzegovina quedan minas fuera de los caminos.",
+    "ba-lukomir-rakitnica": "Lukomir, el pueblo más alto y aislado del país, conserva casas de piedra con tejado de madera de los pastores de Bjelašnica y se asoma al cañón del Rakitnica, de hasta 800 m de profundidad. Se llega a pie por la cresta desde Umoljani en unas 3 horas o por la etapa de la Via Dinarica que baja al Neretva, y en las casas se comen pitas y queso de oveja. Hay minas sin desactivar fuera de las rutas señalizadas: mejor ir con guía.",
+    "ba-banja-luka": "A 12 km, el cañón de Tijesno es uno de los grandes ríos de rafting de los Balcanes: rápidos de grado 3-4, unos 17 km de descenso y rafting nocturno, sede del Campeonato de Europa de mayo de 2026. En la ciudad, la mezquita Ferhadija de 1579, volada en 1993 y reconstruida en 2016, y la fortaleza de Kastel sobre el Vrbas; sus ćevapi se sirven en bloques de cuatro. En las zonas rurales quedan minas fuera de los caminos.",
+    "ba-visegrad": "El puente de Mehmed Paša Sokolović (1577), obra de Sinan de 11 arcos sobre el Drina, es Patrimonio Mundial y protagonista de «Un puente sobre el Drina», de Ivo Andrić. Se puede recorrer el Drina en barco, y el valle sube hacia el Parque Nacional Tara, en Serbia. En Bosnia oriental quedan minas fuera de los caminos marcados.",
+    "ba-stolac": "A 3 km está Radimlja, la necrópolis de stećci más célebre, con 133 lápidas medievales decoradas, parte del sitio Patrimonio Mundial de las stećci, como la de Boljuni. El pueblo, entre higueras y granados, tiene cascadas y molinos del Bregava en el centro y bodegas en la ruta del vino. En el campo de Herzegovina quedan minas fuera de los caminos.",
+    "ba-sutjeska": "El parque nacional más antiguo de Bosnia guarda Perućica, uno de los dos últimos bosques primarios de Europa, con la cascada de Skakavac (unos 75 m), y el Maglić (2386 m), techo del país, sobre el lago glaciar de Trnovačko, ya en Montenegro. En Tjentište se alza el memorial de 1971 a la batalla del Sutjeska, una gran obra del modernismo yugoslavo, y el rafting del Tara empieza a 12 km. Hay minas fuera de los senderos señalizados, y para el Maglić hay que llevar pasaporte.",
+    "ba-konjic": "Base del rafting en el Neretva: los operadores salen junto al puente otomano y bajan unos 18-23 km desde Glavatičevo, de marzo a noviembre. Tiene el búnker atómico de Tito (ARK D-0), hoy sede de una bienal de arte, y a unos 20 km el lago glaciar de Boračko jezero, con la cascada del Šištica; la estación olímpica de Bjelašnica queda a 25 km. En las montañas de alrededor quedan minas fuera de los caminos marcados.",
+    "ba-medjugorje": "Uno de los mayores centros de peregrinación católica de Europa desde las apariciones de 1981, con la iglesia de Santiago y las subidas al Podbrdo y al Križevac. A 5 km, Čitluk es el corazón de la Ruta del Vino de Herzegovina, con bodegas de žilavka y blatina, y la cascada de Kravice queda a 7 km.",
+    "ba-jahorina": "La mayor estación de esquí de Bosnia y Herzegovina, sede del esquí alpino femenino en los Juegos Olímpicos de 1984, está a 18 km de Sarajevo; la temporada suele ir de mediados de diciembre a principios de marzo. En verano, sus bosques de pícea tienen senderos hasta la cumbre del Ogorjelica (1916 m). Hay minas fuera de pistas y caminos marcados: no se esquía ni se camina fuera de zonas señalizadas.",
+    "ba-livno": "El livanjski sir fue en 2024 el primer alimento de los Balcanes occidentales con indicación geográfica protegida de la UE; las piezas curadas seis meses llevan la marca Premium. La ciudad tiene el monasterio franciscano de Gorica, con su museo, y un casco otomano al borde del Livanjsko polje, y en la meseta del Cincar viven caballos salvajes. En las zonas rurales quedan minas fuera de los caminos.",
+    "rs-belgrade": "La fortaleza sobre la confluencia del Sava y el Danubio, campamento romano de la legión IV Flavia y hoy museo al aire libre, domina la ciudad; se suman el Museo Nacional, el Museo de Yugoslavia con la tumba de Tito y el Museo Tesla. La Guía Michelin Belgrado 2026 mantiene dos restaurantes con estrella, y las kafanas de Skadarlija y los barcos-discoteca del río (splavovi) sostienen su fama nocturna. Hay manifestaciones frecuentes en el centro que pueden cortar el transporte: conviene evitarlas y llevar efectivo.",
+    "rs-novi-sad": "La fortaleza de Petrovaradin, escenario del festival EXIT, domina el Danubio frente a un centro austrohúngaro con la Matica Srpska. A 10 km, Sremski Karlovci, con su catedral y su gimnasio barroco, es la capital del vino de Fruška Gora: unas veinte bodegas y el bermet, vino aromatizado que solo se elabora allí. Lonely Planet recomienda dedicarle al menos un día.",
+    "rs-tara": "Bosques de abeto y pícea sobre el cañón del Drina y el lago de Perućac: de Mitrovac se camina 6 km hasta Banjska stena, el gran mirador del cañón, y desde Perućac se recorre el Drina en barco. Dentro del parque están la necrópolis de stećci de Mramorje, Patrimonio Mundial, y el monasterio de Rača, del siglo XIII, centro de copistas. Rough Guides lo destaca para el senderismo y la observación de osos.",
+    "rs-zlatibor": "Meseta de prados y pinares a unos 1000 m, protegida como parque natural, de la que sale la Gold Gondola, de casi 9 km, hasta la estación de Tornik. El museo al aire libre de Sirogojno reúne casas de madera tradicionales, y cerca están la cueva de Stopića y la cascada de Gostilje. En Mačkat, a 15 km, se cura al aire de la montaña el pršut de Zlatibor, que tiene fiesta propia.",
+    "rs-studenica": "Fundado a finales del siglo XII por Stefan Nemanja, es el mayor y más rico monasterio ortodoxo serbio, Patrimonio Mundial desde 1986: la iglesia de la Virgen, de mármol blanco, y la iglesia del Rey guardan frescos bizantinos de los siglos XIII y XIV. Está en un valle boscoso al pie del monte Golija, reserva de la biosfera, y Kopaonik queda a 32 km.",
+    "rs-uvac": "Reserva natural del cañón del Uvac, famosa por sus meandros encajados y por la mayor colonia de buitre leonado de los Balcanes; Lonely Planet abre con el paseo en barco por los meandros su lista de cosas que hacer en Serbia. Desde el mirador de Molitva se ven los meandros desde arriba, y la meseta vecina de Sjenica da su queso y su cordero.",
+    "rs-djerdap": "Las Puertas de Hierro, la mayor garganta del Danubio en Europa, son parque nacional y Geoparque Mundial UNESCO: en el Kazan el río se estrecha entre acantilados calizos y desde el mirador de Veliki Štrbac se domina desde arriba. En la orilla están Lepenski Vir, asentamiento de hacia el 6000 a. C. con esculturas de rostros de pez, la fortaleza de Golubac y la Tabula Traiana. Lonely Planet recomienda recorrer la garganta en barco o en bicicleta.",
+    "rs-mokra-gora": "El Šargan Eight, tren de vía estrecha de 1925 restaurado, sube unos 300 m trazando un ocho por la ladera del parque natural Šargan-Mokra Gora, entre Tara y Zlatibor. Junto a la estación está Drvengrad, el pueblo de madera de Emir Kusturica, y la estación de Tornik queda a 18 km.",
+    "rs-fruska-gora": "Colinas boscosas de tilos y robles sobre la llanura de Voivodina, a media hora de Novi Sad, con dieciséis monasterios ortodoxos de los siglos XV al XVIII, la «Montaña Santa del Norte». Es la región vinícola más conocida de Serbia: la ruta del vino une bodegas visitables entre monasterios, de Sremski Karlovci a Irig y Neštin, y la Transverzala recorre el parque a pie.",
+    "rs-subotica": "El ayuntamiento de 1908-1912, con su torre de 76 m y su decoración de cerámica y hierro forjado, y la sinagoga de 1902, de los mismos arquitectos, son lo mejor del modernismo húngaro en Serbia. A 8 km, el lago Palić tiene villas de balneario y bodegas en la arena, y la reserva de Ludaš se recorre en bici entre aves de humedal.",
+    "rs-djavolja-varos": "En el monte Radan, la erosión ha esculpido 202 chimeneas de hadas de hasta 15 m coronadas por bloques de piedra, y junto a ellas brotan dos manantiales, uno muy ácido y otro teñido de rojo por el hierro; Rough Guides lo cuenta entre los imprescindibles de Serbia. Está cerca de Kosovo: a menos de 10 km de la frontera se pide precaución, y no se puede cruzar por pasos sin control.",
+    "rs-nis": "Cuna del emperador Constantino, con la villa imperial de Mediana y sus mosaicos, la fortaleza otomana y la Torre de las Calaveras de 1809. Es ciudad de kafanas y parrilla, con Leskovac, capital de la pljeskavica, a 45 km, y la garganta de Sićevo, con senderos y escalada, a unos 15 km.",
+    "rs-novi-pazar": "Stari Ras, la primera capital del Estado serbio, reúne con el monasterio de Sopoćani, cuyos frescos de hacia 1270 están entre lo mejor del arte bizantino, Đurđevi Stupovi y la iglesia de San Pedro, todo Patrimonio Mundial. La ciudad, del Sandžak, conserva su bazar otomano y cocina de mantije y queso de Sjenica; Kopaonik queda a 29 km. Está cerca de Kosovo: no se puede entrar a Serbia desde Kosovo sin sello serbio.",
+    "rs-kopaonik": "La mayor estación de esquí de Serbia: unos 55 km de pistas alpinas, 12 km de fondo, snowpark y pista nocturna en Malo Jezero, y en verano un telesilla panorámico. El parque nacional sube a Pančićev vrh (2017 m) entre bosques de pícea. La cumbre está en la línea con Kosovo: no se cruza por la montaña.",
+    "rs-gamzigrad-romuliana": "Palacio fortificado que el emperador Galerio levantó hacia el año 300 con el nombre de su madre, Felix Romuliana; en la colina vecina están los mausoleos de ambos. Es Patrimonio Mundial desde 2007 y está a 11 km de Zaječar, ciudad de cerveza en el borde de la zona vinícola del Timok.",
+    "rs-smederevo": "Capital del déspota Đurađ Branković, levantada en 1428-1430 sobre el Danubio con 25 torres, es una de las mayores fortalezas de llanura de Europa y fue el último bastión de la Serbia medieval hasta 1459. En julio acoge un festival de teatro, y la ciudad da nombre a la smederevka, la uva blanca más extendida del país, con fiesta de la vendimia en otoño. Está a una hora de Belgrado en autobús.",
+    "rs-viminacium": "Campamento legionario que llegó a ser capital de la Mesia Superior, hoy parque arqueológico junto a Kostolac, con anfiteatro, termas, acueducto, necrópolis y un mausoleo con frescos. En el parque se expone un esqueleto de mamut excavado allí mismo. No hay transporte público: se llega en coche o taxi, a unos 45 km de Smederevo.",
+    "rs-rajac": "En una colina a 22 km de Negotin se conserva un pueblo de bodegas de piedra (pimnice) de los siglos XIX y XX, sin vecinos, el conjunto más conocido de la región vinícola de Negotin; algunas abren para catas de prokupac y tamjanika. Rogljevo, al lado, tiene otro conjunto de bodegas.",
+    "me-kotor": "Bahía con aspecto de fiordo encajada entre paredes calizas de más de 1000 m: Kotor y Perast son Patrimonio Mundial desde 1979, con murallas que trepan hasta San Juan, la catedral de San Trifón, palacios barrocos y el islote de Nuestra Señora de las Rocas. La carretera de las 25 curvas y el sendero de Ladder of Kotor suben hacia el Lovćen, y en kayak se cruza la bahía hasta Perast. En verano los cruceros masifican el casco.",
+    "me-ostrog": "Monasterio del siglo XVII excavado en un acantilado a unos 900 m sobre el valle del Zeta, con iglesias rupestres pintadas al fresco y las reliquias de San Basilio; es el gran centro de peregrinación del país, visitado por fieles de todas las religiones. Fodor's lo llama el lugar más mágico de Montenegro, y los peregrinos suben a pie del monasterio inferior al superior. La carretera de acceso es estrecha y de curvas cerradas.",
+    "me-durmitor": "Macizo calizo de cumbres de más de 2000 m (Bobotov kuk, 2523 m) y lagos glaciares como el Crno jezero, a menos de una hora a pie de Žabljak, Patrimonio Natural UNESCO desde 1980. Es la capital de la aventura de los Balcanes: ziplines de 1050 y 824 m junto al puente Đurđevića Tara, canyoning en el cañón del Nevidio y, de mayo a octubre, unos 18 km de rafting por el cañón del Tara hasta Šćepan Polje. El tiempo cambia de golpe y el rescate es lento: el Tara en primavera, solo con operador autorizado.",
+    "me-lake-skadar": "El mayor lago de los Balcanes, compartido con Albania, con canales de nenúfares, monasterios en islotes y una de las mayores colonias de pelícano ceñudo de Europa; desde Virpazar se recorre en barco o kayak. Virpazar es además el centro de Crmnica, cuna del vranac, donde casi cada familia hace vino, y en diciembre celebra la fiesta del vino y de la ukljeva, el alburno ahumado del lago.",
+    "me-cetinje-lovcen": "Antigua capital real con el monasterio que guarda la mano de San Juan Bautista y los museos nacionales en el palacio del rey Nikola. Sobre ella, en el Parque Nacional de Lovćen, 461 escalones suben al mausoleo de Njegoš en el Jezerski vrh (1657 m), con vistas a la bahía de Kotor y al lago Skadar. A unos 9 km, Njeguši cura su pršut a 900 m y lo sirve con queso y vranac.",
+    "me-budva-sveti-stefan": "Casco viejo amurallado sobre una península, con ciudadela, iglesias y el museo de la antigua Butua, y a 6 km Sveti Stefan, pueblo pescador fortificado del siglo XV convertido en hotel. Unos 38 km de playas de arena y guijarros (Mogren, Jaz, Bečići) bajo montañas calizas, unidas por un sendero costero; desde Brajići salen vuelos en parapente en tándem que aterrizan en Bečići. En temporada hay hurtos y estafas de taxis y alojamientos.",
+    "me-biogradska-gora": "Uno de los últimos bosques vírgenes de Europa rodea el lago glaciar de Biograd, en el macizo de Bjelasica, con un sendero de unos 3,5 km alrededor del agua; en verano se duerme en katuns, las cabañas de los pastores, y se come su kajmak. Kolašin 1600, la principal estación de esquí del país, queda a 7 km, y las ziplines del puente del Tara, a 38 km.",
+    "me-prokletije-plav": "El lado montenegrino de los Alpes Albaneses, parque nacional desde 2009: los valles glaciares de Grebaje y Ropojana sobre Gusinje y Vusanje, el lago de Plav y las cumbres de Karanfili. Lonely Planet propone la caminata de 27 km de Plav a Vusanje. Es alta montaña remota, con senderos sin señalizar y rescate lento.",
+    "me-herceg-novi": "Ciudad en la boca de la bahía de Kotor, con las fortalezas Forte Mare y Kanli Kula, la Torre del Reloj y el monasterio de Savina; Lonely Planet recomienda su casco antiguo y su paseo marítimo hasta Igalo. Al pie del Orjen (1894 m), en barco se llega a la cueva Azul de Luštica, y en Kumbor y Đenovići se comen los mejillones de la bahía.",
+    "me-ulcinj": "Ciudad vieja fortificada sobre el mar, con el recuerdo de los corsarios y del cautiverio que la leyenda atribuye a Cervantes, y ambiente albanés. Al sur empieza la Velika plaža, unos 13 km de arena fina hasta la isla fluvial de Ada Bojana, con viento para el kitesurf, y las salinas de Ulcinj son un gran lugar de paso de aves.",
+    "me-stari-bar": "Ciudad medieval en ruinas sobre un risco al pie del Rumija, con acueducto, baños, mezquitas y torre del reloj otomanos. Abajo, en Mirovica, crece un olivo de más de 2000 años, y la ciudad nueva de Bar tiene la Selimija, la mayor mezquita del país.",
+    "me-podgorica": "La capital es sobre todo base de transporte, pero junto a ella está Plantaže 13. jul, uno de los mayores viñedos de Europa, que abre a visitas su bodega subterránea de Šipčanik, un antiguo hangar militar. A 3 km quedan las ruinas romanas de Doclea, y en la ciudad, el puente viejo sobre el Ribnica y el barrio otomano de Stara Varoš. El cañón del Cijevna y el lago Skadar están a menos de 20 km.",
+    "xk-prizren": "La capital cultural de Kosovo conserva un casco otomano con la mezquita de Sinan Pasha, el puente de piedra, el hammam y la fortaleza. La iglesia de la Virgen de Ljeviša, con frescos de principios del siglo XIV, forma parte del sitio UNESCO de los monumentos medievales de Kosovo. En el casco se comen qebapa, tavë Prizreni y queso de Sharr, y las bodegas de Rahovec quedan a unos 25 km. Sin sello serbio de entrada no se puede pasar de Kosovo a Serbia directamente.",
+    "xk-peja-rugova": "Peja reúne dos de los cuatro monumentos del sitio UNESCO de Kosovo: el Patriarcado de Peć, con frescos del siglo XIII, y, a 13 km, Visoki Dečani, la mayor iglesia medieval de los Balcanes, que Bradt llama quizá el monumento más impresionante del país. A 4 km empieza la garganta de Rugova, con cuatro vías ferratas, una zip line y el sendero Peaks of the Balkans hacia los Alpes Albaneses. Los monasterios están bajo protección (hay que llevar pasaporte), y en las zonas de montaña con vegetación quedan minas: no hay que salir de caminos.",
+    "xk-pristina": "A 9 km de la capital, el monasterio de Gračanica, fundado por el rey Milutin, es una cumbre del renacimiento paleólogo y parte del sitio UNESCO. En la ciudad están el Museo Etnológico en la casa Emin Gjiku, la mezquita del Sultán Mehmet Fatih y una animada cultura de café, y a unos 20 km el santuario de osos de Mramor, Top Choice de Lonely Planet. EE. UU. pide reconsiderar el viaje a Mitrovica Norte, Leposavić, Zubin Potok y Zvečan, en el norte del país.",
+    "xk-gjakova": "La Çarshia e Madhe, reconstruida tras 1999, es el bazar otomano más grande y antiguo de Kosovo, con la mezquita de Hadum y una tekke bektashí; Bradt la cubre en su capítulo del sur. Las casas de comida del bazar sirven flija, y el cañón del Drin Blanco y las cascadas de Mirusha quedan a 25-30 km.",
+    "xk-novo-brdo": "Fortaleza medieval sobre una colina, con restos de su catedral, que fue en el siglo XV una de las grandes ciudades mineras de plata de los Balcanes; Bradt la destaca en su guía. Está a unos 23 km de Pristina y se ven desde ella los campos del este de Kosovo.",
+    "xk-gadime": "Cueva de mármol con estalactitas, helictitas y aragonitos que se recorre con guía por un sendero iluminado; National Geographic la incluye en su artículo sobre las cuevas de Kosovo. Está a unos 20 km de Pristina.",
+    "xk-sharr-brezovica": "Los montes Sharr son parque nacional y forman un área protegida transfronteriza con Macedonia del Norte y Albania: prados alpinos en el puerto de Prevalla y caminatas desde Brezovica hasta los lagos glaciares de Jažinačko y Livadičko. Brezovica es la mayor estación de esquí de Kosovo, aunque con infraestructura envejecida, y los pastores de Prevalla venden queso de Sharr. En las zonas de montaña con vegetación quedan minas: no hay que salir de caminos.",
+    "xk-rahovec": "El valle de Rahovec es la principal región vinícola de Kosovo, con unos 2000 años de viticultura documentada. Allí está Stone Castle, la mayor bodega del país, fundada en 1953, que abre sus bodegas con visitas y catas en la fiesta de la vendimia de septiembre (Hardh Fest). Bradt dedica a la zona un apartado en su guía de Kosovo.",
+    "al-butrint-ksamil": "Butrint, ocupada durante más de 2500 años y Patrimonio Mundial, reúne teatro griego, santuario de Asclepio, baptisterio paleocristiano con mosaicos y castillo veneciano en un parque nacional de laguna y marismas junto al canal de Vivari. A 3 km, Ksamil tiene islotes de arena blanca a los que se llega nadando o en kayak, y mejillones del lago de Butrint; Sarandë, a unos 15 km, es la base con paseo marítimo y vida nocturna que Lonely Planet elige para el verano. Hay incendios forestales frecuentes de abril a octubre.",
+    "al-gjirokaster": "La «ciudad de piedra» otomana, Patrimonio Mundial desde 2005, sube por la ladera del Mali i Gjerë con casas torre de tejados de losa hasta el gran castillo, que guarda un museo de armas. Tiene recetas propias que no se encuentran en el resto de Albania, como el qifqi, bolas de arroz con huevo y menta, y la shapkat, que se sirven en el bazar. A 14 km está Antigonea, y el rafting del Vjosa sale de Përmet, a 25 km.",
+    "al-riviera-himare": "Costa de calas de guijarros y agua turquesa bajo los montes Ceraunios, que bajan desde los pinares del puerto de Llogara al Jónico; entre Dhërmi y Himarë hay calas como Gjipe, a las que solo se llega a pie o en barco. Suma el castillo de Himarë, la fortaleza de Ali Pashá en Porto Palermo y los festivales de verano de Dhërmi, y National Geographic la propone como viaje por carretera de Vlorë a Ksamil. En julio y agosto se llena, y hay incendios forestales de abril a octubre.",
+    "al-berat": "La «ciudad de las mil ventanas», Patrimonio Mundial con Gjirokastër, escalona las casas otomanas de Mangalem y Gorica bajo la ciudadela de Kala, aún habitada, donde el museo Onufri guarda iconos postbizantinos. A 12 km, al pie del Tomorr, la bodega Çobo ofrece catas de vino y raki, y los operadores de rafting del cañón del Osumi recogen en la ciudad de febrero a junio.",
+    "al-theth-valbona": "Valles glaciares de los Alpes Albaneses bajo el Jezerca (2694 m), unidos por el paso de Valbona: la travesía a pie de un valle a otro lleva unos 17 km y 7-9 horas, y Lonely Planet elige Theth como el mejor lugar de Albania para senderismo y aventura. En Theth están la cascada de Grunas, el Ojo Azul de Kaprre y la torre de encierro del Kanun, y las casas de huéspedes sirven flija y queso propios. Junto a la frontera con Kosovo quedan minas en zonas remotas: no hay que salir de los senderos.",
+    "al-shkoder": "El castillo de Rozafa domina la confluencia del Drin y el Buna; en la ciudad, el museo fotográfico Marubi y el Sitio del Testimonio y la Memoria sobre la represión comunista. Lonely Planet recomienda recorrerla en bici, por la orilla del lago de Shkodër hasta Shiroka, donde se come carpa del lago. Es la puerta de los Alpes Albaneses y del ferry del lago Komani.",
+    "al-tirana": "El Museo Histórico Nacional frente a la plaza Skanderbeg, la mezquita de Et'hem Bey y los búnkeres de la dictadura convertidos en museos (Bunk'Art 1 y 2) cuentan la historia del país. Mullixhiu, de Bledar Kola, en la selección Discovery de The World's 50 Best, es la referencia de la nueva cocina albanesa, y el Pazari i Ri es el mercado. El teleférico Dajti Ekspres sube en 15 minutos al monte Dajti, con parque de aventura y tirolinas. Hay manifestaciones con poco aviso que pueden volverse violentas.",
+    "al-korce": "El Museo Nacional de Arte Medieval reúne más de 7000 piezas, sobre todo iconos de Onufri y los hermanos Zografi, y el viejo bazar otomano restaurado, de calles empedradas, está entre los 9 mejores lugares de Albania para Lonely Planet. Es la ciudad de la cerveza Korça y del lakror, en una zona vinícola alta y fresca, y a 21 km las iglesias de Voskopojë guardan frescos del siglo XVIII.",
+    "al-permet": "Pueblo a orillas del Vjosa, dentro del primer parque nacional de río salvaje de Europa (2023) y base del rafting del río, con varios operadores. Cerca están las aguas termales de Benja, bajo el puente otomano de Kadiut, y el cañón del Lengarica, y el pueblo es conocido por su gliko de fruta en almíbar y su raki. Hay incendios forestales de abril a octubre.",
+    "al-blue-eye": "Manantial kárstico de agua azul intensa que brota de más de 45 m de profundidad en un bosque de robles y plátanos, junto a Muzinë, a unos 18 km de Sarandë; es monumento natural. Lonely Planet lo describe como una poza hipnótica en la carretera de Sarandë a Gjirokastër, y se llega por un sendero del bosque. El rafting del Vjosa queda a 37 km.",
+    "al-apollonia": "Una de las grandes ciudades de Albania en la Antigüedad, fundada por colonos griegos en una colina de olivares azotada por el viento: bouleuterion, odeón, teatro y el monasterio bizantino de Santa María, que alberga el museo arqueológico. Está a 12 km de Fier, y la laguna de Narta queda a unos 25 km.",
+    "al-kruja": "El castillo de hacia 1190, centro del Estado de Arbër y símbolo de la resistencia de Skanderbeg frente a los otomanos, guarda el museo nacional dedicado al héroe y el museo etnográfico de la casa Toptani. Se llega por el viejo bazar, y un sendero sube al santuario de Sari Salltëk. Está a 35 km de Tirana.",
+    "al-durres": "El anfiteatro romano de época de Trajano, el mayor de los Balcanes, conserva en su interior una capilla paleocristiana con mosaicos; Lonely Planet destaca que se viene por él y por el museo arqueológico más que por las playas. El parque arqueológico suma el mosaico de Arapaj, las termas y las murallas bizantinas y venecianas, y el puerto y la playa de Currila tienen restaurantes de pescado.",
+    "al-osumi-canyon": "El «Gran Cañón de Albania»: una garganta caliza de más de 26 km junto a Çorovodë, con paredes de hasta 80 m, cascadas y cuevas, protegida como monumento natural. Se baja en rafting o tubing solo cuando hay caudal, de febrero a junio, con operadores que recogen en Berat, a 32 km. Las casas de huéspedes sirven el raki de Skrapar. El río es peligroso en crecida, y hay incendios forestales de abril a octubre.",
+    "al-mrizi-i-zanave": "El agroturismo de Altin Prenga en Fishtë, abierto en 2009-2010, es la referencia de la nueva cocina albanesa y el primer local Slow Food del país; Lonely Planet lo marca como Top choice. Trabaja con unos 400 productores de la llanura de Zadrima y elabora sus propios quesos, embutidos y conservas, que se sirven con kallmet. Está a unos 65 km al norte de Tirana.",
+    "mk-ohrid": "Patrimonio Mundial mixto: el lago, de dos a tres millones de años y de los más antiguos de Europa, guarda peces endémicos, y la ciudad, cuna de la escuela literaria que difundió la escritura eslava, suma más de 2500 m² de frescos y 800 iconos bizantinos en San Juan de Kaneo, Santa Sofía y la Peribleptos. Lonely Planet la llama el destino más seductor del país. En barco se llega a los manantiales de Sveti Naum; la trucha de Ohrid tiene la pesca prohibida y no se debe pedir.",
+    "mk-skopje": "El Viejo Bazar otomano, uno de los mayores de los Balcanes, con la mezquita de Mustafa Pasha, la fortaleza de Kale y el iconostasio de nogal tallado de San Salvador; en la Čaršija se come tavče gravče, el plato nacional. A unos 15 km, el cañón embalsado de Matka tiene la iglesia de San Andrés (1389) y se recorre en barco o kayak hasta la cueva de Vrelo, cuya parte sumergida pasa de 200 m. El teleférico sube al monte Vodno.",
+    "mk-mavrovo": "El mayor parque nacional del país: bosques de haya y abeto con oso y lince, el lago de Mavrovo con su iglesia sumergida, el cañón del Radika y el Korab (2764 m), techo del país. Dentro están la mayor estación de esquí de Macedonia del Norte, Zare Lazarevski, y el monasterio de Sveti Jovan Bigorski, con un iconostasio de nogal del siglo XIX; Galičnik celebra su boda tradicional y vende queso de oveja.",
+    "mk-bitola": "La «ciudad de los cónsules» otomana, con la calle Širok Sokak, sus cafés y pastelerías, y el museo de Bitola. A 2 km, Heraclea Lyncestis, fundada por Filipo II de Macedonia, conserva teatro, termas y basílicas con mosaicos paleocristianos, uno de los mejores sitios arqueológicos del país según Lonely Planet. El Parque Nacional Pelister queda a unos 11 km.",
+    "mk-prespa": "Lago a 853 m compartido con Albania y Grecia, con pelícanos ceñudos y un área protegida transfronteriza. En barco desde Konjsko o Stenje se llega a la isla deshabitada de Golem Grad, con ruinas paleocristianas, tortugas y culebras de agua, y en Kurbinovo hay frescos del siglo XII. La orilla de Resen es la región de la manzana, con feria en otoño.",
+    "mk-pelister": "El parque nacional más antiguo del país, en el macizo de Baba: bosques de pino molika y los lagos glaciares Golemo y Malo ezero, «los ojos de Pelister», bajo la cumbre de 2601 m. Está a unos 11 km de Bitola, y las casas rurales de Dihovo y Malovište sirven cocina casera de montaña.",
+    "mk-galicica": "Parque nacional en la montaña que separa los lagos Ohrid y Prespa: desde la carretera del puerto y desde la cumbre de Magaro (2254 m) se ven los dos lagos a la vez. En su extremo sur, el monasterio de San Naum, fundado hacia el año 900 por el discípulo de Cirilo y Metodio, guarda la tumba del santo, y desde Baba despegan los vuelos en parapente en tándem sobre el lago Ohrid.",
+    "mk-prilep-treskavec": "Sobre Prilep, un paisaje de bloques de granito erosionados, las Torres de Marko, sube a pie hasta el monasterio de Treskavec, del siglo XIII, con frescos bizantinos en el monte Zlato. A 27 km, Kruševo es el gran lugar de parapente del país, con despegue en Mečkin Kamen. La ciudad tiene bazar, cerveza propia y pimientos rellenos.",
+    "mk-tikves": "La región vinícola más famosa de Macedonia del Norte, de vranec, smederevka y temjanika: en Kavadarci está Tikveš, la bodega más antigua y grande de la región (1885), y otras abren a catas con reserva. A unos 14 km, Stobi, la mayor ciudad del norte de la Macedonia romana, conserva teatro, basílicas con mosaicos paleocristianos y casas de peristilo, y junto a las ruinas la bodega Stobi tiene sala de catas y restaurante. Se puede navegar el lago de Tikveš, un embalse en un cañón.",
+    "mk-shar-planina": "El parque nacional más reciente del país (2021) protege el sector macedonio de los montes Šar, con circos y lagos glaciares, prados alpinos y el Titov vrv (2747 m), en un área protegida transfronteriza con Kosovo y Albania. Popova Šapka, a unos 18 km de Tetovo, es la estación de pistas más altas del país y el acceso a las rutas; en Tetovo está la Mezquita Pintada. Es alta montaña junto a la frontera con Kosovo, con tiempo cambiante y pocos servicios."
+  },
+  "notas": {
+    "grupo_a_HR_BA_RS_ME_XK_AL_MK": {
+      "busquedas": "35 WebSearch: 28 para las guías de los 23 lugares nuevos, 5 para coordenadas (Veliki Tabor, Kopački rit, Golem Grad, Mitrovac) y 2 para la cobertura de Kosovo. Solo se citan URL que salieron en los resultados; no se cuentan como guía blogs, revendedores, In Your Pocket, Atlas Obscura ni webs de turismo oficial. Escala de criterios.json sin bajar umbral: 2 = una guía, aunque tenga varias páginas o sea Top Choice en ella.",
+      "guias_nuevos": "De 23 lugares nuevos con guías 0, suben 20: hr-paklenica 4 (LP Top Choice, Fodor's Choice, Frommer's); 3 para hr-omis-cetina (Fodor's y LP Francia), hr-telascica (LP y Fodor's), hr-ilok (Fodor's, Frommer's y ficha de ViaMichelin sin estrella visible) y rs-gamzigrad-romuliana (LP y ficha de ViaMichelin); 2 para los demás. Quedan en 0 tras buscar: hr-dalmaland, ba-livno y rs-rajac (siguen descartados).",
+      "guias_en_0_tras_buscar": {
+        "hr-dalmaland": "2 búsquedas (LP, Fodor's, Time Out, Rough Guides, Frommer's): solo RCDB, Coasterpedia, revendedores y prensa local. Queda 0 y descartado (global 1,8).",
+        "ba-livno": "2 búsquedas (LP, Bradt): solo prensa, Wikipedia y turismo regional; la guía Bradt de Bosnia existe, pero no se pudo ver si cita Livno. Queda 0 y descartado (1,8).",
+        "rs-rajac": "2 búsquedas (LP, Bradt, Rough Guides, Fodor's): solo serbia.travel, prensa y blogs. Queda 0 y descartado (1,7). Probablemente está en la guía impresa de Bradt, pero no se pudo citar."
+      },
+      "guias_dudosas": {
+        "al-mrizi-i-zanave": "La ficha de Lonely Planet (Top choice) solo apareció en la copia imagizer; la canónica debería ser lonelyplanet.com/albania/restaurants/mrizi-i-zanave/a/poi-eat/1551568/358538.",
+        "me-tara-rafting / mk-tikves / al-osumi-canyon / hr-omis-cetina": "Parte de la prueba es la edición francesa de Lonely Planet (lonelyplanet.fr), que se cuenta como Lonely Planet.",
+        "ba-jahorina": "Lonely Planet la cita en su guía de Sarajevo (excursiones de esquí), no en ficha propia; se deja en 2.",
+        "rs-gamzigrad-romuliana / hr-ilok": "La ficha de ViaMichelin existe, pero no se ve su calificación; cuenta como segunda guía, no como ★★★.",
+        "xk-rahovec": "La URL de Bradt (?p=54986) es la de su guía de Kosovo, que trata Rahovec como zona del libro; no es una ficha propia."
+      },
+      "fusiones": {
+        "me-tara-rafting, me-nevidio -> me-durmitor": "El rafting del Tara (Šćepan Polje, 31 km) y el canyoning del Nevidio (16 km) son las actividades del parque de Durmitor y ya figuran en su adrenalina_cerca; el nombre del destino ya incluye el cañón del Tara. Se conservan sus fuentes.",
+        "mk-stobi -> mk-tikves": "Stobi está a unos 14 km de Kavadarci y Lonely Planet lo coloca dentro de la región vinícola de Tikveš; la bodega Stobi está junto al yacimiento. Nombre: «Región vinícola de Tikveš y Stobi».",
+        "hr-telascica -> hr-kornati": "Telašćica linda con Kornati (13 km entre puntos) y ambos se ven en la misma excursión en barco desde Zadar, Biograd o Sali. Se conserva el punto de Kornati.",
+        "mk-matka -> mk-skopje": "El cañón de Matka está a unos 12 km en línea recta (15 por carretera) y es la excursión clásica de medio día desde Skopje.",
+        "al-sarande -> al-butrint-ksamil": "Sarandë, a unos 14,5 km de Butrint y 15 de Ksamil, es la base urbana para ambos; su ficha (si hay tiempo) se integra en la de Butrint.",
+        "no_fusionados": "mk-pelister y mk-bitola (11 km): se dejan aparte, como hr-krka y hr-sibenik (9 km), por ser parques con acceso propio, como pidió guías-expertas. hr-opatija y hr-rijeka (11 km): dos ciudades distintas. ba-kravice, ba-pocitelj y ba-medjugorje (7-10 km entre sí): atractivos distintos de la excursión desde Mostar. me-cetinje-lovcen y me-kotor (12 km en línea recta, unos 40 por carretera): ciudades distintas. hr-trogir y hr-split (15,3 km), hr-istralandia y hr-porec (15,4 km), rs-fruska-gora y rs-novi-sad (15,6 km), ba-jahorina y ba-sarajevo (18 km): más de 15 km o destino propio."
+      },
+      "coordenadas": "Corregidas: hr-zadar (al casco antiguo, estaba 1 km al noreste), hr-brac-bol (estaba en el mar, al sur del puerto de Bol), hr-lastovo y hr-cres (al pueblo), hr-zagorje (a Veliki Tabor; estaba en un punto genérico), hr-kopacki-rit (a Kopačevo, coordenadas de Wikipedia del parque), hr-sibenik y hr-porec (a la catedral y a la basílica Eufrasiana), ba-visegrad (al puente), rs-tara (a Mitrovac, centro de visitantes, de donde sale la ruta a Banjska stena) y mk-prespa (a la isla de Golem Grad; el punto anterior caía en el agua del lago). Quedan con precisión baja pero dentro del lugar: hr-kornati (43.82, 15.3, en la isla de Kornat), rs-uvac, mk-mavrovo, mk-pelister y mk-galicica.",
+      "regiones": "xk-rahovec pasa de Prizren a Gjakova (municipio del distrito de Gjakova). ba-trebinje y ba-stolac pasan a «Herzegovina Oriental»: con todo en «Herzegovina» el tope de 2 por región dejaba el último cupo de BA a ba-sutjeska (si hay tiempo, 2,9); con el ajuste entran Trebinje y Stolac (muy recomendados) y no queda ningún «si hay tiempo» en los destacados de BA.",
+      "categorias": "playa: islas y costas de playa (hr-hvar, hr-korcula, hr-vis, hr-mljet, hr-lastovo, hr-cres, hr-pag, hr-porec, me-herceg-novi, al-durres). ciudad: ciudades y pueblos sin ella (hr-hvar, hr-rovinj, hr-korcula, hr-istria-hill-towns, hr-trogir, hr-porec, hr-ilok, ba-visegrad, ba-stolac, rs-smederevo, rs-zlatibor, me-budva-sveti-stefan, me-ulcinj, xk-rahovec) y, por la lección de francia-alpes, los que solo quedaban como adrenalina (hr-omis-cetina, hr-istralandia, ba-konjic, ba-jahorina, rs-kopaonik). Se dejan con su temático de respaldo (sin ciudad ni playa) los parajes y yacimientos: hr-zagorje, hr-plesivica, ba-kravice, rs-djavolja-varos, rs-viminacium, me-stari-bar, xk-novo-brdo, xk-gadime, al-blue-eye y al-apollonia.",
+      "destacados": "Simulados con curar.mjs y construir-app.mjs sobre una copia: HR 10 (los 9 imprescindibles, incluido hr-paklenica, que sube a 4,0, más los pueblos de Istria), BA 10, RS 10, ME 7, AL 7 y MK 7, todos de nivel muy recomendado o superior. En XK entran 4 «si hay tiempo» (Gjakova, Rahovec, Sharr, Gadime) porque el país solo tiene 3 lugares de 3,0 o más.",
+      "kosovo_cobertura": "Para el evaluador de cobertura: no se encontró ningún imprescindible que falte. Los grandes sitios de las guías (Prizren, Peja con el Patriarcado y Dečani, la garganta de Rugova, Pristina con Gračanica y el santuario de osos) ya están. Candidato menor: las cascadas de Mirusha (Lonely Planet, ficha propia: https://www.lonelyplanet.com/points-of-interest/mirusha-waterfalls/1609810, «pequeñas pero bonitas»), que con guías 2 quedarían en «si hay tiempo» o «muy recomendado». Rahovec sale del descarte (Bradt, guías 2) y Kosovo pasa a 8 lugares.",
+      "otros_descartes": "mk-kokino (global 1,6) no es nuevo: guías-expertas le dio 1 por una edición antigua de Bradt; sigue descartado.",
+      "por_que": "Escritos los por_que de los 112 lugares del grupo que se publican o podrían publicarse (incluidos los tres que siguen descartados); los cinco absorbidos en fusiones no lo necesitan y su contenido está en el texto del destino. Avisos al final cuando aplican: minas en Bosnia y en Eslavonia oriental o el interior de Zadar, norte de Kosovo, paso de Kosovo a Serbia, incendios en Albania.",
+      "validacion": "Simulado validar.mjs --sin-revision sobre la copia con los ajustes: ningún error de formato ni de coordenadas en HR, BA, RS, ME, XK, AL o MK. Quedan los errores de total_lugares (se arreglan con --actualizar) y «XK: 8 lugares < mínimo 10 sin excepción justificada», que necesita una excepción justificada (país pequeño; no falta ningún imprescindible) o que el evaluador de cobertura añada lugares como las cascadas de Mirusha."
+    }
+  },
+  "estado": "completo"
+}

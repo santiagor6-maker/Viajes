@@ -1,0 +1,600 @@
+{
+  "fusiones": [
+    {
+      "destino": "gr-quios-nea-moni",
+      "origenes": [
+        "gr-chios-mastichochoria"
+      ],
+      "nombre": "Quíos (Nea Moni y pueblos del mástique)"
+    },
+    {
+      "destino": "cy-troodos",
+      "origenes": [
+        "cy-kykkos"
+      ],
+      "nombre": "Montes Troodos, iglesias pintadas y monasterio de Kykkos"
+    },
+    {
+      "destino": "cy-omodos",
+      "origenes": [
+        "cy-commandaria"
+      ],
+      "nombre": "Omodos y pueblos del vino de Limasol (Commandaria)"
+    }
+  ],
+  "guias": {
+    "gr-kalymnos": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (artículo «One-of-a-kind adventures in Greece», reproducido por el municipio de Kalymnos)",
+          "url": "https://kalymnos-isl.gr/en/information/news-events/84-post-on-national-geographic-and-lonely-planet-about-climbing-on-kalymnos"
+        }
+      ]
+    },
+    "gr-canal-corinto": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/corinth-canal/1515850"
+        }
+      ]
+    },
+    "gr-parnaso-esqui": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Parque Nacional del Parnaso, con la estación de esquí)",
+          "url": "https://www.nonprod.lonelyplanet.com/points-of-interest/parnassos-national-park/1277602"
+        }
+      ]
+    },
+    "gr-hosios-loukas": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Top Choice)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/moni-osios-loukas/506504"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/greece/attica-and-delphi/places/osios-loukas"
+        }
+      ]
+    },
+    "gr-basas": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/pois/1387258"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/greece/the-peloponnese/things-to-do/sights/temple-of-apollo-at-bassae"
+        }
+      ]
+    },
+    "gr-filipos": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Top Choice)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/philippi-archaeological-site/1625524"
+        }
+      ]
+    },
+    "gr-quios-nea-moni": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Fodor's (Nea Moni)",
+          "url": "https://www.fodors.com/world/europe/greece/the-northern-aegean-islands/places/chios/nea-moni/things-to-do/sights"
+        },
+        {
+          "guia": "Lonely Planet (Pyrgi, iglesia de Agios Apostolos)",
+          "url": "https://www.lonelyplanet.com/greece/chios/attractions/church-of-agios-apostolos/a/poi-sig/1388310/359488"
+        },
+        {
+          "guia": "Lonely Planet (Mesta, iglesias de los Taxiarcas)",
+          "url": "https://www.lonelyplanet.com/greece/southern-chios/attractions/churches-of-the-taxiarhes/a/poi-sig/1389162/1336458"
+        },
+        {
+          "guia": "National Geographic (Chios, la isla de la almáciga)",
+          "url": "https://www.nationalgeographic.com/travel/article/fascinating-chios-island-only-home-of-healing-plant"
+        }
+      ]
+    },
+    "gr-chios-mastichochoria": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Pyrgi, iglesia de Agios Apostolos)",
+          "url": "https://www.lonelyplanet.com/greece/chios/attractions/church-of-agios-apostolos/a/poi-sig/1388310/359488"
+        },
+        {
+          "guia": "National Geographic (Chios, la isla de la almáciga)",
+          "url": "https://www.nationalgeographic.com/travel/article/fascinating-chios-island-only-home-of-healing-plant"
+        }
+      ]
+    },
+    "cy-choirokoitia": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/pois/1435039"
+        },
+        {
+          "guia": "Lonely Planet Francia",
+          "url": "https://www.lonelyplanet.fr/destinations/europe/chypre/que-faire/site-neolithique-de-choirokoitia"
+        }
+      ]
+    },
+    "bg-ivanovo": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/ivanovo-rock-monastery/1117401"
+        }
+      ]
+    },
+    "bg-madara": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/pois/1013693"
+        },
+        {
+          "guia": "ViaMichelin",
+          "url": "https://www.viamichelin.pt/mapas-plantas/sitios-turisticos/poi/madara-9750-39c7aad7451d"
+        }
+      ]
+    },
+    "bg-sveshtari": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Top Choice)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/thracian-tomb-of-sveshtari/1542389"
+        },
+        {
+          "guia": "Frommer's",
+          "url": "https://www.frommers.com/destinations/ruse/attractions/sveshtary-tomb-ginina-mogila/"
+        },
+        {
+          "guia": "ViaMichelin",
+          "url": "https://nl.viamichelin.be/web/Toeristische-Bezienswaardigheid/Svestari-_-Necropoli_tracia_di_Svestari-83c2e2a2e81c"
+        }
+      ]
+    },
+    "ro-horezu": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Le Guide du Routard",
+          "url": "https://www.routard.com/guide_voyage_lieu/24635-monastere_de_horezu_(m259"
+        }
+      ]
+    },
+    "ro-sarmizegetusa-regia": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Top Choice)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/sarmizegetusa-regia/1549199"
+        },
+        {
+          "guia": "Lonely Planet Francia",
+          "url": "https://www.lonelyplanet.fr/poi/roumanie-transylvanieroumanieroumaniebulgariecg-sarmizegetusa-regia"
+        }
+      ]
+    },
+    "ro-rosia-montana": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "gr-nemea": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Fodor's (Fodor's Choice, antigua Nemea)",
+          "url": "https://www.fodors.com/world/europe/greece/the-peloponnese/places/ancient-nemea"
+        },
+        {
+          "guia": "Lonely Planet (Top Choice, antigua Nemea)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/ancient-nemea/1018593"
+        },
+        {
+          "guia": "Lonely Planet (bodega Ktima Bairaktaris)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/ktima-bairaktaris/1623178"
+        },
+        {
+          "guia": "Lonely Planet (Gaia Wines)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/gaia-wines/1387814"
+        }
+      ]
+    },
+    "gr-naoussa": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "gr-samos": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Hereo)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/heraion/1277325"
+        },
+        {
+          "guia": "Lonely Planet (Top Choice, Museo Arqueológico de Pitagorio)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/archaeological-museum-of-pythagorio/1388066"
+        },
+        {
+          "guia": "Fodor's (Pitagorio)",
+          "url": "https://www.fodors.com/world/europe/greece/the-northern-aegean-islands/places/samos/pythagorio/things-to-do/sights"
+        }
+      ]
+    },
+    "cy-commandaria": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "bg-starosel": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "ro-dealu-mare": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "ro-cotnari": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "ro-jidvei-tarnave": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "gr-balos-gramvousa": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Top Choice)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/balos/1516881"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/greece/crete/things-to-do/sights/reviews/balos-292606280"
+        }
+      ]
+    },
+    "gr-elafonisi": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (Top Choice)",
+          "url": "https://www.lonelyplanet.com/points-of-interest/elafonisi/1516882"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/greece/crete/things-to-do/sights/reviews/elafonissi-607929"
+        }
+      ]
+    },
+    "gr-prespa": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "ViaMichelin (Psarades, lagos Prespa)",
+          "url": "https://www.viamichelin.pt/web/Sitio-turistico/Psarades-530_77-Prespa_Lakes-025896892d9a"
+        }
+      ]
+    },
+    "gr-lousios-menalon": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Fodor's (Dimitsana)",
+          "url": "https://www.fodors.com/world/europe/greece/the-peloponnese/places/dimitsana"
+        }
+      ]
+    },
+    "bg-srebarna": {
+      "puntaje": 0,
+      "fuentes": []
+    },
+    "bg-kaliakra": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/kaliakra-nature-reserve/1117105"
+        }
+      ]
+    },
+    "ro-cazanele-dunarii": {
+      "puntaje": 1,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet (la garganta de las Puertas de Hierro desde la orilla serbia)",
+          "url": "https://www.lonelyplanet.com/articles/down-the-danube-meeting-serbias-mystical-east"
+        }
+      ]
+    }
+  },
+  "lugares": {
+    "gr-halkidiki": {
+      "lat": 40.2232,
+      "lng": 23.6672
+    },
+    "gr-monte-olimpo": {
+      "lat": 40.1028,
+      "lng": 22.5022
+    },
+    "gr-zante-navagio": {
+      "lat": 37.787,
+      "lng": 20.8987
+    },
+    "gr-lefkada": {
+      "lat": 38.8303,
+      "lng": 20.7069
+    },
+    "gr-serifos": {
+      "lat": 37.1544,
+      "lng": 24.5025
+    },
+    "gr-ikaria": {
+      "lat": 37.6292,
+      "lng": 26.1786
+    },
+    "gr-amorgos": {
+      "lat": 36.8331,
+      "lng": 25.8964
+    },
+    "ro-maramures": {
+      "lat": 47.9286,
+      "lng": 23.8925
+    },
+    "ro-delta-danubio": {
+      "lat": 45.179,
+      "lng": 28.805
+    },
+    "cy-ayia-napa-cabo-greco": {
+      "lat": 34.984,
+      "lng": 33.999
+    },
+    "ro-brasov": {
+      "region": "Țara Bârsei (Brașov)"
+    },
+    "ro-bran": {
+      "region": "Țara Bârsei (Brașov)"
+    },
+    "ro-prejmer": {
+      "region": "Țara Bârsei (Brașov)"
+    },
+    "ro-piatra-craiului": {
+      "region": "Țara Bârsei (Brașov)"
+    },
+    "ro-bucarest": {
+      "region": "Muntenia (Bucarest)"
+    },
+    "ro-sinaia-peles": {
+      "region": "Muntenia (valle del Prahova)"
+    },
+    "ro-cazanele-dunarii": {
+      "region": "Oltenia (Mehedinți)"
+    },
+    "bg-ivanovo": {
+      "region": "Danubio (Ruse, Rusenski Lom)"
+    },
+    "bg-srebarna": {
+      "region": "Danubio (Silistra)"
+    }
+  },
+  "playa": [
+    "bg-nesebar",
+    "bg-sozopol",
+    "bg-varna",
+    "cy-akamas-lara",
+    "cy-karpaz",
+    "cy-larnaca",
+    "gr-amorgos",
+    "gr-cefalonia",
+    "gr-citera",
+    "gr-corfu",
+    "gr-hidra",
+    "gr-ikaria",
+    "gr-kalymnos",
+    "gr-kos",
+    "gr-lefkada",
+    "gr-lesbos",
+    "gr-lindos",
+    "gr-mani",
+    "gr-milos",
+    "gr-mykonos-delos",
+    "gr-naxos",
+    "gr-paros",
+    "gr-patmos",
+    "gr-pelion",
+    "gr-quios-nea-moni",
+    "gr-rethymno",
+    "gr-samos",
+    "gr-santorini",
+    "gr-serifos",
+    "gr-sifnos",
+    "gr-skiathos",
+    "gr-skopelos",
+    "gr-symi",
+    "gr-tinos",
+    "gr-zante-navagio"
+  ],
+  "ciudad": [
+    "bg-bansko-pirin",
+    "bg-kazanlak",
+    "bg-koprivshtitsa",
+    "bg-melnik",
+    "bg-nesebar",
+    "bg-sozopol",
+    "cy-choirokoitia",
+    "cy-omodos",
+    "gr-chania",
+    "gr-filipos",
+    "gr-heraklion-knossos",
+    "gr-hidra",
+    "gr-ioannina",
+    "gr-mani",
+    "gr-monemvasia",
+    "gr-nafplio",
+    "gr-naoussa",
+    "gr-pelion",
+    "gr-rethymno",
+    "gr-salonica",
+    "gr-symi",
+    "ro-alba-iulia",
+    "ro-biertan",
+    "ro-bran",
+    "ro-cluj-napoca",
+    "ro-constanta-mar-negro",
+    "ro-iasi",
+    "ro-oradea",
+    "ro-sinaia-peles",
+    "ro-timisoara",
+    "ro-turda",
+    "ro-viscri"
+  ],
+  "por_que": {
+    "gr-atenas": "La Acrópolis, con el Partenón, el Erecteion y los Propileos, es la cima del arte clásico, y la ciudad la completa con el Museo de la Acrópolis, el Ágora y el Museo Arqueológico Nacional. También es la capital de la alta cocina griega, con decenas de restaurantes en la guía Michelin, y de las tabernas de mezedes del mercado de Varvakios. En julio y agosto el calor obliga a cerrar a mediodía la Acrópolis: hay que entrar temprano y con franja horaria reservada.",
+    "gr-delfos": "El santuario de Apolo, sede del oráculo, escalona en la ladera del Parnaso el templo, el teatro, el estadio y el Tesoro de los Atenienses, con la tholos de Atenea Pronaia más abajo y el Auriga de bronce en el museo. Se puede llegar a pie por el sendero E4 desde Eptalofos, bajo los acantilados de las Fedríades, y comer formaela a la plancha en Arájova, a 10 km.",
+    "gr-meteora": "Monasterios ortodoxos del siglo XIV encaramados en pilares de arenisca que se alzan cientos de metros sobre la llanura de Tesalia; seis se visitan, entre ellos el Gran Meteoro y Varlaam, con frescos postbizantinos. Senderos señalizados desde Kastraki unen los monasterios, y los mismos pilares son una zona clásica de escalada con guías titulados. Cada monasterio cierra uno o dos días por semana y exige ropa recatada.",
+    "gr-nafplio": "Primera capital de la Grecia moderna, con casco veneciano y otomano entre la fortaleza del Palamidi y el islote del Bourtzi, y un paseo costero bajo Acronauplia hasta la playa de Karathona. Es la base cómoda para Micenas, Tirinto (a 4 km), Epidauro y los viñedos de agiorgitiko de Nemea.",
+    "gr-micenas": "La mayor ciudad micénica, de los siglos XV al XII a. C.: se entra por la Puerta de los Leones, se ve el círculo de tumbas A y se baja a la cúpula del tesoro de Atreo. Forma con Tirinto un sitio Patrimonio Mundial y está a 21 km de Nauplia y a 13 km de las bodegas de Nemea. Es un sitio expuesto y sin sombra: mejor a primera hora en verano.",
+    "gr-epidauro": "Santuario curativo de Asclepio en un valle de pinos de la Argólida, con el teatro del siglo IV a. C. famoso por su acústica, que todavía acoge el festival de verano. Está a 25 km de Nauplia y se completa con las tabernas de pescado del pequeño puerto de Palea Epidavros.",
+    "gr-olimpia": "En el Altis, donde se celebraron los Juegos desde el 776 a. C., se recorren el templo de Zeus, el de Hera, el estadio y el taller de Fidias; el museo guarda el Hermes de Praxíteles. Pide al menos tres horas, en el valle arbolado del Alfeo y en plena comarca de aceite de la Élide. La zona sufrió grandes incendios en 2007 y 2021: en verano hay que atender los avisos de riesgo.",
+    "gr-monemvasia": "Ciudad-castillo bizantina del siglo VI sobre un peñón unido a tierra por un puente, sin coches y habitada sin interrupción: murallas, casas venecianas restauradas y Santa Sofía en la ciudad alta. Dio nombre a la malvasía, que se ha vuelto a elaborar en la zona, y bajo las murallas se baja a bañarse en las rocas.",
+    "gr-mistras": "Ciudad bizantina en terrazas bajo el castillo de Villehardouin (1249), con el palacio de los déspotas y las iglesias de la Pantanassa y la Peribleptos, cuyos frescos son lo mejor del último arte paleólogo. Está en las faldas del Taigeto, a 6 km de Esparta y su aceite de Laconia. Hay mucha subida y escalera sin sombra: mejor evitar el mediodía en verano.",
+    "gr-mani": "Península árida del extremo sur del Peloponeso, entre el Taigeto y el mar, con pueblos de casas-torre como Vathia y Areópoli, calas de roca y el cabo Ténaro. En la bahía de Diros se recorre en barca el río subterráneo de la cueva de Vlychada, y en las tabernas de Areópoli y Kardamyli se prueban el siglino ahumado y las lalagia.",
+    "gr-hidra": "Isla sin coches, con un puerto de mansiones de capitanes de los siglos XVIII y XIX y el Museo de Archivos Históricos, que recuerda el papel de su flota en la Guerra de Independencia. Los caminos de mulas suben al monasterio del Profeta Elías y bajan a calas de roca; el recuerdo clásico son los dulces de almendra. Los barcos rápidos se cancelan con viento fuerte.",
+    "gr-zagori": "Los 46 pueblos de piedra del Pindo, Patrimonio Mundial desde 2023, se unen por caminos empedrados y puentes de arco como el de Kipi. Son la puerta de la garganta de Vikos, en el Parque Nacional de Vikos-Aoös, que se atraviesa en una jornada de Monodendri a Vikos pasando por las fuentes del Voidomatis, río en el que también se hace rafting. Se come pita de Zagori, como la kasiata, en las tabernas de los pueblos.",
+    "gr-ioannina": "Ciudad a orillas del lago Pamvotis con el castillo Its Kale, la mezquita de Fethiye, la tumba de Alí Pachá y un Museo de la Platería; en barca se llega a la isla de Nissi y sus monasterios con frescos. A 25 km están los viñedos de debina de Zitsa, y el Arachthos y el Voidomatis, ríos de rafting, quedan a menos de 40 km.",
+    "gr-metsovo": "Pueblo arrumano del Pindo a 1150 m, con la Pinacoteca Averoff y la casa museo Tositsa, rodeado de bosques de pino negro y haya. Es la tierra del metsovone, queso ahumado con denominación protegida, y de la bodega Katogi Averoff. En invierno hay nieve en el paso de Katara: hacen falta cadenas.",
+    "gr-salonica": "Quince monumentos paleocristianos y bizantinos Patrimonio Mundial, de la Rotonda y Santa Sofía a San Demetrio y las murallas, con mosaicos de primer orden y el Museo de la Cultura Bizantina. Es Ciudad Creativa de la Gastronomía de la UNESCO: se desayuna bougatsa y se recorren los mercados Modiano y Kapani antes de bajar al paseo marítimo de la Torre Blanca.",
+    "gr-vergina": "Egas, la primera capital de Macedonia, conserva bajo el Gran Túmulo la tumba intacta de Filipo II, cuyas pinturas y ajuar de oro se ven en un museo subterráneo. Pide unas tres horas y está a 15 km de Veria y a 25 km de los viñedos de xinomavro de Naoussa.",
+    "gr-monte-olimpo": "La montaña más alta de Grecia (Mytikas, 2918 m) y su primer parque nacional, de 1938. Desde Litójoro, el E4 sube por la garganta del Enipeas hasta Prionia, punto de partida del ascenso de dos días por los refugios; a 12 km está el parque arqueológico de Dion. La nieve dura hasta junio en las cotas altas y el tramo final de la cumbre es una trepada expuesta.",
+    "gr-halkidiki": "Tres penínsulas de pinares y aguas claras; Sithonia es la más agreste, con calas como Kavourotripes y Karidi, y en Kassandra quedan la cueva de Petralona y los restos de Olinto. Es tierra de aceitunas verdes con denominación protegida y del viñedo ecológico de Porto Carras, en Neos Marmaras. En verano hay riesgo de incendios forestales en los pinares.",
+    "gr-monte-athos": "Comunidad monástica ortodoxa autónoma desde el siglo X, con veinte monasterios, bibliotecas e iconos de primer orden en una península boscosa que culmina a 2033 m. Solo pueden entrar hombres con permiso (diamonitirion) y en cupos diarios reducidos; los demás la ven desde el barco que bordea la costa occidental desde Ouranoupoli.",
+    "gr-pelion": "Montaña de castaños y hayas entre el golfo de Volos y el Egeo, con pueblos de mansiones de piedra como Makrinitsa y Vizitsa, iglesias con murales del pintor naíf Theophilos y calzadas empedradas que bajan a calas como Damouchari. Abajo, en Volos, cada ronda de tsipouro llega con su meze en los tsipouradika del puerto.",
+    "gr-santorini": "Caldera volcánica inundada, con acantilados de hasta 300 m: se camina por el borde de Fira a Oia y se cruza en barco al cráter de Nea Kameni y a las aguas termales de Palea Kameni. Akrotiri, puerto de la Edad del Bronce sepultado por la erupción, conserva casas de varias plantas y frescos, y los viñedos en cesta dan el assyrtiko y el vinsanto con denominación protegida. En verano hay masificación de cruceros y colas en Oia al atardecer.",
+    "gr-mykonos-delos": "A 10 km en barco está Delos, santuario de Apolo y gran puerto antiguo, donde toda la isla es yacimiento Patrimonio Mundial, con la terraza de los leones y casas con mosaicos. Mykonos pone la vida nocturna, las playas del norte como Agios Sostis y Fokos y productos propios como el kopanisti y la louza. Julio y agosto son muy caros y masificados, y a Delos no salen barcas con viento fuerte.",
+    "gr-naxos": "La isla más alta y verde de las Cícladas: la Portara de Apolo y el Kastro veneciano en la Hora, kuroi arcaicos abandonados en sus canteras, el monte Zas y largas playas de arena como Plaka. Es la despensa del archipiélago, con su graviera, sus patatas y el licor kitron, y Mikri Vigla es su playa de kitesurf.",
+    "gr-paros": "Isla de playas y calas, con las rocas de granito modeladas de Kolymbithres y buen buceo en la costa. En Parikia está la Ekatontapyliani, una de las basílicas paleocristianas mejor conservadas de Grecia, y un sendero bizantino une Lefkes con Prodromos. Los ferris se cancelan con meltemi.",
+    "gr-milos": "Isla volcánica de paisajes minerales: el blanco lunar de Sarakiniko y los farallones y cuevas marinas de Kleftiko, a los que solo se llega en barco. Aquí apareció la Venus de Milo, y Plaka conserva catacumbas paleocristianas y un teatro romano; en las tabernas se piden ladenia y pitarakia. Las excursiones en barco se cancelan con viento.",
+    "gr-sifnos": "La isla gastronómica de las Cícladas, patria de Tselementes, padre de la cocina griega moderna: revithada y mastelo cocidos en vasija de barro en horno de leña, quesos manoura y xinomyzithra y amygdalota. Una red de senderos señalizados une el pueblo fortificado de Kastro, los pueblos del interior y el monasterio de Chrysopigi.",
+    "gr-serifos": "Isla rocosa y poco urbanizada para una estancia tranquila, con la Hora encaramada sobre los restos del castillo veneciano y el monasterio de los Taxiarcas. Sus playas de arena, como Psili Ammos y Kalo Ambeli, siguen sin grandes hoteles. Las conexiones se cancelan con viento fuerte.",
+    "gr-amorgos": "Isla larga de acantilados sobre aguas profundas, con el monasterio de Hozoviotissa (siglo XI) colgado de la roca sobre el mar. La Palia Strata la recorre a pie de la Hora a Aigiali, y en las tabernas se sirven psimeni raki y patatato. La travesía es larga y se cancela a menudo con temporal; el monasterio exige ropa recatada.",
+    "gr-tinos": "Isla de peregrinación, con el gran santuario de la Panagia Evangelistria, y de pueblos de canteros de mármol como Pyrgos, cuya artesanía reconoce la UNESCO, entre palomares y campos de granito como el de Volax. Sus quesos volaki y kopanisti, sus alcachofas y la louza tienen festival propio, Tinos Food Paths. Alrededor del 15 de agosto, barcos y alojamiento se agotan.",
+    "gr-heraklion-knossos": "Cnosos, el mayor palacio minoico, está a 5 km de la ciudad, y el Museo Arqueológico de Heraclión reúne los frescos y objetos minoicos de referencia. Es la capital de la cocina cretense, con los viñedos de Peza y Arjanes a 15-20 km, y tiene tres grandes parques acuáticos en el radio, como Watercity. En julio y agosto hay calor y colas en Cnosos: conviene ir a primera hora.",
+    "gr-chania": "Puerto veneciano con faro, arsenales y la mezquita de los Jenízaros, el barrio de Topanas y la sinagoga Etz Hayyim, sobre la Kydonia minoica. Su mercado municipal de 1913 es el gran mercado de Creta, con boureki y huevos con staka en las tabernas. Es la base para Samaria, Balos y Elafonisi.",
+    "gr-rethymno": "La Fortezza veneciana de 1573 domina un casco con la logia, la fuente Rimondi y minaretes otomanos, junto a una larga playa de arena. Tiene tabernas cretenses en el casco y un mercado municipal; la garganta de Kourtaliotiko y la playa de palmeras de Preveli quedan a unos 35 km.",
+    "gr-samaria": "Garganta de los Montes Blancos de Creta, en parque nacional: se baja de Xyloskalo (1250 m) hasta la playa de Agia Roumeli, sin carretera, en 16 km y 6-7 horas, pasando por el pueblo abandonado de Samaria. Se vuelve en barco y se repone fuerzas con sfakiani pita con miel. Abre de mayo a octubre y cierra los días de riesgo alto de incendio o calor extremo; hacen falta calzado de montaña y salir temprano.",
+    "gr-spinalonga-elounda": "Spinalonga, fortaleza veneciana de 1579 a la entrada de la bahía de Elounda, fue leprosería hasta 1957 y conserva sus calles, casas y hospital. A unos 40 km sube la meseta de Lasithi, con molinos, huertos de patatas y la cueva de Psychro bajo el Dikti, y los parques acuáticos de Hersonissos quedan a media hora.",
+    "gr-festos": "Palacio minoico sobre la llanura de Mesara, donde apareció el disco de Festos, con vistas al monte Ida; forma parte del sitio Patrimonio Mundial de los Centros Palaciales Minoicos. A unos 15 km está la ciudad grecorromana de Gortina, y cerca, la playa de Matala y el barranco de Agiofarango. La llanura es muy calurosa en verano.",
+    "gr-rodas": "Ciudad de los Caballeros de San Juan (1309-1523) dentro de 4 km de murallas, con el palacio del Gran Maestre, la calle de los Caballeros, el hospital y mezquitas otomanas; es una de las ciudades amuralladas habitadas mejor conservadas de Europa. Se completa con el vino de Embonas, el valle de las Mariposas y el parque acuático de Faliraki, a 11 km. En verano hay riesgo de incendios forestales.",
+    "gr-lindos": "Pueblo blanco de casas de capitanes con suelos de guijarros, bajo una acrópolis en un peñasco con el templo de Atena Lindia, una gran estoa helenística y el castillo de los Caballeros. Abajo, la bahía cerrada de San Pablo es para bañarse. A mediodía en verano hay calor y aglomeración, y la subida no tiene sombra.",
+    "gr-patmos": "El monasterio fortificado de San Juan el Teólogo, fundado en 1088, y la cueva del Apocalipsis hacen de esta isla pequeña un centro de peregrinación ortodoxo, Patrimonio Mundial. Tiene calas tranquilas como Psili Ammos y una tiropita propia en las tabernas de Skala y la Hora. El monasterio y la cueva abren poco tiempo y exigen ropa recatada.",
+    "gr-symi": "Puerto de casas neoclásicas del siglo XIX en Yialos y Chorio, con el monasterio de Panormitis al sur de la isla. A las calas se llega a pie o en barca, y en las tabernas del puerto se piden las gambitas de Symi fritas enteras.",
+    "gr-kos": "El Asclepieion, santuario y escuela médica ligada a Hipócrates, el castillo de los Caballeros, el ágora y la Casa Romana están en la ciudad o a pocos kilómetros. Tiene largas playas de arena, aguas termales en Bros Therma y un parque acuático, y es el trampolín a Kalymnos, destino de escalada deportiva a un ferri corto.",
+    "gr-corfu": "Ciudad vieja Patrimonio Mundial, con dos fortalezas venecianas, el Liston de época francesa y el palacio de San Miguel y San Jorge, en una isla verde de olivos y cipreses con calas como Paleokastritsa. Su cocina de herencia veneciana (pastitsada, sofrito, bourdeto) y el kumquat con indicación protegida la distinguen de las demás islas.",
+    "gr-cefalonia": "Isla montañosa con el Parque Nacional del Ainos, de abetos endémicos y caballos semisalvajes, la cueva-lago de Melissani y la playa de Myrtos bajo acantilados. Es la tierra del robola, blanco con denominación de origen de las laderas del Enos, que se cata en la cooperativa de Omala. Es zona sísmica, con terremotos fuertes en 1953 y 2014.",
+    "gr-zante-navagio": "Navagio, la cala del pecio bajo acantilados blancos, se ve desde el mar en barco y se combina con las Cuevas Azules. En la bahía de Laganas, el Parque Nacional Marino protege los nidos de tortuga boba y se observa con operadores autorizados. Desde 2018 está prohibido desembarcar en Navagio por desprendimientos.",
+    "gr-lefkada": "Isla de acantilados blancos sobre aguas turquesa, con Porto Katsiki como rincón estrella de la costa oeste. En el sur, la bahía de Vasiliki es uno de los grandes lugares de windsurf del Mediterráneo, con viento térmico por las tardes de abril a octubre. A la isla se llega por un puente, junto a la fortaleza veneciana de Santa Maura.",
+    "gr-citera": "Isla agreste fuera de las rutas habituales, con el castillo veneciano de la Hora, la ciudad bizantina abandonada de Paleochora y la cascada de Fonissa al final del sendero de los molinos de Mylopotamos. Su miel de tomillo es el recuerdo de la isla. Tiene pocas conexiones y casi no hay transporte público.",
+    "gr-skiathos": "Isla de pinares con más de 60 playas, entre ellas Koukounaries, junto al lago de Strofilia, y Lalaria, a la que se llega en barco. Une playas y vida nocturna con la casa museo de Papadiamantis y las ruinas del Kastro.",
+    "gr-skopelos": "La más verde de las Espóradas, con pinares hasta el mar, calas como Kastani y Milia, una Hora de casas tradicionales y monasterios en el monte Palouki. Desde aquí se va en barco al parque marino de Alonissos, refugio de la foca monje. En verano hay riesgo de incendios forestales.",
+    "gr-lesbos": "En el oeste, el bosque petrificado de Sigri conserva troncos de unos 20 millones de años bajo ceniza volcánica, en un geoparque de la UNESCO; en primavera se ven aves en las salinas de Kalloni. Es la cuna del ouzo, con destilerías visitables en Plomari, y suma el pueblo-castillo de Molivos y el museo Theophilos.",
+    "gr-ikaria": "Isla montañosa de bosques y gargantas, una de las Zonas Azules de longevidad, con cocina de huerta, legumbres y hierbas. En verano los pueblos celebran los panigyria, fiestas patronales con música, baile, comida y vino local, y la garganta de Halaris baja a pie hasta la playa de Nas. Las carreteras son sinuosas y los ferris se cancelan con viento fuerte.",
+    "ro-bucarest": "Capital de contrastes, del Palacio del Parlamento al Ateneo Rumano, con el Museo Nacional de Arte en el antiguo palacio real, el Museo de la Aldea al aire libre, el del Campesino Rumano y la iglesia de Stavropoleos. Tiene la escena gastronómica más amplia del país, de los mici y el papanași a la cocina de autor, y a 21 km el complejo termal Therme. Es la zona de mayor riesgo sísmico de Rumania y hay carteristas en el centro y taxis sin licencia en el aeropuerto.",
+    "ro-brasov": "Casco sajón presidido por la Iglesia Negra, el mayor templo gótico del sureste de Europa, con la plaza del Consejo y el barrio de Schei, al pie del monte Tâmpa, al que se sube a pie o en teleférico. Poiana Brașov, la principal estación de esquí del país, está a 6 km, y es la base para Bran, Prejmer y Piatra Craiului. En las afueras hay osos pardos: no hay que alimentarlos.",
+    "ro-sighisoara": "Ciudadela sajona aún habitada y Patrimonio Mundial, con la Torre del Reloj, la escalera cubierta hacia la iglesia de la Colina, las torres de los gremios y la casa natal de Vlad el Empalador. Es la mejor introducción a Transilvania y la puerta de los pueblos con iglesia fortificada, como Saschiz a 13 km.",
+    "ro-sibiu": "Ciudad alta y baja sajonas con el Puente de las Mentiras y el Museo Brukenthal, de 1817, uno de los más antiguos de Europa; a las afueras, el museo al aire libre ASTRA. Fue Región Europea de la Gastronomía en 2019 y tiene al lado los quesos de oveja de Mărginimea Sibiului y la estación de Păltiniș, la más antigua del país.",
+    "ro-bran": "Castillo de aduana sobre el paso de Bran que la reina María convirtió en residencia y que hoy es museo asociado a la leyenda de Drácula; a 12 km, la fortaleza campesina de Râșnov. Es la tierra del brânză de burduf, queso de oveja curado en corteza de abeto, con los prados de Moieciu y Piatra Craiului enfrente. Los fines de semana de verano hay colas: mejor comprar la entrada en línea.",
+    "ro-sinaia-peles": "El castillo de Peleș, residencia neorrenacentista de Carlos I con salas de armas, tallas y vidrieras, comparte bosque con el Pelișor y el monasterio de Sinaia. Sobre el pueblo, el dominio esquiable sube hasta Cota 2000, y desde Bușteni un teleférico lleva a la meseta de los Bucegi, con las rocas de Babele y la Esfinge. Peleș cierra al menos los lunes.",
+    "ro-bucovina": "Iglesias de los siglos XV y XVI con las fachadas enteramente pintadas, Patrimonio Mundial: Voroneț y su Juicio Final en azul, Humor, Moldovița y Sucevița, un conjunto único en Europa. Están entre las colinas boscosas de las Obcinele, con pensiones de agroturismo que sirven ciorbă rădăuțeană. Son monasterios activos y exigen ropa recatada.",
+    "ro-maramures": "Valles rurales del Iza y el Mara con iglesias de madera de campanarios esbeltos, Patrimonio Mundial, como Bârsana, Ieud y Surdești, y las cruces pintadas del Cementerio Alegre de Săpânța. Se duerme en casas de pueblo con horincă y cocina campesina, y el tren de vapor de Vișeu de Sus remonta el valle del Vaser.",
+    "ro-delta-danubio": "Uno de los mayores humedales de Europa, reserva de la biosfera y Patrimonio Natural, con más de 300 especies de aves y grandes colonias de pelícanos, aldeas lipovenas de casas de caña y el bosque de Letea entre dunas. Se recorre en barca desde Tulcea y se come la cocina de pescado más propia del país, de la ciorbă de pescado al sábalo ahumado. Restos de drones de la guerra de Ucrania han caído cerca de la frontera: hay que seguir RO-Alert y no tocarlos.",
+    "ro-biertan": "Iglesia-fortaleza sajona de principios del siglo XVI con triple muralla, sede del obispado luterano durante tres siglos y primer pueblo inscrito del sitio Patrimonio Mundial de las iglesias fortificadas de Transilvania. El pueblo está entre colinas de viñedo de Târnave, con antiguas bodegas sajonas.",
+    "ro-viscri": "Pueblo sajón de casas de colores con iglesia fortificada, Patrimonio Mundial, que conserva el trazado y la agricultura tradicionales entre prados de siega y robledales ricos en flores y mariposas. Lo mejor es dormir en una casa del pueblo, con confituras y pan de horno de leña. El último tramo de carretera está en mal estado y se embarra con la lluvia.",
+    "ro-prejmer": "La mayor iglesia fortificada del sureste de Europa, Patrimonio Mundial, con una muralla de 12 m y unas 270 cámaras de refugio para los vecinos; al lado está la de Hărman. Está a 18 km de Brașov y se visita en media jornada.",
+    "ro-cluj-napoca": "La capital universitaria de Transilvania, con la iglesia gótica de San Miguel, la casa natal de Matías Corvino y el Museo Etnográfico, y una escena creciente de restaurantes y cafés con cocina rumana y húngara. Es la base para la salina y la garganta de Turda y para los montes Apuseni.",
+    "ro-turda": "La salina, explotada desde la Edad Media hasta 1932, conserva galerías gigantes y maquinaria de madera. A 8 km, la garganta de Turda es una reserva caliza con paredes de unos 250 m, cuevas, flora rara y vías de escalada, que se recorre a pie en hora y media. Las pasarelas resbalan tras la lluvia.",
+    "ro-transfagarasan": "Carretera de alta montaña construida en los años setenta que cruza los Făgăraș, los montes más altos de Rumania, y culmina junto al lago glaciar Bâlea, a unos 2040 m; en la vertiente sur está la ciudadela de Poenari. El tramo alto solo abre de finales de junio a octubre y puede cerrar por nieve o niebla. Los osos se acercan a los coches: no hay que alimentarlos ni bajar del vehículo.",
+    "ro-castillo-corvino": "Castillo de los Hunyadi, asociado a Matías Corvino, que mezcla gótico y renacimiento: puente levadizo, torres y las salas de los Caballeros y de la Dieta. Es uno de los mayores castillos de Europa y está a unos 45 km del Parque Nacional Retezat.",
+    "ro-alba-iulia": "La ciudadela Alba Carolina, fortaleza estrellada de 1715, encierra la catedral católica de San Miguel, una basílica casi intacta, y la catedral ortodoxa donde se proclamó la unión de 1918. Está en la zona vinícola de Alba, a unos 40 km de Jidvei.",
+    "ro-retezat": "Primer parque nacional de Rumania (1935), con decenas de lagos glaciares en los Cárpatos Meridionales; el Bucura es el mayor y desde allí se sube al Peleaga (2509 m). Es montaña salvaje y poco equipada, a la que no se llega en coche más allá de Cârnic y Poiana Pelegii. Hay osos pardos y tormentas: se acampa solo en las zonas permitidas.",
+    "ro-piatra-craiului": "Cresta caliza de más de 20 km, considerada la más bella de los Cárpatos, con centro de visitantes en Zărnești. Una pista sube por las gargantas de Prăpăstiile hasta el refugio Curmătura, y la travesía completa de la cresta lleva dos días. Tiene tramos expuestos con cadenas y osos pardos.",
+    "ro-apuseni": "Macizo kárstico con más de 200 cuevas y simas en torno a la meseta de Padiș, de donde sale el circuito a la Cetățile Ponorului. A unos 14 km, la cueva de Scărișoara guarda uno de los mayores glaciares subterráneos de Europa, y en la cueva de los Osos aparecieron esqueletos de oso cavernario. Hay pistas de tierra, niebla y osos, y las cuevas solo se visitan con guía o equipo.",
+    "ro-oradea": "Un centro de art nouveau de principios del siglo XX, con el palacio del Águila Negra y su pasaje acristalado, junto a una ciudadela de tipo Vauban, la catedral barroca y el palacio episcopal. A 8 km están los baños termales de Băile Felix.",
+    "ro-timisoara": "Plazas barrocas y secesionistas como la de la Unión y la de la Victoria, la catedral ortodoxa y la memoria de la revolución de 1989, que empezó aquí; fue Capital Europea de la Cultura en 2023. Su cocina mezcla influencias suabas, húngaras y serbias, y la bodega de Recaș queda a unos 25 km.",
+    "ro-iasi": "Capital cultural de Moldavia, con el Palacio de la Cultura, la iglesia de los Tres Jerarcas de fachada de piedra labrada y la universidad más antigua del país. Es la capital de la cocina moldava, del poale-n brâu a las sarmale, y la base para los viñedos de Cotnari.",
+    "ro-garganta-bicaz": "Garganta caliza con paredes de más de 300 m sobre un paso estrecho, en el Parque Nacional Cheile Bicazului-Hășmaș, junto al Lacu Roșu, el lago que formó un deslizamiento en 1837 y del que aún asoman troncos del bosque anegado. Sobre el lago, las vías ferratas Wild Ferenc y Astragalus suben por la roca del Suhardul Mic. La carretera es estrecha, con desprendimientos, y hay osos pardos.",
+    "ro-constanta-mar-negro": "La antigua Tomis, donde fue desterrado Ovidio, con su gran mosaico romano y el casino art nouveau, es la puerta de las playas de arena del mar Negro: Mamaia, urbanizada y con el parque acuático Aqua Magic, y al sur Vama Veche y 2 Mai, más tranquilas. A unos 20 km se catan los vinos de Murfatlar. Han llegado drones con explosivos a la costa: no hay que tocar restos en la playa y hay que seguir RO-Alert.",
+    "ro-targu-jiu": "El conjunto de Brâncuși, Patrimonio Mundial desde 2024, recorre la Calle de los Héroes con la Columna sin Fin, la Puerta del Beso y la Mesa del Silencio, en homenaje a los caídos de la Primera Guerra Mundial. La ciudad está a la salida del desfiladero del Jiu, con los montes Parâng a unos 20 km.",
+    "bg-sofia": "Una capital de dos mil años en capas: las ruinas de Serdica, la rotonda de San Jorge, Santa Sofía, la catedral de Alejandro Nevski y, a las afueras, la iglesia de Boyana con frescos de 1259, Patrimonio Mundial. El Vitosha, primer parque natural de los Balcanes, se alcanza en transporte urbano para subir al Cherni Vrah o esquiar en Aleko. Hay que vigilar carteristas, cajeros manipulados y cobros abusivos en clubes nocturnos.",
+    "bg-plovdiv": "Teatro romano, estadio bajo la calle principal y un casco de casas del Renacimiento Nacional como Balabanov y Hindliyan; fue Capital Europea de la Cultura en 2019. El barrio de Kapana concentra bares y restaurantes, y a unos 40 minutos empiezan las bodegas de mavrud del valle de Tracia, con los Ródope y Bachkovo al sur.",
+    "bg-monasterio-rila": "El gran monasterio de Bulgaria, fundado en el siglo X y reconstruido en el XIX: patio de galerías rayadas, la iglesia de la Natividad con frescos de Zahari Zograf y la torre de Hrelyo de 1335, Patrimonio Mundial. Está en un valle boscoso del macizo de Rila, del que salen senderos hacia los lagos de alta montaña, y se sale con mekitsi recién fritos. Es un monasterio activo y exige ropa recatada.",
+    "bg-siete-lagos-rila": "Siete lagos glaciares escalonados en un circo del Parque Nacional de Rila, el mayor de Bulgaria: se sube en el telesilla de Panichishte y se rodean por un sendero señalizado hasta el mirador de Otovitsa. En agosto, cientos de personas bailan la paneuritmia junto a los lagos. Hay tormentas de tarde y nieve hasta junio, y mucha gente los fines de semana de verano.",
+    "bg-veliko-tarnovo": "Capital del Segundo Imperio búlgaro, con la fortaleza de Tsarevets y su palacio y patriarcado sobre los meandros encajados del Yantra y casas del Renacimiento colgadas sobre el río. A 4 km, Arbanasi conserva iglesias pintadas, y a pocos kilómetros está la bodega de Lyaskovets.",
+    "bg-koprivshtitsa": "Pueblo museo de la Sredna Gora, a 1000 m, con 388 monumentos del Renacimiento Nacional y casas como Lyutova y Oslekov, con pintura mural y tallas; aquí se disparó en 1876 el primer tiro del Levantamiento de Abril. Sus mehanas en casas históricas sirven kavarma y banitsa.",
+    "bg-kazanlak": "El centro del Valle de las Rosas, con aceite de rosa protegido por la UE, un Museo de la Rosa y la Fiesta de la Rosa a principios de junio, cuando se recogen los pétalos. En el Valle de los Reyes Tracios está la tumba de Kazanlak, Patrimonio Mundial por sus frescos helenísticos, junto a Shushmanets y Ostrusha. La tumba original se visita con cupo y entrada especial; el público general ve una réplica.",
+    "bg-bachkovo": "Segundo monasterio del país, fundado en 1083, con un osario del siglo XI de frescos bizantinos y el icono de la Virgen en la iglesia de la Dormición. Está en un valle boscoso de los Ródope, a 28 km de Plovdiv, cerca de las cascadas de Bachkovo y la fortaleza de Asen, y a 10 km de las bodegas de mavrud de Asenovgrad. Es un monasterio activo: ropa recatada.",
+    "bg-rodopes": "Montañas de bosque y karst con pueblos de arquitectura ródope como Shiroka Laka: la garganta de Trigrad y la cueva de la Garganta del Diablo, con su cascada subterránea, la cueva de Yagodina y los puentes de roca de Chudnite Mostove. Pamporovo, gran estación de esquí, queda a 10 km, y se come patatnik y alubias de Smilyan. La cueva del Diablo tiene escaleras empinadas y húmedas.",
+    "bg-bansko-pirin": "Bansko es a la vez la estación de esquí más conocida de Bulgaria, con telecabina desde el pueblo, y la puerta del Parque Nacional de Pirin, Patrimonio Natural, con más de un centenar de lagos glaciares y el Vihren (2914 m). El casco conserva casas fortificadas del Renacimiento Nacional y mehanas que sirven kapama. La FCDO avisa de cobros abusivos en sus clubes nocturnos.",
+    "bg-melnik": "El pueblo vinícola más conocido de Bulgaria, entre las pirámides de arena erosionada del Pirin sur, con la casa Kordopulov y su bodega excavada en la roca y bodegas de shiroka melnishka alrededor. Un sendero de unos 6 km entre las pirámides lleva al monasterio de Rozhen y su iglesia con frescos. En verano hace mucho calor en el valle del Struma.",
+    "bg-belogradchik": "Formaciones de arenisca y conglomerado rojo de hasta 200 m, con la fortaleza de Kaleto, de origen romano y reforzada por los otomanos, encajada entre las rocas. A 25 km, la cueva de Magura cría un vino espumoso en su interior. Es un noroeste poco poblado y con pocos servicios.",
+    "bg-troyan": "Tercer monasterio del país, reconstruido entre 1834 y 1851, con la iglesia pintada por dentro y por fuera por Zahari Zograf, que dejó allí su autorretrato, y un iconostasio de la escuela de Tryavna. Está en el valle del Osam, tierra de la rakia de ciruela, con un museo de artesanía en Oreshak. Monasterio activo: ropa recatada.",
+    "bg-nesebar": "Ciudad de más de 3000 años sobre una península, Patrimonio Mundial, con muralla tracia, restos helenísticos, una docena de iglesias medievales de ladrillo y piedra como Cristo Pantocrátor y casas de madera del siglo XIX. Tiene pescado del mar Negro en el casco y, a 5 km, las playas y el parque acuático de Sunny Beach. En verano hay masificación y robos en los hoteles de Sunny Beach.",
+    "bg-sozopol": "La antigua Apolonia Póntica, en una península del mar Negro, con casas de madera del siglo XIX, museo arqueológico y un puerto pesquero de tabernas de mejillones y jurel frito. Es el casco tranquilo de la costa sur, y a unos 15 km se remonta en barca el río Ropotamo entre bosque de ribera y nenúfares.",
+    "bg-varna": "Su Museo Arqueológico expone el oro de la necrópolis de Varna, de hacia 4600-4200 a. C., el oro trabajado más antiguo del mundo, y la ciudad conserva las grandes termas romanas de Odessos. Tiene playas junto al parque Primorski, el bosque de piedra de Pobiti Kamani a 18 km y el parque natural de Golden Sands al norte. Hay cajeros con lectores fraudulentos.",
+    "cy-pafos": "Sitio Patrimonio Mundial con los mosaicos romanos de las casas de Dioniso, Teseo y Aión, el odeón y las Tumbas de los Reyes excavadas en la roca; a 9 km, el monasterio de Agios Neophytos guarda frescos del siglo XII. Es la puerta de dos rutas oficiales del vino y del meze chipriota completo. En julio y agosto el calor pasa de 40 °C en el interior, y se conduce por la izquierda.",
+    "cy-petra-tou-romiou": "Farallones y playa de cantos bajo acantilados blancos donde, según el mito, nació Afrodita; con mar de fondo las olas rompen en columnas de espuma. A 9 km, en Kouklia, está el santuario de Afrodita de Palepafos. Hay corrientes en la playa y no se debe trepar a la roca.",
+    "cy-akamas-lara": "Península sin urbanizar del noroeste de Chipre, con los senderos de Afrodita y Adonis desde los Baños de Afrodita, la garganta de Avakas y las playas de anidación de tortugas de la bahía de Lara. En su borde, Kathikas y Droushia son pueblos de la ruta del vino de Laona. Las pistas de tierra no suelen estar cubiertas por el seguro de alquiler y de junio a agosto hay restricciones en las playas de Lara.",
+    "cy-troodos": "Diez iglesias bizantinas y postbizantinas de tejado de madera, Patrimonio Mundial, con frescos de los siglos XI al XVI como los de Asinou y Agios Nikolaos tis Stegis, repartidas por un macizo de pino negro que es geoparque de la UNESCO. En la vertiente noroeste, el monasterio de Kykkos, el más rico de Chipre, tiene museo de iconos, y cerca está el valle de los Cedros. Hay senderos como Caledonia y Artemis, esquí en el Olimpo en invierno y los pueblos de la commandaria en la ladera sur.",
+    "cy-omodos": "Pueblo de calles empedradas en las laderas sur de los Troodos, con el monasterio de la Santa Cruz y un lagar medieval, emblema de los krasochoria de Limasol y sus bodegas de xynisteri y maratheftiko. A pocos kilómetros, los 14 pueblos de la ruta de la Commandaria, como Lania, elaboran el vino dulce de uva pasificada que dio nombre a los Hospitalarios de Kolossi.",
+    "cy-limasol-kourion": "A 14 km, Kurion reúne en los acantilados un teatro grecorromano, casas de mosaicos y el santuario de Apolo Hylates, y a 11 km el castillo de Kolossi fue la Gran Encomienda de los Hospitalarios y la casa de la commandaria. Limasol es la capital del vino de Chipre, con su festival anual, meze de pescado y flamencos en invierno en el lago salado de Akrotiri. En verano Kurion no tiene sombra y en julio de 2025 hubo un incendio forestal mortal al norte de la ciudad.",
+    "cy-nicosia": "La última capital dividida de Europa: murallas venecianas de 4,5 km con once bastiones, el Museo de Chipre y, cruzando a pie por Ledra, la catedral gótica convertida en mezquita Selimiye y el caravasar Büyük Han. A cada lado de la Línea Verde se come una de las dos cocinas de la isla. La mitad norte está fuera del control de la República: la asistencia consular allí es limitada y conviene comprobar que el seguro cubre el norte.",
+    "cy-larnaca": "La iglesia de San Lázaro y, junto al lago salado con flamencos en invierno, la mezquita Hala Sultan Tekke, a la que se llega por un sendero. Frente a la costa, el pecio del Zenobia es uno de los mejores buceos del Mediterráneo, y el paseo de Finikoudes tiene playa y tabernas de pescado.",
+    "cy-ayia-napa-cabo-greco": "Playas de arena blanca muy urbanizadas y vida nocturna en Ayia Napa, junto a su monasterio veneciano del siglo XVI. Al lado, el bosque nacional del cabo Greco tiene acantilados calizos, cuevas marinas, un puente natural y la playa de Konnos, y el parque acuático WaterWorld está a 7 km. En julio y agosto hay masificación, y los saltos desde los acantilados del cabo causan lesiones.",
+    "cy-kyrenia": "Puerto bajo la cordillera de Pentadaktylos con un castillo veneciano que guarda un barco mercante del siglo IV a. C.; a 5 km, la abadía gótica de Bellapais, y en la sierra, el castillo de San Hilarión, al que sube un sendero de cresta. El puerto tiene restaurantes de pescado y cocina turcochipriota. Está en el norte, fuera del control de la República: se entra por los pasos de la Línea Verde con pasaporte, el seguro del coche alquilado en el sur no suele valer y la asistencia consular es limitada.",
+    "cy-famagusta-salamis": "Ciudad amurallada veneciana con la torre de Otelo y la catedral gótica de San Nicolás, hoy mezquita Lala Mustafa Pasha; a 8 km, Salamina, antigua capital de la isla, conserva gimnasio, teatro y basílicas junto a playas de arena. Está en el norte, fuera del control de la República: se cruza la Línea Verde con pasaporte, el seguro del coche del sur no vale y la asistencia consular es limitada.",
+    "cy-karpaz": "Península larga y poco poblada cuya mitad oriental es parque nacional, con más de cuarenta playas de anidación de tortugas, burros asilvestrados y Golden Beach, una de las mejores playas de la isla; al final, el monasterio de Apostolos Andreas. Está en el norte, fuera del control de la República: hace falta seguro del norte para el coche y la asistencia consular es limitada y lejana.",
+    "gr-kalymnos": "Uno de los grandes destinos de escalada deportiva del mundo: unas 3.400 vías sobre Masouri, Armeos y Myrties y en el islote de Telendos, entre ellas el 9a de Odyssey, con temporada alta en primavera y otoño. Fuera de la roca, la isla cuenta su tradición de pescadores de esponjas en los museos de Pothia y se come mouri y mermizeli. En julio y agosto hace demasiado calor para escalar; hace falta seguro con rescate.",
+    "gr-canal-corinto": "Corte de 6 km en la roca del istmo, abierto entre 1881 y 1893 por donde ya lo intentó Nerón, con restos del diolkos por el que se arrastraban los barcos. Zulu Bungy salta desde el puente a unos 79 m sobre el agua, y la antigua Corinto está a unos 10 km. Los saltos se reservan con el operador y dependen del viento.",
+    "gr-parnaso-esqui": "La mayor estación de esquí de Grecia, con 23 pistas y unos 34 km esquiables en Kellaria y Fterolakka, dentro del Parque Nacional del Parnaso; Arájova, con su formaela a la plancha, es el pueblo base. En verano, el sendero de Arájova sube entre abetos a las fuentes de Mana y la meseta de Baidanis. En temporal hacen falta cadenas y la apertura depende de la nieve.",
+    "gr-hosios-loukas": "Monasterio del siglo XI con mosaicos sobre fondo de oro, uno de los tres del sitio Patrimonio Mundial con Dafní y Nea Moni, en la ladera del Helicón entre olivares. Está a unos 23 km de Delfos y combina bien con la misma visita. Es un monasterio activo: ropa recatada y cierre a mediodía.",
+    "gr-basas": "Templo de Apolo de mediados del siglo V a. C., aislado a unos 1130 m en las montañas de Arcadia, que fue el primer sitio griego Patrimonio Mundial (1986) y conservaba el capitel corintio más antiguo conocido. Cerca están la garganta del Neda y el rafting del Lousios. Hoy está cubierto por una carpa de protección por la restauración.",
+    "gr-filipos": "Ciudad fundada por Filipo II sobre la Vía Egnatia y convertida en «pequeña Roma» tras la batalla del 42 a. C., donde predicó San Pablo: foro, teatro, basílicas y el Octógono, Patrimonio Mundial desde 2016. Kavala, a 14 km, aporta su acueducto, su ciudadela y sus sardinas, y alrededor hay bodegas visitables de Drama y el Pangeo.",
+    "gr-quios-nea-moni": "En el centro de Quíos, Nea Moni conserva mosaicos del siglo XI sobre fondo de oro y forma sitio Patrimonio Mundial con Dafní y Hosios Loukas. Al sur, los pueblos fortificados genoveses del mástique, como Mesta y Pyrgi, con fachadas de motivos grabados, son el único lugar del mundo donde el lentisco da la almáciga, que se explica en el museo de Pyrgi. En verano hay riesgo de incendios forestales, con grandes fuegos en 2012 y 2025.",
+    "cy-choirokoitia": "Asentamiento neolítico de casas circulares del VII milenio a. C., uno de los mejor conservados del Mediterráneo oriental y Patrimonio Mundial. A 8 km, Lefkara vende su encaje bordado, su platería y su loukoumi. Está en una ladera sin sombra: mejor evitar el mediodía en verano.",
+    "bg-ivanovo": "Iglesias, capillas y celdas excavadas en los acantilados del valle del Rusenski Lom, con murales del siglo XIV de la escuela de Tarnovo, Patrimonio Mundial desde 1979. Un sendero las une por el parque natural, entre meandros y rapaces, a 20 km de Ruse y el Danubio. Hay escaleras en el acantilado y el horario es corto.",
+    "ro-horezu": "Fundado en 1690 por Constantin Brâncoveanu, es la obra maestra del estilo brâncovenesc, con pórticos esculpidos, retratos votivos y frescos de una escuela de pintura que influyó en todos los Balcanes; es Patrimonio Mundial. En el pueblo se sigue haciendo la cerámica de Horezu, Patrimonio Inmaterial, y a 10 km están las gargantas de Costești, en Buila-Vânturarița. Es un monasterio activo: ropa recatada.",
+    "ro-sarmizegetusa-regia": "La capital de los dacios antes de la conquista romana, con santuarios circulares y terrazas sagradas en un hayedo a unos 1000 m, cabeza de seis fortalezas Patrimonio Mundial. Se llega en coche y luego a pie, por 2 km de camino empedrado desde el aparcamiento. Es una zona aislada, sin cobertura en tramos, con osos, y la carretera queda impracticable con nieve.",
+    "gr-nemea": "La mayor región de vino tinto de Grecia, tierra del agiorgitiko con denominación protegida: más de 40 bodegas, unas 30 abiertas a catas, y jornadas de puertas abiertas en la vendimia de septiembre. Junto a los viñedos está la antigua Nemea, con el templo de Zeus, el estadio de hacia el 320 a. C. y su túnel de entrada. Queda a 13 km de Micenas y a 30 km de Nauplia.",
+    "gr-naoussa": "Primera zona vinícola protegida de Grecia (1971), dedicada solo al xinomavro, el gran tinto de guarda del país, con bodegas visitables como Kir-Yianni, Boutari o Thymiopoulos. A pocos kilómetros están la Escuela de Aristóteles en Mieza y las tumbas macedonias de Lefkadia, y en el propio pueblo el bosque de plátanos de Agios Nikolaos y la estación de esquí de 3-5 Pigadia, a 7 km.",
+    "gr-samos": "Pitagorio y el Hereo son Patrimonio Mundial: el túnel de Eupalino, acueducto excavado en el siglo VI a. C., el puerto antiguo y el gran santuario de Hera, con un buen museo arqueológico. La isla, verde y montañosa, es la del moscatel con denominación desde 1970, que se cata en las bodegas cooperativas de Malagari y su museo del vino, y tiene las cascadas de Potami. En verano hay riesgo de incendios forestales.",
+    "ro-dealu-mare": "La región de tintos más conocida de Rumania, con casi 70 bodegas entre Valea Călugărească y Pietroasele y la fetească neagră como uva estrella. Está a una hora de Bucarest y las excursiones por la ruta del vino van de marzo a octubre. En Rumania la tolerancia al alcohol al volante es cero: hay que llevar conductor.",
+    "gr-balos-gramvousa": "Laguna de aguas someras entre la península de Gramvousa y el cabo Tigani, en el noroeste de Creta, zona Natura 2000 con foca monje y rapaces. Se baja a pie en media hora desde el final de la pista o se llega en barco desde Kissamos con parada en el islote de la fortaleza veneciana de Imeri Gramvousa. En julio y agosto hay masificación, no hay sombra y muchos alquileres no cubren la pista.",
+    "gr-elafonisi": "Laguna de arena rosada en el extremo suroeste de Creta, separada del islote protegido de Elafonisi por un vado que rara vez pasa de medio metro; se cruza a pie hasta las dunas. El sendero costero E4 sigue hacia Kedrodasos y a 5 km está el monasterio de Chrysoskalitissa. Es zona Natura 2000: no se puede llevar arena y en verano conviene ir pronto o tarde.",
+    "gr-prespa": "Los lagos Mikri y Megali Prespa, a unos 850 m en la frontera con Albania y Macedonia del Norte, son uno de los humedales más importantes de Europa, con pelícanos ceñudos y comunes. Desde Psarades salen barcas a las ermitas rupestres con frescos, una pasarela flotante lleva a la basílica de San Aquiles y en las tabernas se sirven las judías gigantes de Prespa. No hay paso fronterizo en Psarades.",
+    "bg-srebarna": "Lago y humedal junto al Danubio, Patrimonio Natural desde 1983 por su colonia de pelícano ceñudo, además de sitio Ramsar y reserva de la biosfera. Se observa desde el sendero de la orilla y los miradores, con un museo de historia natural en el pueblo, a 18 km de Silistra. Es una reserva estricta: solo se puede ir por los caminos permitidos, y en verano hay mosquitos.",
+    "ro-cazanele-dunarii": "El Danubio se estrecha hasta 150 m entre paredes verticales en los Cazanele, dentro del Parque Natural de las Puertas de Hierro. En barco desde Dubova u Orșova se pasa por el rostro del rey Decébalo tallado en la roca, el monasterio de Mraconia y la cueva de Ponicova, con la Tabula Traiana en la orilla serbia. Los barcos se toman solo con operadores autorizados.",
+    "bg-madara": "Relieve de un jinete con un león tallado a 23 m de altura en un acantilado de la meseta de Madara en el siglo VIII, el principal lugar sagrado del Primer Imperio búlgaro, con inscripciones de 705 a 801; es Patrimonio Mundial. Una escalera de piedra sube a la fortaleza de la meseta, y Shumen queda a unos 15 km.",
+    "bg-sveshtari": "Tumba de un soberano geta del siglo III a. C. con diez cariátides talladas en altorrelieve y pintura mural en la cámara central, en la reserva arqueológica boscosa de Sboryanovo; es Patrimonio Mundial. Sin coche propio es difícil llegar, y el aforo y el horario están limitados para proteger las pinturas.",
+    "bg-kaliakra": "Promontorio de 2 km de acantilados rojos sobre el mar Negro, reserva natural con restos de la fortaleza que fue capital del despotado de Dobruja en el siglo XIV. Desde los acantilados se ven delfines y aves migratorias, y bajo el cabo se comen mejillones de los criaderos de la bahía de Bolata. Hay tramos de acantilado sin barandilla y viento fuerte.",
+    "gr-lousios-menalon": "El tramo de Stemnitsa a Dimitsana del sendero del Ménalo cruza la garganta del Lousios pasando por los monasterios de Prodromos, colgado de la pared, y Filosofou, y termina en el museo al aire libre de la energía hidráulica de Dimitsana. El río tiene rafting desde el puente de Atsicholos. El tramo es difícil, con pasos expuestos, y en verano hay tormentas y riesgo de incendio."
+  },
+  "notas": {},
+  "estado": "en curso"
+}
