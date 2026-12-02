@@ -1,0 +1,21 @@
+Paso `curador` de la subregión `balcanes-grecia`. Repo: /home/user/Viajes.
+
+Lee tu definición de agente, `data/criterios.json`, las lecciones de `ORQUESTADOR.md`, y la cabecera de `scripts/curar.mjs` (líneas 1-30): explica el formato de `curador-ajustes.json`. El script `scripts/curar.mjs` hace la unión, la fórmula, los niveles, las categorías y adrenalina_cerca; **tú no escribes `data/lugares/europa.json` a mano**. Tu trabajo son las decisiones del curador, que van en tu archivo de ajustes. Como modelo de formato y nivel de detalle, usa `data/trabajo/centroeuropa/curador-ajustes-a.json`.
+
+Puedes ver el estado actual de tus países con:
+`node scripts/curar.mjs --subregion balcanes-grecia --seco --volcar /tmp/claude-0/-home-user-Viajes/3ab9bb93-e159-5ffd-aafb-43531faa491a/scratchpad/volcado-<grupo>.json`
+(no escribe nada en el repo; filtra el volcado por tus países).
+
+Tareas, en este orden:
+1. **Guías de los lugares nuevos** (`data/trabajo/balcanes-grecia/pendientes-nuevos.json`, los de tu grupo): todos tienen guías 0 y por eso muchos se descartan (global < 2). Busca 1-2 guías para cada uno (Lonely Planet, Rough Guides, Fodor's, Frommer's, Bradt, ViaMichelin) y pon el puntaje con la escala de `criterios.json` en `guias: { "<id>": { "puntaje": n, "fuentes": [...] } }`. Si no aparece en ninguna guía tras buscar, déjalo en 0 y anótalo en `notas`. Ninguno queda en 0 sin buscar.
+2. **Fusiones**: lugares duplicados o a menos de 15 km de una ciudad candidata con la que se visitan juntos (p. ej. `gr-quios-nea-moni` y `gr-chios-mastichochoria`; `me-tara-rafting` frente a `me-durmitor`; `gr-santorini` y vinos). Usa `fusiones: [{ destino, origenes, nombre? }]`. Ya hay dos fusiones hechas en `data/trabajo/balcanes-grecia/curador-ajustes.json`; no las repitas.
+3. **Categorías**: el script avisa de los lugares sin temático ≥ 3,5. Añade a `ciudad` las ciudades y pueblos y a `playa` las islas y costas de playa (Grecia, Croacia, Albania, Montenegro, Chipre, mar Negro).
+4. **Coordenadas**: revisa que cada punto esté en el lugar que dice el nombre, con 4 decimales; corrige en `lugares: { "<id>": { lat, lng } }`. Revisa también nombres y regiones (la región que cuenta para los destacados es la parte antes de " / " y fuera de paréntesis: usa regiones turísticas o administrativas coherentes dentro de cada país).
+5. **por_que**: escribe el `por_que` de **todos** los lugares de tus países (2-3 frases en español, concretas, sin clichés, combinando lo mejor de las justificaciones de los agentes; sin datos que no estén en las fuentes). Si un lugar tiene un aviso relevante (norte de Chipre, norte de Kosovo, minas fuera de caminos en Bosnia), menciónalo con una frase al final.
+6. **Destacados**: simula los destacados con `scripts/construir-app.mjs` (cupo y tope por región de `criterios.destacados`; GR y RO son grandes). Si el tope por región deja fuera a un imprescindible o mete un lugar de nivel «si hay tiempo», propón un ajuste de región.
+
+Cupo: **40 WebSearch** (sobre todo para el punto 1). Guarda temprano y a menudo, porque los cortes por límite de uso son frecuentes: escribe primero el archivo con lo que tengas y complétalo; `estado` «en curso» hasta terminar y luego «completo».
+
+Salida: `data/trabajo/balcanes-grecia/curador-ajustes-<grupo>.json`, con las claves `fusiones`, `guias`, `lugares`, `playa`, `ciudad`, `por_que`, `notas` y `estado`. **No edites** `curador-ajustes.json`, `data/lugares/` ni ningún otro archivo: el orquestador une los dos grupos y ejecuta el script.
+
+Devuelve un resumen corto: guías de los nuevos (cuántos suben de 0), fusiones, correcciones de coordenadas, por_que escritos y búsquedas usadas.
