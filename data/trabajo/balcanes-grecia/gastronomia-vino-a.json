@@ -4,8 +4,8 @@
   "grupo": "a",
   "ronda": 1,
   "paises": ["HR", "BA", "RS", "ME", "XK", "AL", "MK"],
-  "estado": "en curso",
-  "notas": "En curso: Croacia hecha.",
+  "estado": "completo",
+  "notas": "97 candidatos puntuados (HR 27, BA 14, RS 14, ME 12, XK 7, AL 13, MK 10) y 9 nuevos (HR 3, BA 1, RS 1, XK 1, AL 1, MK 1, ME 0). Regla de alta cocina común a todo el grupo, con la Guía Michelin Croacia 2026 (26 de junio de 2026: 1 dos estrellas, 13 una estrella, 14 Bib Gourmand) y la Guía Michelin Belgrado 2026 (diciembre de 2025: 2 una estrella, 3 Bib Gourmand; desde 2026 la guía serbia solo cubre Belgrado): un tres estrellas a 15 km o menos daría 5, pero no hay ninguno en el grupo; un dos estrellas o dos o más restaurantes con estrella a 15 km o menos dan 4; una estrella da 3. Una región vinícola de referencia nacional con bodegas visitables o denominación protegida da 4, y una zona vinícola o un producto protegido da 3. Michelin no cubre BA, ME, XK, AL ni MK. Ningún 5 en el grupo: el techo es Rovinj (el único dos estrellas de Croacia más dos estrellas sencillas), que queda en 4 por la regla. Montenegro sin nuevos: Njeguši (pršut y queso) está a unos 9 km de Cetinje y se suma a ese candidato; Crmnica y Virpazar son el punto del candidato del lago Skadar. 2 provisionales sin fuente por falta de cupo (sé que podrían subir a 3 y conviene revisarlos en el cruce): hr-split (soparnik, mercado), hr-hvar (plavac mali, llanura de Stari Grad), hr-vis (vugava, pogača), rs-zlatibor (pršut de Zlatibor, komplet lepinja), rs-subotica (vino de Palić), ba-banja-luka (ćevapi de Banja Luka), xk-prizren (cocina otomana), al-gjirokaster (qifqi), al-tirana (Mullixhiu y la nueva cocina albanesa) y al-permet (gliko y raki de Përmet). La estrella 2026 de Nebo (Rijeka) no se pudo confirmar, por eso Rijeka queda en 2. Búsquedas usadas: 20 de 20 (Michelin Croacia 2026 ×3, Michelin Belgrado 2026, Flos Olei y trufa de Istria, DOP queso de Pag, Dingač y ostras de Ston, Plešivica, Ilok, ruta del vino de Herzegovina, Sarajevo, queso de Livno, Fruška Gora y Sremski Karlovci, pimnice de Rajac, Crmnica y Njeguši, Rahovec, Mrizi i Zanave, Tikveš, Berat y Korçë, Ohrid y Skopje). WebFetch no funciona (michelin.com y hrturizam.hr no resuelven); todas las URL salieron en resultados de WebSearch.",
   "puntajes": [
     {
       "id": "hr-dubrovnik",
@@ -225,6 +225,539 @@
       "justificacion": "Hay konobas estacionales en algunas islas para quien llega en barco, con pescado del día.",
       "platos": ["Pescado a la brasa"],
       "fuentes": []
+    },
+
+    {
+      "id": "ba-mostar",
+      "puntaje": 3,
+      "justificacion": "Mostar es el inicio de la Ruta del Vino de Herzegovina, creada en 2007 y hoy con más de treinta bodegas entre Mostar y Trebinje, de žilavka y blatina, las uvas autóctonas. En el casco antiguo hay ćevabdžinice y cocina herzegovina de horno bajo campana.",
+      "platos": ["Žilavka", "Blatina", "Ćevapi", "Japrak (hojas de parra rellenas)"],
+      "fuentes": [
+        {"guia": "National Geographic (la Ruta del Vino de Herzegovina)", "url": "https://www.nationalgeographic.com/travel/article/explore-the-historic-herzegovina-wine-route-bosnia"},
+        {"guia": "Herzegovina Wine Route (web oficial de la ruta)", "url": "https://hwr.ba/"}
+      ]
+    },
+    {
+      "id": "ba-sarajevo",
+      "puntaje": 4,
+      "justificacion": "Es la capital de la cocina bosnia: la Baščaršija concentra ćevabdžinice (Željo es la referencia de los ćevapi), buregdžinice con pita al sač, casas de comida tradicional como Inat Kuća y el café bosnio servido en džezva. No hay guía Michelin en el país; el 4 se debe a su cocina emblemática.",
+      "platos": ["Ćevapi en somun", "Burek y pitas (sirnica, zeljanica)", "Bosanski lonac (cocido bosnio)", "Café bosnio con rahatlokum"],
+      "fuentes": [
+        {"guia": "Culture Trip (restaurantes tradicionales de Sarajevo)", "url": "https://theculturetrip.com/europe/bosnia-herzegovina/sarajevo/articles/the-best-traditional-bosnian-restaurants-in-sarajevo"},
+        {"guia": "Culture Trip (comida callejera de Sarajevo)", "url": "https://theculturetrip.com/europe/bosnia-herzegovina/articles/the-best-street-food-in-sarajevo"},
+        {"guia": "Khaleej Times (Sarajevo, sabores de la Baščaršija)", "url": "https://www.khaleejtimes.com/travel/sarajevo-where-flavours-tell-the-story"}
+      ]
+    },
+    {
+      "id": "ba-pocitelj",
+      "puntaje": 2,
+      "justificacion": "En el valle bajo del Neretva se venden en la carretera higos, granadas y mandarinas, y hay bodegas de la ruta de Herzegovina en Čapljina.",
+      "platos": ["Higos secos", "Granadas del Neretva", "Žilavka"],
+      "fuentes": []
+    },
+    {
+      "id": "ba-kravice",
+      "puntaje": 2,
+      "justificacion": "Las cascadas están en el municipio de Ljubuški, con bodegas familiares de blatina, žilavka y trnjak a pocos kilómetros, y truchas en los restaurantes junto al Trebižat.",
+      "platos": ["Trucha del Trebižat", "Blatina"],
+      "fuentes": []
+    },
+    {
+      "id": "ba-jajce",
+      "puntaje": 2,
+      "justificacion": "Cocina de Bosnia central con truchas del Pliva junto a los molinos de agua; el queso de Travnik se hace a 60 km.",
+      "platos": ["Trucha del Pliva", "Travnički sir", "Pita"],
+      "fuentes": []
+    },
+    {
+      "id": "ba-una-bihac",
+      "puntaje": 2,
+      "justificacion": "Restaurantes de trucha y cordero a orillas del Una, en Bihać y Kostela.",
+      "platos": ["Trucha del Una", "Cordero al asador"],
+      "fuentes": []
+    },
+    {
+      "id": "ba-trebinje",
+      "puntaje": 3,
+      "justificacion": "Es el final de la Ruta del Vino de Herzegovina. En el monasterio de Tvrdoš, a 5 km, los monjes elaboran vino y se cata en su bodega medieval, y Vukoje es una de las mayores bodegas de la zona. La plaza del mercado bajo los plátanos vende quesos y miel de Herzegovina.",
+      "platos": ["Vranac y žilavka de Tvrdoš", "Queso en odre (sir iz mijeha)", "Miel de Herzegovina"],
+      "fuentes": [
+        {"guia": "Decanter (Herzegovina, guía para amantes del vino)", "url": "https://www.decanter.com/wine/herzegovina-a-wine-lovers-guide-527465/"},
+        {"guia": "Herzegovina Wine Route (pueblos del vino)", "url": "https://hwr.ba/wine-towns/"}
+      ]
+    },
+    {
+      "id": "ba-lukomir-rakitnica",
+      "puntaje": 2,
+      "justificacion": "En Lukomir se comen pitas y queso de oveja de los pastores de Bjelašnica en las casas del pueblo.",
+      "platos": ["Queso de oveja de Bjelašnica", "Pita casera"],
+      "fuentes": []
+    },
+    {
+      "id": "ba-banja-luka",
+      "puntaje": 2,
+      "justificacion": "Los ćevapi de Banja Luka, servidos en bloque de cuatro piezas unidas, son una variante propia; se suma el queso trapista del monasterio de Marija Zvijezda.",
+      "platos": ["Banjalučki ćevapi", "Queso trapista de Banja Luka"],
+      "fuentes": []
+    },
+    {
+      "id": "ba-visegrad",
+      "puntaje": 1,
+      "justificacion": "Cocina bosnia de paso en los restaurantes junto al Drina, sin producto propio destacado.",
+      "platos": ["Ćevapi", "Pita"],
+      "fuentes": []
+    },
+    {
+      "id": "ba-stolac",
+      "puntaje": 2,
+      "justificacion": "Pueblo herzegovino de higueras y granados, con bodegas de la zona de Stolac en la ruta del vino.",
+      "platos": ["Higos", "Žilavka"],
+      "fuentes": []
+    },
+    {
+      "id": "ba-sutjeska",
+      "puntaje": 1,
+      "justificacion": "Parque de montaña con pocos restaurantes, en Tjentište; se come cordero y queso de la zona.",
+      "platos": ["Cordero", "Kajmak"],
+      "fuentes": []
+    },
+    {
+      "id": "ba-konjic",
+      "puntaje": 1,
+      "justificacion": "Restaurantes junto al Neretva con trucha y cordero; sin oferta gastronómica propia.",
+      "platos": ["Trucha del Neretva"],
+      "fuentes": []
+    },
+    {
+      "id": "ba-medjugorje",
+      "puntaje": 3,
+      "justificacion": "Čitluk, a 5 km, es el corazón vinícola de la Ruta del Vino de Herzegovina, con viñedos de piedra y bodegas de žilavka y blatina; varias bodegas de la ruta están entre Čitluk y Međugorje.",
+      "platos": ["Žilavka de Čitluk", "Blatina", "Pršut de Herzegovina"],
+      "fuentes": [
+        {"guia": "Herzegovina Wine Route (pueblos del vino)", "url": "https://hwr.ba/wine-towns/"},
+        {"guia": "National Geographic (la Ruta del Vino de Herzegovina)", "url": "https://www.nationalgeographic.com/travel/article/explore-the-historic-herzegovina-wine-route-bosnia"}
+      ]
+    },
+
+    {
+      "id": "rs-belgrade",
+      "puntaje": 4,
+      "justificacion": "La Guía Michelin Belgrado 2026, quinta edición, mantiene dos restaurantes con una estrella (entre ellos Langouste) y tres Bib Gourmand, con 25 recomendados. A la alta cocina se suman las kafanas de Skadarlija y la parrilla serbia.",
+      "platos": ["Pljeskavica", "Karađorđeva šnicla", "Kajmak", "Šljivovica"],
+      "fuentes": [
+        {"guia": "Michelin (Guía Belgrado 2026)", "url": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-guide-belgrade-2026-celebrates-growth-and-culinary-excellence"},
+        {"guia": "Michelin (ficha de Langouste)", "url": "https://guide.michelin.com/rs/en/belgrade-region/belgrade/restaurant/langouste"}
+      ]
+    },
+    {
+      "id": "rs-novi-sad",
+      "puntaje": 4,
+      "justificacion": "Sremski Karlovci, a 10 km y fusionado aquí, es la capital del vino de Fruška Gora: unas veinte bodegas registradas, quince con cata y comida, y el bermet, vino aromatizado de receta guardada que se elabora solo allí. Novi Sad tiene cocina de Voivodina (pescado de río, strudel).",
+      "platos": ["Bermet de Sremski Karlovci", "Fiš paprikaš del Danubio", "Strudel de amapola"],
+      "fuentes": [
+        {"guia": "Turismo de Serbia (Ruta del Vino de Fruška Gora)", "url": "https://www.serbia.travel/en/stories-items/the-wine-route-of-fruska-gora"},
+        {"guia": "Turismo de Novi Sad (vinos de Sremski Karlovci)", "url": "https://novisad.travel/en/in-vino-veritas-the-wines-of-sremski-karlovci"}
+      ]
+    },
+    {
+      "id": "rs-tara",
+      "puntaje": 2,
+      "justificacion": "Cocina de montaña de Serbia occidental, con kajmak, queso y trucha del Drina en Bajina Bašta.",
+      "platos": ["Kajmak", "Trucha del Drina"],
+      "fuentes": []
+    },
+    {
+      "id": "rs-zlatibor",
+      "puntaje": 2,
+      "justificacion": "El pueblo de Mačkat, a 15 km, es famoso por el pršut de Zlatibor curado al aire de la montaña, y en la meseta se come la komplet lepinja de Užice.",
+      "platos": ["Pršut de Zlatibor", "Komplet lepinja", "Kajmak"],
+      "fuentes": []
+    },
+    {
+      "id": "rs-studenica",
+      "puntaje": 1,
+      "justificacion": "Monasterio aislado con pocos restaurantes en el valle del Ibar.",
+      "platos": ["Trucha"],
+      "fuentes": []
+    },
+    {
+      "id": "rs-uvac",
+      "puntaje": 2,
+      "justificacion": "La meseta de Sjenica, al borde de la reserva, da el queso y el cordero de Sjenica, de los productos más conocidos de Serbia.",
+      "platos": ["Sjenički sir", "Cordero de Sjenica"],
+      "fuentes": []
+    },
+    {
+      "id": "rs-djerdap",
+      "puntaje": 2,
+      "justificacion": "Restaurantes de pescado del Danubio a lo largo de la garganta; las bodegas de Negotin quedan a unos 60 km.",
+      "platos": ["Riblja čorba (sopa de pescado)", "Siluro a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "rs-mokra-gora",
+      "puntaje": 2,
+      "justificacion": "Cocina de la zona de Zlatibor en las posadas de Drvengrad y Mokra Gora.",
+      "platos": ["Pršut de Zlatibor", "Kajmak"],
+      "fuentes": []
+    },
+    {
+      "id": "rs-fruska-gora",
+      "puntaje": 4,
+      "justificacion": "Es la región vinícola más conocida de Serbia, con viñedos en sus laderas desde la Edad Media y una ruta del vino que reúne bodegas visitables entre monasterios, desde Sremski Karlovci hasta Irig y Neštin.",
+      "platos": ["Bermet", "Grašac (welschriesling)", "Portugieser"],
+      "fuentes": [
+        {"guia": "Turismo de Serbia (Ruta del Vino de Fruška Gora)", "url": "https://www.serbia.travel/en/stories-items/the-wine-route-of-fruska-gora"},
+        {"guia": "Turismo de Serbia (Srem, el Danubio y Fruška Gora)", "url": "https://www.serbia.travel/en/syrmia-the-danube-and-fruska-gora/"}
+      ]
+    },
+    {
+      "id": "rs-subotica",
+      "puntaje": 2,
+      "justificacion": "Cocina húngara de Voivodina y bodegas en las arenas de Palić, a 8 km.",
+      "platos": ["Gulyás", "Vino de Palić"],
+      "fuentes": []
+    },
+    {
+      "id": "rs-djavolja-varos",
+      "puntaje": 1,
+      "justificacion": "Paraje natural aislado, con un restaurante en la entrada.",
+      "platos": ["Parrilla serbia"],
+      "fuentes": []
+    },
+    {
+      "id": "rs-nis",
+      "puntaje": 2,
+      "justificacion": "Ciudad de kafanas y parrilla del sur de Serbia; Leskovac, capital de la parrilla, queda a 45 km.",
+      "platos": ["Pljeskavica de Leskovac", "Burek"],
+      "fuentes": []
+    },
+    {
+      "id": "rs-novi-pazar",
+      "puntaje": 2,
+      "justificacion": "Cocina otomana del Sandžak: mantije (empanadillas de carne), ćevapi propios y el queso de Sjenica.",
+      "platos": ["Mantije", "Ćevapi de Novi Pazar", "Sjenički sir"],
+      "fuentes": []
+    },
+    {
+      "id": "rs-kopaonik",
+      "puntaje": 1,
+      "justificacion": "Estación de esquí con restaurantes de hotel y cocina serbia de montaña.",
+      "platos": ["Kajmak", "Proja"],
+      "fuentes": []
+    },
+
+    {
+      "id": "me-kotor",
+      "puntaje": 2,
+      "justificacion": "Cocina de la Boka con mariscos y pescado; en la bahía se crían mejillones y ostras, y en Perast hay restaurantes de pescado frente al agua.",
+      "platos": ["Mejillones a la buzara", "Pescado a la brasa", "Kotorska torta"],
+      "fuentes": []
+    },
+    {
+      "id": "me-ostrog",
+      "puntaje": 1,
+      "justificacion": "Lugar de peregrinación con poca oferta de restaurantes alrededor.",
+      "platos": ["Kačamak"],
+      "fuentes": []
+    },
+    {
+      "id": "me-durmitor",
+      "puntaje": 2,
+      "justificacion": "Cocina de montaña de Žabljak y de los katuns: kačamak, cicvara, kajmak y quesos de pastores.",
+      "platos": ["Kačamak", "Cicvara", "Kajmak"],
+      "fuentes": []
+    },
+    {
+      "id": "me-lake-skadar",
+      "puntaje": 4,
+      "justificacion": "Virpazar es el centro de Crmnica, la principal región vinícola de Montenegro y cuna del vranac: casi cada familia hace vino, hay bodegas visitables y Plantaže tiene bodega y tienda a la entrada del parque. En diciembre se celebra la fiesta del vino y de la ukljeva (alburno del lago), y el lago da carpa ahumada.",
+      "platos": ["Vranac de Crmnica", "Ukljeva (alburno ahumado)", "Carpa del lago con ciruelas", "Kratošija"],
+      "fuentes": [
+        {"guia": "Decanter (Montenegro para amantes del vino)", "url": "https://www.decanter.com/wine/montenegro-for-wine-lovers-508899/"},
+        {"guia": "Jancis Robinson (vranac de Sjekloća, Crmnica)", "url": "https://jancisrobinson.com/articles/sjekloa-vranac-montenegro"}
+      ]
+    },
+    {
+      "id": "me-cetinje-lovcen",
+      "puntaje": 3,
+      "justificacion": "Njeguši, a unos 9 km y fusionado aquí, es la cuna del njeguški pršut, jamón curado y ahumado a 900 m de altitud, y del queso njeguški; las konobas del pueblo los sirven con vranac.",
+      "platos": ["Njeguški pršut", "Njeguški sir", "Vranac"],
+      "fuentes": [
+        {"guia": "Food and Travel (guía gastronómica de Montenegro)", "url": "https://foodandtravel.com/travel/gourmet-traveller/land-of-wild-thyme-and-honey-a-gourmet-guide-to-montenegro"},
+        {"guia": "Decanter (Montenegro para amantes del vino)", "url": "https://www.decanter.com/wine/montenegro-for-wine-lovers-508899/"}
+      ]
+    },
+    {
+      "id": "me-budva-sveti-stefan",
+      "puntaje": 2,
+      "justificacion": "Restaurantes de pescado y cocina mediterránea en el casco antiguo de Budva y en Pržno.",
+      "platos": ["Pescado a la brasa", "Risotto negro"],
+      "fuentes": []
+    },
+    {
+      "id": "me-biogradska-gora",
+      "puntaje": 2,
+      "justificacion": "Kolašin y los katuns de Bjelasica ofrecen cocina de montaña con quesos y kajmak de pastores.",
+      "platos": ["Kajmak", "Queso de katun", "Kačamak"],
+      "fuentes": []
+    },
+    {
+      "id": "me-prokletije-plav",
+      "puntaje": 1,
+      "justificacion": "Pueblo de montaña con pocas casas de comida; se come trucha del lago de Plav.",
+      "platos": ["Trucha"],
+      "fuentes": []
+    },
+    {
+      "id": "me-herceg-novi",
+      "puntaje": 2,
+      "justificacion": "Restaurantes de pescado en el paseo y mejillones de la bahía en Kumbor y Đenovići.",
+      "platos": ["Mejillones de la Boka", "Pescado a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "me-ulcinj",
+      "puntaje": 2,
+      "justificacion": "Los olivares de Valdanos dan aceite propio, y la cocina mezcla pescado del Adriático y del Bojana con tradición albanesa.",
+      "platos": ["Aceite de oliva de Ulcinj", "Pescado del Bojana"],
+      "fuentes": []
+    },
+    {
+      "id": "me-stari-bar",
+      "puntaje": 2,
+      "justificacion": "Bar es tierra de olivos, con el olivo milenario de Mirovica, y el casco viejo tiene konobas con aceite de la zona.",
+      "platos": ["Aceite de oliva de Bar", "Pescado a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "me-podgorica",
+      "puntaje": 3,
+      "justificacion": "Plantaže 13. jul, en la llanura de Ćemovsko polje junto a la ciudad, es uno de los mayores viñedos de Europa y abre a visitas su bodega subterránea de Šipčanik, un antiguo hangar militar. Es el gran productor de vranac del país.",
+      "platos": ["Vranac Pro Corde", "Krstač", "Ljuta (rakija de uva)"],
+      "fuentes": [
+        {"guia": "Decanter (Montenegro para amantes del vino)", "url": "https://www.decanter.com/wine/montenegro-for-wine-lovers-508899/"}
+      ]
+    },
+
+    {
+      "id": "xk-prizren",
+      "puntaje": 2,
+      "justificacion": "Cocina otomana en el casco antiguo: qebapa, tavë y dulces de almíbar, con el queso de Sharr de las montañas cercanas. Las bodegas de Rahovec quedan a unos 25 km.",
+      "platos": ["Qebapa", "Tavë Prizreni", "Queso de Sharr", "Baklava"],
+      "fuentes": []
+    },
+    {
+      "id": "xk-peja-rugova",
+      "puntaje": 2,
+      "justificacion": "Tierra de la flija, capas de masa horneadas bajo la saç, del queso de Rugova y de la cerveza Peja.",
+      "platos": ["Flija", "Queso de Rugova", "Cerveza Peja"],
+      "fuentes": []
+    },
+    {
+      "id": "xk-pristina",
+      "puntaje": 2,
+      "justificacion": "Capital con una animada cultura de café (el macchiato) y restaurantes de cocina kosovar.",
+      "platos": ["Macchiato", "Flija", "Pite"],
+      "fuentes": []
+    },
+    {
+      "id": "xk-gjakova",
+      "puntaje": 2,
+      "justificacion": "En el bazar otomano hay casas de comida tradicional, y la zona de Dukagjini es tierra de flija y de quesos.",
+      "platos": ["Flija", "Fli me mazë"],
+      "fuentes": []
+    },
+    {
+      "id": "xk-novo-brdo",
+      "puntaje": 1,
+      "justificacion": "Fortaleza aislada sin oferta gastronómica propia.",
+      "platos": ["Pite"],
+      "fuentes": []
+    },
+    {
+      "id": "xk-gadime",
+      "puntaje": 1,
+      "justificacion": "Cueva con un restaurante de paso en la entrada.",
+      "platos": ["Qebapa"],
+      "fuentes": []
+    },
+    {
+      "id": "xk-sharr-brezovica",
+      "puntaje": 2,
+      "justificacion": "Los montes Sharr dan su nombre al queso de Sharr, de oveja, que se compra a los pastores de Prevalla.",
+      "platos": ["Queso de Sharr", "Cordero"],
+      "fuentes": []
+    },
+
+    {
+      "id": "al-butrint-ksamil",
+      "puntaje": 2,
+      "justificacion": "En el lago de Butrint se crían mejillones que se sirven en los restaurantes de Ksamil, junto con pescado del día.",
+      "platos": ["Mejillones del lago de Butrint", "Pescado a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "al-gjirokaster",
+      "puntaje": 2,
+      "justificacion": "Tiene recetas propias de la Ciudad de Piedra, como el qifqi (bolas de arroz con huevo y hierbas) y el oshaf (dulce de leche e higos), servidas en las casas de comida del bazar.",
+      "platos": ["Qifqi", "Oshaf", "Pasha qofte"],
+      "fuentes": []
+    },
+    {
+      "id": "al-riviera-himare",
+      "puntaje": 2,
+      "justificacion": "Costa de olivos y cítricos con tabernas de pescado en Himarë y Dhërmi.",
+      "platos": ["Pescado a la brasa", "Aceite de oliva de Himarë"],
+      "fuentes": []
+    },
+    {
+      "id": "al-berat",
+      "puntaje": 3,
+      "justificacion": "A 12 km, al pie del monte Tomorr, está Çobo, una de las bodegas más visitadas de Albania, con vino desde comienzos del siglo XX, catas de vino y raki y un espumoso de método tradicional; la agencia nacional de turismo la incluye en su red de agroturismo.",
+      "platos": ["Shesh i bardhë (blanco autóctono)", "Raki de uva", "Tavë kosi"],
+      "fuentes": [
+        {"guia": "Agencia Nacional de Turismo de Albania (Çobo Winery)", "url": "https://akt.gov.al/en/agrotourism/cobo-winery/"},
+        {"guia": "Fodor's (el vino de Albania)", "url": "https://www.fodors.com/world/europe/albania/experiences/news/heres-what-its-like-to-produce-wine-in-albania"}
+      ]
+    },
+    {
+      "id": "al-theth-valbona",
+      "puntaje": 2,
+      "justificacion": "Las casas de huéspedes sirven cocina de montaña con producto propio: queso, flija, carne y raki.",
+      "platos": ["Flija", "Queso de montaña", "Raki"],
+      "fuentes": []
+    },
+    {
+      "id": "al-shkoder",
+      "puntaje": 2,
+      "justificacion": "Restaurantes de carpa del lago en Shiroka, y el kallmet de la llanura de Zadrima a pocos kilómetros; Mrizi i Zanave queda a unos 20 km.",
+      "platos": ["Tavë krapi (carpa del lago)", "Kallmet"],
+      "fuentes": []
+    },
+    {
+      "id": "al-tirana",
+      "puntaje": 2,
+      "justificacion": "Es la escena más dinámica del país, con restaurantes que reinterpretan la cocina albanesa con producto local y el mercado Pazari i Ri.",
+      "platos": ["Tavë kosi", "Byrek", "Fërgesë"],
+      "fuentes": []
+    },
+    {
+      "id": "al-sarande",
+      "puntaje": 2,
+      "justificacion": "Paseo marítimo con restaurantes de pescado y mejillones de Butrint.",
+      "platos": ["Mejillones", "Pescado a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "al-korce",
+      "puntaje": 3,
+      "justificacion": "Es la ciudad de la cerveza Korça y del lakror, y encabeza la zona vinícola fresca y alta del sudeste (Korçë y Pogradec) que la cooperación alemana promueve con una ruta de bodegas.",
+      "platos": ["Lakror (empanada de Korçë)", "Cerveza Korça", "Vino de la zona de Korçë"],
+      "fuentes": [
+        {"guia": "GIZ (folleto de rutas del vino de Albania)", "url": "https://www.giz.de/sites/default/files/media/els-document/2026-03/wine-tour-broschure-1.pdf"}
+      ]
+    },
+    {
+      "id": "al-permet",
+      "puntaje": 2,
+      "justificacion": "Përmet es conocido por su gliko (fruta en almíbar), su raki y su cocina del valle del Vjosa.",
+      "platos": ["Gliko de Përmet", "Raki de Përmet"],
+      "fuentes": []
+    },
+    {
+      "id": "al-blue-eye",
+      "puntaje": 1,
+      "justificacion": "Paraje natural con un restaurante de trucha junto al manantial.",
+      "platos": ["Trucha"],
+      "fuentes": []
+    },
+    {
+      "id": "al-apollonia",
+      "puntaje": 1,
+      "justificacion": "Yacimiento con un restaurante junto al monasterio; Fier queda a 12 km.",
+      "platos": ["Cocina albanesa casera"],
+      "fuentes": []
+    },
+    {
+      "id": "al-kruja",
+      "puntaje": 1,
+      "justificacion": "Restaurantes turísticos de cocina tradicional junto al bazar y el castillo.",
+      "platos": ["Fërgesë", "Byrek"],
+      "fuentes": []
+    },
+
+    {
+      "id": "mk-ohrid",
+      "puntaje": 2,
+      "justificacion": "Restaurantes junto al lago con pescado local; la trucha de Ohrid, endémica, tiene la pesca prohibida y no se debe pedir.",
+      "platos": ["Pescado del lago (belvica, carpa)", "Tavče gravče"],
+      "fuentes": []
+    },
+    {
+      "id": "mk-skopje",
+      "puntaje": 3,
+      "justificacion": "En la Čaršija, el bazar otomano, se comen el tavče gravče (judías al horno en cazuela de barro, el plato nacional) y los kebapi, con dulcerías tradicionales; el valle de Tikveš queda a 70 km.",
+      "platos": ["Tavče gravče", "Kebapi", "Ajvar", "Vranec"],
+      "fuentes": [
+        {"guia": "Time Out (cocina de Macedonia del Norte)", "url": "https://timeout.com/europe/travel/eat-your-way-around-north-macedonia"}
+      ]
+    },
+    {
+      "id": "mk-mavrovo",
+      "puntaje": 2,
+      "justificacion": "Galičnik y los pueblos de Mavrovo son tierra de pastores, con quesos de oveja y cordero.",
+      "platos": ["Queso de Galičnik", "Cordero"],
+      "fuentes": []
+    },
+    {
+      "id": "mk-bitola",
+      "puntaje": 2,
+      "justificacion": "Cafés y pastelerías de la calle Širok Sokak y cocina de la llanura de Pelagonia, el granero del país.",
+      "platos": ["Pastrmajlija", "Ajvar", "Pimientos de Pelagonia"],
+      "fuentes": []
+    },
+    {
+      "id": "mk-prespa",
+      "puntaje": 2,
+      "justificacion": "Resen y la orilla del Prespa son la región de la manzana de Macedonia, con su feria en otoño.",
+      "platos": ["Manzanas de Prespa", "Pescado del lago"],
+      "fuentes": []
+    },
+    {
+      "id": "mk-matka",
+      "puntaje": 1,
+      "justificacion": "Hay un restaurante junto al embalse para los visitantes del cañón.",
+      "platos": ["Trucha"],
+      "fuentes": []
+    },
+    {
+      "id": "mk-pelister",
+      "puntaje": 2,
+      "justificacion": "Las casas rurales de Dihovo y Malovište sirven cocina casera con producto de la montaña.",
+      "platos": ["Pastrmajlija", "Queso de oveja"],
+      "fuentes": []
+    },
+    {
+      "id": "mk-galicica",
+      "puntaje": 1,
+      "justificacion": "Parque de montaña con oferta de restaurantes solo en Sveti Naum y la orilla del lago.",
+      "platos": ["Pescado del lago"],
+      "fuentes": []
+    },
+    {
+      "id": "mk-prilep-treskavec",
+      "puntaje": 2,
+      "justificacion": "Ciudad de Pelagonia con cocina macedonia de pimientos y la cerveza de Prilep.",
+      "platos": ["Piperki polneti (pimientos rellenos)", "Cerveza de Prilep"],
+      "fuentes": []
+    },
+    {
+      "id": "mk-kokino",
+      "puntaje": 1,
+      "justificacion": "Yacimiento aislado sin oferta gastronómica.",
+      "platos": ["Ajvar"],
+      "fuentes": []
     }
   ],
   "nuevos": [
@@ -275,6 +808,87 @@
         {"guia": "Frommer's (Iločki podrumi)", "url": "https://www.frommers.com/destinations/vukovar-and-ilok/attractions/iloki-podrumi-winery"},
         {"guia": "Fodor's (Stari Podrum)", "url": "https://www.fodors.com/world/europe/croatia/slavonia/things-to-do/sights/reviews/stari-podrum-612493"},
         {"guia": "Gault&Millau Croacia (Iločki podrumi)", "url": "https://hr.gaultmillau.com/en/wineries/ilocki-podrumi"}
+      ]
+    },
+    {
+      "id": "ba-livno",
+      "nombre": "Livno (queso de Livno)",
+      "pais_iso": "BA",
+      "region": "Herzegovina occidental (Livno)",
+      "lat": 43.8269,
+      "lng": 17.0075,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "justificacion": "El livanjski sir, queso duro de leche de vaca, oveja o mezcla, fue en diciembre de 2024 el primer alimento de los Balcanes occidentales inscrito como indicación geográfica protegida de la UE; la leche viene de Livno, Tomislavgrad, Kupres, Glamoč, Grahovo y Drvar, y las piezas curadas seis meses llevan la marca Premium.",
+      "platos": ["Livanjski sir (IGP)", "Cordero de Livno", "Pita"],
+      "fuentes": [
+        {"guia": "Delegación de la UE en Bosnia y Herzegovina (IGP Livanjski sir)", "url": "https://www.eeas.europa.eu/delegations/bosnia-and-herzegovina/%E2%80%98livanjski-sir%E2%80%99-receives-eu-protection_en"},
+        {"guia": "EUR-Lex (Reglamento de Ejecución (UE) 2024/2932)", "url": "https://eur-lex.europa.eu/eli/reg_impl/2024/2932/oj/eng/pdf"}
+      ]
+    },
+    {
+      "id": "rs-rajac",
+      "nombre": "Pimnice de Rajac (Negotin)",
+      "pais_iso": "RS",
+      "region": "Serbia Oriental (Negotinska Krajina)",
+      "lat": 44.0172,
+      "lng": 22.4669,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "justificacion": "En la colina de Rajac, a 22 km de Negotin, se conserva un pueblo de bodegas de piedra (pimnice) sin vecinos, el más conocido de la región vinícola de Negotin, que Turismo de Serbia presenta como atracción con bodegas abiertas a la cata; Rogljevo, al lado, tiene otro conjunto.",
+      "platos": ["Vino de Negotin (prokupac, tamjanika)", "Rakija de uva", "Queso y embutidos de Krajina"],
+      "fuentes": [
+        {"guia": "Turismo de Serbia (el valle de Negotin)", "url": "https://www.serbia.travel/en/the-negotin-valley/"},
+        {"guia": "Turismo de Serbia (pueblos auténticos del vino)", "url": "https://www.serbia.travel/es/stories-items/authentic-wine-villages"}
+      ]
+    },
+    {
+      "id": "xk-rahovec",
+      "nombre": "Rahovec y su valle del vino",
+      "pais_iso": "XK",
+      "region": "Prizren",
+      "lat": 42.3994,
+      "lng": 20.6547,
+      "tipo": "region",
+      "puntaje": 3,
+      "justificacion": "El valle de Rahovec es la principal región vinícola de Kosovo, con unos 2000 años de viticultura documentada. Allí está Stone Castle, la mayor bodega del país, fundada como estatal en 1953, que abre sus bodegas en la fiesta de la vendimia de septiembre (Hardh Fest), con visitas y catas.",
+      "platos": ["Vranac de Rahovec", "Smederevka", "Raki de uva"],
+      "fuentes": [
+        {"guia": "Radio Free Europe (la viticultura de Kosovo)", "url": "https://rferl.org/a/kosovo-wine-growing-business/33108665.html"},
+        {"guia": "Stone Castle (web de la bodega)", "url": "https://stonecastlewine.com/?p=2075"}
+      ]
+    },
+    {
+      "id": "al-mrizi-i-zanave",
+      "nombre": "Mrizi i Zanave (Fishtë)",
+      "pais_iso": "AL",
+      "region": "Norte (Lezhë)",
+      "lat": 41.9005,
+      "lng": 19.5794,
+      "tipo": "pueblo",
+      "puntaje": 4,
+      "justificacion": "El agroturismo de Altin Prenga en Fishtë, abierto en 2009-2010, es la referencia de la nueva cocina albanesa: primer local Slow Food del país, trabaja con unos 400 productores de la llanura de Zadrima y elabora sus propios quesos, embutidos y conservas. La agencia nacional de turismo lo incluye en su red de agroturismo.",
+      "platos": ["Quesos y embutidos de la casa", "Cordero de Zadrima", "Kallmet", "Mermeladas y conservas de la granja"],
+      "fuentes": [
+        {"guia": "Agencia Nacional de Turismo de Albania (Mrizi i Zanave)", "url": "https://akt.gov.al/en/agroturizem/agroturizem-mrizi-i-zanave/"},
+        {"guia": "Servicio Europeo de Acción Exterior (Altin Prenga)", "url": "https://www.eeas.europa.eu/eeas/altin-prenga_en"},
+        {"guia": "OBC Transeuropa (Albania, el orgullo de las hadas)", "url": "https://www.balcanicaucaso.org/en/cp_article/albania-the-pride-of-the-fairies/"}
+      ]
+    },
+    {
+      "id": "mk-tikves",
+      "nombre": "Región vinícola de Tikveš (Kavadarci)",
+      "pais_iso": "MK",
+      "region": "Vardar (Tikveš)",
+      "lat": 41.4331,
+      "lng": 22.0119,
+      "tipo": "region",
+      "puntaje": 4,
+      "justificacion": "Es la región vinícola más famosa de Macedonia del Norte, con vranec, smederevka y temjanika. En Kavadarci está Tikveš, la bodega más antigua y grande de la región (1885), y otras bodegas ofrecen visitas y catas con reserva; Kavadarci y Negotino son las bases recomendadas.",
+      "platos": ["Vranec", "Temjanika", "Tavče gravče", "Ajvar"],
+      "fuentes": [
+        {"guia": "In Your Pocket (rutas del vino de Tikveš)", "url": "https://www.inyourpocket.com/north-macedonia/tikves/articles/tikves-wine-tours"},
+        {"guia": "WineTourism (distrito vinícola de Tikveš)", "url": "https://www.winetourism.com/wine-appellation/tikves-wine-district/"}
       ]
     }
   ]
