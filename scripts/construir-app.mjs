@@ -16,14 +16,16 @@ const rutaLugares = `data/lugares/${continente}.json`;
 const lugares = existsSync(join(raiz, rutaLugares)) ? leer(rutaLugares) : [];
 const criterios = leer('data/criterios.json');
 
-// destacados: por país, los de mayor puntaje global (desempate: guías) con un máximo por región
+// destacados: por país, los de mayor puntaje global (desempate: guías y luego el mejor temático) con un máximo por región
 const regionBase = (r) => (r || 'Otras').replace(/\s*\([^)]*\)/g, '').split(/\s*\/\s*/)[0].trim();
 const dest = criterios.destacados;
 const tamano = (iso) => (dest.grande.includes(iso) ? 'grande' : dest.pequeno.includes(iso) ? 'pequeno' : dest.micro.includes(iso) ? 'micro' : 'mediano');
 const destacados = new Set(), cuentaDest = {};
 for (const iso of new Set(lugares.map((l) => l.pais_iso))) {
   const t = tamano(iso), cupo = dest.cupo[t], maxRegion = dest.max_por_region[t];
-  const ls = lugares.filter((l) => l.pais_iso === iso).sort((a, b) => b.global - a.global || b.puntajes.guias - a.puntajes.guias);
+  const tematico = (l) => Math.max(...['cultura', 'naturaleza', 'gastronomia', 'adrenalina'].map((k) => l.puntajes[k] || 0));
+  const ls = lugares.filter((l) => l.pais_iso === iso)
+    .sort((a, b) => b.global - a.global || b.puntajes.guias - a.puntajes.guias || tematico(b) - tematico(a));
   const porRegion = new Map();
   let n = 0;
   for (const l of ls) {
