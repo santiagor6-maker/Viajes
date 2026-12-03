@@ -2,12 +2,733 @@
   "agente": "guias-expertas",
   "subregion": "balcanes-grecia",
   "ronda": 4,
-  "estado": "en curso",
+  "estado": "completo",
   "notas": [
-    "Corrección en curso de la ronda 1 del revisor (grupos a y b). Se completa a medida que avanzan las búsquedas."
+    "Corrección de la ronda 1 del revisor (grupos a y b). Se aplica la escala de criterios.json con el criterio de centroeuropa: una guía 'destaca' un lugar si lo pone en una lista de imprescindibles (nacional o regional), lo marca como Fodor's Choice o Top Choice de Lonely Planet, le da ★★★ ('Worth the trip') o ★★ ('Well worth the diversion') de ViaMichelin, o lo pone como parada fija de un itinerario. Una página de destino, una ficha sin marca o la página de producto de un libro cuentan como recomendación o cobertura. 5 = top pick en 4 guías o ★★★ + top pick en otra; 4 = tres guías con al menos dos que lo destacan; 3 = dos guías; 2 = una. Se usaron las 35 WebSearch del cupo; no se usó WebFetch. Todas las URL nuevas salieron en esas búsquedas. No se citan nonprod.lonelyplanet.com, imagizer, Wikipedia, foros, Expedia, AAA ni Wanderlog.",
+    "Búsquedas: (1) LP catedral de Trogir Top Choice; (2) Fodor's, Frommer's y Time Out de Trogir; (3) basílica Eufrasiana de Poreč en Fodor's y LP; (4) National Geographic Durmitor; (5) LP Prizren Top Choice; (6) artículo de LP sobre Kosovo y Prizren; (7) Sveti Jovan Bigorski en LP y Rough Guides; (8) Čaršija de Skopje Top Choice; (9) Visoki Dečani y Patriarcado de Peć en LP; (10) Studenica en LP; (11) Tara y Zlatibor en LP; (12) Kravice Top Choice; (13) Jajce en LP; (14) Trebinje en LP; (15) Una y Štrbački buk en LP; (16) Berat en National Geographic o Time Out; (17) ViaMichelin Olimpia; (18) ViaMichelin Vergina; (19) ViaMichelin Lindos; (20) LP acrópolis de Lindos; (21) ViaMichelin Monte Athos; (22) Rough Guides Monte Athos; (23) LP Festos; (24) ViaMichelin Festos; (25) LP Spinalonga; (26) ViaMichelin Hosios Loukas; (27) Frommer's y LP de Timișoara; (28) Fodor's '29 Ultimate Things to Do in Greece'; (29) Rough Guides 'greece-things-not-to-miss'; (30) Rough Guides Samaria; (31) Frommer's Kyrenia; (32) ViaMichelin Madara y Sveshtari; (33) Rough Guides Valaquia y Horezu; (34) ViaMichelin castillo de Corvino y Peleș; (35) ViaMichelin Museo Arqueológico de Heraclión y Acrópolis.",
+    "Revisor a, comentario 2 [INVESTIGACIÓN] (puntajes bajos): hr-trogir pasa de 2 a 4 (Top Choice de LP de la catedral de San Lorenzo, Fodor's Choice de la catedral, página de atracciones y ficha de la catedral de Frommer's y ficha de Time Out). hr-porec pasa de 2 a 4 (Fodor's Choice de la basílica Eufrasiana, ficha de LP que le da la primera posición en Poreč, artículo propio de National Geographic y fichas de Time Out). me-durmitor pasa de 3 a 4 (LP, Rough Guides con lista y ficha propia, y National Geographic con página del parque y su ruta por Montenegro). La URL nationalgeographic.com/travel/article/durmitor-montenegro que daba el revisor no salió; se cita la página del parque que sí salió (travel.nationalgeographic.com/travel/parks/durmitor-montenegro/).",
+    "Revisor a, comentario 3 [INVESTIGACIÓN] (prueba débil): xk-prizren baja de 5 a 4: dos búsquedas no encontraron ficha Top Choice ni artículo de LP con Prizren en una lista; se mantienen las cuatro guías que lo cubren. mk-skopje se queda en 4 con el Top Choice de LP de la Čaršija y el top 10 de National Geographic; Bradt queda como cobertura. mk-mavrovo se queda en 4: LP marca Sveti Jovan Bigorski como Top Choice y la página de Rough Guides, que sí tiene texto, lo llama el más atractivo de los monasterios entre Skopje y Ohrid. xk-peja-rugova se queda en 4 con los Top Choice de LP del Patriarcado de Peć y de Visoki Dečani. rs-studenica (3) cita ahora el Top Choice de LP. rs-tara (3) cita la página de destino de LP y su artículo del oeste de Serbia. rs-zlatibor (3) cita el Top Choice de LP del museo de Sirogojno. ba-kravice sube de 3 a 4 con el Top Choice de LP (tres guías, dos la destacan: Rough Guides y LP). ba-jajce (3) cita las fichas de LP de la cascada y la fortaleza. ba-una-bihac (3) cita las fichas de LP del parque y de Štrbački buk. ba-trebinje (3): LP solo tiene la ficha del puente Arslanagić en nonprod, que no se cita; el segundo apoyo es la ficha de ViaMichelin de Trebinje. Se quitan el PDF de muestra y la página de atracciones paginada.",
+    "Revisor a, comentario 4 [A MANO]: no salieron en mis búsquedas ricksteves.com/europe/bosnia-herzegovina/sarajevo ni la ficha de ViaMichelin de las murallas de Dubrovnik; quedan para curador-ajustes. En hr-split se quita la página de listado de ViaMichelin, que no muestra estrellas y no sostiene el puntaje.",
+    "Revisor a, comentario 5 (coherencia y texto): Trogir (4) queda al nivel de Šibenik (3) o por encima, y Durmitor (4) al nivel de Ostrog. al-berat se queda en 3: no salió ninguna página de Time Out ni de National Geographic sobre Berat; la diferencia con Gjirokastër (4) es que Time Out solo incluye Gjirokastër. Se quitan de las justificaciones las notas de proceso en hr-pula, hr-krka, al-berat, hr-vis, me-budva-sveti-stefan, ba-visegrad y rs-belgrade, con el mismo puntaje y las mismas fuentes.",
+    "Revisor b, comentario 1 [A MANO] (rutas que no existen): la URL de Fodor's se cambia por fodors.com/news/photos/22-ultimate-things-to-do-in-greece (titulado '29 Ultimate Things to Do in Greece'; el extracto confirma Santorini, Cnosos, el Olimpo y Salónica) en los 12 lugares. La ruta de Rough Guides /destinations/europe/greece/things-not-to-miss se cambia por roughguides.com/articles/greece-things-not-to-miss en gr-meteora y gr-mistras (confirmados en el extracto). En gr-delfos, como el extracto no muestra Delfos, se cita la página de mejores lugares de Rough Guides y su ficha de Delfos. [INVESTIGACIÓN] Samaria no es el 'número 9 de 18': aparece en el número 5 de los 17 mejores planes de Creta de Rough Guides (roughguides.com/greece/things-to-do-crete/); gr-samaria se queda en 5 con esa URL.",
+    "Revisor b, comentario 2 [INVESTIGACIÓN] (★★★ sin contar): confirmadas las fichas 'Worth the trip'. gr-olimpia 4 → 5 (★★★ + itinerario de Rick Steves). gr-vergina 4 → 5 (★★★ de la antigua Egas, ★★ de las tumbas reales y Fodor's, que dice que las tumbas justifican el viaje por sí solas). gr-lindos 2 → 5 (★★★ + Top Choice de LP + Fodor's). gr-monte-athos 2 → 5 (★★★ como sitio natural + lista de LP del norte de Grecia + página propia de Rough Guides y guía de Frommer's).",
+    "Revisor b, comentario 3 [INVESTIGACIÓN]: gr-festos 2 → 5 (★★★ + Top Choice de LP). gr-spinalonga-elounda 2 → 3 (Top Choice de LP en Elounda + Frommer's). ro-timisoara 2 → 3 (Rough Guides, Frommer's con guía y página de qué hacer, y artículo de LP sobre el oeste de Rumania). Búsqueda sistemática con el cupo restante: el castillo de Corvino y Peleș tienen ★★ (no ★★★); ro-castillo-corvino sube de 2 a 4 (lista de LP de Transilvania, ★★ de ViaMichelin y página propia de Rough Guides) y ro-sinaia-peles se queda en 4 sumando el ★★. Sighișoara ya tenía su ★★ contado. Nesebar no se buscó: el Guide Vert no tiene ficha de nivel visible para Bulgaria en mis resultados, salvo Madara y Sveshtari (ver curador).",
+    "Revisor b, comentario 4 [A MANO] (fichas de ViaMichelin): gr-festos cita la ficha de Festos; gr-heraklion-knossos, la del Museo Arqueológico de Heraclión ('Worth the trip'); gr-atenas, la del Museo Arqueológico Nacional ('Worth the trip'), porque no salió ficha propia de la Acrópolis. En gr-santorini y gr-rodas no salió ficha propia: se quita la URL del listado del país y la frase de Michelin; el 5 se sostiene con las demás guías. La URL de formato antiguo de ro-sighisoara no se pudo sustituir (no salió en mis búsquedas); queda para curador-ajustes. [INVESTIGACIÓN] cy-kyrenia baja de 5 a 4: no hay página de Frommer's sobre Kyrenia, se quita el artículo de playas y quedan Rough Guides y LP (que la destacan) y Bradt.",
+    "Revisor b, comentario 5 (coherencia y texto): gr-hidra se queda en 5 con cuatro listas de imprescindibles (itinerario de Rick Steves, 29 de Fodor's, 15 islas de Rough Guides y 10 islas de Time Out). gr-nafplio se queda en 5 (base del itinerario de Rick Steves, mejores lugares de Time Out, artículo propio de LP y 'la ciudad más encantadora del Peloponeso' de Frommer's); no quedó cupo para buscar una página de Fodor's o Rough Guides más fuerte. Se limpian las justificaciones de gr-olimpia, gr-epidauro, gr-patmos, bg-bachkovo, gr-sounion y gr-halkidiki.",
+    "Curador grupo b, comentario 1 [INVESTIGACIÓN] (guías de los nuevos): gr-hosios-loukas 3 → 5 (★★★ + Top Choice de LP). bg-sveshtari 3 → 5: ViaMichelin da 'Worth the trip' a la necrópolis tracia y LP la marca como Top Choice. bg-madara se queda en 3: su ficha de ViaMichelin es ★★ ('Well worth the diversions'), más la ficha de LP. ro-horezu pasa de 0 a 1: la página de Valaquia de Rough Guides lo nombra de pasada entre los monasterios del piedemonte. gr-kalymnos no se buscó por cupo; sigue con la copia municipal del artículo de LP.",
+    "Sin resolver: la Acrópolis no tiene ficha propia de ViaMichelin en mis resultados; tampoco Santorini ni Rodas. Berat sigue sin Time Out ni National Geographic. Faltan la URL de Rick Steves de Sarajevo, la ficha de las murallas de Dubrovnik y la ruta nueva de ViaMichelin de Sighișoara, que el revisor marca [A MANO]. Kalymnos no se buscó."
   ],
-  "puntajes": [],
+  "puntajes": [
+    {
+      "id": "hr-trogir",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Frommer's", "Time Out"],
+      "justificacion": "Lonely Planet marca como Top Choice la catedral de San Lorenzo, la gran atracción de Trogir: templo veneciano de tres naves levantado entre los siglos XIII y XV, con un campanario de 47 m al que se puede subir. Fodor's la marca como Fodor's Choice en sus mejores sitios de Trogir, junto al paseo marítimo que lleva a la fortaleza veneciana de Kamerlengo. Frommer's tiene guía de destino, página de atracciones y ficha de la catedral, a la que llama el centro indiscutible del pueblo. Time Out le dedica una ficha general. Casco medieval Patrimonio Mundial sobre un islote, a 25 km de Split.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/croatia/dalmatia/trogir/attractions/st-lawrence-s-cathedral/a/poi-sig/1065671/358790" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/croatia/dalmatia/trogir" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/central-dalmatia/places/trogir/things-to-do/sights" },
+        { "guia": "Fodor's", "url": "https://fodors.com/world/europe/croatia/central-dalmatia/gallery" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/trogir/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/trogir/things-to-do/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/trogir/attractions/cathedral-of-st-lawrence/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/croatia/things-to-do/trogir-overview" }
+      ]
+    },
+    {
+      "id": "hr-porec",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Fodor's", "Lonely Planet", "National Geographic", "Time Out"],
+      "justificacion": "Fodor's marca la basílica Eufrasiana como Fodor's Choice y la llama la principal atracción religiosa de Istria, con el mosaico de Cristo sobre el ábside. Lonely Planet le da el primer puesto en Poreč: basílica del siglo VI, Patrimonio Mundial y uno de los mejores ejemplos de arte bizantino de Europa, con el palacio episcopal y sus mosaicos del siglo IV al lado. National Geographic le dedica un artículo como la escapada más infravalorada del Adriático croata, con un conjunto paleocristiano de casi 1500 años. Time Out tiene guía de la ciudad y ficha de la basílica.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/istria/places/porec/things-to-do/sights" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/croatia/porec/attractions/euphrasian-basilica/a/poi-sig/477386/358797" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/croatia/istria/porec" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/why-porec-is-croatias-most-underrated-adriatic-escape" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/croatia/things-to-do/20-great-things-to-do-in-porec" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/croatia/attractions/euphrasian-basilica" }
+      ]
+    },
+    {
+      "id": "me-durmitor",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "National Geographic"],
+      "justificacion": "Lonely Planet lo incluye en sus 12 mejores lugares de Montenegro (Patrimonio Mundial, rafting en el Tara, senderismo y Žabljak como base y estación de esquí). Rough Guides lo pone en sus imprescindibles por el kayak en el cañón del Tara y le dedica ficha propia: el lugar más escénico del interior, con uno de los mejores raftings de Europa. National Geographic tiene página del parque (macizo del Durmitor, tres cañones, más de una docena de lagos y la garganta del Tara, de 1300 m) y propone el anillo del Durmitor en su ruta en coche por Montenegro. Punto en Žabljak.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-montenegro" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-montenegro/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/montenegro/interior/durmitor-national-park" },
+        { "guia": "National Geographic", "url": "https://travel.nationalgeographic.com/travel/parks/durmitor-montenegro/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/plan-epic-road-trip-montenegro-jewel-balkans" }
+      ]
+    },
+    {
+      "id": "xk-prizren",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt", "National Geographic", "Rough Guides"],
+      "justificacion": "Es el destino más tratado de Kosovo en las guías que cubren el país. Lonely Planet le dedica página de destino y lista de atracciones (fortaleza, mezquita de Sinan Pasha de 1615, puente de piedra), con ficha propia de la fortaleza. Bradt cubre su conjunto otomano en su guía de Kosovo. National Geographic la presenta como puerta de entrada a las montañas del sur en su fin de semana de aventura. Rough Guides la llama la capital cultural del país.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/kosovo/prizren/attractions" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/kosovo/prizren" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/prizren-fortress/1544800" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/kosovo-4" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/weekend-southern-kosovo-europe-newest-adventure-scene" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/article/nine-things-to-know-about-kosovo" }
+      ]
+    },
+    {
+      "id": "mk-skopje",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "National Geographic", "Bradt"],
+      "justificacion": "Lonely Planet marca la Čaršija, el viejo bazar otomano entre el Puente de Piedra y el Bit Pazar, como Top Choice: reúne los mejores edificios históricos y varios museos, y es por donde empezar. Su guía de Macedonia del Norte recomienda además el kayak en el cañón de Matka y sus iglesias del siglo XIV. National Geographic la incluye en sus 10 mejores cosas que hacer en el país y le dedica un retrato de la ciudad con el viejo bazar. Bradt le dedica un capítulo propio.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/carsija/1251855" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-north-macedonia" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/top-10-things-to-do-in-macedonia" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/i-heart-my-city-bobans-skopje" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/north-macedonia-6/" }
+      ]
+    },
+    {
+      "id": "mk-mavrovo",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Bradt"],
+      "justificacion": "Lonely Planet marca el monasterio de Sveti Jovan Bigorski como Top Choice: según la leyenda, un icono de san Juan Bautista apareció aquí y dio origen al monasterio, reconstruido muchas veces; los monjes invitan a té y ofrecen camas de albergue. Su ficha del parque destaca gargantas, pinares, cascadas y la mayor estación de esquí del país. Rough Guides llama a Bigorski el más atractivo de los monasterios pintados entre Skopje y Ohrid, dentro de un parque con buen senderismo y esquí en invierno. Bradt le dedica capítulo (Polog y Mavrovo). Bigorski está a 11 km.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/macedonia/western-macedonia/mavrovo-national-park/attractions/sveti-jovan-bigorski-monastery/a/poi-sig/1039430/360138" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/macedonia/western-macedonia/mavrovo-national-park" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/macedonia" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/north-macedonia-6/" }
+      ]
+    },
+    {
+      "id": "xk-peja-rugova",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt", "National Geographic"],
+      "justificacion": "Lonely Planet marca como Top Choice el Patriarcado de Peć, conjunto de iglesias y convento de finales del siglo XIII en las afueras de Peja, y el monasterio de Visoki Dečani, al que llama una enorme caja de pinturas medieval y una de las iglesias más bellas de Europa. Bradt la cubre con Rugova y Dečani en su guía de Kosovo. National Geographic presenta Peja como base para los paisajes del sur (vía ferrata y senderos de Rugova). Dečani, a 13 km, y la entrada de la garganta de Rugova se fusionan aquí.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/patriarchate-of-pec/1252210" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/visoki-decani-monastery/1251767" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/kosovo/attractions" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/kosovo-4" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/weekend-southern-kosovo-europe-newest-adventure-scene" }
+      ]
+    },
+    {
+      "id": "rs-studenica",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet lo marca como Top Choice: fundado en 1196 por Esteban Nemanja, fundador del Estado serbio medieval, con muros de mármol blanco y frescos bizantinos, Patrimonio Mundial. También lo destaca en su guía de Serbia. Bradt lo nombra entre los monasterios y fortalezas del valle del Ibar en su guía de Serbia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/studenica-monastery/1528683" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-serbia" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/serbia-6/" }
+      ]
+    },
+    {
+      "id": "rs-tara",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet", "Bradt"],
+      "justificacion": "Rough Guides lo incluye en sus imprescindibles de Serbia (senderismo, rafting en el Drina, observación de osos y monasterio de Rača). Lonely Planet le dedica página de destino: un macizo boscoso de senderos ceñido por el Drina, con cascadas, cuevas y pueblos tradicionales bajo los montes Tara y Zvijezda, con Bajina Bašta como puerta de entrada; y lo incluye en su artículo de invierno en el oeste de Serbia. Bradt lo cubre en su guía de Serbia junto con Zlatibor.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-serbia/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/serbia/tara-national-park" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/western-serbias-winter-wonderland" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/serbia-6/" }
+      ]
+    },
+    {
+      "id": "rs-zlatibor",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet marca como Top Choice el museo al aire libre de Sirogojno, un pueblo de casas de madera en ladera que muestra la vida rural serbia del siglo XIX, y propone combinarlo con la cueva de Stopića en una excursión de un día desde Zlatibor; tiene además página de atracciones de Zlatibor. Bradt cubre la región de Zlatibor en su guía de Serbia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/serbia/attractions/sirogojno-open-air-museum/a/poi-sig/1251779/360673" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/serbia/southern-serbia/zlatibor/attractions" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/serbia/southern-serbia/zlatibor/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/serbia-6/" }
+      ]
+    },
+    {
+      "id": "ba-kravice",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Rick Steves"],
+      "justificacion": "Lonely Planet marca la cascada de Kravica como Top Choice: el Trebižat cae unos 25 m en una poza esmeralda que en verano es el refugio de locales y visitantes. Rough Guides la incluye en sus imprescindibles de Bosnia y Herzegovina, cerca de Ljubuški. Rick Steves la lista entre las excursiones desde Mostar.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/kravica-waterfall/1253931" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/bosnia-hercegovina/attractions/kravica-waterfall/a/poi-sig/1253931/358721" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/bosnia-herzegovina-things-not-to-miss/" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/bosnia-herzegovina" }
+      ]
+    },
+    {
+      "id": "ba-jajce",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet", "Bradt"],
+      "justificacion": "Rough Guides le dedica ficha propia por la cascada de 21 m en pleno pueblo. Lonely Planet tiene ficha de la cascada, donde el Pliva cae al Vrbas, con mirador de pago, y de la fortaleza, cuyo escudo de los Kotromanić junto a la entrada es su imagen más fotografiada. Bradt cubre su fortaleza medieval en su guía de Bosnia y Herzegovina.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/bosnia-herzegovina/bosnia/jajce" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/jajce-waterfall/1253065" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/bosnia-hercegovina/western-bosnia/attractions/tvrdava/a/poi-sig/1253371/358722" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/bosnia-herzegovina-6" }
+      ]
+    },
+    {
+      "id": "ba-una-bihac",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet"],
+      "justificacion": "Rough Guides incluye entre sus imprescindibles el Parque Nacional del Una y el rafting en Bihać, al que dedica ficha propia. Lonely Planet tiene fichas del parque y de Štrbački buk, su pieza central: las mejores cascadas del oeste de Bosnia, un salto de 40 m de ancho y 23,5 m de caída, candidato a la cascada más impresionante del país. Punto en Bihać; Štrbački buk queda a unos 25 km.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/bosnia-herzegovina/bosnia/biha%C4%87" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-bosnia-herzegovina/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/una-national-park/1506249" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/bosnia-hercegovina/attractions/strbacki-buk/a/poi-sig/1331439/1336256" }
+      ]
+    },
+    {
+      "id": "ba-trebinje",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Michelin"],
+      "justificacion": "Rough Guides la llama, de lejos, la mejor ciudad de la República Srpska y la incluye en sus imprescindibles con el monasterio de Tvrdoš, a 5 km, que se fusiona aquí. ViaMichelin incluye Trebinje en su selección de sitios turísticos de Bosnia y Herzegovina con ficha propia.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/bosnia-herzegovina-things-not-to-miss/" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.nl/kaarten-plattegronden/toeristische-bezienswaardigheden/poi/trebinje-_-cfcbb728a6cc" }
+      ]
+    },
+    {
+      "id": "ba-visegrad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet y Bradt, que le dedica un plano propio, cubren el puente otomano de Mehmed Paša Sokolović, Patrimonio Mundial.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://media.lonelyplanet.com/shop/pdfs/europe-2-bosnia-hercegovina-preview.pdf" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/product/bosnia-herzegovina-6" }
+      ]
+    },
+    {
+      "id": "hr-pula",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Rick Steves", "Frommer's", "Rough Guides", "Time Out"],
+      "justificacion": "Lonely Planet pone su anfiteatro romano entre los 16 mejores lugares de Croacia y, en su ficha, lo llama la vista más famosa e imponente de Pula: 133 m de largo y 32 m de alto, el sexto mayor de su tipo, con conciertos y el espectáculo de gladiadores Spectacvla Antiqva en verano. Fodor's marca el Arena como Fodor's Choice en sus 10 mejores sitios de Pula y en sus 37 de Istria (unos 23.000 espectadores y un museo de prensas de aceite y ánforas en los subterráneos). Rick Steves la describe como la gran ciudad portuaria de Istria, con ruinas que recuerdan a Roma. Frommer's tiene ficha propia del Arena y página de atracciones de Pula, Rough Guides le dedica ficha de destino y Time Out tiene ficha del anfiteatro.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-croatia" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/croatia/pula/attractions/roman-amphitheatre/a/poi-sig/470814/358781" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/istria/places/pula/things-to-do/sights" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/istria/things-to-do/sights" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/idyllic-istria" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/pula/attractions/arena" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/pula/things-to-do/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/istria/pula" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/croatia/attractions/pula-amphitheatre" }
+      ]
+    },
+    {
+      "id": "hr-krka",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Frommer's", "Fodor's"],
+      "justificacion": "Lonely Planet lo marca como Top Choice y lo pone primero en su ranking de parques nacionales de Croacia como el mejor para cascadas: 16 saltos, entre ellos la mayor cascada de toba de Europa, y el monasterio ortodoxo de Krka en barco desde Roški Slap. Rough Guides lo incluye entre sus imprescindibles de Croacia y le dedica ficha propia en Dalmacia del Norte. Frommer's tiene ficha propia y llama a Skradinski buk (17 saltos y 46 m de desnivel) una de las mejores cascadas de Europa. Fodor's lo cubre con ficha de lugar y en su lista de sitios de Dalmacia del Norte. Se entra por Skradin, a unos 10 km de Šibenik.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/croatia/krka-national-park/attractions/krka-national-park/a/poi-sig/1273223/1318910" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-national-parks-croatia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/croatia/northern-dalmatia/krka-national-park/" },
+        { "guia": "Frommer's", "url": "https://frommers.com/destinations/sibenik/attractions/krka-national-park" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/northern-dalmatia/things-to-do/sights" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/croatia/central-dalmatia/places/krka-national-park" }
+      ]
+    },
+    {
+      "id": "hr-vis",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out"],
+      "justificacion": "Lonely Planet la incluye en su top 10 de Croacia por los paseos en barco a calas. Rough Guides la describe como la isla más remota y tradicional. Time Out abre con la playa de Komiža su guía de adónde ir en Croacia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-10-croatian-highlights" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/croatia/things-miss" },
+        { "guia": "Time Out", "url": "https://timeout.com/croatia/travel/where-to-go-in-croatia" }
+      ]
+    },
+    {
+      "id": "me-budva-sveti-stefan",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Time Out", "Lonely Planet", "Rick Steves"],
+      "justificacion": "Time Out abre su lista de mejores lugares de Montenegro con la Riviera de Budva. Lonely Planet incluye Sveti Stefan en sus 12 mejores lugares y recomienda el casco antiguo de Budva. Rick Steves la trata con reservas: costa muy construida y el islote de Sveti Stefan cerrado al público. Sveti Stefan, a 6 km, se fusiona aquí.",
+      "fuentes": [
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/travel/best-places-to-visit-montenegro" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-montenegro" },
+        { "guia": "Rick Steves", "url": "https://ricksteves.com/watch-read-listen/read/tms/intriguing-montenegro" }
+      ]
+    },
+    {
+      "id": "rs-belgrade",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out"],
+      "justificacion": "Lonely Planet la pone en el centro de su guía para primerizos (escena urbana, Museo Tesla). Rough Guides la abre en sus imprescindibles de Serbia (hedonismo urbano, Zemun). Time Out le dedica una guía completa (comida, splavovi y vida nocturna).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-serbia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/serbia/things-not-to-miss" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/serbia/belgrade" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/things-to-do/essential-belgrade" }
+      ]
+    },
+    {
+      "id": "al-berat",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet tiene página de destino y la presenta en su lista de cosas que hacer como la «ciudad de las mil ventanas»: casas otomanas blancas escalonadas hasta el castillo, que le valieron unirse a Gjirokastër en el Patrimonio Mundial en 2008. Rough Guides tiene ficha propia y destaca la ciudadela restaurada de Kalasa.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/albania/central-albania/berat" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-albania" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/albania/southern-albania/berat" }
+      ]
+    },
+    {
+      "id": "gr-atenas",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Time Out", "Rick Steves", "Fodor's", "Frommer's", "Michelin"],
+      "justificacion": "Lonely Planet la pone en el número 1 de sus 10 mejores lugares de Grecia (historia antigua). Rough Guides dice que la Acrópolis merece su sitio en todo itinerario. Time Out abre con ella su lista de mejores lugares del país. Rick Steves la pone como primera parada (2-3 días) de su itinerario. Fodor's abre con la Acrópolis sus 29 imprescindibles de Grecia y Frommer's la incluye en sus 13 experiencias favoritas de Atenas. ViaMichelin da «Worth the trip» (★★★) al Museo Arqueológico Nacional.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-places-to-visit/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/travel/best-places-to-visit-in-greece" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/slideshows/817641-13-favorite-athens-experiences/" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/athina-10682-a0d55bf5ebf1" }
+      ]
+    },
+    {
+      "id": "gr-delfos",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rough Guides", "Rick Steves", "Fodor's", "Time Out"],
+      "justificacion": "ViaMichelin le da «Worth the trip» (★★★) al santuario de Apolo en las laderas del Parnaso. Rough Guides lo pone primero en sus mejores lugares de Grecia y le dedica ficha en su guía de la Grecia central, como el lugar que los antiguos griegos consideraban el centro de la tierra. Rick Steves lo incluye en su itinerario de 7 días. Fodor's lo destaca en sus 29 imprescindibles del país y Time Out entre sus 21 mejores cosas que hacer en Grecia.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/delfoi-33054-f4105dffe9ef" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-places-to-visit/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/greece/the-central-mainland/delphi-and-sterea-elladha" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-things-to-do-in-greece" }
+      ]
+    },
+    {
+      "id": "gr-meteora",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rough Guides", "Lonely Planet", "Fodor's", "Time Out", "National Geographic"],
+      "justificacion": "Se fusiona con Kalambaka (3 km). ViaMichelin le da «Worth the trip» (★★★). Rough Guides lo incluye en sus imprescindibles de Grecia: seis monasterios ortodoxos sobre pilares de roca, Patrimonio Mundial, mejor de abril a junio y a primera hora. Lonely Planet lo incluye en sus mejores cosas que hacer en el país. Fodor's le dedica ficha de lugar (senderismo al atardecer). Time Out lo incluye en sus 21 mejores cosas que hacer en Grecia y National Geographic en sus 10 maravillas históricas de la Grecia continental.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/kalampaka-42200-e9443f12ab81" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/greece-things-not-to-miss" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/greece/the-central-mainland/the-meteora" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/epirus-and-thessaly/places/the-meteora" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-things-to-do-in-greece" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/greek-historic-wonders-to-see-mainland-greece" }
+      ]
+    },
+    {
+      "id": "gr-mistras",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rough Guides", "Frommer's", "Fodor's"],
+      "justificacion": "ViaMichelin le da «Worth the trip» (★★★) a la ciudad bizantina en terrazas bajo la ciudadela. Rough Guides la incluye en sus imprescindibles de Grecia como una ciudad fantasma bizantina junto a Esparta, una cápsula del tiempo de la época bizantina. Frommer's la destaca entre lo mejor de la Grecia bizantina y Fodor's la resalta en su guía del Peloponeso.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/mystra-_-ac80cdc5b437" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/greece-things-not-to-miss" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-of-byzantine--medieval-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/the-peloponnese" }
+      ]
+    },
+    {
+      "id": "gr-monemvasia",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Fodor's", "Frommer's", "Rough Guides", "National Geographic"],
+      "justificacion": "Rick Steves lo incluye en su itinerario de 12 días y en su episodio del Peloponeso. Fodor's lo pone en sus 29 imprescindibles de Grecia como pueblo-fortaleza sin coches. Frommer's lo destaca entre lo mejor de la Grecia bizantina y medieval. Rough Guides lo incluye en sus lugares más bonitos de Grecia y National Geographic en sus maravillas históricas de la Grecia continental.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/video/tv-show/greeces-peloponnese" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-of-byzantine--medieval-greece" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/most-beautiful-places-to-visit-in-greece" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/greek-historic-wonders-to-see-mainland-greece" }
+      ]
+    },
+    {
+      "id": "gr-hidra",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Fodor's", "Frommer's", "Rough Guides", "Time Out"],
+      "justificacion": "Rick Steves la pone como segunda parada de su itinerario de 5 días. Fodor's la incluye en sus 29 imprescindibles de Grecia por su pueblo sin coches. Rough Guides la incluye en sus 15 mejores islas y Time Out en sus 10 mejores islas griegas. Frommer's la nombra entre sus mejores islas.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-islands" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-monte-olimpo",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Fodor's", "Lonely Planet"],
+      "justificacion": "Fodor's incluye sus senderos en sus 29 imprescindibles de Grecia, con Litójoro como base y su playa para recuperarse. Lonely Planet lo destaca en sus mejores caminatas de Grecia (ascenso de 2-3 días con refugios) y en sus parques nacionales (el primero del país, de 1938).",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-hikes-in-greece" }
+      ]
+    },
+    {
+      "id": "gr-pelion",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Fodor's"],
+      "justificacion": "Rough Guides lo destaca en su guía de la Grecia central: bosques, fuentes, los pueblos de Tsagarada, Makrinitsa y Vizitsa y el tren de vía estrecha. Fodor's incluye la playa de Damouchari, en el Pelión, en sus 29 imprescindibles de Grecia.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/the-central-mainland/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/greece/the-central-mainland/the-pelion-peninsula/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" }
+      ]
+    },
+    {
+      "id": "gr-santorini",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Fodor's", "Frommer's", "Rough Guides", "Time Out"],
+      "justificacion": "Rick Steves la llama la isla griega geológicamente más interesante. Fodor's incluye sus atardeceres en sus 29 imprescindibles de Grecia. Frommer's dice que es sin duda una de las islas más espectaculares del mundo. Rough Guides destaca sus atardeceres en la caldera entre sus lugares más bonitos de Grecia y Time Out la pone en sus 10 mejores islas.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-islands" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/most-beautiful-places-to-visit-in-greece" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-mykonos-delos",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Fodor's", "Time Out", "Rough Guides", "Frommer's"],
+      "justificacion": "Delos (a 10 km) se fusiona con Mykonos. Lonely Planet la elige la mejor para vida nocturna en sus 10 mejores lugares de Grecia. Rick Steves la cuenta entre las dos islas más famosas de las Cícladas y recomienda la excursión a Delos. Fodor's incluye Delos en sus 29 imprescindibles. Time Out la abre en sus 10 mejores islas, Rough Guides la incluye en sus lugares más bonitos y Frommer's elige su playa de Agios Sostis entre sus escapadas costeras.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/most-beautiful-places-to-visit-in-greece" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/coastal-area/" }
+      ]
+    },
+    {
+      "id": "gr-tinos",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Frommer's", "Fodor's"],
+      "justificacion": "Frommer's la nombra entre sus mejores islas griegas. Fodor's incluye la iglesia de la Evangelistria de Tinos en sus 29 imprescindibles de Grecia.",
+      "fuentes": [
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/the-best-islands" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" }
+      ]
+    },
+    {
+      "id": "gr-heraklion-knossos",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Fodor's", "Michelin", "Rick Steves", "Lonely Planet", "Rough Guides"],
+      "justificacion": "Cnosos (5 km) se fusiona con Heraclión. Fodor's incluye el palacio minoico de Cnosos en sus 29 imprescindibles de Grecia como un paseo por la ciudad más antigua de Europa. ViaMichelin da «Worth the trip» (★★★) al Museo Arqueológico de Heraclión, con los frescos, el ritón en forma de cabeza de toro y las diosas de las serpientes de Cnosos. Rick Steves destaca las ruinas minoicas de Creta en su guía de islas. Lonely Planet elige Creta como lo mejor para arqueología en sus 10 mejores lugares y Rough Guides pone Creta en el número 1 de sus mejores islas.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/irakleio-71202-54efe049f58f" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" }
+      ]
+    },
+    {
+      "id": "gr-rodas",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Time Out", "Rough Guides"],
+      "justificacion": "Lonely Planet la elige como lo mejor para historia medieval en sus 10 mejores lugares de Grecia. Fodor's incluye su ciudad vieja en sus 29 imprescindibles. Time Out y Rough Guides la incluyen en sus listas de mejores islas griegas.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" }
+      ]
+    },
+    {
+      "id": "gr-zante-navagio",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Fodor's", "Time Out"],
+      "justificacion": "Rough Guides destaca la playa de Navagio en sus lugares más bonitos de Grecia y elige Zante para familias en sus mejores islas. Fodor's incluye Navagio, a la que se llega en barco, en sus 29 imprescindibles. Time Out la incluye en sus 10 mejores islas griegas.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://roughguides.com/articles/most-beautiful-places-to-visit-in-greece" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/greece/things-to-do/best-greek-islands" }
+      ]
+    },
+    {
+      "id": "gr-olimpia",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rick Steves", "Fodor's", "Rough Guides"],
+      "justificacion": "ViaMichelin da «Worth the trip» (★★★) al santuario como cuna del olimpismo, el único santuario antiguo que ha mantenido vivo su espíritu fundador tras 2700 años; el estadio y el templo de Zeus tienen ★★. Rick Steves lo incluye en su itinerario de 12 días. Fodor's lo llama una visita obligada del Peloponeso (santuario de Zeus y museo, al menos tres horas). Rough Guides lo destaca como el santuario que acogió los Juegos durante un milenio.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/olympia-301_10-564bf3bbb20a" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/the-peloponnese/places" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/the-peloponnese/" }
+      ]
+    },
+    {
+      "id": "gr-vergina",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Fodor's", "Frommer's", "Lonely Planet"],
+      "justificacion": "ViaMichelin da «Worth the trip» (★★★) a la antigua ciudad de Egas, sobre la llanura del Haliacmón, y «Well worth the diversion» (★★) a su necrópolis de túmulos con las tumbas reales. Fodor's las pone como su mejor sitio en Vergina y dice que las tumbas por sí solas justifican el viaje (Egas, primera capital macedonia, tumba de Filipo II). Frommer's la llama el más importante de los sitios reales macedonios (al menos tres horas). Lonely Planet tiene ficha del museo de las tumbas reales, con la tumba de Filipo II hallada intacta. A 65 km de Salónica.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/vergina-_-24375f69731d" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/vergina-_-f9c035c9ef8c" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/thessaloniki-and-central-macedonia/places/vergina/things-to-do/sights" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/thessaloniki-and-central-macedonia/places/vergina" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/macedonia/regions-in-brief/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/greece/attractions/vergina-royal-tombs-museum/a/poi-sig/1387640/359417" }
+      ]
+    },
+    {
+      "id": "gr-lindos",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Lonely Planet", "Fodor's"],
+      "justificacion": "ViaMichelin da «Worth the trip» (★★★) a la acrópolis de Lindos, construida entre los siglos VII y VI a. C. y lugar de culto desde época micénica, con el santuario de Atenea Lindia en la terraza más alta. Lonely Planet la marca como Top Choice: se sube por un sendero empinado a un promontorio de 116 m, sin sombra. Fodor's destaca la acrópolis entre los atractivos de Rodas y el Dodecaneso. A 47 km de la ciudad de Rodas.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/lindos-_-bc8d591e0da1" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/acropolis-of-lindos/1277240" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/greece/lindos/attractions" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/rhodes-and-the-dodecanese/things-to-do/sights/lindos" },
+        { "guia": "Fodor's", "url": "https://fodors.com/world/europe/greece/rhodes-and-the-dodecanese/things-to-do" }
+      ]
+    },
+    {
+      "id": "gr-monte-athos",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Lonely Planet", "Rough Guides", "Frommer's"],
+      "justificacion": "ViaMichelin da «Worth the trip» (★★★) al Monte Athos como sitio natural: una montaña de 2030 m con una veintena de monasterios aferrados a sus laderas, el monacato ortodoxo en su forma más pura. Lonely Planet lo destaca en sus mejores cosas que hacer del norte de Grecia como comunidad monástica autónoma, segundo lugar santo de la ortodoxia. Rough Guides le dedica una sección propia, «la república de los monjes», con su etiqueta de visita para peregrinos. Frommer's tiene guía de destino. Solo pueden entrar hombres con permiso (diamonitirion); las mujeres solo pueden verlo en barco desde Ouranoupoli. Punto en Karyes.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/ouranopoli-630_75-3d069c0cb9c9" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-northern-greece" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/greece/the-northern-mainland/halkidhiki/mount-athos-the-monks-republic" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/greece/the-northern-mainland/mount-athos-the-monks-republic" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/mount-athos/" }
+      ]
+    },
+    {
+      "id": "gr-festos",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Lonely Planet"],
+      "justificacion": "ViaMichelin da «Worth the trip» (★★★) al palacio minoico de Festos. Lonely Planet lo marca como Top Choice: la segunda ciudad-palacio minoica más importante después de Cnosos, con vistas a la llanura de Mesara y al monte Psiloritis, y con el patio de peristilo como el más elegante del ala norte. A 63 km de Heraclión, con autobuses KTEL desde Heraclión y Matala.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/matala-70200-bc672456cd36" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/phaestos/452825" }
+      ]
+    },
+    {
+      "id": "gr-spinalonga-elounda",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Frommer's"],
+      "justificacion": "Lonely Planet marca la isla de Spinalonga como la gran visita de Elounda: fortaleza veneciana de 1579 que protegía las bahías de Elounda y Mirabello, convertida después en leprosería, con un interés disparado por la novela de Victoria Hislop. Frommer's incluye Spinalonga en lo mejor de Grecia con niños y la meseta de Lasithi (molinos, huertos) en sus experiencias favoritas del país.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/greece/crete/elounda/attractions/spinalonga-island/a/poi-sig/1387917/359426" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/greece/crete/elounda/attractions" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/slideshows/833181-best-of-greece-with-kids/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/greece/introduction/frommers-favorite-experiences" }
+      ]
+    },
+    {
+      "id": "gr-samaria",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet", "Rick Steves", "Fodor's", "National Geographic"],
+      "justificacion": "Rough Guides la pone en el número 5 de sus 17 mejores cosas que hacer en Creta, una de las caminatas más conocidas de la isla, con guías locales para quien no tenga equipo y tabernas familiares al final. Lonely Planet la llama una de las experiencias imprescindibles de Creta en su ficha y en su guía para recorrerla (16 km), y la cita como la ruta más famosa de la isla en sus mejores caminatas de Creta. Rick Steves le dedica un artículo propio: salida temprano desde Chania, las Portes (Puertas de Hierro) como el punto más estrecho y regreso en barco desde Agia Roumeli a Chora Sfakion; abierta de mayo a octubre. Fodor's la incluye en sus 12 mejores cosas que hacer en Creta. National Geographic la recorre en su artículo de senderismo por Creta.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/things-to-do-crete/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/samaria-gorge/1026663" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/planning-hike-samaria-gorge-crete-greece" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-hikes-in-crete" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/samaria-gorge" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/greek-island-hopping-basics" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/crete/experiences/news/photos/best-things-to-do-in-crete-greece" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/hiking-crete-monasteries-mountains" }
+      ]
+    },
+    {
+      "id": "gr-sounion",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Frommer's", "Time Out"],
+      "justificacion": "Lonely Planet marca el templo de Poseidón como Top Choice entre lo imprescindible de Grecia y de los alrededores de Atenas: un espolón rocoso que cae 65 m al mar, a 70 km al sur de la capital. Frommer's tiene ficha propia: quedan 15 de las 34 columnas originales, y es costumbre buscar la columna donde Lord Byron grabó su nombre. Time Out tiene ficha propia en su guía de Atenas.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/greece/attractions/temple-of-poseidon/a/poi-sig/1289777/359417" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/greece/around-athens/attractions/temple-of-poseidon/a/poi-sig/1289777/1324715" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/athens/attractions/temple-of-poseidon" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/athens/attractions/temple-of-poseidon" }
+      ]
+    },
+    {
+      "id": "gr-epidauro",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rick Steves", "Lonely Planet"],
+      "justificacion": "ViaMichelin da «Worth the trip» (★★★) al sitio y a su teatro de 12.000 plazas. Rick Steves lo incluye en su itinerario de 10 días como excursión desde Nauplia. Lonely Planet lo recomienda como excursión desde Nauplia. A 25 km de Nauplia.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/epidavros-_-c16f650fff4a" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/asklipieio-210_52-2838bf9059da" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/europe/greece/itinerary" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-nafplio-greece" }
+      ]
+    },
+    {
+      "id": "gr-patmos",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Rough Guides", "Fodor's"],
+      "justificacion": "ViaMichelin le da «Worth the trip» (★★★) por la cueva del Apocalipsis y el monasterio de San Juan. Rough Guides la elige como la isla de interés espiritual en sus 15 mejores islas. Fodor's le dedica ficha de lugar.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/patmos-85500-69b01e63c2dd" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/greece/best-islands/" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/rhodes-and-the-dodecanese/places/patmos" }
+      ]
+    },
+    {
+      "id": "gr-halkidiki",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet le dedica un artículo de cosas que hacer y un itinerario de 4 días: playas de Kassandra y Sithonia y la cueva de Petralona.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-halkidiki-greece" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/halkidiki-four-day-itinerary" }
+      ]
+    },
+    {
+      "id": "gr-hosios-loukas",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Lonely Planet", "Fodor's"],
+      "justificacion": "ViaMichelin da «Worth the trip» (★★★) al monasterio, levantado al borde de un circo de montañas, y «Well worth the diversion» (★★) a su katholikon por sus extraordinarios mosaicos sobre fondo de oro. Lonely Planet lo marca como Top Choice. Fodor's le dedica ficha de lugar. Patrimonio Mundial, en un valle apartado entre Distomo y Kyriaki, a 23 km de Arahova.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/poi/distomo-32005-22f7073ff5c4" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/poi/stiri-_-8bf282e31a3e" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/moni-osios-loukas/506504" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/greece/attica-and-delphi/places/osios-loukas" }
+      ]
+    },
+    {
+      "id": "bg-bachkovo",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Bradt", "Rough Guides", "Time Out", "Frommer's"],
+      "justificacion": "Bradt lo llama el segundo monasterio más importante del país en su selección de los mejores monasterios de Bulgaria. Rough Guides, Time Out y Frommer's lo recomiendan como excursión de un día desde Plovdiv, a 28 km.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/finest-monasteries-bulgaria/" },
+        { "guia": "Rough Guides", "url": "https://roughguides.com/destinations/europe/bulgaria/southern-bulgaria" },
+        { "guia": "Time Out", "url": "https://www.timeout.com/europe/travel/plovdiv-city-guide" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/plovdiv-and-the-valley-of-the-kings/" }
+      ]
+    },
+    {
+      "id": "bg-sveshtari",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Lonely Planet", "Frommer's"],
+      "justificacion": "ViaMichelin da «Worth the trip» (★★★) a la necrópolis tracia de Sveshtari, Patrimonio Mundial, con las tumbas de los túmulos 12 y 13 y una tumba real de entrada coronada por un friso esculpido. Lonely Planet marca la tumba tracia como Top Choice. Frommer's tiene ficha propia de la tumba de Ginina Mogila en su guía de Ruse.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/svestari-_-83c2e2a2e81c" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.es/mapas-planos/lugares-turisticos/poi/sveshtari-_-83c2e2a2e81c" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://nl.viamichelin.be/web/Toeristische-Bezienswaardigheid/Svestari-_-Necropoli_tracia_di_Svestari-83c2e2a2e81c" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/thracian-tomb-of-sveshtari/1542389" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/ruse/attractions/sveshtary-tomb-ginina-mogila/" }
+      ]
+    },
+    {
+      "id": "bg-madara",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Michelin", "Lonely Planet"],
+      "justificacion": "ViaMichelin da «Well worth the diversion» (★★) al Jinete de Madara, un relieve de un jinete con un león y un perro tallado en el acantilado a 23 m sobre el camino. Lonely Planet le dedica ficha propia.",
+      "fuentes": [
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/madara-9750-39c7aad7451d" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pt/mapas-plantas/sitios-turisticos/poi/madara-9750-39c7aad7451d" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/pois/1013693" }
+      ]
+    },
+    {
+      "id": "ro-horezu",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Rough Guides lo nombra en su guía de Valaquia como ejemplo de la serie de buenos monasterios que se suceden por el piedemonte del oeste de la región.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/romania/wallachia/" }
+      ]
+    },
+    {
+      "id": "ro-castillo-corvino",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Michelin", "Rough Guides"],
+      "justificacion": "Lonely Planet lo llama la fortaleza más espeluznante de Rumania en sus 15 mejores cosas que hacer en Transilvania. ViaMichelin le da «Well worth the diversion» (★★): Iancu de Hunedoara amplió y reconstruyó entre 1440 y 1456 la fortaleza de su padre, y Matías Corvino la convirtió en una residencia ya renacentista. Rough Guides le dedica ficha propia en su guía de Transilvania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-transylvania" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/hunedoara-_-ac92221135a3" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/romania/transylvania/corvin-castle" }
+      ]
+    },
+    {
+      "id": "ro-sinaia-peles",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Frommer's", "Lonely Planet", "Michelin"],
+      "justificacion": "Rough Guides incluye Peleș en sus 29 imprescindibles de Rumania como el palacio más opulento del país. Frommer's lo llama uno de los mejores castillos de Europa en su página de Sinaia. Lonely Planet lo incluye en sus 15 mejores cosas que hacer en Transilvania. ViaMichelin le da «Well worth the diversion» (★★); está abierto al público desde 1953.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/sinaia/things-to-do/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-transylvania" },
+        { "guia": "Michelin (ViaMichelin)", "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/poiana_tapului-106100-611edc250ecb" }
+      ]
+    },
+    {
+      "id": "ro-timisoara",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Frommer's", "Lonely Planet"],
+      "justificacion": "Rough Guides la incluye en sus 29 imprescindibles de Rumania y la trata en su guía del Banato. Frommer's le dedica guía de destino y página de qué hacer, y la considera la ciudad más cosmopolita de Rumania. Lonely Planet le dedica, junto con Oradea, un artículo sobre el oeste del país: se recorre a pie entre plazas, parques y cafés junto al Bega, con la catedral católica barroca de la plaza de la Unión y la cervecería Timișoreana, de 1718, la más antigua del país.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/romania-things-not-to-miss/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/romania/the-banat-and-crisana/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/timisoara/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/timisoara/things-to-do/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/news/timisoara-and-oradea-exploring-western-romania" }
+      ]
+    },
+    {
+      "id": "cy-kyrenia",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet", "Bradt"],
+      "justificacion": "Rough Guides la llama la ciudad más bonita de Chipre en sus mejores cosas que hacer en la isla, destaca San Hilarión y Bellapais y le dedica ficha propia en su guía del norte. Lonely Planet incluye su puerto en sus 15 mejores cosas que hacer en Chipre y le dedica página de destino (abadía gótica de Bellapais y castillo veneciano del siglo XVI). Bradt destaca el castillo de Kyrenia, Bellapais y San Hilarión en su guía del norte de Chipre. La abadía de Bellapais (5 km) y el castillo de San Hilarión (8 km) se fusionan. Fuera del control de la República de Chipre; se entra por los pasos de la Línea Verde.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/best-things-to-do-in-cyprus/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/cyprus/north-cyprus/girne-kyrenia" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-cyprus" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/cyprus/north-cyprus/kyrenia-girne-and-the-northcoast" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/north-cyprus/" }
+      ]
+    }
+  ],
   "nuevos": [],
-  "fuentes_quitar": [],
+  "fuentes_quitar": [
+    { "id": "hr-split", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/croatia/_/county_of_split_dalmatia/split-21000", "motivo": "Listado de sitios sin nivel de estrellas visible; no es una recomendación y no sostiene el puntaje (el 5 se sostiene con LP, Rick Steves, Rough Guides y Fodor's)." },
+    { "id": "ba-kravice", "url": "https://media.lonelyplanet.com/shop/pdfs/europe-2-bosnia-hercegovina-preview.pdf", "motivo": "PDF de muestra de un libro; se sustituye por la ficha Top Choice de LP." },
+    { "id": "ba-jajce", "url": "https://media.lonelyplanet.com/shop/pdfs/europe-2-bosnia-hercegovina-preview.pdf", "motivo": "PDF de muestra; se sustituye por las fichas de LP de la cascada y la fortaleza." },
+    { "id": "ba-trebinje", "url": "https://media.lonelyplanet.com/shop/pdfs/europe-2-bosnia-hercegovina-preview.pdf", "motivo": "PDF de muestra; LP no tiene ficha pública de Trebinje fuera de nonprod. El segundo apoyo pasa a ser la ficha de ViaMichelin." },
+    { "id": "ba-una-bihac", "url": "https://www.lonelyplanet.com/bosnia-and-hercegovina/attractions?page=2", "motivo": "Página de listado paginada; se sustituye por las fichas de LP del parque y de Štrbački buk." },
+    { "id": "gr-atenas", "url": "https://www.viamichelin.co.uk/maps/greece/attica", "motivo": "Mapa regional; se sustituye por la ficha del Museo Arqueológico Nacional ('Worth the trip')." },
+    { "id": "gr-atenas", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita fodors.com/news/photos/22-ultimate-things-to-do-in-greece." },
+    { "id": "gr-delfos", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "gr-delfos", "url": "https://roughguides.com/destinations/europe/greece/things-not-to-miss", "motivo": "Ruta que no existe; se citan la página de mejores lugares de Rough Guides y su ficha de Delfos." },
+    { "id": "gr-meteora", "url": "https://roughguides.com/destinations/europe/greece/things-not-to-miss", "motivo": "Ruta que no existe; se cita roughguides.com/articles/greece-things-not-to-miss." },
+    { "id": "gr-mistras", "url": "https://roughguides.com/destinations/europe/greece/things-not-to-miss", "motivo": "Ruta que no existe; se cita roughguides.com/articles/greece-things-not-to-miss." },
+    { "id": "gr-samaria", "url": "https://roughguides.com/destinations/europe/greece/things-not-to-miss", "motivo": "Ruta que no existe y Samaria no aparece en la lista nacional; se cita la lista de Creta de Rough Guides (n.º 5)." },
+    { "id": "gr-monemvasia", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "gr-hidra", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "gr-monte-olimpo", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "gr-pelion", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "gr-santorini", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "gr-santorini", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/greece", "motivo": "Listado del país, no ficha de Santorini; no salió la ficha propia. El 5 se sostiene con cinco guías." },
+    { "id": "gr-mykonos-delos", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "gr-tinos", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "gr-heraklion-knossos", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "gr-heraklion-knossos", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/greece", "motivo": "Listado del país; se sustituye por la ficha del Museo Arqueológico de Heraclión." },
+    { "id": "gr-festos", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/greece", "motivo": "Listado del país; se sustituye por la ficha de Festos ('Worth the trip')." },
+    { "id": "gr-rodas", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "gr-rodas", "url": "https://www.viamichelin.co.uk/maps/tourist-attractions/greece", "motivo": "Listado del país, no ficha de Rodas; no salió la ficha propia. El 5 se sostiene con LP, Fodor's, Time Out y Rough Guides." },
+    { "id": "gr-zante-navagio", "url": "https://www.fodors.com/world/europe/greece/experiences/news/photos/22-ultimate-things-to-do-in-greece", "motivo": "Ruta que no existe; se cita la ruta /news/photos/." },
+    { "id": "cy-kyrenia", "url": "https://www.frommers.com/trip-ideas/beach-water-sports/talking-turkey-about-the-beaches-of-northern-cyprus/", "motivo": "Artículo de playas del norte, no recomienda Kyrenia; no hay página de Frommer's de Kyrenia. El puntaje baja a 4." }
+  ],
   "correcciones_base": []
 }
