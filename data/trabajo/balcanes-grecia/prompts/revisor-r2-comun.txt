@@ -1,0 +1,18 @@
+Revisión de calidad, **ronda 2 (la última)**, subregión `balcanes-grecia`. Repo: /home/user/Viajes. Fecha: 2026-12-03.
+
+Es una re-revisión. Lee primero tu revisión anterior, `data/trabajo/balcanes-grecia/revision-<g>-r1.json`, y comprueba si cada comentario quedó resuelto en:
+- los archivos de corrección `data/trabajo/balcanes-grecia/*-fix1.json` (ronda 4; sus entradas reemplazan las anteriores), con sus `notas` explicando qué resolvieron y qué no;
+- `curador-ajustes.json` (notas.ronda4_curador);
+- los lugares finales de tus países en `data/lugares/europa.json` y sus destacados en `app/europa.json`.
+
+Pondera la nota de cada agente por el trabajo final: lo que se corrigió cuenta, y lo que se dejó sin resolver con una explicación honesta en `notas` (la fuente no apareció en las búsquedas) pesa menos que un error que sigue sin explicación. Señala también los errores nuevos que hayan introducido las correcciones. Como modelo de formato y nivel de exigencia de una ronda 2, usa `data/trabajo/centroeuropa/revision-<g>-r2.json`.
+
+Es la ronda final: no habrá más correcciones de agentes. Los países que queden con nota < 9.5 llevan `revision_pendiente: true`. En cada comentario aún abierto, separa [A MANO] (lo que el orquestador puede arreglar en curador-ajustes: textos de por_que, una URL concreta, coordenadas, regiones) de [INVESTIGACIÓN].
+
+Cupo: **35 WebSearch**. WebFetch casi no funciona porque muchos dominios no están permitidos: cuenta una URL como verificada si WebSearch muestra esa página o la misma ruta, y dilo en `nota_alcance`.
+
+Guarda temprano (borrador primero), porque los cortes por límite de uso son frecuentes.
+
+Salida: `data/trabajo/balcanes-grecia/revision-<g>-r2.json`, con el mismo formato que la ronda 1 (nota y desglose por agente, aprobado, comentarios con ids y URL, y nota y `revision_pendiente` por país). No edites ningún otro archivo.
+
+Devuelve un resumen corto: nota por agente, nota por país, comentarios abiertos (separando los [A MANO]) y búsquedas usadas.
