@@ -1,0 +1,646 @@
+{
+  "agente": "guias-expertas",
+  "subregion": "este-caucaso-turquia",
+  "grupo": "b",
+  "ronda": 1,
+  "estado": "en curso",
+  "notas": "Grupo b: GE, AM y AZ listos; TR en curso. Búsquedas: GE 19, AM 15, AZ 15. WebFetch bloqueado (www.lonelyplanet.com no resuelve); todas las URL salieron en resultados de WebSearch. GE: no hay páginas de Rick Steves, DK Eyewitness, Fodor's, Frommer's, Michelin ni Condé Nast; Time Out solo cubre Tbilisi; las páginas de National Geographic sobre Georgia son casi todas contenido pagado por el turismo georgiano y no cuentan, salvo la guía editorial de 2014 (insiders-guide-to-georgia). Kazbegi queda en 3 porque no apareció Rough Guides ni NatGeo editorial pese a buscarlos. AM: guías usadas Lonely Planet, Rough Guides, Bradt (la única guía monográfica, 5.ª ed. 2018) y National Geographic (artículo editorial de los 5 monasterios más bellos); no hay Rick Steves, DK, Fodor's, Frommer's, Michelin ni Time Out; Condé Nast incluyó Armenia en sus 20 mejores lugares de 2020 pero no apareció página propia en cntraveler.com. No se pudo confirmar qué monasterios lista el artículo de Bradt «Armenia's unmissable monasteries», así que se cita solo como apoyo. Varios lugares de Syunik (Tatev, Jermuk) están cerca de la frontera con Azerbaiyán: lo valora logística. AZ: cobertura de guías muy pobre. Solo Lonely Planet (12 mejores lugares, itinerario de 7 días, imperdibles) y National Geographic (guía editorial de Bakú). No hay Bradt (la guía monográfica es de Trailblazer/Mark Elliott, fuera de la lista), Rough Guides, Fodor's, Frommer's, Time Out, Michelin ni Rick Steves. Las páginas de NatGeo sobre Sheki, Khinalig y Lahij son contenido pagado por el turismo de Azerbaiyán y no cuentan; el reportaje «72 hours in Sheki» de NatGeo Traveller UK solo aparece en revendedores (Magzter, Everand) y no se cita; el reportaje de Condé Nast Traveller sobre Bakú solo aparece como PDF en azerbaijan.travel y no se cita. Por eso AZ queda con 9 candidatos y puntajes bajos; faltan Gabala, Shamakhi, Göygöl y Zaqatala, que no aparecieron en ninguna guía de la lista y pueden agregarlos los especialistas.",
+  "candidatos": [
+    {
+      "id": "ge-tbilisi",
+      "nombre": "Tiflis (Tbilisi)",
+      "pais_iso": "GE",
+      "region": "Tiflis",
+      "lat": 41.6941,
+      "lng": 44.8015,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Bradt", "Time Out", "National Geographic"],
+      "justificacion": "Top pick en todas las guías que cubren Georgia. Lonely Planet la pone primera en su lista de mejores lugares del país (casco antiguo de balcones de madera, vino y vida nocturna) y le dedica sus 10 mejores experiencias. Rough Guides la presenta como punto de partida de cualquier viaje, con el Museo Nacional. Bradt la cubre como capital y base de su itinerario. Time Out le dedica una guía propia y coronó Sololaki entre los barrios más cool del mundo. National Geographic Traveler publicó una guía editorial de la ciudad y el país.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-georgia-europe" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/georgia/tbilisi/top-things-to-do" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/6-best-things-to-do-in-georgia/" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=20051" },
+        { "guia": "Time Out", "url": "https://timeout.com/europe/travel/best-things-to-do-in-tbilisi" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/insiders-guide-to-georgia" }
+      ]
+    },
+    {
+      "id": "ge-mestia",
+      "nombre": "Mestia y Alta Svanetia",
+      "pais_iso": "GE",
+      "region": "Samegrelo-Zemo Svaneti",
+      "lat": 43.0450,
+      "lng": 42.7286,
+      "tipo": "region",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Bradt"],
+      "justificacion": "Destacado en 3 guías. Lonely Planet elige Svanetia como el mejor lugar del país para paisaje de montaña y la recomienda para trekking entre torres defensivas. Rough Guides la incluye en sus mejores cosas que hacer en Georgia y le dedica un artículo («el corazón oculto del Cáucaso»). Bradt describe Mestia como el asentamiento más popular de Svanetia, con callejas empedradas y torres medievales.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-georgia-europe" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/trekking-in-georgia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/svaneti-georgia/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/6-best-things-to-do-in-georgia/" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=7027" }
+      ]
+    },
+    {
+      "id": "ge-ushguli",
+      "nombre": "Ushguli",
+      "pais_iso": "GE",
+      "region": "Samegrelo-Zemo Svaneti",
+      "lat": 42.9167,
+      "lng": 43.0158,
+      "tipo": "pueblo",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Bradt"],
+      "justificacion": "Destacado en 3 guías como la joya de Svanetia (a 45 km de Mestia, por eso va aparte). Lonely Planet lo nombra como lo más destacado de Svanetia y dice que la región gana a las demás por «la magia de las koshkebi de Ushguli». Rough Guides lo cubre en su artículo sobre Svanetia. Bradt aconseja no caminar lejos de Mestia o Ushguli sin guía local.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/trekking-in-georgia" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-georgia-europe" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/svaneti-georgia/" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=7027" }
+      ]
+    },
+    {
+      "id": "ge-kazbegi",
+      "nombre": "Stepantsminda (Kazbegi) y Gergeti",
+      "pais_iso": "GE",
+      "region": "Mtskheta-Mtianeti",
+      "lat": 42.6574,
+      "lng": 44.6433,
+      "tipo": "montana",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet lo elige como el mejor acceso fácil al Alto Cáucaso (iglesia de Tsminda Sameba de Gergeti bajo el Kazbek) y lo recomienda como base de senderismo y bicicleta de montaña. Bradt presenta el Alto Cáucaso como destino soñado para senderistas y escaladores. No aparecieron fichas de Rough Guides ni de National Geographic editorial sobre Kazbegi; se buscaron.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-georgia-europe" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/georgia/the-mountains/kazbegi/activities" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/asia/georgia/" }
+      ]
+    },
+    {
+      "id": "ge-mtskheta",
+      "nombre": "Mtskheta",
+      "pais_iso": "GE",
+      "region": "Mtskheta-Mtianeti",
+      "lat": 41.8452,
+      "lng": 44.7188,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet la elige como el mejor lugar para una experiencia espiritual (catedral de Svetitskhoveli y monasterio de Jvari, patrimonio UNESCO) y dice que bastan un par de horas. Bradt la pone como primera parada al salir de Tiflis hacia el oeste en sus itinerarios. Está a 20 km de Tiflis, así que va aparte.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-georgia-europe" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=20051" }
+      ]
+    },
+    {
+      "id": "ge-kakheti",
+      "nombre": "Kakheti: Telavi y el valle del Alazani",
+      "pais_iso": "GE",
+      "region": "Kakheti",
+      "lat": 41.9198,
+      "lng": 45.4731,
+      "tipo": "region",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Bradt"],
+      "justificacion": "Destacado en 3 guías como la región del vino. Rough Guides pone catar vino en las bodegas de Kakheti entre lo esencial del país. Bradt la propone como escapada de 2 a 4 días y destaca su región vinícola en la sinopsis de su guía. Lonely Planet le dedica su lista de imperdibles y una ficha de Tsinandali (finca y museo del vino).",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/6-best-things-to-do-in-georgia/" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=20051" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/georgia/kakheti/attractions" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/georgia/tsinandali" }
+      ]
+    },
+    {
+      "id": "ge-sighnaghi",
+      "nombre": "Sighnaghi",
+      "pais_iso": "GE",
+      "region": "Kakheti",
+      "lat": 41.6196,
+      "lng": 45.9216,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet lo elige como el mejor lugar para disfrutar del vino georgiano: pueblo amurallado en una colina sobre el valle del Alazani. Bradt lo cubre dentro de su escapada a Kakheti. Está a 55 km de Telavi, así que va aparte.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-georgia-europe" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=20051" }
+      ]
+    },
+    {
+      "id": "ge-davit-gareja",
+      "nombre": "Monasterio de David Gareja",
+      "pais_iso": "GE",
+      "region": "Kakheti",
+      "lat": 41.4472,
+      "lng": 45.3767,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Bradt", "Lonely Planet"],
+      "justificacion": "Bradt lo describe como un espectacular conjunto de monasterios rupestres en el semidesierto de Kakheti, en excursión de un día desde Tiflis. Lonely Planet lo cubre en sus imperdibles de Kakheti (iglesia rupestre de Peristsvaleba con la tumba del santo). Está junto a la frontera con Azerbaiyán.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/asia/georgia/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/georgia/kakheti/attractions" }
+      ]
+    },
+    {
+      "id": "ge-vardzia",
+      "nombre": "Vardzia",
+      "pais_iso": "GE",
+      "region": "Samtskhe-Javakheti",
+      "lat": 41.3811,
+      "lng": 43.2847,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet la incluye en su lista de mejores lugares del país y le dedica ficha de imperdible (ciudad-monasterio rupestre del siglo XII). Bradt la nombra como el famoso monasterio rupestre en la sinopsis de su guía y la incluye en su ruta al sur por Borjomi.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/georgia/attractions/vardzia/a/poi-sig/1135091/359313" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-georgia-europe" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=20051" }
+      ]
+    },
+    {
+      "id": "ge-borjomi",
+      "nombre": "Borjomi y el Parque Nacional Borjomi-Kharagauli",
+      "pais_iso": "GE",
+      "region": "Samtskhe-Javakheti",
+      "lat": 41.8394,
+      "lng": 43.3794,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet incluye el balneario de Borjomi en su lista de mejores lugares de Georgia. Bradt destaca el parque nacional Borjomi-Kharagauli en la sinopsis de su guía y lo pone en su itinerario hacia Vardzia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-georgia-europe" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=20051" }
+      ]
+    },
+    {
+      "id": "ge-akhaltsikhe",
+      "nombre": "Akhaltsikhe y la fortaleza de Rabati",
+      "pais_iso": "GE",
+      "region": "Samtskhe-Javakheti",
+      "lat": 41.6390,
+      "lng": 42.9826,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet lista la fortaleza de Rabati entre los imperdibles de Georgia; es la parada clásica entre Borjomi y Vardzia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/georgia" }
+      ]
+    },
+    {
+      "id": "ge-kutaisi",
+      "nombre": "Kutaisi y el monasterio de Gelati",
+      "pais_iso": "GE",
+      "region": "Imereti",
+      "lat": 42.2679,
+      "lng": 42.6946,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet la elige como la mejor base para explorar la naturaleza del oeste y lista el monasterio de Gelati (UNESCO, 8 km) entre sus imperdibles. Rough Guides la incluye en sus mejores cosas que hacer en Georgia: «una ciudad en transformación», con el Bazar Verde y la fuente de la Cólquide.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-georgia-europe" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/6-best-things-to-do-in-georgia/" }
+      ]
+    },
+    {
+      "id": "ge-prometheus",
+      "nombre": "Cueva de Prometeo",
+      "pais_iso": "GE",
+      "region": "Imereti",
+      "lat": 42.3767,
+      "lng": 42.6006,
+      "tipo": "naturaleza",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet la lista entre los imperdibles de Georgia (cueva con estalactitas iluminadas y paseo en barca por el río subterráneo). Está a unos 20 km de Kutaisi, por eso va aparte.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/georgia" }
+      ]
+    },
+    {
+      "id": "ge-martvili",
+      "nombre": "Cañón de Martvili",
+      "pais_iso": "GE",
+      "region": "Samegrelo",
+      "lat": 42.4572,
+      "lng": 42.3770,
+      "tipo": "naturaleza",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet lo incluye entre los imperdibles de Georgia; cañón con pozas turquesa y paseos en barca, excursión clásica desde Kutaisi (45 km).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/in/georgia" }
+      ]
+    },
+    {
+      "id": "ge-batumi",
+      "nombre": "Batumi",
+      "pais_iso": "GE",
+      "region": "Adjaria",
+      "lat": 41.6168,
+      "lng": 41.6367,
+      "tipo": "costa",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Bradt"],
+      "justificacion": "Rough Guides la incluye en sus mejores cosas que hacer en Georgia: ciudad del mar Negro con arquitectura extravagante a lo largo del Bulvar. Bradt amplió su cobertura de Batumi y Adjaria en la última edición, la pone como final de su itinerario al oeste y la llama una de las ciudades más agradables y relajadas del país.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/6-best-things-to-do-in-georgia/" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=20051" }
+      ]
+    },
+    {
+      "id": "ge-uplistsikhe",
+      "nombre": "Uplistsikhe y Gori",
+      "pais_iso": "GE",
+      "region": "Shida Kartli",
+      "lat": 41.9672,
+      "lng": 44.2072,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet dedica a la ciudad rupestre de Uplistsikhe (desde el siglo VII a. C.) su apartado de historia antigua en «6 razones para visitar Georgia». Bradt pone Gori (museo de Stalin, a 10 km, fusionado aquí) en su itinerario hacia el oeste.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/6-reasons-to-visit-georgia" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=20051" }
+      ]
+    },
+    {
+      "id": "ge-tusheti",
+      "nombre": "Tusheti",
+      "pais_iso": "GE",
+      "region": "Kakheti (alta montaña)",
+      "lat": 42.3756,
+      "lng": 45.6328,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet le dedica página de destino y lo compara con Svanetia en su artículo de trekking. Bradt describe el Parque Nacional de Tusheti como quizá la zona más remota de Georgia, de nuevo accesible y segura.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/destinations/georgia/tusheti" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/trekking-in-georgia" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/asia/georgia/" }
+      ]
+    },
+    {
+      "id": "ge-shatili",
+      "nombre": "Shatili y Khevsureti",
+      "pais_iso": "GE",
+      "region": "Mtskheta-Mtianeti",
+      "lat": 42.6586,
+      "lng": 45.1589,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet le dedica página de destino al pueblo fortificado de Shatili. Bradt solo menciona de pasada que Khevsureti vuelve a ser seguro.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/georgia/shatili" }
+      ]
+    },
+    {
+      "id": "am-yerevan",
+      "nombre": "Ereván",
+      "pais_iso": "AM",
+      "region": "Ereván",
+      "lat": 40.1792,
+      "lng": 44.5126,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "Bradt"],
+      "justificacion": "Destacado en 3 guías. Lonely Planet la pone primera en sus 12 mejores lugares de Armenia (lo mejor para vivir el modo de vida armenio) y le dedica sus 19 mejores cosas que hacer (Cascada, Matenadaran, plaza de la República) y un plan de cinco días. Rough Guides la incluye en sus 5 formas de vivir Armenia (capital de herencia soviética, bares de vino como In Vino y Wine Republic). Bradt, la única guía monográfica del país, la cubre como base (mercado Gum).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-armenia" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/armenia/yerevan/attractions" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/5-ways-to-experience-armenia/" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/destinations/europe/armenia" }
+      ]
+    },
+    {
+      "id": "am-echmiadzin",
+      "nombre": "Echmiadzin (Vagharshapat) y Zvartnots",
+      "pais_iso": "AM",
+      "region": "Armavir",
+      "lat": 40.1619,
+      "lng": 44.2911,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["National Geographic"],
+      "justificacion": "National Geographic la nombra en su artículo de los monasterios más bellos como la primera catedral de Armenia, donde hoy se guarda la Santa Lanza de Geghard. No apareció ficha propia de Lonely Planet ni de Rough Guides en los resultados; está a 20 km de Ereván, por eso va aparte (Zvartnots, a 4 km, se fusiona).",
+      "fuentes": [
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/armenia-best-monasteries" }
+      ]
+    },
+    {
+      "id": "am-garni-geghard",
+      "nombre": "Templo de Garni y monasterio de Geghard",
+      "pais_iso": "AM",
+      "region": "Kotayk",
+      "lat": 40.1263,
+      "lng": 44.7743,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "National Geographic"],
+      "justificacion": "Destacado en 3 guías (los dos sitios están a 8 km y se fusionan). Lonely Planet les dedica página de destino y los pone como excursión de un día en su itinerario de 10 días (Geghard, patrimonio mundial). Rough Guides recomienda el templo romano de Garni y la caminata por el desfiladero del Azat hasta la «Sinfonía de Piedras» y Geghard, uno de los lugares de peregrinación más sagrados. National Geographic incluye Geghard entre los 5 monasterios más bellos del país.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/armenia/garni-and-geghard" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/5-ways-to-experience-armenia/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/armenia-best-monasteries" }
+      ]
+    },
+    {
+      "id": "am-khor-virap",
+      "nombre": "Khor Virap",
+      "pais_iso": "AM",
+      "region": "Ararat",
+      "lat": 39.8783,
+      "lng": 44.5761,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Rough Guides", "Lonely Planet"],
+      "justificacion": "Rough Guides lo pone a la cabeza de sus principales lugares de Armenia como el monasterio históricamente más importante (el pozo de San Gregorio, con el Ararat detrás). Lonely Planet lo cubre como excursión al sur de Ereván en sus imperdibles.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/armenias-top-sights/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/armenia/attractions" }
+      ]
+    },
+    {
+      "id": "am-noravank",
+      "nombre": "Noravank y Areni",
+      "pais_iso": "AM",
+      "region": "Vayots Dzor",
+      "lat": 39.6847,
+      "lng": 45.2331,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "National Geographic"],
+      "justificacion": "Destacado en 3 guías. Lonely Planet lo marca como Top Choice (dorado al atardecer en el desfiladero del Amaghu) y menciona la cueva Areni-1, la bodega más antigua del mundo, a 8 km (fusionada aquí). Rough Guides lo elige como el monasterio más pintoresco del país. National Geographic lo incluye entre los 5 monasterios más bellos.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/noravank/1527683" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-to-armenia" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/armenias-top-sights/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/armenia-best-monasteries" }
+      ]
+    },
+    {
+      "id": "am-tatev",
+      "nombre": "Monasterio de Tatev y las Alas de Tatev",
+      "pais_iso": "AM",
+      "region": "Syunik",
+      "lat": 39.3794,
+      "lng": 46.2500,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "National Geographic", "Bradt"],
+      "justificacion": "Top pick en 4 guías. Lonely Planet le dedica ficha de imperdible (iglesia del siglo IX, hasta 600 monjes). Rough Guides lo incluye en sus 5 formas de vivir Armenia por el teleférico reversible más largo del mundo (5,7 km). National Geographic lo pone entre los 5 monasterios más bellos del país. Bradt destaca Tatev y su futuro parque nacional en la presentación de su guía. Goris (base habitual, 20 km) queda dentro de esta ficha.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/armenia/attractions/tatev-monastery/a/poi-sig/1527686/358581" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/5-ways-to-experience-armenia/" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/armenia-best-monasteries" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/?p=54832" }
+      ]
+    },
+    {
+      "id": "am-jermuk",
+      "nombre": "Jermuk",
+      "pais_iso": "AM",
+      "region": "Vayots Dzor",
+      "lat": 39.8414,
+      "lng": 45.6697,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet lo incluye en sus 12 mejores lugares de Armenia como lo mejor para relajarse en un balneario (aguas minerales y cascada).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-armenia" }
+      ]
+    },
+    {
+      "id": "am-sevan",
+      "nombre": "Lago Sevan y Sevanavank",
+      "pais_iso": "AM",
+      "region": "Gegharkunik",
+      "lat": 40.5642,
+      "lng": 45.0122,
+      "tipo": "lago",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Lonely Planet lo incluye en sus 12 mejores lugares de Armenia (lo mejor para actividades al aire libre y arquitectura religiosa; el lago más grande del Cáucaso Sur) y le dedica lista de imperdibles. Rough Guides pone el monasterio de Sevanavank, a orillas del lago, entre los principales lugares del país.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-armenia" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/armenia/lake-sevan/attractions" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/armenias-top-sights/" }
+      ]
+    },
+    {
+      "id": "am-dilijan",
+      "nombre": "Dilijan y Haghartsin",
+      "pais_iso": "AM",
+      "region": "Tavush",
+      "lat": 40.7408,
+      "lng": 44.8636,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet lo incluye en sus 12 mejores lugares (lo mejor para caminatas de montaña, la «Suiza de Armenia») y tiene ficha del monasterio de Haghartsin, a 13 km (fusionado aquí). Bradt destaca el Parque Nacional de Dilijan y los bosques de Tavush en la presentación de su guía y describe Haghartsin en su valle boscoso.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-armenia" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/haghartsin-monastery/1527679" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/?p=54832" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/armenias-unmissable-monasteries/" }
+      ]
+    },
+    {
+      "id": "am-haghpat-sanahin",
+      "nombre": "Cañón del Debed: Haghpat, Sanahin y Alaverdi",
+      "pais_iso": "AM",
+      "region": "Lori",
+      "lat": 41.0950,
+      "lng": 44.6900,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "National Geographic"],
+      "justificacion": "Lonely Planet pone Alaverdi tercero en sus 12 mejores lugares de Armenia como base para los monasterios de Haghpat y Sanahin (patrimonio mundial, quizá los más visitados del país). National Geographic incluye Sanahin y Haghpat entre los 5 monasterios más bellos. Los tres puntos están a menos de 5 km y se fusionan.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-armenia" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/armenia-best-monasteries" }
+      ]
+    },
+    {
+      "id": "am-dsegh",
+      "nombre": "Dsegh",
+      "pais_iso": "AM",
+      "region": "Lori",
+      "lat": 40.9617,
+      "lng": 44.6503,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet le dedica página de destino: pueblo natal del poeta Hovhannes Tumanyan sobre el cañón del Debed, a unos 18 km de Haghpat.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/armenia/dsegh" }
+      ]
+    },
+    {
+      "id": "am-gyumri",
+      "nombre": "Gyumri",
+      "pais_iso": "AM",
+      "region": "Shirak",
+      "lat": 40.7894,
+      "lng": 43.8475,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet la incluye en sus 12 mejores lugares de Armenia como lo mejor para la arquitectura (segunda ciudad del país y su centro artístico, restaurada tras el terremoto de 1988).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-armenia" }
+      ]
+    },
+    {
+      "id": "az-baku",
+      "nombre": "Bakú y su Ciudad Vieja",
+      "pais_iso": "AZ",
+      "region": "Bakú",
+      "lat": 40.3664,
+      "lng": 49.8372,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "National Geographic"],
+      "justificacion": "Lonely Planet la pone primera en sus 12 mejores lugares de Azerbaiyán (lo mejor para museos e historia: Ciudad Vieja amurallada, Torre de la Doncella, Palacio de los Shirvanshah, Torres de Fuego) y le dedica página de destino. National Geographic le dedica una guía editorial de la ciudad (Ciudad Vieja, Torres de Fuego, playa de Bilgəh). No hay más guías de la lista con cobertura propia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-azerbaijan" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/destinations/azerbaijan/baku" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/city-guide-azerbaijani-capital-baku" }
+      ]
+    },
+    {
+      "id": "az-absheron",
+      "nombre": "Península de Absherón: Ateshgah y Yanar Dag",
+      "pais_iso": "AZ",
+      "region": "Absherón",
+      "lat": 40.4586,
+      "lng": 49.9500,
+      "tipo": "region",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet menciona en sus 12 mejores lugares la «montaña de fuego» de Yanar Dag; junto con el templo del fuego de Ateshgah (Surakhani) forman la excursión clásica a la península, a 25 km del centro de Bakú.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-azerbaijan" }
+      ]
+    },
+    {
+      "id": "az-gobustan",
+      "nombre": "Gobustán: petroglifos y volcanes de lodo",
+      "pais_iso": "AZ",
+      "region": "Bakú (Qaradağ)",
+      "lat": 40.1103,
+      "lng": 49.3925,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet destaca los petroglifos de Qobustan (patrimonio mundial) en sus 12 mejores lugares y marca la reserva como lo mejor para una excursión de un día desde Bakú; su itinerario de 7 días incluye los volcanes de lodo del semidesierto.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-azerbaijan" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/azerbaijan/attractions" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/azerbaijan-itinerary" }
+      ]
+    },
+    {
+      "id": "az-sheki",
+      "nombre": "Sheki",
+      "pais_iso": "AZ",
+      "region": "Sheki-Zaqatala",
+      "lat": 41.1975,
+      "lng": 47.1706,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet la incluye en sus 12 mejores lugares (lo mejor para palacios de la Ruta de la Seda: Palacio de los Kanes, patrimonio mundial) y la pone como etapa final de su itinerario de 7 días. NatGeo Traveller UK le dedicó «72 hours in Sheki», pero solo aparece en revendedores y no se cita.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-azerbaijan" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/azerbaijan-itinerary" }
+      ]
+    },
+    {
+      "id": "az-quba",
+      "nombre": "Quba",
+      "pais_iso": "AZ",
+      "region": "Quba-Khachmaz",
+      "lat": 41.3611,
+      "lng": 48.5133,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet la pone cuarta en sus 12 mejores lugares de Azerbaiyán (lo mejor para descubrir el mosaico cultural del país: mezquitas, edificios públicos y naturaleza alrededor).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-azerbaijan" }
+      ]
+    },
+    {
+      "id": "az-khinaliq",
+      "nombre": "Khinaliq (Xinalıq)",
+      "pais_iso": "AZ",
+      "region": "Quba-Khachmaz",
+      "lat": 41.1806,
+      "lng": 48.1278,
+      "tipo": "pueblo",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": [],
+      "justificacion": "Solo mención menor: National Geographic le dedica un reportaje fotográfico, pero es contenido pagado por el turismo de Azerbaiyán; Lonely Planet no lo destaca en los resultados. Pueblo de alta montaña a 90 minutos de Quba.",
+      "fuentes": [
+        { "guia": "National Geographic (contenido pagado)", "url": "https://www.nationalgeographic.com/travel/article/paid-content-remote-village-in-azerbaijan-khinalig" }
+      ]
+    },
+    {
+      "id": "az-lahij",
+      "nombre": "Lahij (Lahıc)",
+      "pais_iso": "AZ",
+      "region": "Shamakhi-Ismayilli",
+      "lat": 40.8486,
+      "lng": 48.3936,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet lo incluye en su itinerario de 7 días por Azerbaiyán como etapa entre Bakú (3 h) y Sheki: aldea de montaña de los caldereros.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/azerbaijan-itinerary" }
+      ]
+    },
+    {
+      "id": "az-ganja",
+      "nombre": "Ganja",
+      "pais_iso": "AZ",
+      "region": "Ganja-Gazakh",
+      "lat": 40.6828,
+      "lng": 46.3606,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet la incluye en sus 12 mejores lugares de Azerbaiyán como lo mejor para tratar con la gente local (tercera ciudad del país, puerta al lago Göygöl).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-azerbaijan" }
+      ]
+    },
+    {
+      "id": "az-lankaran",
+      "nombre": "Lankaran",
+      "pais_iso": "AZ",
+      "region": "Lankaran-Astara",
+      "lat": 38.7536,
+      "lng": 48.8511,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet la incluye en sus 12 mejores lugares de Azerbaiyán como lo mejor para descubrir los sabores del país (cultura del té y cocina del sur, junto al Caspio y los bosques de Hirkan).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-azerbaijan" }
+      ]
+    }
+  ]
+}

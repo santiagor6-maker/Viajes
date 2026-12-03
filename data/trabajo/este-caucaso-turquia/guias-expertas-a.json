@@ -1,0 +1,1015 @@
+{
+  "agente": "guias-expertas",
+  "subregion": "este-caucaso-turquia",
+  "grupo": "a",
+  "ronda": 1,
+  "estado": "completo",
+  "notas": "Grupo a: RU (25), UA (18), BY (10), MD (9) = 62 candidatos. Búsquedas usadas: 80 de 80 (RU 26, UA 25, BY 15, MD 14). WebFetch bloqueado (www.fodors.com no resuelve); todas las URL salieron tal cual en resultados de WebSearch. No cuentan foros (community.ricksteves.com), librerías, copias espejo (nonprod e imagizer de Lonely Planet, cdn.fodors.com, fodors.fodors.com) ni contenido pagado (el artículo «paid content» de National Geographic sobre el vino de Moldavia no se usa). El blog de Cameron Hewitt (blog.ricksteves.com/cameron), coautor de las guías de Rick Steves, se cita como Rick Steves. Casi todas las guías de Rusia, Ucrania y Bielorrusia son anteriores a 2022 (Rick Steves lo advierte en su tienda; NatGeo marca su ficha de Kiev como anterior a la guerra; el artículo de LP sobre Chernóbil es de 2016/2019). RU: Michelin solo mostró «Worth the trip» para la Armería del Kremlin, el Hermitage y Peterhof; sin ficha ViaMichelin de Tsárskoye Seló ni Súzdal. Rough Guides solo tiene lista de imprescindibles centrada en Moscú y San Petersburgo y la página de Peterhof; su «where to go» no mostró contenido. Frommer's solo cubre Moscú, San Petersburgo y excursiones (Sérguiev Posad, Tsárskoye Seló, Anillo de Oro) y nombra Rostov y Sochi. NatGeo: Kremlin, Kizhi y esquí en Sochi. No se encontraron guías (fuera de LP) para Kazán, Nóvgorod, Pskov, Kaliningrado, Solovetski ni Elbrús; Valaam, Sviyazhsk, Kostromá, Nizhni Nóvgorod, Víborg y Volgogrado no aparecieron en ninguna guía y quedan fuera. Daguestán (Derbent) va con alerta. UA: no hay Frommer's, Condé Nast ni Time Out; Bradt solo aparece en librerías (sin página propia); Fodor's solo en su lista de 47 lugares (Santa Sofía de Kiev, catacumbas de Odesa); NatGeo solo la ficha de Kiev anterior a la guerra. Excluidos por ocupación o combate: Crimea (Yalta, Bajchisarái), Askania-Nova (Jersón), Járkiv, Zaporiyia/Jortytsia y Donbás. Chernóbil va con alerta (cerrado al turismo desde 2022). Olesko, Zhovkva, Bílhorod-Dnistrovski, Synevyr, Hoverla aparte y Chernígov no aparecieron en guías. BY: guías: LP, Bradt (artículos de su web), Rough Guides (solo Minsk) y NatGeo (Belavézhskaya Pushcha, mejores viajes 2020). No hay Fodor's, Frommer's, Rick Steves ni Condé Nast. Braslav y Prípiat no aparecieron en guías. Bielorrusia queda en 10. MD: guías: LP, Rough Guides (12 razones), NatGeo (Transnistria; NatGeo Traveler Polonia para Orheiul Vechi). No hay Fodor's, Frommer's, Bradt ni Condé Nast. Se fusionan Saharna con Țipova (7 km) y Bender con Tiraspol (10 km). Codru y Gagauzia (Comrat) no aparecieron en guías. Transnistria va con alerta. Moldavia queda en 9 porque la oferta en guías es limitada.",
+  "candidatos": [
+    {
+      "id": "ru-moscu",
+      "nombre": "Moscú (Kremlin y Plaza Roja)",
+      "pais_iso": "RU",
+      "region": "Moscú",
+      "lat": 55.7539,
+      "lng": 37.6208,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Rough Guides", "Frommer's", "Michelin", "National Geographic"],
+      "justificacion": "Top pick en todas las guías. Rough Guides pone la Plaza Roja en el n.º 1 de sus imprescindibles de Rusia, seguida del Bolshói y el Kremlin. Rick Steves (artículo de Cameron Hewitt) llama a la Plaza Roja uno de los grandes espacios públicos del mundo y destaca los museos del Kremlin. Frommer's abre sus experiencias favoritas con la Plaza Roja de noche y cita San Basilio, el Kremlin y la Tretiakov. ViaMichelin califica la Armería del Kremlin como «Worth the trip» (★★★). National Geographic dedica fichas al Kremlin y la Plaza Roja (UNESCO 1990) y a lo imprescindible de Moscú. Lonely Planet tiene guía de la ciudad. Guías publicadas mayormente antes de 2022.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/russia/things-not-to-miss" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/russian-impressions" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/russia/frommers-favorite-experiences/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/russia/" },
+        { "guia": "Michelin", "url": "https://viamichelin.com/maps/tourist-attractions/poi/moskva-_-62205e709826" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/world-heritage/article/kremlin-red-square" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/moscow-must-dos" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/moscow" }
+      ]
+    },
+    {
+      "id": "ru-san-petersburgo",
+      "nombre": "San Petersburgo",
+      "pais_iso": "RU",
+      "region": "San Petersburgo",
+      "lat": 59.9390,
+      "lng": 30.3158,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Rick Steves", "Michelin", "Rough Guides", "Frommer's", "Lonely Planet"],
+      "justificacion": "Rick Steves la llama la ciudad más accesible y turística de Rusia, con sus palacios restaurados (Palacio de Invierno junto al Nevá), y le dedica varios artículos y un tour. ViaMichelin califica el Hermitage como «Worth the trip» (★★★). Rough Guides pone el Hermitage, la Kunstkamera y las Noches Blancas entre sus imprescindibles de Rusia. Frommer's incluye las Noches Blancas en sus experiencias favoritas y el Hermitage entre los mejores museos de Europa. Lonely Planet tiene guía propia de la ciudad. Guías publicadas mayormente antes de 2022.",
+      "fuentes": [
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/st-petersburg-grand-city-of-the-czars" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/dazzling-st-petersburg" },
+        { "guia": "Michelin", "url": "https://www.viamichelin.ie/maps/tourist-attractions/poi/sankt_peterburg-_-78b32fdec7c8" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/russia/things-not-to-miss" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/russia/frommers-favorite-experiences/" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/russia/the-best-museums/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/st-petersburg" }
+      ]
+    },
+    {
+      "id": "ru-peterhof",
+      "nombre": "Peterhof",
+      "pais_iso": "RU",
+      "region": "San Petersburgo",
+      "lat": 59.8853,
+      "lng": 29.9086,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Michelin", "Fodor's", "Rough Guides", "Lonely Planet"],
+      "justificacion": "A 29 km de San Petersburgo, por eso va aparte. ViaMichelin le da «Worth the trip» (★★★) por el parque de fuentes, activo de junio a septiembre. Fodor's dice que es el palacio que deja la impresión más duradera y propone ir el primer día de verano. Rough Guides le dedica su página de excursiones desde San Petersburgo y Lonely Planet lo incluye en sus excursiones de un día.",
+      "fuentes": [
+        { "guia": "Michelin", "url": "https://www.viamichelin.pl/maps/tourist-attractions/poi/petergof-_-062d2e5b43f2" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/russia/side-trips-from-st-petersburg/places/peterhof-petrodvorets" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/destinations/europe/russia/st-petersburg/day-trips-st-petersburg/peterhof" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/day-trips-from-st-petersburg" }
+      ]
+    },
+    {
+      "id": "ru-tsarskoye-selo",
+      "nombre": "Tsárskoye Seló (Pushkin) y Pávlovsk",
+      "pais_iso": "RU",
+      "region": "San Petersburgo",
+      "lat": 59.7163,
+      "lng": 30.3956,
+      "tipo": "monumento",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Fodor's", "Frommer's", "Lonely Planet", "Rick Steves"],
+      "justificacion": "A unos 25 km del centro de San Petersburgo. Fodor's le dedica página propia con el Palacio de Catalina como gran atractivo y sugiere combinarlo con Pávlovsk. Frommer's tiene ficha de excursión propia. Lonely Planet lo considera la excursión de un día con mejor relación calidad-precio. Rick Steves cita el Palacio de Catalina, junto al de Invierno, como los edificios más famosos de la ciudad.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/russia/side-trips-from-st-petersburg/places/pushkin-tsarskoye-selo" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/st-petersburg-russia/side-trips/tsarskoye-selo-pushkin/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/day-trips-from-st-petersburg" },
+        { "guia": "Rick Steves", "url": "https://www.ricksteves.com/watch-read-listen/read/articles/st-petersburg-grand-city-of-the-czars" }
+      ]
+    },
+    {
+      "id": "ru-suzdal",
+      "nombre": "Súzdal",
+      "pais_iso": "RU",
+      "region": "Anillo de Oro (Vladímir)",
+      "lat": 56.4199,
+      "lng": 40.4490,
+      "tipo": "pueblo",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Frommer's"],
+      "justificacion": "La joya del Anillo de Oro. Lonely Planet marca como Top Choice el monasterio de San Eutimio y detalla el kremlin y la catedral de la Natividad. Fodor's da su Fodor's Choice al kremlin de Súzdal. Frommer's recomienda Vladímir y Súzdal con noche incluida desde Moscú. A 26 km de Vladímir.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/golden-ring/suzdal/attractions" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/saviour-monastery-of-st-euthymius/1101677" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/russia/side-trips-from-moscow/things-to-do/sights/suzdal" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/moscow/side-trips/" }
+      ]
+    },
+    {
+      "id": "ru-vladimir",
+      "nombre": "Vladímir y Bogoliúbovo",
+      "pais_iso": "RU",
+      "region": "Anillo de Oro (Vladímir)",
+      "lat": 56.1290,
+      "lng": 40.4080,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "Frommer's"],
+      "justificacion": "Antigua capital del noreste ruso, con los monumentos blancos de la UNESCO. Lonely Planet marca la catedral de la Asunción como Top Choice. Fodor's le dedica página propia (la campaña constructora de Andréi Bogoliubski). Frommer's la recomienda con Súzdal como excursión con noche. Se fusiona Bogoliúbovo y la iglesia de la Intercesión en el Nerl, a unos 10 km.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/golden-ring/vladimir/attractions/assumption-cathedral/a/poi-sig/1068514/360425" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/russia/side-trips-from-moscow/places/vladimir" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/moscow/side-trips/" }
+      ]
+    },
+    {
+      "id": "ru-sergiev-posad",
+      "nombre": "Sérguiev Posad (Lavra de la Trinidad)",
+      "pais_iso": "RU",
+      "region": "Anillo de Oro (Moscú)",
+      "lat": 56.3103,
+      "lng": 38.1300,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Fodor's", "Frommer's", "Lonely Planet"],
+      "justificacion": "Centro de la Iglesia ortodoxa rusa. Fodor's lo presenta como la excursión de un día más cómoda y popular desde Moscú. Frommer's le dedica ficha propia y lo llama la única ciudad del Anillo de Oro cómoda en un día. Lonely Planet pone el monasterio de la Trinidad de San Sergio entre lo más destacado del Anillo de Oro.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/russia/side-trips-from-moscow/places/sergiev-posad-zagorsk" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/moscow/side-trips/sergiev-posad/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/golden-ring/attractions" }
+      ]
+    },
+    {
+      "id": "ru-rostov-veliki",
+      "nombre": "Rostov Veliki",
+      "pais_iso": "RU",
+      "region": "Anillo de Oro (Yaroslavl)",
+      "lat": 57.1843,
+      "lng": 39.4146,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Fodor's", "Frommer's"],
+      "justificacion": "Fodor's destaca su «incomparable» kremlin junto al lago Nero, con murallas de piedra blanca y once torres. Frommer's nombra Rostov Veliki como ejemplo de las ciudades del Anillo de Oro con catedrales de cúpulas doradas.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/russia/side-trips-from-moscow/places/rostov/things-to-do/sights" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/russia/" }
+      ]
+    },
+    {
+      "id": "ru-yaroslavl",
+      "nombre": "Yaroslavl",
+      "pais_iso": "RU",
+      "region": "Anillo de Oro (Yaroslavl)",
+      "lat": 57.6261,
+      "lng": 39.8845,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Fodor's"],
+      "justificacion": "Centro histórico UNESCO a orillas del Volga. Fodor's lo incluye en su ruta norte del Anillo de Oro y destaca la iglesia de San Juan Bautista (la del billete de 1000 rublos). No apareció ficha propia en Lonely Planet ni Frommer's.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/russia/side-trips-from-moscow/things-to-do/sights/yaroslavl" }
+      ]
+    },
+    {
+      "id": "ru-pereslavl-zalesski",
+      "nombre": "Pereslavl-Zalesski",
+      "pais_iso": "RU",
+      "region": "Anillo de Oro (Yaroslavl)",
+      "lat": 56.7360,
+      "lng": 38.8540,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Fodor's"],
+      "justificacion": "Fodor's lo incluye en la ruta norte del Anillo de Oro (Sérguiev Posad, Pereslavl-Zalesski, Rostov y Yaroslavl), junto al lago Pleshchéyevo.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/russia/side-trips-from-moscow/travel-tips/planning-your-time-2640648" }
+      ]
+    },
+    {
+      "id": "ru-plyos",
+      "nombre": "Pliós",
+      "pais_iso": "RU",
+      "region": "Volga (Ivánovo)",
+      "lat": 57.4600,
+      "lng": 41.5130,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Pueblo de pintores a orillas del Volga que pintó Levitán. Lonely Planet le dedica ficha propia dentro del Anillo de Oro.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/plyos" }
+      ]
+    },
+    {
+      "id": "ru-nueva-jerusalen",
+      "nombre": "Monasterio de la Nueva Jerusalén (Istra)",
+      "pais_iso": "RU",
+      "region": "Moscú (óblast)",
+      "lat": 55.9188,
+      "lng": 36.8436,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Fodor's"],
+      "justificacion": "Monasterio del siglo XVII a unos 60 km al oeste de Moscú, que reproduce la iglesia del Santo Sepulcro. Fodor's le dedica página propia entre sus excursiones desde Moscú.",
+      "fuentes": [
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/russia/side-trips-from-moscow/places/new-jerusalem-monastery" }
+      ]
+    },
+    {
+      "id": "ru-kazan",
+      "nombre": "Kazán",
+      "pais_iso": "RU",
+      "region": "Tatarstán",
+      "lat": 55.7987,
+      "lng": 49.1060,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Capital de Tatarstán, con el kremlin UNESCO y la mezquita Kul Sharif. Lonely Planet le dedica ficha de ciudad y destaca el kremlin (museos, mezquita, Hermitage Kazán). Se buscó en NatGeo, Fodor's, Rough Guides y Frommer's sin resultado.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/volga-region/kazan" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/kazan-kremlin/1474626" }
+      ]
+    },
+    {
+      "id": "ru-kizhi",
+      "nombre": "Isla de Kizhi (lago Onega)",
+      "pais_iso": "RU",
+      "region": "Carelia",
+      "lat": 62.0670,
+      "lng": 35.2240,
+      "tipo": "isla",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's", "National Geographic"],
+      "justificacion": "Iglesias de madera del siglo XVIII construidas sin clavos (UNESCO). Lonely Planet marca el museo-reserva de Kizhi como Top Choice. Fodor's le dedica ficha propia como uno de los museos al aire libre más antiguos de Rusia, con hidroplano desde Petrozavodsk. National Geographic le dedica un artículo (2018). Es la puerta a Carelia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/northern-european-russia/kizhi/attractions/kizhi-museum-reserve/a/poi-sig/1474264/1332642" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/russia/kizhi" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/kizhi-pogost-world-heritage-site" }
+      ]
+    },
+    {
+      "id": "ru-solovetski",
+      "nombre": "Islas Solovetski",
+      "pais_iso": "RU",
+      "region": "Arcángel (mar Blanco)",
+      "lat": 65.0249,
+      "lng": 35.7104,
+      "tipo": "isla",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Monasterio fortificado en el mar Blanco (UNESCO) y antiguo gulag. Lonely Planet lo cubre en su sección de la Rusia europea del norte, incluida la isla Bolshaya Muksalma unida por un dique de los monjes.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/northern-european-russia/attractions" }
+      ]
+    },
+    {
+      "id": "ru-veliki-novgorod",
+      "nombre": "Veliki Nóvgorod",
+      "pais_iso": "RU",
+      "region": "Nóvgorod",
+      "lat": 58.5215,
+      "lng": 31.2756,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Una de las ciudades más antiguas de Rusia, con kremlin, catedral de Santa Sofía y el museo al aire libre de Vitoslávlitsy (UNESCO). Lonely Planet tiene ficha de atracciones (Top Choice el museo del kremlin, la corte de Yaroslav y el monasterio de San Jorge) y la incluye en su ruta en tren por el noroeste de Rusia. No apareció en Rough Guides, Fodor's ni Frommer's.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/veliky-novgorod/attractions" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/news/northwest-russia-by-train" }
+      ]
+    },
+    {
+      "id": "ru-pskov",
+      "nombre": "Pskov",
+      "pais_iso": "RU",
+      "region": "Pskov",
+      "lat": 57.8221,
+      "lng": 28.3290,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Kremlin en la confluencia del Velíkaya y el Pskova, iglesias de la escuela de Pskov (UNESCO). Lonely Planet lo incluye en su ruta en tren por el noroeste y en las atracciones de la Rusia europea occidental. El monasterio de las Cuevas de Pechory queda a 50 km.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/news/northwest-russia-by-train" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/western-european-russia/attractions" }
+      ]
+    },
+    {
+      "id": "ru-kaliningrado",
+      "nombre": "Kaliningrado",
+      "pais_iso": "RU",
+      "region": "Kaliningrado",
+      "lat": 54.7065,
+      "lng": 20.5110,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Antigua Königsberg, exclave ruso entre Polonia y Lituania (catedral y tumba de Kant). Lonely Planet cubre la región en su sección de atracciones de la Rusia europea occidental.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/western-european-russia/kaliningrad-region/attractions?page=1" }
+      ]
+    },
+    {
+      "id": "ru-istmo-curonio",
+      "nombre": "Istmo de Curlandia (Kurshskaya Kosa)",
+      "pais_iso": "RU",
+      "region": "Kaliningrado",
+      "lat": 55.1600,
+      "lng": 20.8600,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Parque nacional de dunas y bosques entre la laguna y el Báltico, compartido con Lituania (UNESCO). Lonely Planet tiene ficha del parque nacional Kurshskaya Kosa, que ocupa los 50 km rusos del istmo.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/kurshskaya-kosa-national-park/1122341" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/western-european-russia/kaliningrad-region/attractions?page=1" }
+      ]
+    },
+    {
+      "id": "ru-sochi",
+      "nombre": "Sochi",
+      "pais_iso": "RU",
+      "region": "Costa del mar Negro (Krasnodar)",
+      "lat": 43.5855,
+      "lng": 39.7231,
+      "tipo": "costa",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Frommer's", "Lonely Planet"],
+      "justificacion": "Balneario subtropical del mar Negro. Frommer's recomienda Sochi para playa o esquí cercano en su panorama de Rusia. Lonely Planet cubre la costa del mar Negro dentro del Cáucaso ruso.",
+      "fuentes": [
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/russia/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/russian-caucasus/black-sea-coast/restaurants" }
+      ]
+    },
+    {
+      "id": "ru-krasnaya-polyana",
+      "nombre": "Krasnaya Polyana",
+      "pais_iso": "RU",
+      "region": "Cáucaso Occidental (Krasnodar)",
+      "lat": 43.6790,
+      "lng": 40.2050,
+      "tipo": "montana",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["National Geographic", "Frommer's"],
+      "justificacion": "Estaciones de esquí de los Juegos de 2014 (Rosa Jútor), a 40 km de Sochi, por eso va aparte. National Geographic le dedica un reportaje sobre el esquí en el Cáucaso de Sochi. Frommer's recomienda las pistas cercanas a Sochi.",
+      "fuentes": [
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/adventure/article/ski-caucasus-mountains-russia" },
+        { "guia": "Frommer's", "url": "https://www.frommers.com/destinations/russia/" }
+      ]
+    },
+    {
+      "id": "ru-elbrus",
+      "nombre": "Monte Elbrús",
+      "pais_iso": "RU",
+      "region": "Kabardino-Balkaria (Cáucaso)",
+      "lat": 43.3550,
+      "lng": 42.4390,
+      "tipo": "montana",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Cumbre más alta de Europa (5642 m). Lonely Planet la marca como Top Choice del Cáucaso ruso. Zona con avisos fuertes en el Cáucaso norte.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/russian-caucasus/elbrus-area/attractions/mt-elbrus/a/poi-sig/1475398/1332667" }
+      ]
+    },
+    {
+      "id": "ru-piatigorsk",
+      "nombre": "Piatigorsk y las Aguas Minerales del Cáucaso",
+      "pais_iso": "RU",
+      "region": "Stávropol (Cáucaso)",
+      "lat": 44.0486,
+      "lng": 43.0594,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Balnearios decimonónicos de Lérmontov. Lonely Planet destaca las Aguas Minerales en su sección del Cáucaso ruso y la vista desde el monte Mashuk hasta el Elbrús.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/russian-caucasus/attractions" }
+      ]
+    },
+    {
+      "id": "ru-derbent",
+      "nombre": "Derbent (Daguestán)",
+      "pais_iso": "RU",
+      "region": "Daguestán",
+      "lat": 42.0570,
+      "lng": 48.2890,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Ciudadela y murallas sasánidas (UNESCO), la ciudad más antigua de Rusia. Lonely Planet tiene sección propia de Daguestán. Alerta: Daguestán tiene avisos de seguridad muy fuertes (terrorismo).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/dagestan" }
+      ]
+    },
+    {
+      "id": "ru-perm",
+      "nombre": "Perm",
+      "pais_iso": "RU",
+      "region": "Perm (Urales occidentales)",
+      "lat": 58.0105,
+      "lng": 56.2502,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Ciudad del Kama al oeste de los Urales, base para el museo del gulag Perm-36 y la cueva de hielo de Kungur. Lonely Planet le dedica ficha propia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/russia/perm" }
+      ]
+    },
+    {
+      "id": "ua-kiev",
+      "nombre": "Kiev",
+      "pais_iso": "UA",
+      "region": "Kiev",
+      "lat": 50.4529,
+      "lng": 30.5143,
+      "tipo": "ciudad",
+      "puntaje": 5,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "National Geographic", "Fodor's"],
+      "justificacion": "Lonely Planet marca la Lavra de las Cuevas (UNESCO) como Top Choice, destaca Santa Sofía y la cuesta de San Andrés y tiene artículos de dos días y fin de semana en Kiev. Rick Steves (blog de Cameron Hewitt) le dedica un artículo y su serie «2019 Discovery: Ukraine». National Geographic tiene ficha de destino y de actividades en Kiev, marcada como anterior a la guerra. Fodor's incluye Santa Sofía en su lista de 47 lugares de Ucrania. Guías anteriores a 2022; la ciudad sufre ataques aéreos.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/kyiv/attractions/kyevo-pecherska-lavra/a/poi-sig/421329/360912" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/how-to-spend-two-days-in-kyiv" },
+        { "guia": "Rick Steves", "url": "https://blog.ricksteves.com/cameron/?p=6213" },
+        { "guia": "Rick Steves", "url": "https://blog.ricksteves.com/cameron/?p=4196" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/destination/kiev" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/top-activities-things-to-do-106" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/ukraine/things-to-do/sights/page-2" }
+      ]
+    },
+    {
+      "id": "ua-leopolis",
+      "nombre": "Leópolis (Lviv)",
+      "pais_iso": "UA",
+      "region": "Galitzia (Leópolis)",
+      "lat": 49.8419,
+      "lng": 24.0316,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves", "Rough Guides"],
+      "justificacion": "Centro histórico UNESCO desde 1998. Lonely Planet marca la plaza del Mercado (Rynok) como Top Choice y dice que Leópolis sorprende a quien viene de otras regiones. Rick Steves (Cameron Hewitt) la presenta como la capital cultural del oeste, comparable a Cracovia, en un artículo propio. Rough Guides le dedica «diez razones para visitar Leópolis». Guías anteriores a 2022.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/ploshcha-rynok/448569" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/western-ukraine/lviv" },
+        { "guia": "Rick Steves", "url": "https://blog.ricksteves.com/cameron/?p=4402" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/ten-reasons-why-you-should-visit-lviv-ukraine/" }
+      ]
+    },
+    {
+      "id": "ua-odesa",
+      "nombre": "Odesa",
+      "pais_iso": "UA",
+      "region": "Costa del mar Negro (Odesa)",
+      "lat": 46.4850,
+      "lng": 30.7410,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Fodor's"],
+      "justificacion": "Puerto del mar Negro con la escalinata Potemkin, la Ópera y el Passazh. Lonely Planet le dedica ficha de ciudad y el artículo «Dos días en Odesa». Fodor's incluye sus catacumbas en su lista de lugares de Ucrania. Alerta: sufre ataques con misiles, aunque no está en el frente.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/odesa" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/news/two-days-odesa-ukraines-black-sea-coast-boom-town" },
+        { "guia": "Fodor's", "url": "https://www.fodors.com/world/europe/ukraine/things-to-do/sights/page-2" }
+      ]
+    },
+    {
+      "id": "ua-chernobil",
+      "nombre": "Zona de exclusión de Chernóbil (Prípiat)",
+      "pais_iso": "UA",
+      "region": "Kiev (norte)",
+      "lat": 51.3890,
+      "lng": 30.0990,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rick Steves"],
+      "justificacion": "Lonely Planet publicó el reportaje de una visita guiada a la zona (2016, actualizado en 2019). Rick Steves (Cameron Hewitt) le dedica un artículo sobre su excursión de un día desde Kiev. Alerta: ocupada en febrero-marzo de 2022 y cerrada al turismo desde entonces por la ley marcial.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/entering-the-dragons-lair-a-tour-of-chornobyl" },
+        { "guia": "Rick Steves", "url": "https://blog.ricksteves.com/cameron/?p=4095" }
+      ]
+    },
+    {
+      "id": "ua-kamianets-podilskyi",
+      "nombre": "Kamianets-Podilskyi",
+      "pais_iso": "UA",
+      "region": "Podolia (Jmelnitski)",
+      "lat": 48.6760,
+      "lng": 26.5720,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Casco antiguo sobre un meandro del cañón del Smotrych y castillo medieval. Lonely Planet marca la fortaleza como Top Choice y detalla el monasterio dominico, la catedral de San Pedro y San Pablo y la Fortaleza Nueva. No apareció en otras guías (Bradt solo en librerías).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/kamyanets-podilsky/attractions/kamyanets-podilsky-fortress/a/poi-sig/1277776/360912" }
+      ]
+    },
+    {
+      "id": "ua-jotyn",
+      "nombre": "Fortaleza de Jotyn",
+      "pais_iso": "UA",
+      "region": "Bucovina (Chernivtsí)",
+      "lat": 48.5216,
+      "lng": 26.4974,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Fortaleza a orillas del Dniéster, a unos 20 km de Kamianets-Podilskyi. Lonely Planet le dedica ficha y recomienda visitarla como excursión de un día desde Kamianets.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/khotyn-fortress/502140" }
+      ]
+    },
+    {
+      "id": "ua-chernivtsi",
+      "nombre": "Chernivtsí",
+      "pais_iso": "UA",
+      "region": "Bucovina (Chernivtsí)",
+      "lat": 48.2920,
+      "lng": 25.9358,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Antigua Czernowitz austrohúngara. Lonely Planet marca como Top Choice la universidad, antigua residencia de los metropolitas de Bucovina (UNESCO 2011).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/chernivtsi-university/448681" }
+      ]
+    },
+    {
+      "id": "ua-carpatos-yaremche",
+      "nombre": "Parque Nacional de los Cárpatos (Yaremche)",
+      "pais_iso": "UA",
+      "region": "Cárpatos (Ivano-Frankivsk)",
+      "lat": 48.4510,
+      "lng": 24.5560,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet llama al Parque Nacional Natural de los Cárpatos, el mayor del país, el corazón de los Cárpatos ucranianos. Yaremche es la base para el senderismo y la subida al Hoverla (2061 m, el techo del país).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/the-carpathians" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/the-carpathians/attractions" }
+      ]
+    },
+    {
+      "id": "ua-bukovel",
+      "nombre": "Bukovel",
+      "pais_iso": "UA",
+      "region": "Cárpatos (Ivano-Frankivsk)",
+      "lat": 48.3580,
+      "lng": 24.4020,
+      "tipo": "montana",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "La estación de esquí más moderna de Ucrania, a unos 30 km de Yaremche. Lonely Planet le dedica ficha propia como la estación más glamurosa del país.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/bukovel" }
+      ]
+    },
+    {
+      "id": "ua-kolomyia",
+      "nombre": "Kolomyia",
+      "pais_iso": "UA",
+      "region": "Cárpatos (Ivano-Frankivsk)",
+      "lat": 48.5310,
+      "lng": 25.0400,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Capital de la cultura hutsul. Lonely Planet marca como Top Choice su museo de pýsanky, dentro de un huevo de Pascua gigante en la plaza principal.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/the-carpathians/attractions" }
+      ]
+    },
+    {
+      "id": "ua-uzhhorod",
+      "nombre": "Úzhgorod",
+      "pais_iso": "UA",
+      "region": "Transcarpatia",
+      "lat": 48.6210,
+      "lng": 22.2990,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Capital de Transcarpatia. Lonely Planet destaca su castillo y el museo de arquitectura popular al aire libre contiguo, uno de los más cuidados del país.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/the-carpathians/attractions" }
+      ]
+    },
+    {
+      "id": "ua-mukachevo",
+      "nombre": "Mukácheve (castillo de Palanok)",
+      "pais_iso": "UA",
+      "region": "Transcarpatia",
+      "lat": 48.4400,
+      "lng": 22.7180,
+      "tipo": "monumento",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Castillo de Palanok sobre una colina volcánica, a 40 km de Úzhgorod. Lonely Planet solo lo lista entre lugares y hoteles de los Cárpatos, sin ficha detallada: mención menor.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/the-carpathians/hotels" }
+      ]
+    },
+    {
+      "id": "ua-pochaiv",
+      "nombre": "Lavra de Pocháiv",
+      "pais_iso": "UA",
+      "region": "Volinia-Podolia (Ternópil)",
+      "lat": 50.0050,
+      "lng": 25.5090,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Segundo mayor complejo ortodoxo del país tras la Lavra de Kiev. Lonely Planet le dedica ficha y lo propone como excursión de un día, a menudo por Kremenets.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/pochayiv-monastery/448671" }
+      ]
+    },
+    {
+      "id": "ua-lutsk",
+      "nombre": "Lutsk",
+      "pais_iso": "UA",
+      "region": "Volinia",
+      "lat": 50.7390,
+      "lng": 25.3230,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Castillo de Lubart del siglo XIV rodeado de iglesias y casas del XVII. Lonely Planet lo cubre en sus atracciones del oeste de Ucrania.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/western-ukraine/attractions" }
+      ]
+    },
+    {
+      "id": "ua-uman-sofiyivka",
+      "nombre": "Umán y el parque Sofíyivka",
+      "pais_iso": "UA",
+      "region": "Ucrania central (Cherkasy)",
+      "lat": 48.7630,
+      "lng": 30.2220,
+      "tipo": "parque",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Lonely Planet llama a Sofíyivka el mejor parque del país y lo incluye entre sus excursiones de un día desde Kiev. Umán recibe además decenas de miles de peregrinos judíos (tumba del rabino Najman).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/sofiyivka-park/501870" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/exploring-ukraine-day-trips-from-kyiv" }
+      ]
+    },
+    {
+      "id": "ua-ternopil",
+      "nombre": "Ternópil",
+      "pais_iso": "UA",
+      "region": "Podolia (Ternópil)",
+      "lat": 49.5535,
+      "lng": 25.5948,
+      "tipo": "ciudad",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Ciudad del lago, base para Pocháiv y los castillos de Podolia. Lonely Planet solo la menciona brevemente (el lago defensivo y la iglesia de la Natividad del siglo XVII).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/ukraine/western-ukraine/attractions" }
+      ]
+    },
+    {
+      "id": "ua-lagos-shatsk",
+      "nombre": "Lagos de Shatsk (Svitiaz)",
+      "pais_iso": "UA",
+      "region": "Volinia",
+      "lat": 51.5000,
+      "lng": 23.8500,
+      "tipo": "parque",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Parque nacional de unos 30 lagos en el noroeste, con el Svitiaz como el más profundo. Lonely Planet lo menciona entre los espacios naturales del país en su capítulo de Ucrania: mención menor.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://media.lonelyplanet.com/shop/pdfs/europe-2-ukraine-preview.pdf" }
+      ]
+    },
+    {
+      "id": "ua-delta-danubio",
+      "nombre": "Delta del Danubio (Vylkove)",
+      "pais_iso": "UA",
+      "region": "Besarabia (Odesa)",
+      "lat": 45.4030,
+      "lng": 29.5870,
+      "tipo": "parque",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Reserva de la biosfera del Danubio, con sede en Vylkove, el pueblo de canales. Lonely Planet lo menciona entre los espacios naturales del sur en su capítulo de Ucrania: mención menor. Zona de la costa con ataques aéreos esporádicos.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://media.lonelyplanet.com/shop/pdfs/europe-2-ukraine-preview.pdf" }
+      ]
+    },
+    {
+      "id": "by-minsk",
+      "nombre": "Minsk",
+      "pais_iso": "BY",
+      "region": "Minsk",
+      "lat": 53.9000,
+      "lng": 27.5590,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt", "Rough Guides"],
+      "justificacion": "Lonely Planet marca como Top Choice el Museo de la Gran Guerra Patria, tiene ficha de atracciones y el artículo «Diez razones para visitar Minsk». Bradt le dedica «Qué no perderse en Minsk» (plaza de la Independencia, catedral del Espíritu Santo, Isla de las Lágrimas, Troitskoye). Rough Guides publica «Minsk, más allá de los estereotipos». Guías anteriores a 2022.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/belarus/minsk/attractions" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/museum-of-the-great-patriotic-war/444399" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/news/ten-reasons-to-visit-minsk" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/what-not-to-miss-in-minsk/" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/minsk-belarus/" }
+      ]
+    },
+    {
+      "id": "by-mir",
+      "nombre": "Castillo de Mir",
+      "pais_iso": "BY",
+      "region": "Grodno",
+      "lat": 53.4513,
+      "lng": 26.4728,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Castillo del siglo XVI reflejado en su estanque (UNESCO). Lonely Planet lo marca como Top Choice y en su itinerario de cinco días lo llama la imagen emblemática del turismo bielorruso. Bradt lo incluye entre los mejores lugares históricos del país. A 29 km de Nesvizh.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/mir-castle/1252201" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/belarus-in-five-days" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/?p=7680" }
+      ]
+    },
+    {
+      "id": "by-nesvizh",
+      "nombre": "Nesvizh",
+      "pais_iso": "BY",
+      "region": "Minsk (óblast)",
+      "lat": 53.2228,
+      "lng": 26.6918,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Palacio y parque de los Radziwiłł (UNESCO). Lonely Planet marca el castillo de Nyasvizh como Top Choice. Bradt lo incluye entre los mejores lugares históricos (una de las poblaciones más antiguas del país) y entre sus cinco razones para visitar Bielorrusia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/nyasvizh-castle/1500970" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/?p=7680" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=6959" }
+      ]
+    },
+    {
+      "id": "by-brest",
+      "nombre": "Brest y su fortaleza",
+      "pais_iso": "BY",
+      "region": "Brest",
+      "lat": 52.0890,
+      "lng": 23.6950,
+      "tipo": "ciudad",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Lonely Planet llama a la Fortaleza de Brest (memorial de 1941) el gran atractivo de la ciudad, le dedica ficha y la pone como cierre de su itinerario de cinco días. Bradt la incluye entre los lugares históricos icónicos del país.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/brest-fortress/1012879" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/belarus/brest" },
+        { "guia": "Bradt", "url": "https://www.bradtguides.com/?p=7680" }
+      ]
+    },
+    {
+      "id": "by-belavezhskaya-pushcha",
+      "nombre": "Parque Nacional Belavézhskaya Pushcha",
+      "pais_iso": "BY",
+      "region": "Brest",
+      "lat": 52.5650,
+      "lng": 23.8180,
+      "tipo": "parque",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "National Geographic"],
+      "justificacion": "Bosque primario compartido con Polonia (UNESCO) y refugio del bisonte europeo, a unos 70 km de Brest. Lonely Planet le dedica ficha y lo incluye como último día de su itinerario de cinco días. National Geographic le dedica un artículo y lo eligió entre sus mejores viajes de 2020.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/belarus/attractions/belavezhskaya-pushcha-national-park/a/poi-sig/1252389/358698" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/belarus-in-five-days" },
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/belovezhskaya-belarus" }
+      ]
+    },
+    {
+      "id": "by-jatyn",
+      "nombre": "Memorial de Jatyn",
+      "pais_iso": "BY",
+      "region": "Minsk (óblast)",
+      "lat": 54.3350,
+      "lng": 27.9440,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Memorial a las aldeas arrasadas en la Segunda Guerra Mundial, a 55 km de Minsk. Lonely Planet le dedica ficha (sin transporte público, en taxi desde Minsk).",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/khatyn/1252880" }
+      ]
+    },
+    {
+      "id": "by-dudutki",
+      "nombre": "Dudutki",
+      "pais_iso": "BY",
+      "region": "Minsk (óblast)",
+      "lat": 53.6500,
+      "lng": 27.6500,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Museo etnográfico al aire libre a 40 km de Minsk (oficios, aguardiente y tocino casero). Lonely Planet le dedica ficha y lo recomienda en su itinerario de cinco días.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/dudutki/1252190" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/belarus-in-five-days" }
+      ]
+    },
+    {
+      "id": "by-grodno",
+      "nombre": "Grodno (Hrodna)",
+      "pais_iso": "BY",
+      "region": "Grodno",
+      "lat": 53.6778,
+      "lng": 23.8292,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Última capital de la Mancomunidad polaco-lituana, con casco antiguo bien conservado. Lonely Planet tiene fichas del Castillo Viejo (vistas al Niemen) y de la Gran Sinagoga, su mejor obra modernista. Bradt la cubre como región en su guía, pero solo en la ficha de producto, que no sostiene un puntaje mayor.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/old-castle/1610050" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=54882" }
+      ]
+    },
+    {
+      "id": "by-vitebsk",
+      "nombre": "Vítebsk",
+      "pais_iso": "BY",
+      "region": "Vítebsk",
+      "lat": 55.1904,
+      "lng": 30.2049,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Bradt"],
+      "justificacion": "Ciudad natal de Marc Chagall. Lonely Planet tiene fichas de la casa-museo de Chagall, del museo de arte y de las iglesias del casco antiguo sobre el Dviná. Bradt la cubre en su guía, pero solo consta en la ficha de producto.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/belarus/vitsebsk/attractions/marc-chagall-house-museum/a/poi-sig/1068508/358706" },
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=54882" }
+      ]
+    },
+    {
+      "id": "by-polotsk",
+      "nombre": "Pólotsk",
+      "pais_iso": "BY",
+      "region": "Vítebsk",
+      "lat": 55.4879,
+      "lng": 28.7856,
+      "tipo": "ciudad",
+      "puntaje": 1,
+      "guias_que_lo_recomiendan": ["Bradt"],
+      "justificacion": "La ciudad más antigua del país, con la catedral de Santa Sofía del siglo XI. Solo aparece nombrada entre las ciudades que cubre la guía Bradt (ficha de producto): mención menor. No apareció en Lonely Planet.",
+      "fuentes": [
+        { "guia": "Bradt", "url": "https://bradtguides.com/?p=54882" }
+      ]
+    },
+    {
+      "id": "md-orheiul-vechi",
+      "nombre": "Orheiul Vechi",
+      "pais_iso": "MD",
+      "region": "Centro (Orhei)",
+      "lat": 47.3010,
+      "lng": 28.9750,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides", "National Geographic"],
+      "justificacion": "Monasterio rupestre sobre el meandro del Răut, a unos 55 km de Chisináu. Lonely Planet lo marca como Top Choice y en su guía para primerizos lo recomienda con estancia rural en Butuceni. Rough Guides lo incluye en sus 12 razones para visitar Moldavia y recomienda recorrerlo a pie. National Geographic Traveler (edición polaca, 2020) lo trata como parada obligada fuera de la capital.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/orheiul-vechi/1548859" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-moldova" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/reasons-to-visit-moldova/" },
+        { "guia": "National Geographic", "url": "https://www.national-geographic.pl/traveler/kierunki/moldawia-winem-plynaca/" }
+      ]
+    },
+    {
+      "id": "md-transnistria-tiraspol",
+      "nombre": "Transnistria: Tiraspol y la fortaleza de Bender",
+      "pais_iso": "MD",
+      "region": "Transnistria",
+      "lat": 46.8403,
+      "lng": 29.6433,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "guias_que_lo_recomiendan": ["National Geographic", "Rough Guides", "Lonely Planet"],
+      "justificacion": "Capital de facto de la república separatista, con estética soviética. Se fusiona la fortaleza otomana de Bender (Tighina), a unos 10 km. National Geographic le dedica «qué ver en Transnistria» y llama a la fortaleza el mejor mirador de la zona. Rough Guides la incluye en sus 12 razones (12 horas sin trámites previos). Lonely Planet le dedica una sección en su guía para primerizos y una ficha a la fortaleza de Bender. Alerta: territorio fuera del control del Gobierno, con avisos de seguridad.",
+      "fuentes": [
+        { "guia": "National Geographic", "url": "https://www.nationalgeographic.com/travel/article/things-to-see-transnistria" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/reasons-to-visit-moldova/" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-moldova" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/bendery-fortress/1252319" }
+      ]
+    },
+    {
+      "id": "md-milestii-mici",
+      "nombre": "Bodega Mileștii Mici",
+      "pais_iso": "MD",
+      "region": "Codru (Ialoveni)",
+      "lat": 46.9030,
+      "lng": 28.8230,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Bodega con la mayor colección de vinos del mundo (Guinness) en 200 km de galerías, a unos 20 km al sur de Chisináu. Lonely Planet la presenta como la mayor bodega del mundo en su escapada de 48 horas y en su guía para primerizos. Rough Guides la llama la bodega más impresionante de Moldavia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/moldova/chisinau/travel-tips-and-articles/moldovan-mini-break-48-hours-in-chisinau" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-moldova" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/reasons-to-visit-moldova/" }
+      ]
+    },
+    {
+      "id": "md-saharna-tipova",
+      "nombre": "Monasterios de Saharna y Țipova",
+      "pais_iso": "MD",
+      "region": "Dniéster (Rezina)",
+      "lat": 47.6600,
+      "lng": 28.9750,
+      "tipo": "monumento",
+      "puntaje": 3,
+      "guias_que_lo_recomiendan": ["Lonely Planet", "Rough Guides"],
+      "justificacion": "Dos monasterios a 7 km entre sí sobre el Dniéster, por eso se fusionan. Lonely Planet tiene ficha del monasterio rupestre de Țipova, excavado en acantilados de 200 m, y sugiere combinarlo con Orheiul Vechi y Saharna. Rough Guides incluye el monasterio de Saharna (cascadas y lugar de peregrinación) en sus 12 razones para visitar Moldavia.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/moldova/attractions/tipova-cave-monastery/a/poi-sig/1549300/360143" },
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/reasons-to-visit-moldova/" }
+      ]
+    },
+    {
+      "id": "md-chisinau",
+      "nombre": "Chisináu",
+      "pais_iso": "MD",
+      "region": "Chisináu",
+      "lat": 47.0245,
+      "lng": 28.8323,
+      "tipo": "ciudad",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Capital verde de parques y museos y base para las bodegas. Lonely Planet le dedica ficha de ciudad, una escapada de 48 horas y aconseja dos días para sus parques y museos en su guía para primerizos. Rough Guides solo la usa como punto de partida.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/moldova/chisinau/travel-tips-and-articles/moldovan-mini-break-48-hours-in-chisinau" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-moldova" }
+      ]
+    },
+    {
+      "id": "md-cricova",
+      "nombre": "Bodega Cricova",
+      "pais_iso": "MD",
+      "region": "Chisináu (municipio)",
+      "lat": 47.1390,
+      "lng": 28.8620,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Ciudad subterránea del vino espumoso, a unos 15 km al norte de Chisináu (en el límite de la regla de fusión; va aparte por ser destino propio). Lonely Planet la incluye entre las dos mayores bodegas del mundo y dice que gana en encanto y en vino frente a Mileștii Mici.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-moldova" },
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/moldova/chisinau/travel-tips-and-articles/moldovan-mini-break-48-hours-in-chisinau" }
+      ]
+    },
+    {
+      "id": "md-soroca",
+      "nombre": "Soroca",
+      "pais_iso": "MD",
+      "region": "Norte (Soroca)",
+      "lat": 48.1590,
+      "lng": 28.3000,
+      "tipo": "pueblo",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Fortaleza circular de Esteban el Grande (1499) sobre el Dniéster y barrio gitano de mansiones. Lonely Planet le dedica ficha a la fortaleza.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/points-of-interest/soroca-fortress/1252159" }
+      ]
+    },
+    {
+      "id": "md-capriana",
+      "nombre": "Monasterio de Căpriana",
+      "pais_iso": "MD",
+      "region": "Codru (Strășeni)",
+      "lat": 47.1236,
+      "lng": 28.5094,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Rough Guides"],
+      "justificacion": "Uno de los monasterios más antiguos del país (siglo XV), en los bosques de Codru, a unos 35 km de Chisináu. Rough Guides lo incluye en sus 12 razones para visitar Moldavia.",
+      "fuentes": [
+        { "guia": "Rough Guides", "url": "https://www.roughguides.com/articles/reasons-to-visit-moldova/" }
+      ]
+    },
+    {
+      "id": "md-purcari",
+      "nombre": "Bodega Purcari",
+      "pais_iso": "MD",
+      "region": "Sur (Ștefan Vodă)",
+      "lat": 46.5240,
+      "lng": 29.8570,
+      "tipo": "monumento",
+      "puntaje": 2,
+      "guias_que_lo_recomiendan": ["Lonely Planet"],
+      "justificacion": "Bodega histórica de 1827 junto al Dniéster, la más prestigiosa del país. Lonely Planet nombra Château Purcari entre sus bodegas favoritas en la guía para primerizos.",
+      "fuentes": [
+        { "guia": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/guide-moldova" }
+      ]
+    }
+  ]
+}
