@@ -2,31 +2,675 @@
   "agente": "adrenalina",
   "subregion": "balcanes-grecia",
   "ronda": 4,
-  "estado": "en_curso",
-  "busquedas_usadas": 19,
-  "notas": ["Borrador guardado temprano; se completa más abajo."],
+  "estado": "completo",
+  "busquedas_usadas": 30,
+  "criterio": "Misma regla de la subregión: toda actividad o parque a 60 km o menos en línea recta cuenta para cada lugar del radio; monumentos, museos y sitios religiosos tienen máximo 2 salvo que la actividad esté en el propio lugar; espacios naturales que solo se recorren a pie, máximo 3; 2 si solo hay oferta menor, la única actividad está en el borde del radio o al otro lado del mar. Cada actividad nueva de esta ronda se añadió a los lugares de la subregión que quedan a 60 km o menos cuando cambia el puntaje o el lugar ya se corregía; los demás se listan en notas. km_aprox=true indica coordenadas de la actividad aproximadas (1–3 km). Cada entrada reemplaza completa a la anterior del mismo id.",
+  "notas": [
+    "Búsquedas (30 de 30, WebFetch no se usó): (1) zipline Dubrovnik Panorama Srđ / DU the Wire (visitdubrovnik.hr/activities/zipline/); (2) puenting de Ada Ciganlija (adaciganlija.rs/en/?p=1987); (3) Aquapark Nymphaea Oradea (visitoradea.com y oradea.ro; aquapark-nymphaea.ro no salió como URL); (4–6) Zante Water Village (las dos primeras solo dieron revendedores; la tercera, con allowed_domains, dio zantewatervillage.gr); (7) vía ferrata Sky Fly de la garganta de Turda (via-ferrata.ro/?p=1750); (8–9) Borovets (la segunda, con allowed_domains, dio borovets-bg.com); (10) rafting Neretva con allowed_domains (raftingneretva.ba confirmado); (11–12) parapente de Llogara (akt.gov.al y aeroclubalbania.al); (13) kitesurf en Mykonos (IKO: Duotone Pro Center Mykonos, en Korfos); (14) Agriolefkes (visitgreece.gr); (15) Elatochori (visitgreece.gr); (16–17) Bâlea Lac (balealac.ro); (18–19) Straja (solo skiresort.info y documentos del consejo de Hunedoara, sin web de la estación); (20) Vatra Dornei (solo prensa y directorios); (21) Rânca (solo prensa, RRI y directorios); (22) Arieșeni/Vârtop (solo prensa; la pista funciona sobre terrenos en litigio); (23–24) parapente de Kyrenia (visitncy.com, turismo oficial del norte, y highlineparagliding.com); (25) Aquapolis Varna (sin confirmar; salió Aquamania de Albena, abierta el 16-jun-2026, en albena.bg); (26) Therme București (sin therme.ro); (27) Patmos, buceo y deportes náuticos (solo revendedores y Frommer's); (28) Biogradska Gora, actividades dentro del parque (nparkovi.me: barcas y kayak en el lago); (29) Gura Humorului, pista Șoimul (solo prensa y directorios); (30) Therme con allowed_domains (therme.ro/discover-therme-bucuresti).",
+    "Grupo a, comentario 1 [INVESTIGACIÓN] raftingneretva.ba: confirmado. Salieron raftingneretva.ba/rafting-neretva-3/ y otras páginas del dominio (precios, contacto), además de visitkonjic.com. No se cambian ba-konjic, ba-mostar, ba-sarajevo, ba-lukomir-rakitnica ni ba-medjugorje por este motivo.",
+    "Grupo a, comentario 2 [INVESTIGACIÓN]: (1) hr-dubrovnik pasa de 1 a 3 con las dos tirolinas del turismo oficial: Panorama Zipline en el Srđ, a 1 km, y DU the Wire en Dupci, a 4 km. Se añaden a todos los lugares a 60 km o menos: ba-trebinje (1 → 3, a 18 y 20 km), ba-stolac (1 → 2, a 50 y 53 km), hr-peljesac-ston (sigue en 3), me-herceg-novi (sigue en 3) y me-kotor (sigue en 3, a 55 y 59 km). hr-mljet queda a más de 60 km. Se dejan en 3 y no en 4 porque las dos son tirolinas de 250 y 900 m, notables pero no de primer nivel europeo. (2) rs-belgrade pasa de 2 a 3 con el puenting de 55 m de Ada Ciganlija, a 4 km; rs-smederevo pasa de 1 a 2 (a 43 km). rs-viminacium (64 km), rs-novi-sad y rs-fruska-gora quedan fuera del radio. (3) al-riviera-himare pasa de 2 a 3 con el parapente de Llogara, a 18 km (turismo oficial de Albania y AeroClub Albania); al-apollonia pasa de 1 a 2 (a 58 km). al-gjirokaster queda a 49 km de Llogara, pero su puntaje no cambia (3 por el Vjosa a 25 km) y no se reescribe.",
+    "Grupo a, comentario 3 [A MANO] al-butrint-ksamil: se resuelve con una actividad a 60 km o menos del punto de Butrint: Aqualand Corfu, a 21 km en línea recta al otro lado del canal de Corfú (URL del operador ya salida en la ronda 2). Con la regla del otro lado del mar el puntaje queda en 2, ahora con actividad. El Vjosa (61 km) y Llogara (64 km) quedan fuera.",
+    "Grupo a, comentario 4 (coherencia): me-biogradska-gora baja de 4 a 3. Se buscó oferta dentro del parque y solo salieron barcas, kayak en el lago y bici; Kolašin 1600 queda a 7 km, fuera del parque, así que se aplica el máximo de 3 de los espacios naturales. mk-prilep-treskavec se mantiene en 4: el lugar incluye la ciudad de Prilep, no solo el monasterio, así que no aplica el máximo de 2 de los monumentos; la justificación ya no menciona el máximo y describe la oferta.",
+    "Grupo a, comentario 5 (texto): se quitan las frases de regla («Tiene tope de 3/2 por…») de las justificaciones de hr-plitvice, hr-krka, hr-kornati, hr-mljet, hr-lastovo, ba-sutjeska (se añade además el Nevidio a 45 km, que el texto ya citaba), ba-lukomir-rakitnica, ba-medjugorje, ba-pocitelj, me-ostrog, me-lake-skadar, me-stari-bar, me-prokletije-plav, rs-studenica, rs-fruska-gora, mk-pelister, mk-prespa, al-blue-eye, xk-novo-brdo y xk-mirusha. Los máximos siguen aplicándose; la explicación queda en estas notas.",
+    "Grupo b, comentario 2 [INVESTIGACIÓN], los 16 lugares en 1 o 2 sin web oficial y Borovets: resueltos con fuente oficial: ro-oradea (2 → 3, Nymphaea), gr-zante-navagio (2 → 3, Zante Water Village, a 4 km del punto en la ciudad de Zante), ro-turda (2 → 3, vía ferrata Sky Fly), ro-cluj-napoca (2 → 3, la misma vía ferrata a 24 km), gr-mykonos-delos (2 → 3, kitesurf en Korfos), gr-pelion (2 → 3, Agriolefkes), gr-monte-olimpo (2 → 3, Elatochori a 32 km), ro-transfagarasan (2 → 3, telecabina de Bâlea y esquí de travesía en los circos del lago), cy-kyrenia (2 → 3, parapente tándem de Highline sobre St. Hilarion) y bg-varna (sigue en 2, ahora con Aquamania de Albena listada). Borovets se añade a bg-monasterio-rila (2), bg-siete-lagos-rila (3) y bg-sofia (3, a 53 km). Arrastres por radio: gr-tinos (1 → 2, kitesurf de Mykonos al otro lado del mar), gr-skiathos (1 → 2, Agriolefkes al otro lado del mar), ro-alba-iulia (1 → 2, vía ferrata a 56 km), ro-rosia-montana (1 → 2, a 51 km), cy-nicosia (2 → 3, parapente de Kyrenia a 18 km, al otro lado de la Línea Verde), bg-kaliakra (1 → 2, Aquamania a 31 km) y ro-sibiu (sigue en 3, se añade Bâlea a 44 km).",
+    "Grupo b, comentario 2, no resueltos (no salió web del operador ni del turismo oficial; solo skiresort.info, prensa o revendedores): Straja (ro-retezat), Rânca (ro-targu-jiu), Vârtop-Arieșeni (ro-apuseni), Vatra Dornei y Gura Humorului (ro-bucovina), Cavnic y Șuior (ro-maramures) y Băișoara (ro-cluj-napoca, que sube igual por Turda). Se dejan en 2 como oferta menor y se reescriben sus justificaciones para describir la oferta sin la coletilla «no salió su web oficial». En ro-maramures se corrige además el dato: con el punto en Sighetu Marmației (47.9286, 23.8925), Borșa queda a unos 65 km, fuera del radio; en el radio están Cavnic y Șuior.",
+    "Grupo b, comentario 2, sin cambio de puntaje y sin reescribir (actividad nueva a 60 km o menos de un lugar que ya tenía su puntaje): Zante Water Village para gr-cefalonia (unos 55 km, al otro lado del mar; sigue en 2); kitesurf de Mykonos para gr-naxos (36 km, sigue en 3) y gr-paros (42 km, sigue en 2); Elatochori para gr-vergina (21 km, máximo 2) y gr-naoussa (39 km, sigue en 3); Llogara para al-gjirokaster (49 km, sigue en 3). ro-biertan queda a unos 59–60 km de Bâlea según el punto exacto y no se añade. El orquestador puede sumarlas a adrenalina_cerca si quiere la lista completa.",
+    "Grupo b, comentario 3 [A MANO] gr-patmos: baja de 3 a 2. Antes se buscó oferta propia en la isla: solo salieron centros de buceo en Skala (Azzurro Diving, Blue Fin) en revendedores y en Frommer's, sin web oficial; la escalada de Kalymnos sigue siendo la única actividad citable y está en otra isla.",
+    "Grupo b, comentario 4 (fuente): Therme București pasa a citarse con therme.ro/discover-therme-bucuresti (17 toboganes, sistema cubierto de unos 1,7 km). Se reescriben ro-bucarest y ro-dealu-mare y se quita la URL de bucharest.ro con fuentes_quitar. El resto del comentario de texto de grupo b es [A MANO] (gr-delfos, gr-hosios-loukas, ro-horezu, gr-balos-gramvousa, gr-elafonisi, gr-prespa, gr-lousios-menalon, gr-sounion…): queda para el orquestador; solo se reescriben aquí las entradas que ya se tocaban (bg-monasterio-rila, bg-siete-lagos-rila).",
+    "Varna: Aquapolis (Golden Sands) sigue sin estado confirmado (un listado lo da por cerrado) y no se lista. Aquamania de Albena es el parque acuático de un complejo hotelero; no salió su tamaño, así que cuenta como oferta menor y bg-varna se queda en 2.",
+    "Coordenadas de actividades nuevas (aproximadas): plataforma de Panorama Zipline en el Srđ (42.6475, 18.1125), DU the Wire en Dupci (42.6300, 18.1550), puenting de Ada Ciganlija (44.7880, 20.4170), Nymphaea (47.0660, 21.9500), Zante Water Village en Sarakinado (37.7700, 20.8600), cueva de Hili en la garganta de Turda (46.5650, 23.6790), zona de esquí de Borovets (42.2650, 23.6060), despegue de Llogara (40.2050, 19.5880), despegue al oeste de St. Hilarion (35.3100, 33.2600), Aquamania Albena (43.3700, 28.0790), bahía de Korfos (37.4300, 25.3420), Agriolefkes (39.4170, 23.0560), Elatochori (40.3050, 22.2400) y lago Bâlea (45.6040, 24.6170). Distancias calculadas con las coordenadas de guias-expertas o de curador-ajustes (gr-monte-olimpo, gr-zante-navagio y ro-maramures, corregidas por el curador)."
+  ],
   "puntajes": [
     {
       "id": "hr-dubrovnik",
       "puntaje": 3,
-      "justificacion": "Hay dos tirolinas sobre la ciudad, según el turismo oficial de Dubrovnik. Panorama Zipline, en el monte Srđ, a unos 1 km del casco, tiene dos líneas de 250 m con vistas a la ciudad vieja y a Lokrum. DU the Wire, en Dupci, a unos 4 km, es una tirolina costera de 900 m sobre el Adriático, con salida a unos 175 m de altura.",
+      "justificacion": "Hay dos tirolinas sobre la ciudad. Panorama Zipline, en el monte Srđ, a 1 km del casco, tiene dos líneas de 250 m con vistas a la ciudad vieja y a la isla de Lokrum. DU the Wire, en Dupci, a 4 km, es una tirolina costera de 900 m sobre el Adriático que sale de una colina a unos 175 m sobre el mar.",
       "fuentes": [{ "guia": "Visit Dubrovnik (turismo oficial)", "url": "https://visitdubrovnik.hr/activities/zipline/" }],
       "actividades": [
-        { "nombre": "Panorama Zipline (monte Srđ, dos líneas de 250 m)", "tipo": "tirolesa", "km": 1, "lat": 42.6480, "lng": 18.1150, "temporada": "abr–oct", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true },
-        { "nombre": "DU the Wire (Dupci, tirolina costera de 900 m)", "tipo": "tirolesa", "km": 4, "lat": 42.6300, "lng": 18.1650, "temporada": "abr–oct", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true }
+        { "nombre": "Panorama Zipline (monte Srđ, dos líneas de 250 m)", "tipo": "tirolesa", "km": 1, "lat": 42.6475, "lng": 18.1125, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "DU the Wire (Dupci, tirolina costera de 900 m)", "tipo": "tirolesa", "km": 4, "lat": 42.6300, "lng": 18.1550, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "ba-trebinje",
+      "puntaje": 3,
+      "justificacion": "Las dos tirolinas de Dubrovnik quedan a menos de 20 km en línea recta, al otro lado de la frontera croata: DU the Wire, en Dupci, a 18 km, con 900 m sobre el Adriático, y Panorama Zipline, en el monte Srđ, a 20 km, con dos líneas de 250 m sobre la ciudad vieja.",
+      "fuentes": [{ "guia": "Visit Dubrovnik (turismo oficial)", "url": "https://visitdubrovnik.hr/activities/zipline/" }],
+      "actividades": [
+        { "nombre": "DU the Wire (Dupci, tirolina costera de 900 m)", "tipo": "tirolesa", "km": 18, "lat": 42.6300, "lng": 18.1550, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Panorama Zipline (monte Srđ, dos líneas de 250 m)", "tipo": "tirolesa", "km": 20, "lat": 42.6475, "lng": 18.1125, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "ba-stolac",
+      "puntaje": 2,
+      "justificacion": "Las tirolinas de Dubrovnik quedan en el borde del radio: Panorama Zipline, en el monte Srđ, a 50 km, y DU the Wire, de 900 m sobre el Adriático, a 53 km. En Stolac la visita es la de la necrópolis de Radimlja y el casco otomano.",
+      "fuentes": [{ "guia": "Visit Dubrovnik (turismo oficial)", "url": "https://visitdubrovnik.hr/activities/zipline/" }],
+      "actividades": [
+        { "nombre": "Panorama Zipline (monte Srđ, dos líneas de 250 m)", "tipo": "tirolesa", "km": 50, "lat": 42.6475, "lng": 18.1125, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "DU the Wire (Dupci, tirolina costera de 900 m)", "tipo": "tirolesa", "km": 53, "lat": 42.6300, "lng": 18.1550, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "hr-peljesac-ston",
+      "puntaje": 3,
+      "justificacion": "Las tirolinas de Dubrovnik quedan a 40 km (Panorama Zipline, en el monte Srđ) y a 44 km (DU the Wire, de 900 m sobre el Adriático). En el extremo occidental de la propia península, junto a Orebić, la playa de Ponta Liberan, en Viganj, es el gran lugar de windsurf y kitesurf de Croacia, con el viento más fuerte del Adriático; queda a 51 km del punto de Ston.",
+      "fuentes": [
+        { "guia": "Visit Dubrovnik (turismo oficial)", "url": "https://visitdubrovnik.hr/activities/zipline/" },
+        { "guia": "Turismo de Orebić", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }
+      ],
+      "actividades": [
+        { "nombre": "Panorama Zipline (monte Srđ, dos líneas de 250 m)", "tipo": "tirolesa", "km": 40, "lat": 42.6475, "lng": 18.1125, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "DU the Wire (Dupci, tirolina costera de 900 m)", "tipo": "tirolesa", "km": 44, "lat": 42.6300, "lng": 18.1550, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 51, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "me-herceg-novi",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, quedan a 32 km. Al otro lado de la frontera croata, la tirolina costera DU the Wire, de 900 m, queda a 37 km y Panorama Zipline, en el monte Srđ de Dubrovnik, a 41 km.",
+      "fuentes": [
+        { "guia": "Paragliding Montenegro (operador)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" },
+        { "guia": "Visit Dubrovnik (turismo oficial)", "url": "https://visitdubrovnik.hr/activities/zipline/" }
+      ],
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 32, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/", "url_tipo": "operador_oficial" },
+        { "nombre": "DU the Wire (Dupci, tirolina costera de 900 m)", "tipo": "tirolesa", "km": 37, "lat": 42.6300, "lng": 18.1550, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Panorama Zipline (monte Srđ, dos líneas de 250 m)", "tipo": "tirolesa", "km": 41, "lat": 42.6475, "lng": 18.1125, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "me-kotor",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, que aterrizan en la playa de Bečići, quedan a 15 km. Las tirolinas de Dubrovnik quedan en el borde del radio: DU the Wire a 55 km y Panorama Zipline a 59 km.",
+      "fuentes": [
+        { "guia": "Paragliding Montenegro (operador)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" },
+        { "guia": "Visit Dubrovnik (turismo oficial)", "url": "https://visitdubrovnik.hr/activities/zipline/" }
+      ],
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 15, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/", "url_tipo": "operador_oficial" },
+        { "nombre": "DU the Wire (Dupci, tirolina costera de 900 m)", "tipo": "tirolesa", "km": 55, "lat": 42.6300, "lng": 18.1550, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Panorama Zipline (monte Srđ, dos líneas de 250 m)", "tipo": "tirolesa", "km": 59, "lat": 42.6475, "lng": 18.1125, "temporada": "primavera–otoño (según operador)", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true }
       ]
     },
     {
       "id": "rs-belgrade",
       "puntaje": 3,
-      "justificacion": "En la isla de Ada Ciganlija, junto a la playa redonda, a unos 4 km del centro, hay un centro de puenting que salta desde una grúa de 55 m, uno de los más altos del mundo de su tipo, con instructores certificados y temporada de mayo a septiembre.",
+      "justificacion": "En la isla de Ada Ciganlija, junto a la playa redonda y a 4 km del centro, hay un centro de puenting que salta desde una grúa de 55 m, uno de los más altos del mundo de su tipo, con instructores certificados. Abre de mayo a septiembre.",
       "fuentes": [{ "guia": "Ada Ciganlija (sitio oficial)", "url": "https://www.adaciganlija.rs/en/?p=1987" }],
       "actividades": [
-        { "nombre": "Puenting desde grúa de 55 m (Ada Ciganlija)", "tipo": "bungee", "km": 4, "lat": 44.7870, "lng": 20.4130, "temporada": "may–sep", "url": "https://www.adaciganlija.rs/en/?p=1987", "url_tipo": "operador_oficial", "km_aprox": true }
+        { "nombre": "Puenting desde una grúa de 55 m (Ada Ciganlija)", "tipo": "bungee", "km": 4, "lat": 44.7880, "lng": 20.4170, "temporada": "may–sep", "url": "https://www.adaciganlija.rs/en/?p=1987", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "rs-smederevo",
+      "puntaje": 2,
+      "justificacion": "El puenting de Ada Ciganlija, en Belgrado, que salta desde una grúa de 55 m, queda a 43 km. En Smederevo la visita es la de la fortaleza medieval junto al Danubio.",
+      "fuentes": [{ "guia": "Ada Ciganlija (sitio oficial)", "url": "https://www.adaciganlija.rs/en/?p=1987" }],
+      "actividades": [
+        { "nombre": "Puenting desde una grúa de 55 m (Ada Ciganlija)", "tipo": "bungee", "km": 43, "lat": 44.7880, "lng": 20.4170, "temporada": "may–sep", "url": "https://www.adaciganlija.rs/en/?p=1987", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "al-butrint-ksamil",
+      "puntaje": 2,
+      "justificacion": "Aqualand Corfu, en Agios Ioannis, con 51 toboganes, queda a 21 km en línea recta, al otro lado del canal de Corfú, con ferry desde Sarandë. En Butrint y Ksamil la oferta es de ruinas, playas y barcas.",
+      "fuentes": [{ "guia": "Aqualand Corfu (sitio oficial)", "url": "https://aqualand-corfu.com/aqualand-corfu" }],
+      "actividades": [
+        { "nombre": "Aqualand Corfu", "tipo": "parque_acuatico", "km": 21, "lat": 39.6075, "lng": 19.8565, "temporada": "may–oct", "url": "https://aqualand-corfu.com/aqualand-corfu", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "al-riviera-himare",
+      "puntaje": 3,
+      "justificacion": "El acantilado de Llogara, a 18 km, es según el turismo oficial de Albania el lugar de parapente más popular del sur del país: los vuelos en tándem despegan sobre la Riviera y aterrizan en las playas de Palasë o Dhërmi. El rafting del Vjosa, en Përmet, queda a 54 km.",
+      "fuentes": [
+        { "guia": "Turismo oficial de Albania (parapente)", "url": "https://akt.gov.al/en/adventure/paragliding/" },
+        { "guia": "AeroClub Albania (operador)", "url": "https://aeroclubalbania.al/en/paragliding-tandem-flights/" },
+        { "guia": "Albania Rafting Group (operador)", "url": "https://www.albrafting.org/node/136" }
+      ],
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Llogara", "tipo": "parapente", "km": 18, "lat": 40.2050, "lng": 19.5880, "temporada": "verano y otoño (según viento y operador)", "url": "https://akt.gov.al/en/adventure/paragliding/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "Rafting en el Vjosa (Albania Rafting Group, Përmet)", "tipo": "rafting", "km": 54, "lat": 40.2350, "lng": 20.3550, "temporada": "abr–oct", "url": "https://www.albrafting.org/node/136", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "al-apollonia",
+      "puntaje": 2,
+      "justificacion": "El parapente en tándem de Llogara, sobre la Riviera, queda a 58 km, en el borde del radio. En Apolonia la visita es la de las ruinas de la polis griega y el monasterio de Ardenica.",
+      "fuentes": [{ "guia": "Turismo oficial de Albania (parapente)", "url": "https://akt.gov.al/en/adventure/paragliding/" }],
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Llogara", "tipo": "parapente", "km": 58, "lat": 40.2050, "lng": 19.5880, "temporada": "verano y otoño (según viento y operador)", "url": "https://akt.gov.al/en/adventure/paragliding/", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "me-biogradska-gora",
+      "puntaje": 3,
+      "justificacion": "Kolašin 1600, la principal estación de esquí del país, conectada con Kolašin 1450 por un telesilla de seis plazas, queda a 7 km, fuera del parque. Las ziplines del puente Đurđevića Tara están a 38 km y el canyoning del Nevidio a 49 km. Dentro del parque se alquilan barcas y kayaks en el lago Biograd.",
+      "fuentes": [
+        { "guia": "Turismo de Kolašin", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/" },
+        { "guia": "Montenegro Travel (zipline)", "url": "https://www.montenegro.travel/en/explore-montenegro/nature-and-adventure/zipline-in-montenegro" },
+        { "guia": "Montenegro Travel (Nevidio)", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning" },
+        { "guia": "Parques Nacionales de Montenegro", "url": "https://nparkovi.me/parks/Biogradska%20gora/active_holidays" }
+      ],
+      "actividades": [
+        { "nombre": "Esquí en Kolašin 1600 (conectada con Kolašin 1450)", "tipo": "esqui", "km": 7, "lat": 42.8300, "lng": 19.6150, "temporada": "dic–mar", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/", "url_tipo": "turismo_oficial" },
+        { "nombre": "Zipline Tara junto al puente Đurđevića Tara (1050 m y 824 m)", "tipo": "tirolesa", "km": 38, "lat": 43.1497, "lng": 19.2944, "temporada": "abr–oct", "url": "https://www.montenegro.travel/en/explore-montenegro/nature-and-adventure/zipline-in-montenegro", "url_tipo": "turismo_oficial" },
+        { "nombre": "Canyoning en el cañón del Nevidio (Durmitor Adventure)", "tipo": "canyoning", "km": 49, "lat": 43.0290, "lng": 19.0240, "temporada": "jul–sep", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "mk-prilep-treskavec",
+      "puntaje": 4,
+      "justificacion": "Prilep queda a 27 km de Kruševo, el gran lugar de parapente del país, que el turismo oficial presenta como uno de los mejores de Europa y del mundo, con despegue en Mečkin Kamen (1420 m), a menos de 5 km del pueblo.",
+      "fuentes": [{ "guia": "North Macedonia Timeless (turismo oficial)", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }],
+      "actividades": [
+        { "nombre": "Parapente en Kruševo (despegue de Mečkin Kamen, 1420 m)", "tipo": "parapente", "km": 27, "lat": 41.3740, "lng": 21.2380, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "hr-plitvice",
+      "puntaje": 3,
+      "justificacion": "El rafting en el Una arranca bajo la cascada de Štrbački buk (23,5 m), en el Parque Nacional del Una, a 24 km en línea recta, al otro lado de la frontera con Bosnia. Los lagos se recorren a pie por pasarelas y en barco eléctrico.",
+      "fuentes": [{ "guia": "Una Aquarius (operador)", "url": "https://una-aquarius.com/rafting-on-una-river/" }],
+      "actividades": [
+        { "nombre": "Rafting en el Una desde Štrbački buk (Una Aquarius)", "tipo": "rafting", "km": 24, "lat": 44.7380, "lng": 15.8350, "temporada": "abr–oct", "url": "https://una-aquarius.com/rafting-on-una-river/", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "hr-krka",
+      "puntaje": 3,
+      "justificacion": "Dalmaland Fun Park, el primer parque temático de Croacia, con tres montañas rusas, queda a 43 km, en Biograd na Moru. El parque se recorre a pie por pasarelas y en barco.",
+      "fuentes": [{ "guia": "RCDB (Dalmaland)", "url": "https://rcdb.com/14322.htm" }],
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 43, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm", "url_tipo": "rcdb" }
+      ]
+    },
+    {
+      "id": "hr-kornati",
+      "puntaje": 3,
+      "justificacion": "Dalmaland Fun Park, el primer parque temático de Croacia, con tres montañas rusas, queda a 21 km, en Biograd na Moru, el puerto de salida hacia las Kornati y Telašćica; la escalada de Velika Paklenica, a 55 km. Las islas se recorren en barco y kayak.",
+      "fuentes": [
+        { "guia": "RCDB (Dalmaland)", "url": "https://rcdb.com/14322.htm" },
+        { "guia": "Parque Nacional Paklenica", "url": "https://www.np-paklenica.hr/en/climbing-en/climbing-site" }
+      ],
+      "actividades": [
+        { "nombre": "Dalmaland Fun Park (Big Blue, Alien, Mine Train)", "tipo": "parque_diversiones", "km": 21, "lat": 43.9650, "lng": 15.4700, "temporada": "jun–sep", "url": "https://rcdb.com/14322.htm", "url_tipo": "rcdb" },
+        { "nombre": "Escalada en Velika Paklenica (Anića kuk)", "tipo": "otro", "km": 55, "lat": 44.3010, "lng": 15.4700, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://www.np-paklenica.hr/en/climbing-en/climbing-site", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "hr-mljet",
+      "puntaje": 3,
+      "justificacion": "El windsurf y el kitesurf de Viganj, en Pelješac, el lugar de viento más fuerte del Adriático, quedan a 32 km en línea recta, al otro lado del canal. En el parque nacional se va a pie, en bici o en kayak por los lagos.",
+      "fuentes": [{ "guia": "Turismo de Orebić", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }],
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 32, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "hr-lastovo",
+      "puntaje": 3,
+      "justificacion": "El windsurf y el kitesurf de Viganj, en Pelješac, el lugar de viento más fuerte del Adriático, quedan a 31 km en línea recta, pasando por Korčula. En el parque natural la oferta es de buceo, kayak y senderos.",
+      "fuentes": [{ "guia": "Turismo de Orebić", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }],
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 31, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "ba-sutjeska",
+      "puntaje": 3,
+      "justificacion": "El rafting del Tara, que baja de Brštanovica a Šćepan Polje por el cañón más profundo de Europa, queda a 12 km, en el límite del parque. También están en el radio Jahorina, a 44 km, y el canyoning del Nevidio, a 45 km. En el parque, el bosque de Perućica y el Maglić se recorren a pie.",
+      "fuentes": [
+        { "guia": "Rafting Montenegro (operador)", "url": "https://www.raftingmontenegro.com/aranzman.php?id=1" },
+        { "guia": "Turismo de Sarajevo", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" },
+        { "guia": "Montenegro Travel (Nevidio)", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning" }
+      ],
+      "actividades": [
+        { "nombre": "Rafting en el cañón del Tara (Rafting Montenegro, Šćepan Polje)", "tipo": "rafting", "km": 12, "lat": 43.3390, "lng": 18.8360, "temporada": "may–oct", "url": "https://www.raftingmontenegro.com/aranzman.php?id=1", "url_tipo": "operador_oficial" },
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 44, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142", "url_tipo": "turismo_oficial" },
+        { "nombre": "Canyoning en el cañón del Nevidio (Durmitor Adventure)", "tipo": "canyoning", "km": 45, "lat": 43.0290, "lng": 19.0240, "temporada": "jul–sep", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "ba-lukomir-rakitnica",
+      "puntaje": 3,
+      "justificacion": "Lukomir está en el macizo de Bjelašnica: la estación olímpica de Babin Do queda a 11 km, el rafting del Neretva en Konjic a 18 km y Jahorina a 32 km. El pueblo y el cañón del Rakitnica se recorren a pie.",
+      "fuentes": [
+        { "guia": "Turismo de Sarajevo", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142" },
+        { "guia": "Rafting Neretva (operador)", "url": "https://raftingneretva.ba/rafting-neretva-3/" }
+      ],
+      "actividades": [
+        { "nombre": "Esquí en Bjelašnica (Babin Do, sede olímpica de 1984)", "tipo": "esqui", "km": 11, "lat": 43.7200, "lng": 18.2580, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142", "url_tipo": "turismo_oficial" },
+        { "nombre": "Rafting en el Neretva (Rafting Neretva, Glavatičevo–Konjic)", "tipo": "rafting", "km": 18, "lat": 43.6530, "lng": 17.9620, "temporada": "mar–nov", "url": "https://raftingneretva.ba/rafting-neretva-3/", "url_tipo": "operador_oficial" },
+        { "nombre": "Esquí en Jahorina (sede olímpica de 1984)", "tipo": "esqui", "km": 32, "lat": 43.7380, "lng": 18.5650, "temporada": "dic–mar", "url": "https://sarajevo.travel/en/text/ski-season-on-jahorina-bjelasnica-and-igman/142", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "ba-medjugorje",
+      "puntaje": 2,
+      "justificacion": "El windsurf y el kitesurf de Viganj, en Pelješac (Croacia), quedan a 53 km y el rafting en el Neretva, que sale de Konjic, a 56 km, ambos en el borde del radio. En Međugorje la visita es la del santuario y sus colinas de peregrinación.",
+      "fuentes": [
+        { "guia": "Turismo de Orebić", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" },
+        { "guia": "Rafting Neretva (operador)", "url": "https://raftingneretva.ba/rafting-neretva-3/" }
+      ],
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 53, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/", "url_tipo": "turismo_oficial" },
+        { "nombre": "Rafting en el Neretva (Rafting Neretva, Glavatičevo–Konjic)", "tipo": "rafting", "km": 56, "lat": 43.6530, "lng": 17.9620, "temporada": "mar–nov", "url": "https://raftingneretva.ba/rafting-neretva-3/", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "ba-pocitelj",
+      "puntaje": 2,
+      "justificacion": "El windsurf y el kitesurf de Viganj, en Pelješac (Croacia), quedan a 54 km, en el borde del radio. En Počitelj la visita es la de la ciudadela y la mezquita otomanas.",
+      "fuentes": [{ "guia": "Turismo de Orebić", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/" }],
+      "actividades": [
+        { "nombre": "Windsurf y kitesurf en Viganj (Ponta Liberan)", "tipo": "otro", "km": 54, "lat": 42.9790, "lng": 17.0990, "temporada": "may–oct", "url": "https://visitorebic-croatia.hr/outdoor/windsurfing/", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "me-ostrog",
+      "puntaje": 2,
+      "justificacion": "El canyoning en el cañón del Nevidio queda a 39 km, el parapente de Brajići a 42 km y Kolašin 1600 a 51 km. El monasterio, encajado en el acantilado, se visita como lugar de peregrinación.",
+      "fuentes": [
+        { "guia": "Montenegro Travel (Nevidio)", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning" },
+        { "guia": "Paragliding Montenegro (operador)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" },
+        { "guia": "Turismo de Kolašin", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/" }
+      ],
+      "actividades": [
+        { "nombre": "Canyoning en el cañón del Nevidio (Durmitor Adventure)", "tipo": "canyoning", "km": 39, "lat": 43.0290, "lng": 19.0240, "temporada": "jul–sep", "url": "https://www.montenegro.travel/en/special-offers/special-offer-detail/674-nevidio-canyoning", "url_tipo": "turismo_oficial" },
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 42, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/", "url_tipo": "operador_oficial" },
+        { "nombre": "Esquí en Kolašin 1600 (conectada con Kolašin 1450)", "tipo": "esqui", "km": 51, "lat": 42.8300, "lng": 19.6150, "temporada": "dic–mar", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "me-lake-skadar",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre la costa de Budva, quedan a 19 km. En el lago solo hay barco y kayak tranquilo.",
+      "fuentes": [{ "guia": "Paragliding Montenegro (operador)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" }],
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 19, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "me-stari-bar",
+      "puntaje": 2,
+      "justificacion": "Los vuelos en parapente en tándem desde Brajići, sobre Budva, quedan a 32 km. En Stari Bar la visita es la de la ciudad en ruinas y el olivo milenario.",
+      "fuentes": [{ "guia": "Paragliding Montenegro (operador)", "url": "https://paraglidingmontenegro.com/paragliding-budva/" }],
+      "actividades": [
+        { "nombre": "Parapente en tándem desde Brajići (Paragliding Montenegro)", "tipo": "parapente", "km": 32, "lat": 42.3100, "lng": 18.8750, "temporada": "todo el año (según tiempo)", "url": "https://paraglidingmontenegro.com/paragliding-budva/", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "me-prokletije-plav",
+      "puntaje": 3,
+      "justificacion": "Las vías ferratas de la garganta de Rugova (Peja, Kosovo) quedan a 26 km en línea recta, y Kolašin 1600 a 38 km. En Prokletije la oferta propia es de senderismo de montaña.",
+      "fuentes": [
+        { "guia": "Turismo de Peja", "url": "https://pejatourism.org/via-ferrata/" },
+        { "guia": "Turismo de Kolašin", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/" }
+      ],
+      "actividades": [
+        { "nombre": "Vías ferratas de la garganta de Rugova (Peja)", "tipo": "via_ferrata", "km": 26, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct", "url": "https://pejatourism.org/via-ferrata/", "url_tipo": "turismo_oficial" },
+        { "nombre": "Esquí en Kolašin 1600 (conectada con Kolašin 1450)", "tipo": "esqui", "km": 38, "lat": 42.8300, "lng": 19.6150, "temporada": "dic–mar", "url": "https://kolasin.me/en/ski-resort-kolasin-1600/", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "rs-studenica",
+      "puntaje": 2,
+      "justificacion": "Kopaonik, la mayor estación de esquí de Serbia, queda a 32 km. En Studenica la visita es la del monasterio y sus frescos.",
+      "fuentes": [{ "guia": "Skijališta Srbije (operador)", "url": "https://www.skijalistasrbije.rs/en/node/622" }],
+      "actividades": [
+        { "nombre": "Esquí en Kopaonik", "tipo": "esqui", "km": 32, "lat": 43.2860, "lng": 20.8070, "temporada": "dic–abr", "url": "https://www.skijalistasrbije.rs/en/node/622", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "rs-fruska-gora",
+      "puntaje": 3,
+      "justificacion": "El aquapark Petroland, en Bački Petrovac, con tres torres de toboganes, entre ellos el King Slide de 14 m, y piscina de olas, queda a 25 km. En el parque, los monasterios y las colinas se recorren a pie o en bici.",
+      "fuentes": [{ "guia": "Petroland (sitio oficial)", "url": "https://www.petroland.rs/en/water-slides/" }],
+      "actividades": [
+        { "nombre": "Aquapark Petroland (Bački Petrovac)", "tipo": "parque_acuatico", "km": 25, "lat": 45.3580, "lng": 19.5850, "temporada": "jun–ago", "url": "https://www.petroland.rs/en/water-slides/", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "mk-pelister",
+      "puntaje": 3,
+      "justificacion": "El parapente en tándem de Galičica, sobre el lago Ohrid, queda a 33 km y el de Kruševo, uno de los mejores lugares de parapente de Europa según el turismo oficial, a 42 km. En el parque la oferta es de senderismo por los bosques de molika y los Ojos de Pelister.",
+      "fuentes": [{ "guia": "North Macedonia Timeless (turismo oficial)", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }],
+      "actividades": [
+        { "nombre": "Parapente en tándem en Galičica (despegue de Baba)", "tipo": "parapente", "km": 33, "lat": 40.9700, "lng": 20.8100, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding", "url_tipo": "turismo_oficial" },
+        { "nombre": "Parapente en Kruševo (despegue de Mečkin Kamen, 1420 m)", "tipo": "parapente", "km": 42, "lat": 41.3740, "lng": 21.2380, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "mk-prespa",
+      "puntaje": 3,
+      "justificacion": "El parapente de Galičica, que despega sobre la carretera Ohrid–Trpejca, queda a 19 km, y el de Kruševo a 50 km. En el lago la oferta es de barcas a Golem Grad y observación de aves.",
+      "fuentes": [{ "guia": "North Macedonia Timeless (turismo oficial)", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding" }],
+      "actividades": [
+        { "nombre": "Parapente en tándem en Galičica (despegue de Baba)", "tipo": "parapente", "km": 19, "lat": 40.9700, "lng": 20.8100, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding", "url_tipo": "turismo_oficial" },
+        { "nombre": "Parapente en Kruševo (despegue de Mečkin Kamen, 1420 m)", "tipo": "parapente", "km": 50, "lat": 41.3740, "lng": 21.2380, "temporada": "may–oct", "url": "https://northmacedonia-timeless.com/eng/things_to_do/activities/paragliding", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "al-blue-eye",
+      "puntaje": 3,
+      "justificacion": "El rafting en el Vjosa, dentro del primer parque nacional de río salvaje de Europa, sale de Përmet, a 37 km. El manantial se visita a pie por un sendero entre el bosque.",
+      "fuentes": [{ "guia": "Albania Rafting Group (operador)", "url": "https://www.albrafting.org/node/136" }],
+      "actividades": [
+        { "nombre": "Rafting en el Vjosa (Albania Rafting Group, Përmet)", "tipo": "rafting", "km": 37, "lat": 40.2350, "lng": 20.3550, "temporada": "abr–oct", "url": "https://www.albrafting.org/node/136", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "xk-novo-brdo",
+      "puntaje": 2,
+      "justificacion": "La estación de Brezovica queda a 58 km, en el borde del radio. En Novo Brdo la visita es la de la fortaleza medieval sobre la colina.",
+      "fuentes": [{ "guia": "Visit Kosovo (turismo oficial)", "url": "https://visitkosovo.rks-gov.net/page/brezovica" }],
+      "actividades": [
+        { "nombre": "Esquí en Brezovica (montes Šar)", "tipo": "esqui", "km": 58, "lat": 42.1950, "lng": 21.0150, "temporada": "dic–mar", "url": "https://visitkosovo.rks-gov.net/page/brezovica", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "xk-mirusha",
+      "puntaje": 3,
+      "justificacion": "En el radio hay una actividad notable y otra menor, todas en la zona de Peja. A 29 km, Peja ofrece vuelos en parapente en tándem de 15 a 25 minutos con pilotos titulados. A 32 km, en la entrada de la garganta de Rugova, está la zip line de Balkan Natural Adventure, de unos 650–700 m, la principal del país. A 44 km queda la pequeña estación de Bogë, en Rugova, con un telesquí y unos 3 km de pistas. En las propias cascadas solo hay baño y saltos a las pozas por cuenta propia, sin operador de canyoning.",
+      "fuentes": [
+        { "guia": "Balkan Natural Adventure (operador)", "url": "https://bnadventure.com/products/paragliding-above-peja/" },
+        { "guia": "Balkan Natural Adventure (operador)", "url": "https://bnadventure.com/products/zip-line-kosovo/" },
+        { "guia": "Turismo de Peja", "url": "https://pejatourism.org/sr/?p=1712" }
+      ],
+      "actividades": [
+        { "nombre": "Parapente en tándem sobre Peja (Balkan Natural Adventure)", "tipo": "parapente", "km": 29, "lat": 42.6600, "lng": 20.2900, "temporada": "todo el año (según tiempo; mejor may–oct)", "url": "https://bnadventure.com/products/paragliding-above-peja/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Zip line de la garganta de Rugova (Balkan Natural Adventure)", "tipo": "tirolesa", "km": 32, "lat": 42.6680, "lng": 20.2420, "temporada": "may–oct (cierra los lunes)", "url": "https://bnadventure.com/products/zip-line-kosovo/", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Bogë (Rugova)", "tipo": "esqui", "km": 44, "lat": 42.7290, "lng": 20.1270, "temporada": "dic–mar (según nieve)", "url": "https://pejatourism.org/sr/?p=1712", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+
+    {
+      "id": "gr-patmos",
+      "puntaje": 2,
+      "justificacion": "Kalymnos, uno de los grandes destinos de escalada deportiva del mundo, queda a 49 km en línea recta, en otra isla con conexión en ferri. En Patmos hay buceo desde Skala y deportes náuticos de playa.",
+      "fuentes": [{ "guia": "Climb Kalymnos (sitio oficial)", "url": "https://climbkalymnos.com/climbing/" }],
+      "actividades": [
+        { "nombre": "Escalada deportiva en Kalymnos (Masouri)", "tipo": "otro", "km": 49, "lat": 36.9930, "lng": 26.9340, "temporada": "todo el año (mejor primavera y otoño)", "url": "https://climbkalymnos.com/climbing/", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "gr-zante-navagio",
+      "puntaje": 3,
+      "justificacion": "Zante Water Village, en Sarakinado, a 4 km de la ciudad de Zante, es uno de los mayores parques acuáticos de Grecia: unos 40.000 m² con toboganes, río lento, piscinas y karts al lado. Abre de mayo a septiembre y cierra los domingos de mayo, junio y septiembre.",
+      "fuentes": [{ "guia": "Zante Water Village (sitio oficial)", "url": "https://zantewatervillage.gr/" }],
+      "actividades": [
+        { "nombre": "Zante Water Village (Sarakinado)", "tipo": "parque_acuatico", "km": 4, "lat": 37.7700, "lng": 20.8600, "temporada": "may–sep", "url": "https://zantewatervillage.gr/", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "gr-mykonos-delos",
+      "puntaje": 3,
+      "justificacion": "La bahía de Korfos, a 2 km de la ciudad, es el lugar de kitesurf de Mykonos: el meltemi de verano entra por un corredor protegido y escuelas como Duotone Pro Center Mykonos, centro de la IKO, dan cursos en grupos de dos o tres, clases privadas y desde barco.",
+      "fuentes": [{ "guia": "IKO (centro certificado)", "url": "https://www.ikointl.com/school/greece/mykonos/duotone-pro-center-mykonos" }],
+      "actividades": [
+        { "nombre": "Kitesurf en Korfos (Duotone Pro Center Mykonos)", "tipo": "otro", "km": 2, "lat": 37.4300, "lng": 25.3420, "temporada": "may–oct (meltemi)", "url": "https://www.ikointl.com/school/greece/mykonos/duotone-pro-center-mykonos", "url_tipo": "organismo_certificador", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "gr-tinos",
+      "puntaje": 2,
+      "justificacion": "El kitesurf de la bahía de Korfos, en Mykonos, con escuela certificada por la IKO, queda a 20 km en línea recta, al otro lado del estrecho, con ferri diario. En Tinos la oferta es de pueblos de mármol y senderos.",
+      "fuentes": [{ "guia": "IKO (centro certificado)", "url": "https://www.ikointl.com/school/greece/mykonos/duotone-pro-center-mykonos" }],
+      "actividades": [
+        { "nombre": "Kitesurf en Korfos (Duotone Pro Center Mykonos)", "tipo": "otro", "km": 20, "lat": 37.4300, "lng": 25.3420, "temporada": "may–oct (meltemi)", "url": "https://www.ikointl.com/school/greece/mykonos/duotone-pro-center-mykonos", "url_tipo": "organismo_certificador", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "gr-pelion",
+      "puntaje": 3,
+      "justificacion": "La estación de esquí de Agriolefkes, sobre Hania, a 2 km, tiene cinco remontes, pistas de varios niveles y una pista de fondo entre unos 1170 y 1470 m, con vistas al golfo Pagasético y al Egeo. Abre de diciembre a marzo.",
+      "fuentes": [{ "guia": "Visit Greece (turismo oficial)", "url": "https://www.visitgreece.gr/en/experiences/activities/sport-activities/winter-sports-in-pelion" }],
+      "actividades": [
+        { "nombre": "Estación de esquí de Agriolefkes (Pelión)", "tipo": "esqui", "km": 2, "lat": 39.4170, "lng": 23.0560, "temporada": "dic–mar", "url": "https://www.visitgreece.gr/en/experiences/activities/sport-activities/winter-sports-in-pelion", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "gr-skiathos",
+      "puntaje": 2,
+      "justificacion": "La estación de esquí de Agriolefkes, en el Pelión, queda a 47 km en línea recta, al otro lado del mar, con ferri a Volos. En la isla la oferta es de playas y barcos.",
+      "fuentes": [{ "guia": "Visit Greece (turismo oficial)", "url": "https://www.visitgreece.gr/en/experiences/activities/sport-activities/winter-sports-in-pelion" }],
+      "actividades": [
+        { "nombre": "Estación de esquí de Agriolefkes (Pelión)", "tipo": "esqui", "km": 47, "lat": 39.4170, "lng": 23.0560, "temporada": "dic–mar", "url": "https://www.visitgreece.gr/en/experiences/activities/sport-activities/winter-sports-in-pelion", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "gr-monte-olimpo",
+      "puntaje": 3,
+      "justificacion": "La estación de esquí de Elatochori, en la vertiente nordeste de los montes Pieria y con vistas al Olimpo, queda a 32 km de Litochoro: cinco remontes, entre ellos el telesilla Zeus de 1200 m, y pistas de 150 a 2100 m, como Clio y Calliope para los más expertos. La ascensión al Mytikas es senderismo de alta montaña con un tramo de trepada.",
+      "fuentes": [{ "guia": "Visit Greece (turismo oficial)", "url": "https://www.visitgreece.gr/en/experiences/activities/sport-activities/elatochori-ski-centre" }],
+      "actividades": [
+        { "nombre": "Estación de esquí de Elatochori (montes Pieria)", "tipo": "esqui", "km": 32, "lat": 40.3050, "lng": 22.2400, "temporada": "dic–mar", "url": "https://www.visitgreece.gr/en/experiences/activities/sport-activities/elatochori-ski-centre", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "ro-oradea",
+      "puntaje": 3,
+      "justificacion": "El Aquapark Nymphaea, en la propia ciudad, a 2 km del centro, es un parque acuático termal abierto todo el año, con toboganes, piscina de olas y piscinas cubiertas y exteriores; la zona exterior abre de mayo a septiembre. El aforo está limitado a 900 personas al día.",
+      "fuentes": [
+        { "guia": "Visit Oradea (turismo oficial)", "url": "https://visitoradea.com/en/top-10-oradea/aquapark-nymphaea" },
+        { "guia": "Ayuntamiento de Oradea", "url": "https://oradea.ro/en/?p=158711" }
+      ],
+      "actividades": [
+        { "nombre": "Aquapark Nymphaea", "tipo": "parque_acuatico", "km": 2, "lat": 47.0660, "lng": 21.9500, "temporada": "todo el año (zona exterior may–sep)", "url": "https://visitoradea.com/en/top-10-oradea/aquapark-nymphaea", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "ro-turda",
+      "puntaje": 3,
+      "justificacion": "La vía ferrata Sky Fly, construida en 2012 por el club SkyFly de Cluj-Napoca, sube por la pared de la garganta de Turda hasta la cueva de Hili, a 8 km de la ciudad: dificultad C, unos 350 m de recorrido y 200 m de desnivel, con unos 40 minutos de ferrata. La vía es gratuita, pero la entrada a la garganta es de pago.",
+      "fuentes": [{ "guia": "Via Ferrata Romania", "url": "https://www.via-ferrata.ro/?p=1750" }],
+      "actividades": [
+        { "nombre": "Vía ferrata Sky Fly (cueva de Hili, garganta de Turda)", "tipo": "via_ferrata", "km": 8, "lat": 46.5650, "lng": 23.6790, "temporada": "abr–oct (según tiempo)", "url": "https://www.via-ferrata.ro/?p=1750", "url_tipo": "web_de_referencia", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "ro-cluj-napoca",
+      "puntaje": 3,
+      "justificacion": "La vía ferrata Sky Fly, de dificultad C, que sube por la garganta de Turda hasta la cueva de Hili, queda a 24 km; la construyó en 2012 un club de escalada de la propia Cluj-Napoca.",
+      "fuentes": [{ "guia": "Via Ferrata Romania", "url": "https://www.via-ferrata.ro/?p=1750" }],
+      "actividades": [
+        { "nombre": "Vía ferrata Sky Fly (cueva de Hili, garganta de Turda)", "tipo": "via_ferrata", "km": 24, "lat": 46.5650, "lng": 23.6790, "temporada": "abr–oct (según tiempo)", "url": "https://www.via-ferrata.ro/?p=1750", "url_tipo": "web_de_referencia", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "ro-alba-iulia",
+      "puntaje": 2,
+      "justificacion": "La vía ferrata Sky Fly de la garganta de Turda queda a 56 km, en el borde del radio. En Alba Iulia la visita es la de la ciudadela Alba Carolina.",
+      "fuentes": [{ "guia": "Via Ferrata Romania", "url": "https://www.via-ferrata.ro/?p=1750" }],
+      "actividades": [
+        { "nombre": "Vía ferrata Sky Fly (cueva de Hili, garganta de Turda)", "tipo": "via_ferrata", "km": 56, "lat": 46.5650, "lng": 23.6790, "temporada": "abr–oct (según tiempo)", "url": "https://www.via-ferrata.ro/?p=1750", "url_tipo": "web_de_referencia", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "ro-rosia-montana",
+      "puntaje": 2,
+      "justificacion": "La vía ferrata Sky Fly de la garganta de Turda queda a 51 km, en el borde del radio. Roșia Montană se visita a pie y por las galerías romanas.",
+      "fuentes": [{ "guia": "Via Ferrata Romania", "url": "https://www.via-ferrata.ro/?p=1750" }],
+      "actividades": [
+        { "nombre": "Vía ferrata Sky Fly (cueva de Hili, garganta de Turda)", "tipo": "via_ferrata", "km": 51, "lat": 46.5650, "lng": 23.6790, "temporada": "abr–oct (según tiempo)", "url": "https://www.via-ferrata.ro/?p=1750", "url_tipo": "web_de_referencia", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "ro-transfagarasan",
+      "puntaje": 3,
+      "justificacion": "Junto al lago Bâlea, la telecabina que sube desde Bâlea Cascadă (1234 m) hasta los 2034 m funciona todo el año y en invierno es el único acceso al lago; desde allí, los circos glaciares de Doamnei, Capra y Negoiu son terreno clásico de esquí de travesía para esquiadores con experiencia, de enero a abril. Păltiniș queda a 52 km.",
+      "fuentes": [
+        { "guia": "Bâlea Lac (sitio oficial)", "url": "https://www.balealac.ro/blog/iarna-la-balea" },
+        { "guia": "Bâlea Lac (telecabina)", "url": "https://www.balealac.ro/telecabina-balea" },
+        { "guia": "Sibiu City App (Păltiniș)", "url": "https://sibiucityapp.ro/en/places/p-ltini--arena" }
+      ],
+      "actividades": [
+        { "nombre": "Telecabina de Bâlea y esquí de travesía en los circos del lago Bâlea", "tipo": "esqui", "km": 0, "lat": 45.6040, "lng": 24.6170, "temporada": "telecabina todo el año; travesía ene–abr", "url": "https://www.balealac.ro/blog/iarna-la-balea", "url_tipo": "operador_oficial" },
+        { "nombre": "Arena Platoș Păltiniș", "tipo": "esqui", "km": 52, "lat": 45.6620, "lng": 23.9500, "temporada": "dic–mar", "url": "https://sibiucityapp.ro/en/places/p-ltini--arena", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "ro-sibiu",
+      "puntaje": 3,
+      "justificacion": "Păltiniș, la estación de esquí más antigua de Rumanía (1894), con el área moderna Arena Platoș y remontes propios, queda a 20 km. La telecabina de Bâlea Lac y el esquí de travesía de los Făgăraș quedan a 44 km.",
+      "fuentes": [
+        { "guia": "Sibiu City App (Păltiniș)", "url": "https://sibiucityapp.ro/en/places/p-ltini--arena" },
+        { "guia": "Bâlea Lac (sitio oficial)", "url": "https://www.balealac.ro/blog/iarna-la-balea" }
+      ],
+      "actividades": [
+        { "nombre": "Arena Platoș Păltiniș", "tipo": "esqui", "km": 20, "lat": 45.6620, "lng": 23.9500, "temporada": "dic–mar", "url": "https://sibiucityapp.ro/en/places/p-ltini--arena", "url_tipo": "turismo_oficial" },
+        { "nombre": "Telecabina de Bâlea y esquí de travesía en los circos del lago Bâlea", "tipo": "esqui", "km": 44, "lat": 45.6040, "lng": 24.6170, "temporada": "telecabina todo el año; travesía ene–abr", "url": "https://www.balealac.ro/blog/iarna-la-balea", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "ro-maramures",
+      "puntaje": 2,
+      "justificacion": "En el radio solo hay estaciones pequeñas de esquí local: Cavnic, a unos 29 km, y Șuior, sobre Baia Sprie, a unos 33 km. Borșa, con telecabina y pista olímpica, queda a unos 65 km. En el valle la oferta es de pueblos, iglesias de madera y el tren forestal de Vaser.",
+      "fuentes": [],
+      "actividades": []
+    },
+    {
+      "id": "ro-bucovina",
+      "puntaje": 2,
+      "justificacion": "Gura Humorului tiene la pista Șoimul, de unos 1,5 km, con telesilla, iluminación nocturna y cañones de nieve, y Vatra Dornei, en el radio, la pista de Dealul Negru, de unos 3 km. Son estaciones pequeñas de esquí local.",
+      "fuentes": [],
+      "actividades": []
+    },
+    {
+      "id": "ro-retezat",
+      "puntaje": 2,
+      "justificacion": "La estación de Straja, sobre Lupeni, a unos 25 km, tiene unos 8 km de pistas, telesillas y esquí nocturno. En el parque la oferta es de senderismo de alta montaña por los lagos glaciares.",
+      "fuentes": [],
+      "actividades": []
+    },
+    {
+      "id": "ro-targu-jiu",
+      "puntaje": 2,
+      "justificacion": "Rânca, la estación más alta de Rumanía, a unos 1600 m en la Transalpina y a unos 43 km en línea recta, tiene varias pistas cortas con telesillas y telesquís.",
+      "fuentes": [],
+      "actividades": []
+    },
+    {
+      "id": "ro-apuseni",
+      "puntaje": 2,
+      "justificacion": "La pequeña estación de Vârtop, en Arieșeni, tiene dos pistas de unos 1000 y 430 m, con telesquí, cañones de nieve y esquí nocturno. En la meseta de Padiș la oferta es de cuevas y senderismo.",
+      "fuentes": [],
+      "actividades": []
+    },
+    {
+      "id": "ro-bucarest",
+      "puntaje": 3,
+      "justificacion": "Therme București, en Balotești, a 21 km, es un gran complejo acuático y termal abierto todo el año: su zona Galaxy tiene 17 toboganes con unos 1,7 km de recorrido, el mayor sistema de toboganes cubierto de Europa según el operador, y piscina de olas.",
+      "fuentes": [{ "guia": "Therme București (sitio oficial)", "url": "https://therme.ro/discover-therme-bucuresti" }],
+      "actividades": [
+        { "nombre": "Therme București (zona Galaxy)", "tipo": "parque_acuatico", "km": 21, "lat": 44.6146, "lng": 26.0541, "temporada": "todo el año", "url": "https://therme.ro/discover-therme-bucuresti", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "ro-dealu-mare",
+      "puntaje": 3,
+      "justificacion": "Therme București, en Balotești, a 44 km, es un gran complejo acuático abierto todo el año, con 17 toboganes en su zona Galaxy y piscina de olas.",
+      "fuentes": [{ "guia": "Therme București (sitio oficial)", "url": "https://therme.ro/discover-therme-bucuresti" }],
+      "actividades": [
+        { "nombre": "Therme București (zona Galaxy)", "tipo": "parque_acuatico", "km": 44, "lat": 44.6146, "lng": 26.0541, "temporada": "todo el año", "url": "https://therme.ro/discover-therme-bucuresti", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "bg-monasterio-rila",
+      "puntaje": 2,
+      "justificacion": "Borovets, la estación de esquí más antigua de Bulgaria, con 58 km de pistas y telecabina al Yastrebets, queda a 26 km; Bansko a 36 km y Aleko, en el Vitosha, a 50 km. El monasterio se visita como conjunto religioso y museo.",
+      "fuentes": [
+        { "guia": "Borovets (sitio oficial)", "url": "https://www.borovets-bg.com/en/the-resort/ski-zone-borovets" },
+        { "guia": "Bansko Ski (operador)", "url": "https://www.banskoski.com/en/page/prices" },
+        { "guia": "Visit Sofia (turismo oficial)", "url": "https://www.visitsofia.bg/en/cityinfrastructure/what-to-do/winter-sports/skiing" }
+      ],
+      "actividades": [
+        { "nombre": "Estación de esquí de Borovets (Sitnyakovo, Yastrebets y Markudjik)", "tipo": "esqui", "km": 26, "lat": 42.2650, "lng": 23.6060, "temporada": "dic–mar (según nieve)", "url": "https://www.borovets-bg.com/en/the-resort/ski-zone-borovets", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Bansko", "tipo": "esqui", "km": 36, "lat": 41.8255, "lng": 23.4870, "temporada": "dic–abr", "url": "https://www.banskoski.com/en/page/prices", "url_tipo": "operador_oficial" },
+        { "nombre": "Estación de esquí de Aleko (Vitosha)", "tipo": "esqui", "km": 50, "lat": 42.5830, "lng": 23.2900, "temporada": "dic–abr", "url": "https://www.visitsofia.bg/en/cityinfrastructure/what-to-do/winter-sports/skiing", "url_tipo": "turismo_oficial" }
+      ]
+    },
+    {
+      "id": "bg-siete-lagos-rila",
+      "puntaje": 3,
+      "justificacion": "Borovets, con 58 km de pistas en tres zonas, telecabina al Yastrebets y esquí nocturno en Sitnyakovo, queda a 25 km; la estación de Aleko, en el Vitosha, a 42 km, y Bansko, la mayor del país, a 44 km. Los lagos se recorren a pie desde el telesilla de Panichishte.",
+      "fuentes": [
+        { "guia": "Borovets (sitio oficial)", "url": "https://www.borovets-bg.com/en/the-resort/ski-zone-borovets" },
+        { "guia": "Visit Sofia (turismo oficial)", "url": "https://www.visitsofia.bg/en/cityinfrastructure/what-to-do/winter-sports/skiing" },
+        { "guia": "Bansko Ski (operador)", "url": "https://www.banskoski.com/en/page/prices" }
+      ],
+      "actividades": [
+        { "nombre": "Estación de esquí de Borovets (Sitnyakovo, Yastrebets y Markudjik)", "tipo": "esqui", "km": 25, "lat": 42.2650, "lng": 23.6060, "temporada": "dic–mar (según nieve)", "url": "https://www.borovets-bg.com/en/the-resort/ski-zone-borovets", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Estación de esquí de Aleko (Vitosha)", "tipo": "esqui", "km": 42, "lat": 42.5830, "lng": 23.2900, "temporada": "dic–abr", "url": "https://www.visitsofia.bg/en/cityinfrastructure/what-to-do/winter-sports/skiing", "url_tipo": "turismo_oficial" },
+        { "nombre": "Estación de esquí de Bansko", "tipo": "esqui", "km": 44, "lat": 41.8255, "lng": 23.4870, "temporada": "dic–abr", "url": "https://www.banskoski.com/en/page/prices", "url_tipo": "operador_oficial" }
+      ]
+    },
+    {
+      "id": "bg-sofia",
+      "puntaje": 3,
+      "justificacion": "Aleko, en el Vitosha, a 13 km del centro, es la estación de esquí más antigua de Bulgaria, a unos 1800 m, con más de 10 pistas, telecabina desde Simeonovo, dos telesillas y temporada de diciembre a mediados de abril. Borovets, con 58 km de pistas, queda a 53 km.",
+      "fuentes": [
+        { "guia": "Visit Sofia (turismo oficial)", "url": "https://www.visitsofia.bg/en/cityinfrastructure/what-to-do/winter-sports/skiing" },
+        { "guia": "Borovets (sitio oficial)", "url": "https://www.borovets-bg.com/en/the-resort/ski-zone-borovets" }
+      ],
+      "actividades": [
+        { "nombre": "Estación de esquí de Aleko (Vitosha)", "tipo": "esqui", "km": 13, "lat": 42.5830, "lng": 23.2900, "temporada": "dic–abr", "url": "https://www.visitsofia.bg/en/cityinfrastructure/what-to-do/winter-sports/skiing", "url_tipo": "turismo_oficial" },
+        { "nombre": "Estación de esquí de Borovets (Sitnyakovo, Yastrebets y Markudjik)", "tipo": "esqui", "km": 53, "lat": 42.2650, "lng": 23.6060, "temporada": "dic–mar (según nieve)", "url": "https://www.borovets-bg.com/en/the-resort/ski-zone-borovets", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "bg-varna",
+      "puntaje": 2,
+      "justificacion": "Aquamania, el parque acuático del complejo de Albena, a 22 km, abrió la temporada de 2026 el 16 de junio, con horario de 10:00 a 18:00. En la ciudad la oferta es de playa y paseo marítimo.",
+      "fuentes": [{ "guia": "Albena (sitio oficial)", "url": "https://albena.bg/news-articles/aquamania-albena-opens-2026" }],
+      "actividades": [
+        { "nombre": "Aquamania (Albena)", "tipo": "parque_acuatico", "km": 22, "lat": 43.3700, "lng": 28.0790, "temporada": "jun–sep", "url": "https://albena.bg/news-articles/aquamania-albena-opens-2026", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "bg-kaliakra",
+      "puntaje": 2,
+      "justificacion": "Aquamania, el parque acuático del complejo de Albena, queda a 31 km. En el cabo la visita es la de los acantilados y la fortaleza.",
+      "fuentes": [{ "guia": "Albena (sitio oficial)", "url": "https://albena.bg/news-articles/aquamania-albena-opens-2026" }],
+      "actividades": [
+        { "nombre": "Aquamania (Albena)", "tipo": "parque_acuatico", "km": 31, "lat": 43.3700, "lng": 28.0790, "temporada": "jun–sep", "url": "https://albena.bg/news-articles/aquamania-albena-opens-2026", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cy-kyrenia",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem despegan a unos 750 m, al oeste del castillo de San Hilarión, a 6 km, y bajan sobre la costa de Kyrenia; Highline Air Tours vuela desde 2003 con oficina en el puerto viejo. No hace falta experiencia y la salida dura unas dos horas.",
+      "fuentes": [
+        { "guia": "Visit North Cyprus (turismo oficial)", "url": "https://www.visitncy.com/discover/paragliding/" },
+        { "guia": "Highline Paragliding (operador)", "url": "https://www.highlineparagliding.com/highline_paragliding_north_cyprus.htm" }
+      ],
+      "actividades": [
+        { "nombre": "Parapente en tándem sobre Kyrenia (Highline Air Tours, despegue junto a San Hilarión)", "tipo": "parapente", "km": 6, "lat": 35.3100, "lng": 33.2600, "temporada": "todo el año (según viento)", "url": "https://www.highlineparagliding.com/highline_paragliding_north_cyprus.htm", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "cy-nicosia",
+      "puntaje": 3,
+      "justificacion": "Los vuelos en parapente en tándem sobre Kyrenia, que despegan junto al castillo de San Hilarión, quedan a 18 km, al otro lado de la Línea Verde. El esquí de Troodos queda a 53 km y WaterWorld, en Ayia Napa, a 58 km, ambos en el borde del radio.",
+      "fuentes": [
+        { "guia": "Visit North Cyprus (turismo oficial)", "url": "https://www.visitncy.com/discover/paragliding/" },
+        { "guia": "Highline Paragliding (operador)", "url": "https://www.highlineparagliding.com/highline_paragliding_north_cyprus.htm" },
+        { "guia": "Cyprus Ski Club", "url": "https://www.cyprusski.com/" },
+        { "guia": "Visit Cyprus (turismo oficial)", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families" }
+      ],
+      "actividades": [
+        { "nombre": "Parapente en tándem sobre Kyrenia (Highline Air Tours, despegue junto a San Hilarión)", "tipo": "parapente", "km": 18, "lat": 35.3100, "lng": 33.2600, "temporada": "todo el año (según viento)", "url": "https://www.highlineparagliding.com/highline_paragliding_north_cyprus.htm", "url_tipo": "operador_oficial", "km_aprox": true },
+        { "nombre": "Esquí en Troodos (monte Olimpo)", "tipo": "esqui", "km": 53, "lat": 34.9370, "lng": 32.8640, "temporada": "ene–mar", "url": "https://www.cyprusski.com/", "url_tipo": "operador_oficial" },
+        { "nombre": "WaterWorld Ayia Napa", "tipo": "parque_acuatico", "km": 58, "lat": 34.9870, "lng": 33.9550, "temporada": "abr–nov", "url": "https://visitcyprus.com/index.php/en/discovercyprus/activities-for-families", "url_tipo": "turismo_oficial" }
       ]
     }
   ],
   "nuevos": [],
-  "fuentes_quitar": [],
+  "fuentes_quitar": [
+    { "id": "ro-bucarest", "url": "https://www.bucharest.ro/articles/water-parks-in-bucharest-2026-where-to-escape-the-heat-this-summer-1597", "motivo": "Se sustituye por la web oficial del operador (therme.ro), como pidió el revisor." },
+    { "id": "ro-dealu-mare", "url": "https://www.bucharest.ro/articles/water-parks-in-bucharest-2026-where-to-escape-the-heat-this-summer-1597", "motivo": "Se sustituye por la web oficial del operador (therme.ro)." }
+  ],
   "correcciones_base": []
 }
