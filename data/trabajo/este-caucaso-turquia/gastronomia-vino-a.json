@@ -4,8 +4,8 @@
   "grupo": "a",
   "ronda": 1,
   "paises": ["RU", "UA", "BY", "MD"],
-  "estado": "en curso",
-  "notas": "Borrador guardado tras el corte por límite de uso; puntuados los 62 candidatos y 5 nuevos. Pendiente: última búsqueda (Kvint, Tiraspol).",
+  "estado": "completo",
+  "notas": "62 candidatos puntuados (RU 25, UA 18, BY 10, MD 9) y 5 nuevos (RU 2, UA 2, MD 1, BY 0). Regla única de alta cocina para el grupo: Michelin suspendió en marzo de 2022 toda su actividad en Rusia; la Guía de Moscú (2021: dos restaurantes con dos estrellas y siete con una) no se ha vuelto a publicar, la de San Petersburgo nunca salió y no hay guía Michelin en Ucrania, Bielorrusia ni Moldavia. World's 50 Best excluye a Rusia desde 2022. Por tanto, en 2026 no hay ninguna selección vigente en el grupo y nadie llega a 5: el techo es 4, que se da a una ciudad con escena de referencia nacional (estrellas o 50 Best históricos, o ruta gastronómica y cocina propia documentadas por el turismo oficial) o a una bodega o región vinícola de referencia nacional con visitas; 3 es una zona vinícola, un festival del vino o una cocina propia con fuente; 2 sin fuente es provisional. Provisionales en 2 que conviene revisar en el cruce: ru-suzdal (medovuja), ru-pereslavl-zalesski (riápushka), ru-kaliningrado (mazapán y ahumados), ru-sochi (té de Krasnodar), ru-derbent (coñac de Derbent), ua-delta-danubio (arenque del Danubio), ua-carpatos-yaremche, ua-chernivtsi, by-dudutki (samogón y quesería del museo; la ficha de Lonely Planet no salió en mis búsquedas) y md-capriana (región de Codru). Bielorrusia sin nuevos: no hay región vinícola y el mercado Komarovski queda dentro de Minsk. Crimea (Massandra, Novy Svet) queda fuera por estar ocupada; Shabo y Berehove no están en zonas ocupadas, pero Shabo tiene aviso por ataques aéreos en la zona de Bílhorod-Dnistrovski. Las fuentes de Rusia son prensa y portales de viaje (RBC Wine, AiF, Tonkosti, The Moscow Times) porque no salieron las webs oficiales de Abrau-Diúrso ni de Fanagoria; se descartaron los revendedores (Sputnik8, Tripster, Musement). Búsquedas usadas: 20 de 20 (Michelin Moscú y San Petersburgo, Abrau-Diúrso ×2, Kubán y Tamán, enoturismo en Moldavia, Castel Mimi y Purcari, Shabo, borsch UNESCO, Leópolis, Kiev, World's 50 Best Moscú, San Petersburgo, Kazán, Bielorrusia, Transcarpatia, cocina moldava, Odesa, Fanagoria, Kvint). Hubo una búsqueda más que falló por el límite de uso, sin resultados, y no se cuenta. WebFetch no se usó; todas las URL salieron en resultados de WebSearch.",
   "puntajes": [
     {
       "id": "ru-moscu",
@@ -148,8 +148,8 @@
     {
       "id": "ru-istmo-curonio",
       "puntaje": 1,
-      "justificacion": "En Rybachi se vende pescado ahumado del lagoon; poca oferta de restaurantes.",
-      "platos": ["Pescado ahumado del lagoon"],
+      "justificacion": "En Rybachi se vende pescado ahumado de la laguna; poca oferta de restaurantes.",
+      "platos": ["Pescado ahumado de la laguna"],
       "fuentes": []
     },
     {
@@ -424,10 +424,14 @@
     },
     {
       "id": "md-transnistria-tiraspol",
-      "puntaje": 2,
-      "justificacion": "Tiraspol es la sede de Kvint, destilería de divin (brandy) fundada en 1897, con tienda y catas. Alerta: territorio fuera del control del Gobierno.",
+      "puntaje": 3,
+      "justificacion": "Tiraspol es la sede de Kvint, destilería de divin (brandy) fundada en 1897, que Lonely Planet recomienda por sus catas privadas en inglés con reserva de dos días (museo de la empresa, producción y bodega de barricas); el turismo de Moldavia la incluye en su Ruta del Divin y la Oficina Nacional del Vino le dedica ficha. Alerta: territorio fuera del control del Gobierno.",
       "platos": ["Divin Kvint", "Plăcinte", "Pescado del Dniéster"],
-      "fuentes": []
+      "fuentes": [
+        {"guia": "Lonely Planet (fábrica Kvint)", "url": "https://www.lonelyplanet.com/points-of-interest/kvint-factory/1252182"},
+        {"guia": "Turismo de Moldavia (Ruta del Divin)", "url": "https://moldova.travel/en/adventure-travel/divine-route/"},
+        {"guia": "Wine of Moldova (Kvint)", "url": "https://wineofmoldova.com/en/kvint-winery/"}
+      ]
     },
     {
       "id": "md-milestii-mici",
