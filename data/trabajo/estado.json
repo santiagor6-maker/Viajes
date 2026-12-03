@@ -1,8 +1,8 @@
 {
   "pausado": false,
   "subregion": "balcanes-grecia",
-  "paso": "revisor",
-  "ronda": 1,
+  "paso": "correcciones",
+  "ronda": 4,
   "orden_subregiones": [
     "iberica-italia",
     "francia-alpes",
@@ -330,6 +330,12 @@
       "subregion": "balcanes-grecia",
       "paso": "curador",
       "resultado": "Tras huecos r3: 240 lugares (XK 9 con Mirusha, GR 64 con Sunión, RO 31 con Roșia Montană). Destacados: entran Pula, Krka (HR) y Samaria (GR), sale Patmos. Siguiente: revisor r1."
+    },
+    {
+      "fecha": "2026-12-03",
+      "subregion": "balcanes-grecia",
+      "paso": "revisor",
+      "resultado": "Revisor r1 (cortado una vez por el límite de uso): ningún agente llega a 9,5. Países: HR 7,1, BA 7,0, RS 7,2, ME 7,4, XK 6,8, AL 7,2, MK 7,0, GR 7,4, CY 8,3, BG 8,2, RO 7,5. Se lanza fix1 de los 6 especialistas."
     }
   ],
   "ronda_revisor": 0,

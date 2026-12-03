@@ -1,0 +1,29 @@
+Ronda de correcciones (fix1, ronda 4) de la subregión `balcanes-grecia` (grupo a: HR, BA, RS, ME, XK, AL, MK; grupo b: GR, CY, BG, RO). Repo: /home/user/Viajes.
+
+El revisor de calidad rechazó tu trabajo en la ronda 1. Tu tarea es corregir **todo lo que te señala**, en los dos grupos.
+
+Lee primero:
+- `data/trabajo/balcanes-grecia/revision-a-r1.json` y `revision-b-r1.json`: tus comentarios están en `agentes.<tu-agente>.comentarios`. Lee también los comentarios del curador y de los países que te afecten.
+- Tus archivos anteriores en `data/trabajo/balcanes-grecia/` (`-a`, `-b`, `-r2`, `-r3`) y los lugares finales en `data/lugares/europa.json`.
+- Como modelo de formato, tu archivo `-fix1.json` en `data/trabajo/britanicas-nordicos/`.
+
+Salida: `data/trabajo/balcanes-grecia/<tu-agente>-fix1.json`, con `"agente"`, `"subregion": "balcanes-grecia"`, `"ronda": 4`, `"estado"` y `"notas"` (lista de búsquedas y, por cada comentario del revisor, qué hiciste o por qué no). Usa el mismo bloque de datos que en tu fix1 de britanicas-nordicos (`puntajes`, o `logistica` en logística).
+- Con ronda 4, cada entrada **reemplaza** la anterior del mismo id y criterio: incluye la entrada completa (puntaje, justificación y todas las fuentes que deben quedar, no solo las nuevas).
+- Pon solo los ids que corriges.
+- Para quitar una URL usa `fuentes_quitar: [{id, url, motivo}]`. **Nunca** quites una URL de guía que sostiene el puntaje de guías.
+- Para corregir coordenadas usa `correcciones_base: [{id, lat, lng}]`, con 4 decimales.
+
+Reglas del proyecto:
+- Toda URL tiene que haber salido en tus resultados de WebSearch. Nada de Wikipedia, foros, blogs, revendedores, servidores de desarrollo ni copias nonprod/imagizer (usa www.lonelyplanet.com). Prefiere fuentes oficiales: la ficha UNESCO del sitio (whc.unesco.org/en/list/<n>), Michelin, la web del parque, el operador o el turismo oficial.
+- Escala de guías de `data/criterios.json` tal cual (5 = top pick en 4+ guías, o ★★★ Michelin + top pick en otra; 4 = destacado en 3; ViaMichelin «Worth the trip» vale como ★★★).
+- Un puntaje no se baja sin buscar antes.
+- Adrenalina: cuenta lo que esté a 60 km o menos. Monumentos y museos tienen máximo 2 salvo que la actividad esté en el lugar.
+- Justificaciones en español, concretas, sin notas internas («con tope de 3», «Algo de interés», «Poca oferta»).
+- Si un comentario no se puede resolver (la fuente no aparece), dilo en `notas` y deja el dato como está o con la mejor fuente oficial que encuentres.
+- WebFetch casi no funciona en esta sesión porque muchos dominios no están permitidos; apóyate en WebSearch.
+
+Guarda temprano: escribe el archivo con lo que tengas y ve completándolo, porque los cortes por límite de uso son frecuentes. No edites otros archivos.
+
+Devuelve un resumen corto: comentarios resueltos y no resueltos, cambios de puntaje y búsquedas usadas.
+
+Nota: los comentarios del revisor llevan la marca [A MANO] (los arregla el orquestador en curador-ajustes: textos de por_que, coordenadas, regiones, una URL concreta) o [INVESTIGACIÓN] (te tocan a ti). Prioriza los [INVESTIGACIÓN] y los que cambian puntajes de lugares destacados o imprescindibles. Como modelo de formato de una ronda de correcciones, usa tu archivo `-fix1.json` en `data/trabajo/centroeuropa/`.
