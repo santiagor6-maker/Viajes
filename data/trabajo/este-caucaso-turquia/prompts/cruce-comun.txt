@@ -1,0 +1,24 @@
+Puntuación cruzada (ronda 2) de la subregión `este-caucaso-turquia`. Repo: /home/user/Viajes.
+
+Lee primero tu definición de agente, `data/criterios.json` (tu criterio), las lecciones de `ORQUESTADOR.md` y, como modelo de formato, tu archivo `-r2.json` en `data/trabajo/balcanes-grecia/`.
+
+Entrada:
+- `data/trabajo/este-caucaso-turquia/pendientes-nuevos.json`: los 52 lugares nuevos que propusieron los especialistas (dos ya vienen fusionados: Tufandag dentro de `az-gabala` y Amberd dentro de `am-aragats`).
+- Tus archivos de la ronda 1 (`<tu-agente>-a.json` y `-b.json`), con sus `notas`.
+
+Tarea, en este orden:
+1. Puntúa en tu criterio todos los nuevos **que no propusiste tú** (los de `propuesto_por` distinto de tu agente). Usa exactamente sus ids.
+2. Sube con fuente los puntajes de **tus propios** candidatos que dejaste en 2 provisional en la ronda 1 por falta de búsqueda (están listados en tus `notas`). Empieza por los más importantes (los que valen 4 o 5).
+3. Si ves en tu archivo de ronda 1 una fuente equivocada o una URL que no corresponde, corrígela en la entrada del mismo id.
+
+Reglas:
+- Con ronda 2, cada entrada reemplaza la de la ronda 1 del mismo id: pon la entrada completa (puntaje, justificación y todas las fuentes que deben quedar).
+- Toda URL tiene que haber salido en tus resultados de WebSearch. Fuentes oficiales primero (ficha UNESCO del sitio whc.unesco.org/en/list/<n>, web del parque, consejo regulador, Michelin, operador, turismo oficial). Nada de foros, blogs, revendedores, Wikipedia ni copias espejo.
+- Si un nuevo es secundario en tu tema, dale 0–2 con una justificación breve sin buscar.
+- Nada de coletillas ni notas internas en las justificaciones.
+
+Guarda temprano y a menudo, porque los cortes por límite de uso son frecuentes.
+
+Salida: `data/trabajo/este-caucaso-turquia/<tu-agente>-r2.json` con `agente`, `"subregion": "este-caucaso-turquia"`, `"ronda": 2`, `estado`, `notas` (búsquedas usadas y qué subiste), `puntajes` y, si hace falta, `nuevos` (no crees lugares nuevos salvo que encuentres un duplicado que debas reemplazar). No edites otros archivos.
+
+Devuelve un resumen corto: nuevos puntuados, provisionales subidos y búsquedas usadas.

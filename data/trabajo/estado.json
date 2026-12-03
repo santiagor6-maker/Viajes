@@ -1,8 +1,8 @@
 {
   "pausado": false,
   "subregion": "este-caucaso-turquia",
-  "paso": "especialistas",
-  "ronda": 1,
+  "paso": "logistica",
+  "ronda": 2,
   "orden_subregiones": [
     "iberica-italia",
     "francia-alpes",
@@ -361,6 +361,12 @@
       "subregion": "este-caucaso-turquia",
       "paso": "guias",
       "resultado": "Guías: grupo a 62 candidatos (RU 25, UA 18, BY 10, MD 9), grupo b 78 (TR 39, GE 18, AM 12, AZ 9). Pocas guías posteriores a 2022 en RU, UA y BY; AZ y MD con poca cobertura. Se lanzan los 8 especialistas (168 búsquedas)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "subregion": "este-caucaso-turquia",
+      "paso": "especialistas",
+      "resultado": "8 especialistas completos (cortados una vez por el límite de uso y retomados). 54 nuevos, 52 tras fusionar Tufandag con Gabala y Amberd con Aragats. Se lanzan logística a y b y el cruce de los 4 especialistas (157 búsquedas). Logística: avisos de no viajar → puntaje 0 en UA, RU, BY."
     }
   ],
   "ronda_revisor": 0,
