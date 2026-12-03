@@ -1,0 +1,24 @@
+Paso `especialistas` (ronda 1) de la subregión `este-caucaso-turquia`. Repo: /home/user/Viajes.
+
+Lee primero tu definición de agente, `data/criterios.json` (tu criterio y `destacados`), `README.md` y las lecciones de `ORQUESTADOR.md`. Como modelo de formato y nivel de detalle, usa tu archivo `-a.json` en `data/trabajo/balcanes-grecia/`.
+
+Entrada: los candidatos de guías de tu grupo en `data/trabajo/este-caucaso-turquia/guias-expertas-<grupo>.json`. Los otros especialistas trabajan en paralelo sobre esos mismos candidatos.
+
+Tarea:
+1. Puntúa de 0 a 5 en tu criterio **todos** los candidatos de tu grupo (en `puntajes`), con justificación concreta en español y fuentes para todo puntaje ≥ 3.
+2. Agrega en `nuevos` los lugares que destacan en tu tema y que las guías no propusieron. Antes de crear uno, comprueba que no esté ya en los candidatos (mismo sitio o a menos de 15 km de una ciudad candidata: en ese caso súmalo a la justificación del candidato). Usa `id` = `<iso2>-<slug-ascii>` , coordenadas con 4 decimales, región y tipo.
+
+Reglas (lecciones de las subregiones anteriores):
+- Fuentes específicas: la ficha UNESCO del sitio (whc.unesco.org/en/list/<n>), la web del parque o del lugar, consejos reguladores del vino, la Guía Michelin del año, operadores oficiales para adrenalina y turismo oficial. Nada de foros, blogs, revendedores, Wikipedia, servidores de desarrollo ni copias espejo.
+- Toda URL tiene que haber salido en tus resultados de WebSearch. WebFetch casi no funciona en esta sesión.
+- Puntajes comparables entre países; no pongas 5 a todo lo que tenga algo.
+- Si no encuentras fuente, no bajes un puntaje que conoces sin buscar; pon un 2 provisional y explícalo en `notas`. Nada de coletillas como «Algo de interés», «Poca oferta» o notas internas en la justificación.
+- Coordenadas siempre con 4 decimales.
+
+Guarda temprano: escribe el archivo con lo que tengas después de cada país y ve completándolo, porque los cortes por límite de uso son frecuentes. Pon `"estado": "en curso"` hasta terminar y luego `"completo"`. Anota en `notas` las búsquedas usadas.
+
+Salida: `data/trabajo/este-caucaso-turquia/<tu-agente>-<grupo>.json`, con `agente`, `"subregion": "este-caucaso-turquia"`, `grupo`, `"ronda": 1`, `estado`, `notas`, `puntajes` y `nuevos`. No edites otros archivos.
+
+Devuelve un resumen corto: candidatos puntuados, nuevos por país, puntajes 5 y búsquedas usadas.
+
+Contexto de seguridad: no agregues lugares en zonas en combate activo ni en territorios ocupados (Crimea, Donbás, Járkiv, Zaporiyia; Abjasia y Osetia del Sur). La logística pondrá los avisos del resto. Muchas guías de Ucrania, Rusia y Bielorrusia son anteriores a 2022: si una fuente describe algo que pudo cambiar por la guerra (cierres, daños), dilo en la justificación.
