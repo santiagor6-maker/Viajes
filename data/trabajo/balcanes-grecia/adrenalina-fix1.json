@@ -1,0 +1,32 @@
+{
+  "agente": "adrenalina",
+  "subregion": "balcanes-grecia",
+  "ronda": 4,
+  "estado": "en_curso",
+  "busquedas_usadas": 19,
+  "notas": ["Borrador guardado temprano; se completa más abajo."],
+  "puntajes": [
+    {
+      "id": "hr-dubrovnik",
+      "puntaje": 3,
+      "justificacion": "Hay dos tirolinas sobre la ciudad, según el turismo oficial de Dubrovnik. Panorama Zipline, en el monte Srđ, a unos 1 km del casco, tiene dos líneas de 250 m con vistas a la ciudad vieja y a Lokrum. DU the Wire, en Dupci, a unos 4 km, es una tirolina costera de 900 m sobre el Adriático, con salida a unos 175 m de altura.",
+      "fuentes": [{ "guia": "Visit Dubrovnik (turismo oficial)", "url": "https://visitdubrovnik.hr/activities/zipline/" }],
+      "actividades": [
+        { "nombre": "Panorama Zipline (monte Srđ, dos líneas de 250 m)", "tipo": "tirolesa", "km": 1, "lat": 42.6480, "lng": 18.1150, "temporada": "abr–oct", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true },
+        { "nombre": "DU the Wire (Dupci, tirolina costera de 900 m)", "tipo": "tirolesa", "km": 4, "lat": 42.6300, "lng": 18.1650, "temporada": "abr–oct", "url": "https://visitdubrovnik.hr/activities/zipline/", "url_tipo": "turismo_oficial", "km_aprox": true }
+      ]
+    },
+    {
+      "id": "rs-belgrade",
+      "puntaje": 3,
+      "justificacion": "En la isla de Ada Ciganlija, junto a la playa redonda, a unos 4 km del centro, hay un centro de puenting que salta desde una grúa de 55 m, uno de los más altos del mundo de su tipo, con instructores certificados y temporada de mayo a septiembre.",
+      "fuentes": [{ "guia": "Ada Ciganlija (sitio oficial)", "url": "https://www.adaciganlija.rs/en/?p=1987" }],
+      "actividades": [
+        { "nombre": "Puenting desde grúa de 55 m (Ada Ciganlija)", "tipo": "bungee", "km": 4, "lat": 44.7870, "lng": 20.4130, "temporada": "may–sep", "url": "https://www.adaciganlija.rs/en/?p=1987", "url_tipo": "operador_oficial", "km_aprox": true }
+      ]
+    }
+  ],
+  "nuevos": [],
+  "fuentes_quitar": [],
+  "correcciones_base": []
+}
