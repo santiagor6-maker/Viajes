@@ -4,8 +4,8 @@
   "grupo": "b",
   "ronda": 1,
   "paises": ["GE", "AM", "AZ", "TR"],
-  "estado": "en curso",
-  "notas": "Borrador: GE, AM y AZ completos (39 candidatos); TR en curso. Regla de alta cocina del grupo con la Guía Michelin Türkiye 2026 (4 de diciembre de 2025): 2 dos estrellas (TURK Fatih Tutak en Estambul y Vino Locale en Urla), 15 una estrella, ninguna con tres. La selección nacional 2027 se presenta el 3 de diciembre de 2026 y sus resultados aún no estaban publicados. Michelin no cubre GE, AM ni AZ. Búsquedas usadas hasta ahora: 17 de 22.",
+  "estado": "completo",
+  "notas": "78 candidatos puntuados (GE 18, AM 12, AZ 9, TR 39) y 5 nuevos (GE 1, AZ 1, TR 3; AM 0, porque Areni ya está fusionado en am-noravank y el brandy de Ereván en am-yerevan, y no quedó búsqueda para documentar otra zona vinícola armenia). Guía Michelin vigente: Türkiye 2026 (4 de diciembre de 2025), con 2 restaurantes de dos estrellas (TURK Fatih Tutak en Estambul y Vino Locale en Urla), 15 de una estrella y ninguno de tres; Capadocia entró con Revithia. La primera selección nacional de Turquía (edición 2027) se presenta el 3 de diciembre de 2026 y sus resultados aún no estaban publicados al buscar; conviene revisarla en el cruce, sobre todo para Gaziantep, Şanlıurfa, Mardin, Antalya y Hatay, que la guía 2026 no cubría. Michelin no cubre GE, AM ni AZ. Regla de alta cocina común al grupo: 5 = un tres estrellas a 15 km o menos (no hay ninguno en Turquía) o destino de referencia mundial reconocido solo con uno de estos criterios explícitos: dos estrellas más al menos cinco restaurantes con estrella a 15 km o menos (Estambul: TURK Fatih Tutak y siete de una estrella); Ciudad Creativa de la Gastronomía de la UNESCO cuyo producto emblemático tiene protección de la UE (Gaziantep, baklava IGP desde 2013); cuna vinícola con su método inscrito en el Patrimonio Inmaterial de la UNESCO y la mayoría de las denominaciones del país (Kakheti). 4 = dos estrellas o varios restaurantes con estrella a 15 km o menos sin llegar a lo anterior (Bodrum, Urla); una estrella más región vinícola con bodegas visitables (Capadocia); Ciudad Creativa de la Gastronomía de la UNESCO (Hatay, Afyonkarahisar); región vinícola de referencia nacional con bodegas visitables (Sighnaghi, Areni, Bozcaada); capital con la cocina nacional y sus mercados (Tiflis, Ereván, Bakú); o cocina regional de referencia nacional con producto registrado (Şanlıurfa). 3 = una estrella, zona vinícola o denominación con bodegas visitables, o platos propios con fuente. 2 = cocina local con algún producto propio. 1 = solo oferta para visitantes. 0 = nada. Puntajes 2 provisionales por falta de búsqueda, que podrían subir a 3 con fuente en el cruce: ge-kutaisi (khachapuri imeretiano, vinos de Imereti), tr-edirne (ciğer tava, badem ezmesi), tr-galipoli (sardina de Gelibolu, bodegas de Eceabat), tr-ayvalik (aceite de oliva, Ayvalık tostu), tr-alacati (escena de restaurantes de Alaçatı y Çeşme), tr-fethiye (mercado de pescado), tr-antalya (piyaz, hibeş), tr-konya (etli ekmek, fırın kebabı), tr-safranbolu (azafrán y lokum), tr-trabzon (Akçaabat köfte, hamsi, kuymak) y tr-ani (gravyer y ganso de Kars). Hatay: el terremoto de febrero de 2023 destruyó gran parte de Antakya; la cocina sigue siendo la referencia, pero el casco histórico y muchos locales están en reconstrucción (lo valora logística). Búsquedas usadas: 22 de 22 (Michelin Türkiye 2026 ×3, Michelin Türkiye 2027, Bodrum, Gaziantep, Hatay y Afyon, Kakheti, qvevri UNESCO, Racha, cocina georgiana, Areni, brandy de Ereván ×2 (la primera se cortó por el límite de uso), cocina de Bakú, vino de Azerbaiyán, Sheki y Lankaran, vino de Capadocia, Urla, Bozcaada, cocinas regionales de Turquía, Şanlıurfa y Mardin). WebFetch no se usó; todas las URL salieron en resultados de WebSearch. Se descartaron como fuente el contenido pagado de National Geographic (Kakheti, Azerbaiyán, Turquía), el reportaje promocional de World's 50 Best sobre Azerbaiyán, los revendedores de excursiones (Expedia, Travelocity, Headout), el servidor de pruebas de Visit İzmir y los blogs.",
   "puntajes": [
     {
       "id": "ge-tbilisi",
@@ -49,7 +49,7 @@
     {
       "id": "ge-kakheti",
       "puntaje": 5,
-      "justificacion": "Es la gran región del vino de Georgia, cuna de la elaboración en qvevri, ánforas de barro enterradas donde fermentan mosto, hollejos y raspones durante cinco o seis meses, método inscrito en la Lista Representativa del Patrimonio Inmaterial de la UNESCO en 2013. Kakheti reúne unas tres cuartas partes del viñedo del país y 15 de sus 20 denominaciones de origen (Tsinandali, Mukuzani, Kindzmarauli, Napareuli, Gurjaani...), con bodegas visitables en Telavi, Tsinandali (finca de los Chavchavadze con enoteca histórica) y Kvareli. Cumple la regla de 5 por región vinícola de referencia mundial.",
+      "justificacion": "Es la gran región del vino de Georgia, cuna de la elaboración en qvevri: ánforas de barro enterradas donde fermentan mosto, hollejos y raspones durante cinco o seis meses, método inscrito en la Lista Representativa del Patrimonio Inmaterial de la UNESCO en 2013. Kakheti reúne unas tres cuartas partes del viñedo del país y 15 de sus 20 denominaciones de origen (Tsinandali, Mukuzani, Kindzmarauli, Napareuli, Gurjaani...), con bodegas visitables en Telavi, Tsinandali (finca de los Chavchavadze con enoteca histórica) y Kvareli. Cumple la regla de 5 por región vinícola de referencia mundial.",
       "platos": ["Saperavi en qvevri", "Rkatsiteli ambarino (vino naranja)", "Mtsvadi (brocheta a la brasa de sarmiento)", "Pan shoti del horno tone"],
       "fuentes": [
         {"guia": "UNESCO (Patrimonio Inmaterial: elaboración tradicional del vino en qvevri)", "url": "https://ich.unesco.org/en/RL/ancient-georgian-traditional-qvevri-wine-making-method-00870"},
@@ -60,7 +60,7 @@
     {
       "id": "ge-sighnaghi",
       "puntaje": 4,
-      "justificacion": "Pueblo vinícola de Kakheti sobre el valle del Alazani, con bodegas de qvevri y bares de vino en el casco y la zona de Mukuzani y Gurjaani en el entorno. El método de qvevri es Patrimonio Inmaterial de la UNESCO y el turismo oficial recomienda los vinos de Kakheti (rkatsiteli, saperavi, kisi).",
+      "justificacion": "Pueblo vinícola de Kakheti sobre el valle del Alazani, con bodegas de qvevri y bares de vino en el casco y las zonas de Mukuzani y Gurjaani alrededor. El método de qvevri es Patrimonio Inmaterial de la UNESCO y el turismo oficial recomienda los vinos de Kakheti (rkatsiteli, saperavi, kisi).",
       "platos": ["Saperavi", "Kisi en qvevri", "Churchkhela", "Chacha"],
       "fuentes": [
         {"guia": "Turismo de Georgia (el vino georgiano)", "url": "https://georgia.travel/georgian-wine"},
@@ -70,7 +70,7 @@
     {
       "id": "ge-davit-gareja",
       "puntaje": 1,
-      "justificacion": "Monasterio en el semidesierto, con un único café-restaurante en el pueblo de Udabno.",
+      "justificacion": "Monasterio en el semidesierto, con un solo café-restaurante en el pueblo de Udabno.",
       "platos": ["Khachapuri", "Vino de Kakheti"],
       "fuentes": []
     },
@@ -98,7 +98,7 @@
     {
       "id": "ge-kutaisi",
       "puntaje": 2,
-      "justificacion": "Capital de Imereti, cuna del khachapuri imeretiano, con un Bazar Verde muy surtido y vinos blancos de tsitska y tsolikouri en las bodegas de los alrededores. Puntaje provisional: no quedó búsqueda para citarlo.",
+      "justificacion": "Capital de Imereti, cuna del khachapuri imeretiano, con un Bazar Verde muy surtido y vinos blancos de tsitska y tsolikouri en las bodegas de los alrededores.",
       "platos": ["Khachapuri imeretiano", "Tsitska y tsolikouri", "Queso imeretiano"],
       "fuentes": []
     },
@@ -119,7 +119,7 @@
     {
       "id": "ge-batumi",
       "puntaje": 3,
-      "justificacion": "Es la tierra del khachapuri adjariano, la barca de pan con queso, mantequilla y huevo que National Geographic sitúa en la costa de Adjaria; el mercado de pescado sirve lo que se compra cocinado al momento.",
+      "justificacion": "Es la tierra del khachapuri adjariano, la barca de pan con queso, mantequilla y huevo que National Geographic sitúa en la costa de Adjaria; en el mercado de pescado se compra el pescado y se cocina al momento.",
       "platos": ["Khachapuri adjariano", "Borano (queso fundido en mantequilla)", "Pescado del mar Negro"],
       "fuentes": [
         {"guia": "National Geographic (el khachapuri)", "url": "https://www.nationalgeographic.com/travel/article/rediscovering-khachapuri-georgias-must-try-classic"}
@@ -205,21 +205,21 @@
     {
       "id": "am-sevan",
       "puntaje": 2,
-      "justificacion": "Los restaurantes de la orilla sirven pescado del lago, sobre todo el sig (corégono) y cangrejos de río.",
+      "justificacion": "Los restaurantes de la orilla sirven pescado del lago, sobre todo sig (corégono), y cangrejos de río.",
       "platos": ["Sig del Sevan", "Cangrejos de río", "Ishkhan (trucha del Sevan)"],
       "fuentes": []
     },
     {
       "id": "am-dilijan",
       "puntaje": 2,
-      "justificacion": "Cocina de Tavush en restaurantes del bosque y en la calle Sharambeyan; las bodegas de Ijevan quedan a unos 35 km.",
+      "justificacion": "Cocina de Tavush en restaurantes del bosque y de la calle Sharambeyan; las bodegas de Ijevan quedan a unos 35 km.",
       "platos": ["Khorovats", "Mermeladas de frutos del bosque"],
       "fuentes": []
     },
     {
       "id": "am-haghpat-sanahin",
       "puntaje": 1,
-      "justificacion": "Pocas casas de comida en Alaverdi y Haghpat.",
+      "justificacion": "Pocas casas de comida en Alaverdi y Haghpat, pensadas para los visitantes de los monasterios.",
       "platos": ["Lavash", "Khorovats"],
       "fuentes": []
     },
@@ -233,7 +233,7 @@
     {
       "id": "am-gyumri",
       "puntaje": 2,
-      "justificacion": "Segunda ciudad del país, con la cerveza Gyumri y tabernas tradicionales de la calle Rustaveli.",
+      "justificacion": "Segunda ciudad del país, con la cerveza Gyumri y tabernas tradicionales en el casco histórico de Kumayri.",
       "platos": ["Cerveza Gyumri", "Khash (sopa invernal)"],
       "fuentes": []
     },
@@ -265,7 +265,7 @@
     {
       "id": "az-sheki",
       "puntaje": 3,
-      "justificacion": "Tiene dos platos propios muy conocidos: el piti, guiso de cordero y garbanzos cocido horas en olla de barro, y la halva de Sheki, dulce en capas de harina de arroz, frutos secos y almíbar que solo se hace aquí.",
+      "justificacion": "Tiene dos platos propios muy conocidos: el piti, guiso de cordero y garbanzos cocido durante horas en olla de barro, y la halva de Sheki, dulce en capas de harina de arroz, frutos secos y almíbar que solo se hace aquí.",
       "platos": ["Piti", "Halva de Sheki", "Té con mermelada"],
       "fuentes": [
         {"guia": "AZERTAC (cocina de Sheki y Ganja)", "url": "https://azertag.az/en/xeber/A_tasty_journey_through_Azerbaijan_Sheki_and_Ganja_cuisine-1198357"},
@@ -289,7 +289,7 @@
     {
       "id": "az-lahij",
       "puntaje": 2,
-      "justificacion": "Casas de té y miel de montaña en la calle de los caldereros; Shamakhi y sus bodegas quedan a una hora.",
+      "justificacion": "Casas de té y miel de montaña en la calle de los caldereros; Shamakhi y sus bodegas (ver az-shamakhi) quedan a una hora.",
       "platos": ["Miel de montaña", "Té con mermelada"],
       "fuentes": []
     },
@@ -313,6 +313,308 @@
         {"guia": "Culture Trip (los 20 mejores platos de Azerbaiyán)", "url": "https://theculturetrip.com/asia/azerbaijan/articles/the-20-best-dishes-in-azerbaijan"},
         {"guia": "AZERTAC (qué probar en Azerbaiyán)", "url": "https://azertag.az/en/xeber/what_is_definitely_worth_trying_in_azerbaijan_part_two-1227954"}
       ]
+    },
+
+    {
+      "id": "tr-estambul",
+      "puntaje": 5,
+      "justificacion": "Es la mayor concentración de alta cocina del grupo: en la Guía Michelin Türkiye 2026, TURK Fatih Tutak mantiene sus dos estrellas (y la estrella verde) y la ciudad suma siete restaurantes de una estrella, entre ellos Mikla, Neolokal (premio al sumiller 2026), Nicole, Arkestra, Sankai by Nagaya y el nuevo Araf. A eso se suma la cocina callejera (balık ekmek, simit, kokoreç), las meyhanes de meze y rakı y los mercados de Kadıköy y del Bazar de las Especias. Cumple la regla de 5 del grupo (dos estrellas más cinco o más con estrella a 15 km o menos).",
+      "platos": ["Meze con rakı en una meyhane", "Balık ekmek (bocadillo de pescado)", "Kokoreç", "Baklava y lokum"],
+      "fuentes": [
+        {"guia": "Michelin (Guía Türkiye 2026)", "url": "https://guide.michelin.com/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"},
+        {"guia": "Al-Monitor (estrellas Michelin 2026 en Estambul y Urla)", "url": "https://www.al-monitor.com/index%2ephp/newsletter/2025-12-12/michelin-goes-nationwide-and-urla-shines-brightest"},
+        {"guia": "Go Türkiye (comida callejera de Estambul)", "url": "https://goturkiye.com/marmara/taste"}
+      ]
+    },
+    {
+      "id": "tr-edirne",
+      "puntaje": 2,
+      "justificacion": "Es la ciudad del ciğer tava, hígado de ternera frito en láminas, y del badem ezmesi, el mazapán de almendra de Edirne.",
+      "platos": ["Ciğer tava (hígado frito de Edirne)", "Badem ezmesi", "Peynir de Edirne"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-bursa",
+      "puntaje": 3,
+      "justificacion": "Es la cuna del İskender kebap, inventado a finales del siglo XIX por İskender Efendi: láminas de cordero sobre pide con salsa de tomate y mantequilla fundida. La ciudad es también la del kestane şekeri (castañas confitadas) y del pideli köfte, y la cronista gastronómica Aylin Öney Tan le dedica sus «50 matices del sabor».",
+      "platos": ["İskender kebap", "Kestane şekeri (castañas confitadas)", "Pideli köfte", "Cantık"],
+      "fuentes": [
+        {"guia": "Hürriyet Daily News (50 matices del sabor en Bursa)", "url": "https://www.hurriyetdailynews.com/amp/opinion/aylin-oney-tan/50-shades-of-taste-in-bursa-223794"}
+      ]
+    },
+    {
+      "id": "tr-galipoli",
+      "puntaje": 2,
+      "justificacion": "Gelibolu es famosa por su sardina en salazón y Eceabat tiene bodegas en la península y restaurantes de pescado frente a los Dardanelos.",
+      "platos": ["Sardina de Gelibolu", "Pescado de los Dardanelos", "Vino de la península"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-troya",
+      "puntaje": 1,
+      "justificacion": "Yacimiento con un café para visitantes; la oferta está en Çanakkale, a 30 km.",
+      "platos": ["Peynir helvası (dulce de queso de Çanakkale)"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-bozcaada",
+      "puntaje": 4,
+      "justificacion": "Isla con 3000 años de viticultura: un tercio de su superficie y el 80 % de su tierra agrícola son viñedo, de uvas propias (kuntra y karalahna tintas, çavuş y vasilaki blancas). Go Türkiye le dedica una ruta del viñedo con bodegas visitables, entre ellas Corvus, una de las más conocidas del país, y Talay.",
+      "platos": ["Çavuş", "Kuntra", "Mermelada de tomate de Bozcaada", "Pescado a la brasa"],
+      "fuentes": [
+        {"guia": "Go Türkiye (ruta del viñedo de Bozcaada)", "url": "https://goturkiye.com/vineyards/bozcaada-vineyard-route"},
+        {"guia": "Go Türkiye (3000 años de viticultura en Bozcaada)", "url": "https://goturkiye.com/culturaljourneys/bozcaada"},
+        {"guia": "Lonely Planet (Corvus Vineyard)", "url": "https://www.lonelyplanet.com/turkey/bozcaada/attractions/corvus-vineyard/a/poi-sig/1542394/1319654"}
+      ]
+    },
+    {
+      "id": "tr-ayvalik",
+      "puntaje": 2,
+      "justificacion": "Es tierra de olivares y almazaras del golfo de Edremit, con el aceite de Ayvalık y el Ayvalık tostu, el bocadillo tostado relleno de la ciudad.",
+      "platos": ["Aceite de oliva de Ayvalık", "Ayvalık tostu", "Meze de hierbas del Egeo"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-pergamo",
+      "puntaje": 2,
+      "justificacion": "Bergama tiene los piñones de Kozak, cultivados en la meseta vecina, y cocina egea de hierbas y aceite.",
+      "platos": ["Piñones de Kozak", "Bergama tulumu (queso)", "Köfte de Bergama"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-alacati",
+      "puntaje": 2,
+      "justificacion": "Alaçatı tiene una de las escenas de restaurantes más animadas del Egeo turco y celebra en primavera su festival de hierbas silvestres; la ruta del vino de Urla (ver tr-urla) queda a unos 35 km.",
+      "platos": ["Hierbas del Egeo con aceite", "Sakızlı muhallebi (natillas de almáciga)", "Kumru de Çeşme"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-efeso",
+      "puntaje": 2,
+      "justificacion": "Şirince, fusionado aquí, es conocido por sus vinos de fruta, y Selçuk tiene su çöp şiş y su mercado semanal.",
+      "platos": ["Vino de frutas de Şirince", "Çöp şiş", "Gözleme"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-pamukkale",
+      "puntaje": 1,
+      "justificacion": "Restaurantes de paso para los visitantes del pueblo; Denizli tiene su propio kebap en horno.",
+      "platos": ["Denizli kebabı"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-afrodisias",
+      "puntaje": 1,
+      "justificacion": "Yacimiento aislado con un café en la entrada.",
+      "platos": ["Gözleme"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-bodrum",
+      "puntaje": 4,
+      "justificacion": "La península tiene varias estrellas Michelin a 15 km o menos: Maçakızı (Türkbükü) y Kitchen (Yalıkavak) aparecen con estrella en la guía, y la edición 2026 añadió otra estrella en Bodrum; Orfoz recibió estrella verde. Se suma la cocina egea de pescado y hierbas de la costa de Muğla.",
+      "platos": ["Pescado del Egeo", "Meze de hierbas silvestres", "Bodrum mandalinası (mandarina)", "Çökertme kebabı"],
+      "fuentes": [
+        {"guia": "Michelin (Maçakızı y Kitchen, Bodrum)", "url": "https://guide.michelin.com/en/article/features/turkiye-two-hotel-restaurants-in-bodrum-macakizi-and-kitchen"},
+        {"guia": "Michelin (Guía Türkiye 2026)", "url": "https://guide.michelin.com/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"}
+      ]
+    },
+    {
+      "id": "tr-dalyan",
+      "puntaje": 2,
+      "justificacion": "Los restaurantes del río sirven cangrejo azul y pescado del delta, y la zona de Köyceğiz produce miel de pino.",
+      "platos": ["Cangrejo azul", "Mújol del delta", "Miel de pino"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-fethiye",
+      "puntaje": 2,
+      "justificacion": "En su mercado de pescado se compra el pescado en el puesto central y lo cocinan al momento los restaurantes que lo rodean.",
+      "platos": ["Pescado del mercado", "Meze"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-kabak",
+      "puntaje": 1,
+      "justificacion": "Campamentos y casas de huéspedes con comida casera para senderistas.",
+      "platos": ["Gözleme"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-patara",
+      "puntaje": 1,
+      "justificacion": "Pueblo de playa con unos pocos restaurantes familiares en Gelemiş.",
+      "platos": ["Gözleme", "Pescado a la brasa"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-kalkan",
+      "puntaje": 2,
+      "justificacion": "Restaurantes en terrazas sobre el puerto con cocina mediterránea y turca de nivel, pensados sobre todo para el visitante extranjero.",
+      "platos": ["Pescado a la brasa", "Meze"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-kas",
+      "puntaje": 2,
+      "justificacion": "Animada escena de restaurantes de pescado y meyhanes en el casco antiguo y en Kekova.",
+      "platos": ["Pescado a la brasa", "Meze con rakı"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-olympos",
+      "puntaje": 1,
+      "justificacion": "Pensiones con media pensión y algún restaurante en Çıralı.",
+      "platos": ["Gözleme", "Miel de naranjo"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-antalya",
+      "puntaje": 2,
+      "justificacion": "Tiene platos propios como el piyaz de Antalya (judías con tahini) y el şiş köfte, y cítricos de la llanura; la guía Michelin 2026 aún no cubría Antalya.",
+      "platos": ["Piyaz de Antalya", "Hibeş (crema de tahini)", "Naranjas de Finike"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-egirdir",
+      "puntaje": 2,
+      "justificacion": "El lago da cangrejo de río y pescado, y la región de Isparta es la de las manzanas y la rosa.",
+      "platos": ["Cangrejo de río del lago", "Manzanas de Eğirdir", "Lokum de rosa de Isparta"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-capadocia",
+      "puntaje": 4,
+      "justificacion": "Revithia entró en la Guía Michelin Türkiye 2026 como la primera estrella de Capadocia. La zona es además región vinícola de la uva emir, autóctona y propia de Capadocia, con bodegas excavadas en la roca que se visitan: Kocabağ en Uçhisar y Turasan en Ürgüp, con cata diaria.",
+      "platos": ["Emir (blanco de Capadocia)", "Testi kebabı (guiso en cántaro)", "Pekmez (melaza de uva)", "Mantı de Kayseri"],
+      "fuentes": [
+        {"guia": "Michelin (Guía Türkiye 2026)", "url": "https://guide.michelin.com/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"},
+        {"guia": "Go Türkiye (viñedos y bodegas de Capadocia)", "url": "https://goturkiye.com/uncorking-cappadocia-a-journey-through-vineyards-and-wineries"},
+        {"guia": "Lonely Planet (Turasan Winery)", "url": "https://www.lonelyplanet.com/turkey/cappadocia-kapadokya/urgup/attractions/turasan-winery/a/poi-sig/474806/360877"},
+        {"guia": "Frommer's (viñedos de Capadocia)", "url": "https://www.frommers.com/destinations/cappadocia-and-the-interior/attractions/vineyards"}
+      ]
+    },
+    {
+      "id": "tr-ihlara",
+      "puntaje": 1,
+      "justificacion": "Restaurantes de trucha junto al río en Belisırma, dentro del valle.",
+      "platos": ["Trucha", "Gözleme"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-aladaglar",
+      "puntaje": 1,
+      "justificacion": "Parque de alta montaña con comida casera en las pensiones de Çukurbağ.",
+      "platos": ["Comida casera de montaña"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-ankara",
+      "puntaje": 2,
+      "justificacion": "Capital administrativa con cocina de Anatolia Central, como el Ankara tava, y restaurantes de todo el país; la viña de kalecik karası, tinto autóctono, está en Kalecik, a unos 70 km.",
+      "platos": ["Ankara tava", "Kalecik karası", "Simit de Ankara"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-konya",
+      "puntaje": 2,
+      "justificacion": "Tiene cocina propia muy reconocida en Turquía: el etli ekmek (pan alargado con carne), el fırın kebabı y la tradición de la cocina mevleví.",
+      "platos": ["Etli ekmek", "Fırın kebabı", "Mevlana şekeri"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-safranbolu",
+      "puntaje": 2,
+      "justificacion": "La ciudad toma su nombre del azafrán, que aún se cultiva en Davutobası, y es conocida por su lokum de azafrán.",
+      "platos": ["Lokum de azafrán", "Zerde (postre de arroz con azafrán)", "Bükme"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-trabzon",
+      "puntaje": 2,
+      "justificacion": "Cocina del mar Negro con platos propios: la Akçaabat köfte, el hamsi (boquerón) en invierno, el pan de Trabzon y el kuymak de maíz y queso.",
+      "platos": ["Akçaabat köfte", "Hamsi tava", "Kuymak", "Pide de Trabzon"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-sumela",
+      "puntaje": 1,
+      "justificacion": "Restaurantes de trucha en el valle de Altındere, al pie del monasterio.",
+      "platos": ["Trucha", "Muhlama"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-uzungol",
+      "puntaje": 2,
+      "justificacion": "Restaurantes de trucha del lago y desayunos de muhlama, la fondue de maíz y queso del mar Negro.",
+      "platos": ["Trucha", "Muhlama", "Té de Rize"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-kackar",
+      "puntaje": 2,
+      "justificacion": "Ayder es el lugar clásico de la muhlama y de la miel de altura de los Kaçkar; las laderas de Rize, debajo, son la región del té turco.",
+      "platos": ["Muhlama", "Miel de los Kaçkar", "Té de Rize"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-ani",
+      "puntaje": 2,
+      "justificacion": "Kars, fusionada aquí, es la ciudad del queso gravyer y del kaşar de Kars y del ganso asado, que se sirve en invierno.",
+      "platos": ["Gravyer de Kars", "Ganso de Kars", "Miel de Kars"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-dogubayazit",
+      "puntaje": 1,
+      "justificacion": "Pequeña ciudad fronteriza con locantas de cocina del este.",
+      "platos": ["Abdigör köfte", "Pan de horno de leña"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-akdamar",
+      "puntaje": 2,
+      "justificacion": "La ciudad de Van, a unos 40 km, es famosa por su desayuno (Van kahvaltısı) con otlu peynir, el queso de hierbas.",
+      "platos": ["Van kahvaltısı", "Otlu peynir (queso de hierbas)", "Murtuğa"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-nemrut",
+      "puntaje": 1,
+      "justificacion": "Pensiones de montaña en la subida desde Kahta, con media pensión.",
+      "platos": ["Çiğ köfte de Adıyaman"],
+      "fuentes": []
+    },
+    {
+      "id": "tr-sanliurfa",
+      "puntaje": 4,
+      "justificacion": "Es una de las capitales de la cocina del sureste: el turismo oficial de Turquía le dedica página de sabores y la incluye en su ruta gastronómica del sureste. Su çiğ köfte de carne con isot, el pimiento seco de Urfa, tiene indicación geográfica registrada, y la ciudad es la del Urfa kebabı, el lahmacun y el içli köfte. Cumple la regla de 4 por cocina regional de referencia nacional con producto registrado. Está cerca de la frontera con Siria.",
+      "platos": ["Çiğ köfte de Şanlıurfa", "Isot (pimiento de Urfa)", "Urfa kebabı", "Lahmacun"],
+      "fuentes": [
+        {"guia": "Go Türkiye (sabores de Şanlıurfa)", "url": "https://sanliurfa.goturkiye.com/taste"},
+        {"guia": "Go Türkiye (rutas gastronómicas del sureste)", "url": "https://goturkiye.com/gastro-routes-southeastern-turkiye"}
+      ]
+    },
+    {
+      "id": "tr-mardin",
+      "puntaje": 3,
+      "justificacion": "El turismo oficial destaca su cocina mesopotámica: kaburga dolması (costillar de cordero relleno), frikiye, ikbebet y kebab de cebolla, y la ciudad está en la ruta gastronómica del sureste. En Midyat, a 60 km, los sirios ortodoxos elaboran vino. Está cerca de la frontera con Siria.",
+      "platos": ["Kaburga dolması", "İkbebet (içli köfte de Mardin)", "Soğan kebabı", "Mırra (café amargo)"],
+      "fuentes": [
+        {"guia": "Go Türkiye (sabores de Mesopotamia)", "url": "https://goturkiye.com/mesopotamia/taste-mesopotamia"},
+        {"guia": "Go Türkiye (rutas gastronómicas del sureste)", "url": "https://goturkiye.com/gastro-routes-southeastern-turkiye"}
+      ]
+    },
+    {
+      "id": "tr-gaziantep",
+      "puntaje": 5,
+      "justificacion": "Es la capital gastronómica de Turquía: Ciudad Creativa de la Gastronomía de la UNESCO desde 2015, y su baklava (Antep baklavası) fue en 2013 el primer producto turco protegido por la UE como indicación geográfica, al que siguieron la pasta de pistacho, el café de menengiç y el ajo de Araban. Tiene además un museo de la cocina (Emine Göğüş). Cumple la regla de 5 del grupo (Ciudad Creativa con producto emblemático protegido por la UE). Está cerca de la frontera con Siria.",
+      "platos": ["Baklava de pistacho de Antep", "Kebabs de Antep (ali nazik, simit kebabı)", "Beyran (sopa de cordero)", "Café de menengiç"],
+      "fuentes": [
+        {"guia": "Delegación de la UE en Türkiye (productos de Gaziantep protegidos por la UE)", "url": "https://www.eeas.europa.eu/delegations/t%C3%BCrkiye/taste-heritage-gazianteps-iconic-tastes-secure-eu-protection_en"},
+        {"guia": "Gobierno del Reino Unido (registro de la IGP Antep Baklavası)", "url": "https://www.gov.uk/protected-food-drink-names/antep-baklavasi-slash-gaziantep-baklavasi"},
+        {"guia": "Go Türkiye (ciudades de la gastronomía de la UNESCO)", "url": "https://goturkiye.com/gastronomy/unesco-gastronomy-cities"}
+      ]
     }
   ],
   "nuevos": [
@@ -325,8 +627,8 @@
       "lng": 43.1497,
       "tipo": "region",
       "puntaje": 3,
-      "justificacion": "Khvanchkara, tinto semidulce de aleksandrouli y mujuretuli de las laderas de Ambrolauri, es la denominación de origen número 1 del registro georgiano (2007). En Ambrolauri hay bodegas visitables (Gonadze, Japaridze) listadas por el turismo oficial y un monumento al vino en forma de botella en la plaza.",
-      "platos": ["Khvanchkara", "Lobiani de Racha (pan con alubias y jamón)", "Jamón de Racha"],
+      "justificacion": "Khvanchkara, tinto semidulce de aleksandrouli y mujuretuli de las laderas de Ambrolauri, es la denominación de origen número 1 del registro georgiano (2007). En Ambrolauri hay bodegas visitables (Gonadze, Japaridze) listadas por el turismo oficial y un monumento al vino en forma de botella en la plaza. Está a unos 85 km de Kutaisi.",
+      "platos": ["Khvanchkara", "Lobiani de Racha (pan con alubias)", "Jamón de Racha"],
       "fuentes": [
         {"guia": "Turismo de Georgia (monumento al vino Khvanchkara)", "url": "https://georgia.travel/khvanchkara-wine-monument"},
         {"guia": "Turismo de Georgia (Gonadze Vineyards)", "url": "https://places.georgia.travel/en/establishments/gonadze-vineyards"},
@@ -342,12 +644,60 @@
       "lng": 48.6411,
       "tipo": "region",
       "puntaje": 3,
-      "justificacion": "Shamakhi es la primera etapa de la ruta nacional del vino (Iter Vitis Azerbaijan) desde Bakú. Al oeste de la ciudad está la bodega Meysari, con casa de huéspedes y visitas, y a una hora, en Ismayilli, la bodega Chabiant del Château Monolit, con museo del vino y restaurante. El turismo oficial promueve ambas.",
-      "platos": ["Madrasa (uva tinta autóctona)", "Bayanshira", "Shamakhi qoğal (pan de especias)"],
+      "justificacion": "Shamakhi es la primera etapa de la ruta nacional del vino desde Bakú. Al oeste de la ciudad está la bodega Meysari, con casa de huéspedes y visitas, y a una hora, en Ismayilli, la bodega Chabiant del Château Monolit, con museo del vino y restaurante. El turismo oficial promueve ambas.",
+      "platos": ["Madrasa (uva tinta autóctona)", "Bayanshira (blanco autóctono)", "Pakhlava de Shamakhi"],
       "fuentes": [
         {"guia": "Turismo de Azerbaiyán (bodega Meysari)", "url": "https://azerbaijan.travel/wineries-main-page/meysari-winery"},
         {"guia": "Turismo de Azerbaiyán (bodegas del país)", "url": "https://azerbaijan.travel/wineries-main-page"},
         {"guia": "Lonely Planet (Chabiant Winery)", "url": "https://www.lonelyplanet.com/azerbaijan/ivanovka/attractions/chabiant-winery/a/poi-sig/1627400/1330106"}
+      ]
+    },
+    {
+      "id": "tr-urla",
+      "nombre": "Urla y su ruta del viñedo",
+      "pais_iso": "TR",
+      "region": "Egeo (İzmir)",
+      "lat": 38.3228,
+      "lng": 26.7647,
+      "tipo": "region",
+      "puntaje": 4,
+      "justificacion": "Vino Locale, en Urla, subió a dos estrellas en la Guía Michelin Türkiye 2026, el primer dos estrellas de İzmir y el segundo del país, y Teruar Urla recibió estrella verde. La ruta del viñedo de Urla (Urla Bağ Yolu), a unos 35 km del centro de İzmir, reúne más de diez bodegas visitables entre casas de campo y olivares, y algunas recuperan uvas olvidadas como la urla karası. Queda en 4 por la regla común (dos estrellas sin otros cinco con estrella cerca).",
+      "platos": ["Urla karası", "Meze egeo con rakı", "Alcachofas de Urla", "Blancos del Egeo"],
+      "fuentes": [
+        {"guia": "Michelin (Guía Türkiye 2026)", "url": "https://guide.michelin.com/en/article/michelin-guide-ceremony/the-michelin-guide-turkiye-reveals-its-2026-restaurant-selection"},
+        {"guia": "Go Türkiye (ruta del viñedo de Urla)", "url": "https://goturkiye.com/vineyards/urla-vineyard-route"},
+        {"guia": "Lonely Planet (Urla pone el vino turco en el mapa)", "url": "https://www.lonelyplanet.com/articles/turkey-urla-izmir-turkish-wine-on-the-map"}
+      ]
+    },
+    {
+      "id": "tr-hatay-antakya",
+      "nombre": "Antakya (Hatay)",
+      "pais_iso": "TR",
+      "region": "Mediterráneo (Hatay)",
+      "lat": 36.2025,
+      "lng": 36.1606,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "justificacion": "Hatay es Ciudad Creativa de la Gastronomía de la UNESCO desde 2017, por una cocina de cruce entre Anatolia y el Levante: künefe, humus, oruk y mezes con granada y tahini. El terremoto de febrero de 2023 destruyó gran parte de Antakya; muchos locales están en reconstrucción o se trasladaron, lo que conviene revisar antes de ir. Está cerca de la frontera con Siria.",
+      "platos": ["Künefe de Hatay", "Oruk (croquetas de bulgur)", "Humus con tahini", "Tepsi kebabı"],
+      "fuentes": [
+        {"guia": "Go Türkiye (ciudades de la gastronomía de la UNESCO)", "url": "https://goturkiye.com/gastronomy/unesco-gastronomy-cities"}
+      ]
+    },
+    {
+      "id": "tr-afyonkarahisar",
+      "nombre": "Afyonkarahisar",
+      "pais_iso": "TR",
+      "region": "Egeo interior",
+      "lat": 38.7569,
+      "lng": 30.5433,
+      "tipo": "ciudad",
+      "puntaje": 4,
+      "justificacion": "Ciudad Creativa de la Gastronomía de la UNESCO desde 2019, la tercera de Turquía tras Gaziantep y Hatay. Es la ciudad del kaymak (nata espesa), del sucuk, del lokum y de la amapola (haşhaş), que se usa en panes y dulces.",
+      "platos": ["Kaymak de Afyon", "Sucuk de Afyon", "Lokum con kaymak", "Pan de haşhaş (amapola)"],
+      "fuentes": [
+        {"guia": "Go Türkiye (Afyonkarahisar, ciudad de la gastronomía UNESCO)", "url": "https://goturkiye.com/blog/unesco-gastronomy-city-afyonkarahisar"},
+        {"guia": "Hürriyet Daily News (Afyonkarahisar entra en la red de la UNESCO)", "url": "https://hurriyetdailynews.com/afyonkarahisar-enters-unesco-list-with-renowned-cuisine-148172"}
       ]
     }
   ]
