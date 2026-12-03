@@ -4,9 +4,210 @@
   "ronda": 2,
   "fecha": "2026-12-03",
   "ultima_ronda": true,
-  "estado": "borrador",
-  "busquedas_usadas": 0,
-  "nota_alcance": "Borrador inicial; revisión en curso.",
-  "agentes": {},
-  "paises": {}
+  "estado": "completo",
+  "busquedas_usadas": 35,
+  "nota_alcance": "Segunda y última ronda de revisión de HR (33 lugares), BA (15), RS (17), ME (12), XK (9), AL (15) y MK (10), 111 lugares. Comprobé, punto por punto frente a revision-a-r1.json, los seis *-fix1.json (ronda 4; solo los ids hr-, ba-, rs-, me-, xk-, al- y mk-), curador-ajustes.json (notas.ronda4_curador), curador.json, los 111 lugares finales de data/lugares/europa.json y el campo destacado de app/europa.json. WebFetch no se usó. Una URL cuenta como verificada si WebSearch muestra esa página o la misma ruta. Usé las 35 WebSearch del cupo, con 4 a 6 URL nuevas por agente. Comprobaciones automáticas en los 111 lugares: la fórmula global y el nivel son correctos en todos; todos los puntajes, accesos y alertas de los seis fix1 coinciden con el archivo final; ninguna URL de fuentes_quitar sigue publicada; app/europa.json coincide con data/lugares/europa.json en puntajes, coordenadas, textos y fuentes; ninguna actividad de adrenalina_cerca pasa de 60 km y los km coinciden con las coordenadas (diferencia < 2 km). Siguen sin corregir las 52 coordenadas de menos de 4 decimales que señalé en r1 (14 con 2 o menos). Destacados recalculados: HR 10 (Trogir, con 4,2, queda fuera por el tope de Dalmacia Central; Poreč entra por delante de Rovinj y Krka por delante de Paklenica, empatados a 4,0 y guías 4), BA 10, RS 10, ME 7, MK 7, AL 7 y XK 7 (con la excepción). Ningún país supera el máximo de 2 por región. Como es la última ronda, no se reenvía a ningún agente. Cada comentario abierto separa [A MANO] (para el orquestador en curador-ajustes) de [INVESTIGACIÓN].",
+  "criterio_fuentes_cruzadas": "Igual que en r1. Una página de producto de Bradt o una ficha sin marca cuentan como cobertura, no como «destaca». Una nota de prensa (Croatia Week) puede respaldar un dato de la guía Michelin si no hay fuente oficial, pero si existe una página del turismo oficial que diga lo mismo (htz.hr), se prefiere esa.",
+  "agentes": {
+    "guias-expertas": {
+      "nota": 9.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": true,
+      "comentarios": [
+        "Alcance: guias-expertas-fix1.json (ronda 4): 21 puntajes del grupo a y 5 fuentes quitadas, frente a revision-a-r1. Todo está propagado a europa.json.",
+        "Resueltos de r1: hr-trogir pasa de 2 a 4, hr-porec de 2 a 4 y me-durmitor de 3 a 4, con las fichas Top Choice o Fodor's Choice; xk-prizren baja de 5 a 4 tras dos búsquedas sin Top Choice. mk-skopje (Čaršija), mk-mavrovo (Bigorski), xk-peja-rugova (Patriarcado y Dečani), rs-studenica y rs-zlatibor (Sirogojno) se sostienen ahora con fichas Top Choice de LP y no con la página de producto de Bradt. ba-kravice sube a 4. ba-jajce y ba-una-bihac citan las fichas POI de LP, y salen de ellos el PDF de muestra y la página paginada. hr-split quita la página de listado de ViaMichelin. al-berat se queda en 3, con una explicación honesta (no salió Time Out ni National Geographic). Salen las notas de proceso de siete justificaciones.",
+        "Búsquedas: 11. Confirmadas 10: Top Choice de LP de Sveti Jovan Bigorski (…/poi-sig/1039430/360138), la Čaršija (points-of-interest/carsija/1251855), Studenica (…/studenica-monastery/1528683), Kravica (…/kravica-waterfall/1253931) y Sirogojno (…/sirogojno-open-air-museum/a/poi-sig/1251779/360673); travel.nationalgeographic.com/travel/parks/durmitor-montenegro/ (también existe la ruta nationalgeographic.com/travel/article/durmitor-montenegro que di en r1); roughguides.com/articles/bosnia-herzegovina-things-not-to-miss/ (Trebinje, la mejor ciudad de la República Srpska; Kravice; rafting del Una); roughguides.com/macedonia, que sí llama a Bigorski el más atractivo de los monasterios entre Skopje y Ohrid (mi comentario de r1 de que la página estaba casi vacía era incorrecto); el artículo nationalgeographic.com/travel/article/top-10-things-to-do-in-macedonia existe, pero no pude ver su lista; y ricksteves.com/europe/bosnia-herzegovina/sarajevo existe.",
+        "Abierto 1 (fuentes, A MANO): ba-sarajevo sigue citando como Rick Steves el blog de Cameron Hewitt (blog.ricksteves.com/cameron/category/bosnia-herzegovina/sarajevo). La página oficial https://www.ricksteves.com/europe/bosnia-herzegovina/sarajevo existe (salió en mi búsqueda): cámbiala. hr-dubrovnik sigue citando el listado de ViaMichelin de Zaton (viamichelin.com/maps/tourist-attractions/croatia/_/county_of_dubrovnik_neretva/zaton-20235): sustitúyelo por la ficha de las murallas que di en r1 (viamichelin.ie/maps/tourist-attractions/poi/dubrovnik-20000-cc4d5b1e0960) o quítalo, porque el 5 se sostiene sin él. ba-visegrad sigue citando el PDF de muestra de LP (media.lonelyplanet.com/shop/pdfs/europe-2-bosnia-hercegovina-preview.pdf), que se quitó de los otros tres lugares: quítalo; con Bradt sola, el 2 no cambia. El agente declaró con honestidad que las dos primeras URL no salieron en sus búsquedas.",
+        "Abierto 2 (texto, A MANO): ba-trebinje dice que ViaMichelin tiene «ficha propia» de Trebinje, pero la URL citada (…/poi/trebinje-_-cfcbb728a6cc) es la ficha del puente de Arslanagić (la misma clave sale como Trebinje-_-Pont_Arslanagic-cfcbb728a6cc en viamichelin.be). Escribe «ViaMichelin tiene ficha del puente de Arslanagić». El 3 no cambia.",
+        "Aprobado. Última ronda: no se reenvía."
+      ]
+    },
+    "cultura-historia": {
+      "nota": 9.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": true,
+      "comentarios": [
+        "Alcance: cultura-historia-fix1.json (ronda 4): 16 puntajes del grupo a y 10 fuentes quitadas, frente a revision-a-r1. Todo está propagado a europa.json.",
+        "Resueltos de r1: las fichas UNESCO del bien en hr-trogir (810), hr-sibenik (963), hr-hvar (1240), rs-studenica (389), al-butrint-ksamil (570) y al-gjirokaster (569); ba-pocitelj con su ficha indicativa (5092). Se buscaron los seis 2: ba-trebinje, xk-gjakova, mk-mavrovo y mk-prilep-treskavec suben a 3 con fuente, y ba-konjic y xk-novo-brdo confirman el 2 con fuente. hr-rovinj y hr-korcula citan el turismo local. al-butrint-ksamil sube a 5, al nivel de los grandes yacimientos griegos. xk-prizren ya no presenta Ljeviš como visita.",
+        "Búsquedas: 5. Confirmadas: whc.unesco.org/en/tentativelists/5092/ (salió como /5092/UNESCO: y /fr/listesindicatives/5092; «The historic urban site of Počitelj», 2007); el Top Choice de LP de Treskavec (points-of-interest/treskavec-monastery/1039429); visitkosovo.rks-gov.net/post/kalaja-e-artanes (Novo Brdo, a unos 39 km de Pristina, como dice la justificación); rovinj-tourism.com/en/discover/art-and-culture/cultural-and-historical-sights/477 (campanario de 1654 a 1680, de unos 61 m, copia del de San Marcos); y la ficha de LP de la mezquita de Hadum. No salieron visitsrpska.org/en/?p=23984 (Trebinje) ni visitkosovo.rks-gov.net/page/qytetet-gjakove; los datos que respaldan sí los confirman otras fuentes (Wikivoyage, también, llama a la Çarshia e Madhe el mayor bazar de los Balcanes).",
+        "Abierto (menor, A MANO): al-berat sigue citando la página del país (whc.unesco.org/en/statesparties/al/). No lo señalé en r1, pero es el mismo caso que Gjirokastër, y Berat forma parte del mismo bien: cámbiala por whc.unesco.org/en/list/569.",
+        "Aprobado. Última ronda: no se reenvía."
+      ]
+    },
+    "naturaleza": {
+      "nota": 9.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": true,
+      "comentarios": [
+        "Alcance: naturaleza-fix1.json (ronda 4): 11 puntajes del grupo a y 8 fuentes quitadas, frente a revision-a-r1. Todo está propagado a europa.json.",
+        "Resueltos de r1: la noticia nparkovi.me/news/106 sale de me-lake-skadar, me-cetinje-lovcen y me-biogradska-gora, y se citan las fichas de montenegro.travel, nparkovi.me y parksdinarides.org. El folleto «Parks of Croatia» sale de hr-lastovo (parkovihrvatske.hr), hr-kornati (pp-telascica.hr y zadar.hr), hr-pula (np-brijuni.hr) y hr-opatija (pp-ucka.hr). me-kotor baja de 5 a 4, después de buscar la protección natural de la bahía. Salen las notas internas de cuatro justificaciones. En hr-pula se quitan las huellas de dinosaurio, que no tenían fuente.",
+        "Búsquedas: 3. Confirmadas: paprac.org/news/item/deux-nouveaux-sites-marins-proteges-au-montenegro-une-autre-belle-realisation-du-projet-gef-adriatic (Sopot y Dražin Vrt bajo protección preventiva el 30 de julio de 2021); np-brijuni.hr/en/plan-your-visit/useful-information/how-to-reach-brijuni y np-brijuni.hr/en/frequently-asked-questions (barcos diarios desde Fažana); y pp-telascica.hr/o-parku/?lang=en (con la página del lago Mir) y zadar.hr/en/experience/explore/guide-to-nature-park-telascica.",
+        "Abierto 1 (fuentes, A MANO): me-lake-skadar cambia la noticia 106 por otra noticia de nparkovi.me (news/131, «los turistas valoran los recuerdos hechos a mano»), que tampoco trata el lago. Es el mismo caso. Quítala: la ficha de montenegro.travel basta para el 4.",
+        "Abierto 2 (dato, A MANO): me-kotor dice que en 2021 Sopot y Dražin Vrt recibieron protección preventiva. Según Parks Dinarides, el Gobierno los declaró formalmente monumentos naturales (categoría IV de la UICN) en 2024, por el mayor coral dorado conocido del Mediterráneo (parksdinarides.org/en/nature-monuments-sopot-and-drazin-vrt/, salió en la búsqueda). Escribe «declarados monumentos naturales en 2024» y añade esa URL. El 4 no cambia.",
+        "Aprobado. Última ronda: no se reenvía."
+      ]
+    },
+    "gastronomia-vino": {
+      "nota": 9.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": true,
+      "comentarios": [
+        "Alcance: gastronomia-vino-fix1.json (ronda 4): 31 puntajes del grupo a (incluido xk-mirusha, nuevo) y 9 fuentes quitadas, frente a revision-a-r1. Todo está propagado a europa.json.",
+        "Resueltos de r1: rs-belgrade baja de 4 a 3 (Fleur de Sel en Novi Slankamen) y ba-sarajevo de 4 a 3 con la regla única, citado con TasteAtlas en lugar de Khaleej Times. Se confirma la estrella 2026 de Nebo, de la que dependen hr-rijeka y hr-opatija. Seis lugares de HR pasan de la página corporativa de michelin.com a guide.michelin.com. hr-peljesac-ston cita EUR-Lex (DOP Malostonska kamenica, 2020/1469). Sale In Your Pocket de al-gjirokaster. Se reescriben las coletillas de doce justificaciones con el producto. Se buscaron los provisionales: hr-vis, rs-subotica y al-permet suben a 3, y ba-banja-luka y xk-prizren se quedan en 2. hr-split lleva un solo soparnik y xk-mirusha tiene platos.",
+        "Búsquedas: 5. Confirmadas: croatiaweek.com/harrys-piccolo-porec-michelin-star-croatia-2026/ (Nebo mantiene la estrella; también lo dice el turismo oficial croata, htz.hr/en/node/12740); tasteatlas.com/best-rated-cevapi-varieties-in-the-world y /best-rated-meat-dishes-in-bih (sarajevski ćevapi con 4,4); visitsubotica.rs/en/do/wine-route/wineries/ y la ficha de Zvonko Bogdan; fondazioneslowfood.com/en/slow-food-presidia/permet-gliko/ y akt.gov.al/en/culinary/glycoside/; y dalmatia.hr/?p=11686 (komiška pogača con vugava).",
+        "Abierto (declarado con honestidad, INVESTIGACIÓN): mk-tikves (4) se sigue citando solo con In Your Pocket y winetourism.com. Que Tikveš sea la principal región vinícola del país no se discute, pero un 4 debería tener una fuente oficial: la web de la bodega Tikveš o Stobi, o el turismo oficial. xk-rahovec (rferl.org) y al-mrizi-i-zanave (balcanicaucaso.org) mantienen prensa como apoyo, junto a la web de la bodega y akt.gov.al. [A MANO] En hr-rijeka y hr-opatija, añade htz.hr/en/node/12740 junto a Croatia Week. Se hicieron 21 búsquedas sobre un cupo de 20; está declarado y no resta.",
+        "Aprobado. Última ronda: no se reenvía."
+      ]
+    },
+    "adrenalina": {
+      "nota": 9.0,
+      "desglose": {
+        "fuentes": 2.0,
+        "exactitud": 1.5,
+        "criterio": 2.0,
+        "coherencia": 1.5,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: adrenalina-fix1.json (ronda 4): 33 puntajes del grupo a, frente a revision-a-r1. Todo está propagado a europa.json. Las distancias coinciden con las coordenadas y ninguna pasa de 60 km.",
+        "Resueltos de r1: el agente confirma raftingneretva.ba. hr-dubrovnik sube de 1 a 3 con las dos tirolinas del turismo oficial, que se propagan a ba-trebinje (3), ba-stolac (2), hr-peljesac-ston, me-herceg-novi y me-kotor. rs-belgrade sube a 3 con el puenting de Ada Ciganlija, y rs-smederevo a 2. al-riviera-himare sube a 3 con el parapente de Llogara, y al-apollonia a 2. al-butrint-ksamil se queda en 2, ahora con actividad (Aqualand Corfú, al otro lado del canal). me-biogradska-gora baja a 3 por el tope de espacios naturales, tras buscar oferta dentro del parque. mk-prilep-treskavec explica por qué no aplica el tope. Salen las frases de regla de veinte justificaciones.",
+        "Búsquedas: 4. Confirmadas: akt.gov.al/en/adventure/paragliding/ (Llogara, además de Morava, Dajti y Tarabosh); el contenido de la página de windsurf de Viganj del turismo de Orebić (salió reproducida en irresistiblecroatia.eu, no la ruta de visitorebic-croatia.hr; Ponta Liberan, en el tramo más estrecho del canal de Pelješac); y la oferta de barcas y kayaks en el lago Biograd (kolasin.me; nparkovi.me no salió). No salió la web oficial aqualand-corfu.com: los revendedores dan entre 49 y 51 toboganes, de mayo a octubre.",
+        "Abierto 1 (coherencia con la propia regla, A MANO): el criterio dice «2 si … la única actividad está al otro lado del mar», y así se aplica a al-butrint-ksamil (Aqualand Corfú a 21 km), gr-tinos (Korfos a 20 km), gr-skiathos y la isla con Platak. Pero hr-hvar (3: la tirolina de Omiš a 38 km, «hay que cruzar en ferry»), hr-mljet (3: Viganj a 32 km, «al otro lado del canal») y hr-lastovo (3: Viganj a 29 km, «pasando por Korčula») tienen 3 con actividades solo al otro lado del mar. Bájalos a 2 o escribe en las notas la excepción (por ejemplo, ferry directo de menos de 30 min) y aplícala a todos. hr-korcula (4, Viganj a 4 km con el ferry Korčula–Orebić de unos 15 min) es defendible con esa excepción, pero tiene que estar escrita. El global no cambia en ninguno (el mejor temático es cultura o naturaleza).",
+        "Abierto 2 (dato menor, A MANO): la justificación de hr-lastovo dice que Viganj queda a 31 km, y su adrenalina_cerca, a 29 km. Unifícalo.",
+        "Última ronda: no se reenvía."
+      ]
+    },
+    "logistica-temporada": {
+      "nota": 8.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 1.5,
+        "criterio": 1.5,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: logistica-temporada-fix1.json (ronda 4): 8 entradas del grupo a, 3 avisos de país y 5 fuentes quitadas del grupo a, frente a revision-a-r1. Todo está propagado a europa.json.",
+        "Resueltos de r1: lo más grave. El aviso del FCDO sobre el norte de Kosovo se corrige: no hubo retirada, y se desaconseja todo viaje salvo el esencial a Zvečan, Zubin Potok, Leposavić y Mitrovica Norte. Se corrigen el aviso XK y la alerta de xk-pristina. Se resumen los avisos del FCDO de Montenegro y de Macedonia del Norte. xk-prizren lleva la alerta de Ljeviš. Siete accesos citan ahora operador o turismo oficial: hr-trogir (línea 37 en visitsplit.com), hr-sibenik (bus del aeropuerto de Zadar), hr-opatija (Autotrolej 32/32A), hr-rijeka (Autotrolej y Jadrolinija), ba-trebinje y ba-medjugorje (FlixBus). Sale la portada de croatia.hr de cuatro lugares.",
+        "Búsquedas: 6. Confirmadas: zadar-airport.hr/index.php/en/public-transport/sibenik (horario aeropuerto–estación de Šibenik); el PDF de Autotrolej 32-32a-16062022.pdf (es de junio de 2022 y no hay otro más reciente en los resultados); flixbus.com/bus-routes/bus-dubrovnik-trebinje; gov.uk/foreign-travel-advice/montenegro/safety-and-security (incendios de abril a octubre, «highly dangerous and unpredictable»); y pejatourism.org «How to get to Peja?» (lanzadera aeropuerto–Pristina cada 2 h de 8:00 a 24:00, como dice xk-pristina). No salió la página 5759 de visitsplit.com (ni en /en/ ni en /it/); la línea 37 Split–aeropuerto–Trogir la confirman fuentes secundarias.",
+        "Abierto 1 (error nuevo, A MANO): ba-trebinje dice «Bus directo diario de FlixBus desde Dubrovnik (aprox. 1 h, salida por la mañana)». Según la página de FlixBus citada, la única salida diaria de Dubrovnik a Trebinje es a las 18:40; la de la mañana (08:40) es en sentido contrario, de Trebinje a Dubrovnik. Escribe «un bus directo diario de FlixBus desde Dubrovnik, por la tarde (aprox. 1 h 05); la vuelta sale por la mañana».",
+        "Abierto 2 (declarado con honestidad, INVESTIGACIÓN): 16 accesos del grupo a siguen sin fuente propia del último tramo: ba-banja-luka, ba-visegrad, ba-stolac, xk-prizren, xk-gjakova, xk-novo-brdo, xk-gadime, rs-kopaonik, rs-novi-pazar, rs-djavolja-varos, mk-skopje (Matka, línea 60), mk-galicica, mk-prespa, mk-prilep-treskavec, mk-tikves y hr-ilok. Falta además el tramo Zagreb–Rijeka (HŽPP o la estación de autobuses) en hr-rijeka. hr-zagorje sigue citando la portada de croatia.hr/en-gb/culture-and-heritage para el acceso, igual que hr-ilok. No lo señalé en r1.",
+        "Abierto 3 (texto, A MANO): la alerta de xk-pristina empieza con «EE. UU. pide reconsiderar el viaje (Level 3)» antes de nombrar los municipios, y se puede leer como un aviso para todo el país. El por_que lo dice bien («EE. UU. pide reconsiderar el viaje a Mitrovica Norte, Leposavić, Zubin Potok y Zvečan»). Copia esa redacción en la alerta.",
+        "Última ronda: no se reenvía."
+      ]
+    },
+    "curador": {
+      "nota": 7.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 1.0,
+        "criterio": 1.5,
+        "coherencia": 2.0,
+        "descripcion": 1.5
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: curador-ajustes.json (notas.ronda4_curador), curador.json, los 111 lugares del grupo a en data/lugares/europa.json y los destacados de app/europa.json. La fórmula global y el nivel son correctos en los 111. Los seis fix1 están propagados, ninguna URL de fuentes_quitar sigue publicada y la app coincide con los datos.",
+        "Resueltos de r1: el por_que de rs-belgrade (Langouste en la ciudad; Fleur de Sel a 60 km), el de xk-prizren (Ljeviš cerrada y vallada) y el de me-kotor («la escalera de Kotor»); hr-rijeka afirma la estrella de Nebo, ahora confirmada; xk-mirusha tiene platos; al-butrint-ksamil tiene actividad y ficha 570 (vía los especialistas). Los destacados se recalculan con Trogir, Poreč y Durmitor: Trogir queda fuera por el tope de Dalmacia Central y Durmitor entra como imprescindible.",
+        "Abierto 1 (coordenadas, A MANO): las 52 coordenadas de menos de 4 decimales siguen igual. La nota dice «pendiente sin geocodificador». Tienen 2 decimales o menos: mk-pelister (41, 21.2), hr-kornati (43.82, 15.3), mk-mavrovo (41.65, 20.73), mk-galicica (40.95, 20.83), ba-sutjeska (43.35, 18.69), ba-jajce (lng 17.27), xk-gadime (lng 21.2), hr-paklenica (lng 15.46), hr-mljet (lng 17.37), me-budva-sveti-stefan (lng 18.84), rs-kopaonik (lng 20.81), rs-fruska-gora (lng 19.71), rs-uvac (lng 19.92) y rs-smederevo (lng 20.93). No hace falta geocodificador: basta con fijar a mano 4 decimales en el punto que describe cada por_que.",
+        "Abierto 2 (platos duplicados, A MANO): la fusión de platos suma la lista vieja y la nueva. hr-split sigue con dos soparnik («Soparnik (Poljički soparnik)» y «Poljički soparnik (IGP)»), aunque lo señalé en r1 y el especialista ya lo corrigió en su entrada. Igual pasa en ba-sarajevo («Ćevapi en somun» y «Sarajevski ćevapi en somun»), rs-subotica («Vino de Palić» y «Vinos de las arenas de Palić») y al-permet («Raki de Përmet» y «Raki de mora o de cornejo»). Deja en cada uno la lista del fix1.",
+        "Abierto 3 (fuentes de r1 sin aplicar, A MANO): ba-sarajevo → https://www.ricksteves.com/europe/bosnia-herzegovina/sarajevo en lugar del blog (la página salió en mi búsqueda); hr-dubrovnik → quitar el listado de ViaMichelin de Zaton; ba-visegrad → quitar el PDF de muestra de LP; al-berat → whc.unesco.org/en/list/569; me-lake-skadar → quitar nparkovi.me/news/131.",
+        "Abierto 4 (notas y desempates, A MANO): curador.json (grupo_a.destacados) sigue diciendo que HR lleva a hr-paklenica y los pueblos de Istria, y que XK tiene 8 lugares con 4 «si hay tiempo». En el mapa están Krka y Poreč, y XK tiene 9 lugares con 3. Hay dos desempates a 4,0 y guías 4 sin explicar: Poreč por delante de Rovinj en Istria, y Krka por delante de Paklenica en Dalmacia del Norte. Escribe el criterio (orden de archivo o un tercer criterio explícito). La región «Herzegovina Oriental» de ba-stolac está justificada en notas.regiones como decisión de reparto. Sigue siendo geográficamente dudosa: un nombre neutro como «Herzegovina del Sur» evitaría el error.",
+        "Abierto 5 (heredados de los especialistas, A MANO al recurar): la regla «al otro lado del mar» en hr-hvar, hr-mljet y hr-lastovo; el bus de FlixBus Dubrovnik–Trebinje, que sale por la tarde; la fecha de 2024 de los monumentos naturales de la bahía en me-kotor; la ficha del puente de Arslanagić en ba-trebinje; y la alerta de xk-pristina.",
+        "Última ronda: no se reenvía."
+      ]
+    }
+  },
+  "paises": {
+    "HR": {
+      "nota": 8.8,
+      "revision_pendiente": true,
+      "comentario": "Promedio de los 7 agentes: 9,0. Baja algo porque aquí se concentra lo pendiente: 12 coordenadas de 3 decimales o menos (Kornati 43.82, 15.3); hr-hvar, hr-mljet y hr-lastovo con adrenalina 3 por actividades al otro lado del mar, contra la propia regla; el listado de ViaMichelin de Zaton en hr-dubrovnik; dos soparnik en hr-split; el tramo Zagreb–Rijeka y la portada de croatia.hr en hr-ilok y hr-zagorje; el horario de Autotrolej de 2022 en hr-opatija; y los desempates de Poreč/Rovinj y Krka/Paklenica sin escribir. Está resuelto lo grave de r1: Trogir y Poreč a 4 en guías (confirmados), Dubrovnik con las tirolinas, Nebo confirmado, fichas UNESCO 810, 963 y 1240, el folleto de Učka fuera de Lastovo, Kornati, Pula y Opatija, y los accesos de Trogir, Šibenik y Opatija."
+    },
+    "BA": {
+      "nota": 8.8,
+      "revision_pendiente": true,
+      "comentario": "Promedio de los agentes: 9,0. Resta el blog de Rick Steves en ba-sarajevo, aunque la página oficial existe, y los platos duplicados de Sarajevo; el PDF de muestra de LP en ba-visegrad; el error nuevo del bus de FlixBus Dubrovnik–Trebinje (sale por la tarde, no por la mañana); la ficha de ViaMichelin de Trebinje, que es la del puente; cuatro accesos sin fuente (Banja Luka, Višegrad y Stolac); dos coordenadas de 2 decimales (Jajce y Sutjeska); y la región de Stolac. Resueltos: Sarajevo a 3 en gastronomía, Kravice a 4 con Top Choice, Jajce y Una con fichas de LP, Trebinje y Konjic con fuente en cultura, Počitelj con su ficha indicativa, raftingneretva.ba confirmado y los accesos de Trebinje y Međugorje con operador."
+    },
+    "RS": {
+      "nota": 9.0,
+      "revision_pendiente": true,
+      "comentario": "Promedio de los agentes: 9,0. Restan cuatro coordenadas de 2 decimales en la longitud (Kopaonik, Fruška Gora, Uvac y Smederevo), los accesos de Kopaonik, Novi Pazar y Đavolja Varoš sin fuente propia y los platos duplicados de Subotica. Resueltos: Belgrado con gastronomía 3 y el por_que corregido, adrenalina 3 con el puenting de Ada Ciganlija, Studenica con la ficha 389 y el Top Choice de LP, Zlatibor con Sirogojno (confirmado) y Subotica a 3 con la ruta del vino de Palić (confirmada)."
+    },
+    "ME": {
+      "nota": 9.2,
+      "revision_pendiente": true,
+      "comentario": "Promedio de los agentes: 9,0. Sube un poco porque casi todo lo de r1 quedó resuelto: Durmitor con guías 4 (National Geographic confirmado) e imprescindible, Kotor con naturaleza 4, Biogradska con adrenalina 3, las fichas de montenegro.travel en lugar de la noticia de nparkovi.me y el resumen del FCDO (incendios confirmados). Restan la nueva noticia de nparkovi.me (news/131) en Skadar, la fecha de 2024 de los monumentos naturales de la bahía de Kotor y la longitud de 2 decimales de Budva."
+    },
+    "XK": {
+      "nota": 9.0,
+      "revision_pendiente": true,
+      "comentario": "Promedio de los agentes: 9,0. Lo grave de r1 está resuelto: el aviso del FCDO sobre el norte se corrige, y así la excepción de cobertura descansa en un aviso cierto. También Prizren a 4 en guías, Ljeviš como cerrada en la alerta y el por_que, y Gjakova (3) y Novo Brdo (2) buscados y con fuente (Visit Kosovo confirmado para Novo Brdo). Restan cuatro accesos sin fuente oficial (Prizren, Gjakova, Gadime y Novo Brdo; los horarios solo salen en vendedores), la redacción de la alerta de Pristina, rferl.org en Rahovec y la longitud de Gadime (21.2)."
+    },
+    "AL": {
+      "nota": 9.1,
+      "revision_pendiente": true,
+      "comentario": "Promedio de los agentes: 9,0. Resueltos: Butrint con cultura 5, la ficha 570 y una actividad en el radio; Gjirokastër con la ficha 569 y sin In Your Pocket; la Riviera con el parapente de Llogara (akt.gov.al confirmado); Përmet con el Baluarte Slow Food (confirmado). Restan la página del país en la UNESCO en al-berat (debe ser la 569), los platos duplicados de Përmet y balcanicaucaso.org en Mrizi i Zanave."
+    },
+    "MK": {
+      "nota": 8.8,
+      "revision_pendiente": true,
+      "comentario": "Promedio de los agentes: 9,0. Baja porque Tikveš sigue con gastronomía 4 citada solo con In Your Pocket y winetourism.com, cinco accesos siguen sin fuente propia (Matka, Galičica, Prespa, Treskavec y Tikveš) y tres coordenadas tienen de 0 a 2 decimales (Pelister 41, 21.2; Mavrovo; Galičica). Resueltos: Skopje y Mavrovo sostienen su 4 en guías con los Top Choice de LP de la Čaršija y de Bigorski y con Rough Guides (todos confirmados); Bigorski y Treskavec suben a cultura 3 con fuente (Top Choice de Treskavec confirmado); el FCDO está resumido."
+    }
+  },
+  "pendientes": [
+    "A MANO (orquestador, curador-ajustes): 4 decimales en las 52 coordenadas, empezando por las 14 de 2 o menos; dejar en hr-split, ba-sarajevo, rs-subotica y al-permet solo los platos del fix1; ba-sarajevo → https://www.ricksteves.com/europe/bosnia-herzegovina/sarajevo; quitar el listado de ViaMichelin de Zaton (hr-dubrovnik), el PDF de LP (ba-visegrad) y nparkovi.me/news/131 (me-lake-skadar); al-berat → whc.unesco.org/en/list/569; me-kotor: «declarados monumentos naturales en 2024» con parksdinarides.org/en/nature-monuments-sopot-and-drazin-vrt/; ba-trebinje: bus de FlixBus desde Dubrovnik por la tarde, y ficha de ViaMichelin «del puente de Arslanagić»; alerta de xk-pristina con los municipios por delante; añadir htz.hr/en/node/12740 en hr-rijeka y hr-opatija; hr-lastovo: unificar 29/31 km; actualizar curador.json (destacados de HR y XK) y escribir los desempates Poreč/Rovinj y Krka/Paklenica.",
+    "A MANO o decisión (adrenalina): hr-hvar, hr-mljet y hr-lastovo a 2 por la regla «al otro lado del mar», o escribir una excepción por ferry corto aplicable a todos (y que cubra hr-korcula, 4).",
+    "INVESTIGACIÓN (logistica-temporada): fuente oficial de acceso para ba-banja-luka, ba-visegrad, ba-stolac, xk-prizren, xk-gjakova, xk-novo-brdo, xk-gadime, rs-kopaonik, rs-novi-pazar, rs-djavolja-varos, mk-skopje (Matka), mk-galicica, mk-prespa, mk-prilep-treskavec, mk-tikves, hr-ilok y hr-zagorje, y el tramo Zagreb–Rijeka; horario vigente de Autotrolej 32/32A.",
+    "INVESTIGACIÓN (gastronomia-vino): fuente oficial (bodega o turismo) para el 4 de mk-tikves."
+  ],
+  "resumen": {
+    "aprobados": [
+      "guias-expertas",
+      "cultura-historia",
+      "naturaleza",
+      "gastronomia-vino"
+    ],
+    "rechazados_sin_reenvio": [
+      "adrenalina",
+      "logistica-temporada",
+      "curador"
+    ],
+    "notas": {
+      "guias-expertas": 9.5,
+      "cultura-historia": 9.5,
+      "naturaleza": 9.5,
+      "gastronomia-vino": 9.5,
+      "adrenalina": 9.0,
+      "logistica-temporada": 8.5,
+      "curador": 7.5
+    },
+    "busquedas_usadas": 35
+  }
 }
