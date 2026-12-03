@@ -1,0 +1,270 @@
+{
+  "agente": "adrenalina",
+  "subregion": "este-caucaso-turquia",
+  "grupo": "a",
+  "paises": ["RU", "UA", "BY", "MD"],
+  "ronda": 1,
+  "estado": "completo",
+  "criterio": "Cuenta toda actividad o parque a 60 km o menos, en línea recta, de las coordenadas del candidato. Monumentos, museos y sitios religiosos tienen tope de 2, salvo que la actividad esté en el propio lugar; los espacios naturales que solo se recorren a pie, tope de 3. Escala: 5 si hay oferta de clase mundial a 30 km o menos, acompañada de otras actividades destacadas en el radio. 4 si hay una actividad de primer nivel a 30 km o menos, o varias destacadas. 3 si hay al menos una actividad notable en el radio. 2 si solo hay oferta menor (estaciones pequeñas, una tirolesa urbana), si la única actividad está en el borde del radio (unos 48–60 km) o si hay oferta conocida que no se pudo verificar (provisional). 1 si no se encontró oferta verificable. Para dar 3 o más hace falta al menos una actividad con web del operador, turismo oficial o RCDB.",
+  "busquedas_usadas": 19,
+  "notas": "62 candidatos puntuados (RU 25, UA 18, BY 10, MD 9) y 2 nuevos (RU 2). Búsquedas: 19 de 20. (1) Rosa Jútor; (2) Sochi Park en RCDB; (3) Bukovel; (4) Dream Island en RCDB; (5) Rosa Jútor en ruso; (6) Skypark AJ Hackett; (7) estación Elbrús; (8) parque acuático Riviera de Kazán; (9) búsqueda limitada a dominios skypark.ru, rosaski.com, resort-elbrus.ru y kazanriviera.ru; (10) Rosa Jútor y Krasnaya Polyana en dominios oficiales; (11) Elbrús y Riviera en dominios oficiales; (12) Elbrús en resort-elbrus.ru; (13) Silichy y Logoisk; (14) Divo Ostrov; (15) puenting en Kamianets-Podilskyi; (16) actividades de verano en bukovel.com; (17) Silichy y Logoisk en sus dominios; (18) tirolesa y parques acuáticos en Chisináu; (19) Dream Town y la zipline sobre el Dniéper en Kiev. WebFetch no se usó. Todas las URL salieron como enlace en los resultados. Divo Ostrov se cita con el portal oficial de turismo de San Petersburgo (visit-petersburg.ru) y la tirolesa de Chisináu con el portal oficial de turismo de la ciudad (visit.chisinau.md); para Divo Ostrov no apareció ficha en RCDB. Sin web oficial, y por eso sin actividad citada: el puenting desde el puente Strimka Lan (54 m) de Kamianets-Podilskyi (solo prensa, Ukrainska Pravda 2016), el parque acuático Dream Island del centro comercial Dream Town y la zipline sobre el Dniéper en Kiev (solo prensa y guías locales; la zipline cerró varias veces por seguridad), los parques acuáticos Vara Vara y Aqua Magic de Chisináu (solo blogs) y Cheget en el Elbrús (según Tutu no tiene web oficial). Provisionales en 2: Piatigorsk (parapente en el monte Yutsa), Kiev, Kamianets-Podilskyi, Leópolis (parque acuático Pliazh), Odesa (parques acuáticos de Arcadia) y Brest (parque acuático), todos sin buscar por cupo o sin web encontrada. No se buscaron por cupo: parques acuáticos de Moscú, estaciones de los Cárpatos de Transcarpatia (Krasia, Pylypets), estaciones de Moscú y la costa de Kaliningrado. Avisos que cambian con la fecha: el Bungy 207 del Skypark está cerrado del 1 al 17 de diciembre de 2026 por mantenimiento anual y su web exige ahora 18 años. El complejo Logoisk anuncia que reabre en la temporada 2026/27, y en Silichy la web marcaba en pretemporada parte de las instalaciones como cerradas. Bukovel funciona con ley marcial; las páginas de precios del zipline tienen unos tres años. Coordenadas de actividades aproximadas a la base o al punto de salida: Rosa Dolina para Rosa Jútor, la pradera de Azau para el Elbrús, el puente Skybridge para el Skypark y el Valle de las Rosas para la tirolesa de Chisináu. Las de Silichy y Logoisk son aproximadas a unos 2 km. Ningún lugar nuevo está en zona ocupada ni de combate.",
+  "puntajes": [
+    {
+      "id": "ru-sochi",
+      "puntaje": 5,
+      "justificacion": "Tres actividades de primer nivel en el radio. El Bungy 207 del Skypark AJ Hackett, desde el puente Skybridge sobre el desfiladero de Ajshtyr (23 km), es el puenting más alto de Rusia y uno de los más altos de Europa; el parque suma el columpio SochiSwing, el Megatroll y una zipline. Sochi Park (28 km), en el Parque Olímpico de Adler, tiene cuatro montañas rusas en funcionamiento, entre ellas Serpent Dragon, una lanzada de Mack igual que Blue Fire de Europa-Park. Rosa Jútor (47 km) es la mayor estación de esquí de Rusia, con unos 105 km de pistas y 32 remontes.",
+      "actividades": [
+        { "nombre": "Bungy 207 y Skypark AJ Hackett (SochiSwing, Megatroll, zipline)", "tipo": "bungee", "km": 23, "lat": 43.5150, "lng": 39.9940, "url": "https://skypark.ru/activities/bungy-207/" },
+        { "nombre": "Sochi Park (Serpent Dragon, Quantum Leap, Sharolet, Drifter)", "tipo": "parque_diversiones", "km": 28, "lat": 43.4040, "lng": 39.9560, "url": "https://rcdb.com/10836.htm" },
+        { "nombre": "Esquí en Rosa Jútor", "tipo": "esqui", "km": 47, "lat": 43.6720, "lng": 40.2970, "temporada": "dic–abr", "url": "https://rosakhutor.com/entertainment/dnevnoe-katanie/" }
+      ]
+    },
+    {
+      "id": "ru-krasnaya-polyana",
+      "puntaje": 5,
+      "justificacion": "Aquí está la mayor zona de esquí de Rusia, sede olímpica en 2014. Rosa Jútor (7 km) tiene unos 105 km de pistas y 32 remontes; en verano, sus telecabinas suben a Rosa Pik (2320 m). La estación Krasnaya Polyana (4 km) comparte con Rosa Jútor y Gazprom Polyana un forfait único de 174 km para 2025/26. A 25 km queda el Bungy 207 del Skypark y a 37 km, Sochi Park.",
+      "actividades": [
+        { "nombre": "Esquí en Rosa Jútor", "tipo": "esqui", "km": 7, "lat": 43.6720, "lng": 40.2970, "temporada": "dic–abr", "url": "https://rosakhutor.com/entertainment/dnevnoe-katanie/" },
+        { "nombre": "Estación Krasnaya Polyana (forfait único con Rosa Jútor y Gazprom Polyana)", "tipo": "esqui", "km": 4, "lat": 43.6840, "lng": 40.2600, "temporada": "dic–abr", "url": "https://krasnayapolyanaresort.ru/edinyij_ski_pass_na_zimnij_sezon_2025_2026" },
+        { "nombre": "Bungy 207 y Skypark AJ Hackett", "tipo": "bungee", "km": 25, "lat": 43.5150, "lng": 39.9940, "url": "https://skypark.ru/activities/bungy-207/" },
+        { "nombre": "Sochi Park", "tipo": "parque_diversiones", "km": 37, "lat": 43.4040, "lng": 39.9560, "url": "https://rcdb.com/10836.htm" }
+      ]
+    },
+    {
+      "id": "ru-elbrus",
+      "puntaje": 4,
+      "justificacion": "La estación Elbrús parte de la pradera de Azau (2350 m), a 11 km de la cumbre. Tres telecabinas suben hasta Garabashi (3847 m), una de las estaciones de remonte más altas de Europa, y desde allí bajan pistas de esquí junto al glaciar. Los remontes funcionan todo el año. Es también la base del alpinismo en el Elbrús. El Cáucaso norte tiene avisos de seguridad fuertes.",
+      "actividades": [
+        { "nombre": "Estación Elbrús: esquí y telecabinas Azau–Mir–Garabashi (3847 m)", "tipo": "esqui", "km": 11, "lat": 43.2650, "lng": 42.4790, "temporada": "dic–abr (telecabinas todo el año)", "url": "https://resort-elbrus.ru/tracks" }
+      ]
+    },
+    {
+      "id": "ru-moscu",
+      "puntaje": 4,
+      "justificacion": "Dream Island (Ostrov Mechty), en la llanura de Nagátino, a 7 km del Kremlin, abrió en 2020 como gran parque temático cubierto, con montañas rusas y abierto todo el año. RCDB lo lista como parque en funcionamiento. La ciudad tiene además varios parques acuáticos cubiertos.",
+      "actividades": [
+        { "nombre": "Dream Island (Ostrov Mechty), parque temático cubierto", "tipo": "parque_diversiones", "km": 7, "lat": 55.6960, "lng": 37.6800, "url": "https://rcdb.com/14505.htm" }
+      ]
+    },
+    {
+      "id": "ru-kazan",
+      "puntaje": 3,
+      "justificacion": "El parque acuático Riviera, a 2 km, junto al Kazanka y frente al kremlin, tiene más de 50 toboganes y atracciones y una gran piscina de olas. Abre todo el año, y la zona exterior funciona solo en verano.",
+      "actividades": [
+        { "nombre": "Parque acuático Riviera", "tipo": "parque_acuatico", "km": 2, "lat": 55.8130, "lng": 49.1170, "temporada": "todo el año (zona exterior en verano)", "url": "https://kazanriviera.ru/en/aquapark/" }
+      ]
+    },
+    {
+      "id": "ru-san-petersburgo",
+      "puntaje": 3,
+      "justificacion": "Divo Ostrov, en la isla Krestovski, a 5 km del centro, es el principal parque de atracciones de la ciudad desde 2003, con montañas rusas y atracciones de agua. Abre en la temporada cálida.",
+      "actividades": [
+        { "nombre": "Parque de atracciones Divo Ostrov", "tipo": "parque_diversiones", "km": 5, "lat": 59.9717, "lng": 30.2480, "temporada": "abr–oct", "url": "https://www.visit-petersburg.ru/en/leisure/razvlecheniya/park-attraktsionov-divo-ostrov" }
+      ]
+    },
+    {
+      "id": "ru-peterhof",
+      "puntaje": 2,
+      "justificacion": "El parque de atracciones Divo Ostrov, en San Petersburgo, queda a 21 km. Por ser un palacio, el puntaje tiene tope de 2.",
+      "actividades": [
+        { "nombre": "Parque de atracciones Divo Ostrov", "tipo": "parque_diversiones", "km": 21, "lat": 59.9717, "lng": 30.2480, "temporada": "abr–oct", "url": "https://www.visit-petersburg.ru/en/leisure/razvlecheniya/park-attraktsionov-divo-ostrov" }
+      ]
+    },
+    {
+      "id": "ru-tsarskoye-selo",
+      "puntaje": 2,
+      "justificacion": "El parque de atracciones Divo Ostrov, en San Petersburgo, queda a 30 km. Por ser un conjunto de palacios, el puntaje tiene tope de 2.",
+      "actividades": [
+        { "nombre": "Parque de atracciones Divo Ostrov", "tipo": "parque_diversiones", "km": 30, "lat": 59.9717, "lng": 30.2480, "temporada": "abr–oct", "url": "https://www.visit-petersburg.ru/en/leisure/razvlecheniya/park-attraktsionov-divo-ostrov" }
+      ]
+    },
+    {
+      "id": "ru-nueva-jerusalen",
+      "puntaje": 2,
+      "justificacion": "Dream Island, en Moscú, queda a 58 km, en el borde del radio. Por ser un monasterio, el puntaje tiene tope de 2.",
+      "actividades": [
+        { "nombre": "Dream Island (Ostrov Mechty)", "tipo": "parque_diversiones", "km": 58, "lat": 55.6960, "lng": 37.6800, "url": "https://rcdb.com/14505.htm" }
+      ]
+    },
+    {
+      "id": "ru-piatigorsk",
+      "puntaje": 2,
+      "justificacion": "El monte Yutsa, a unos 15 km, es un lugar conocido de parapente en las Aguas Minerales del Cáucaso. La estación Elbrús queda a unos 90 km, fuera del radio.",
+      "actividades": []
+    },
+    { "id": "ru-sergiev-posad", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km: Dream Island, en Moscú, queda a unos 68 km.", "actividades": [] },
+    { "id": "ru-suzdal", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ru-vladimir", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ru-rostov-veliki", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ru-yaroslavl", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ru-pereslavl-zalesski", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ru-plyos", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ru-kizhi", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km; la visita es al museo al aire libre en el lago Onega.", "actividades": [] },
+    { "id": "ru-solovetski", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km; el archipiélago se recorre a pie, en bicicleta o en barca.", "actividades": [] },
+    { "id": "ru-veliki-novgorod", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ru-pskov", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ru-kaliningrado", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ru-istmo-curonio", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km; el parque nacional se recorre a pie y en bicicleta.", "actividades": [] },
+    { "id": "ru-derbent", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ru-perm", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+
+    {
+      "id": "ua-bukovel",
+      "puntaje": 4,
+      "justificacion": "Es la mayor estación de esquí de Ucrania y además funciona en verano. Tiene la zipline más larga del país (1130 m y más de 190 m de desnivel, que el resort sitúa entre las diez mejores de Europa), un parque de cuerdas, el «Rollercoaster» (más de 500 m de tirolesa entre árboles, a 15 m de altura), un bike park, rafting y un parque acuático de montaña. Abrió la temporada de esquí con la ley marcial en vigor; las alertas por la guerra las indicará logística.",
+      "actividades": [
+        { "nombre": "Esquí y snowpark de Bukovel", "tipo": "esqui", "km": 0, "lat": 48.3580, "lng": 24.4020, "temporada": "dic–mar", "url": "https://bukovel.com/en/winter/snoupark" },
+        { "nombre": "Zipline Trolley de Bukovel (1130 m)", "tipo": "tirolesa", "km": 1, "lat": 48.3600, "lng": 24.4100, "temporada": "may–oct", "url": "https://bukovel.com/en/summer/naidovshii-trolei-ukrayini" },
+        { "nombre": "Rollercoaster (tirolesa entre árboles) y Extreme Park", "tipo": "tirolesa", "km": 1, "lat": 48.3600, "lng": 24.4100, "temporada": "may–oct", "url": "https://bukovel.com/summer/2-bukovelski-girki" }
+      ]
+    },
+    {
+      "id": "ua-carpatos-yaremche",
+      "puntaje": 3,
+      "justificacion": "Bukovel queda a 15 km, con esquí en invierno y, en verano, la zipline de 1130 m, el parque de cuerdas y el bike park. Por ser un parque nacional que se recorre a pie, el puntaje tiene tope de 3.",
+      "actividades": [
+        { "nombre": "Esquí y snowpark de Bukovel", "tipo": "esqui", "km": 15, "lat": 48.3580, "lng": 24.4020, "temporada": "dic–mar", "url": "https://bukovel.com/en/winter/snoupark" },
+        { "nombre": "Zipline Trolley de Bukovel (1130 m)", "tipo": "tirolesa", "km": 15, "lat": 48.3600, "lng": 24.4100, "temporada": "may–oct", "url": "https://bukovel.com/en/summer/naidovshii-trolei-ukrayini" }
+      ]
+    },
+    {
+      "id": "ua-kolomyia",
+      "puntaje": 2,
+      "justificacion": "Bukovel, con esquí y la zipline de 1130 m, queda a 51 km, en el borde del radio.",
+      "actividades": [
+        { "nombre": "Esquí y zipline de Bukovel", "tipo": "esqui", "km": 51, "lat": 48.3580, "lng": 24.4020, "temporada": "dic–mar (zipline may–oct)", "url": "https://bukovel.com/en/summer/naidovshii-trolei-ukrayini" }
+      ]
+    },
+    {
+      "id": "ua-kiev",
+      "puntaje": 2,
+      "justificacion": "En el centro comercial Dream Town, en Obolón, está el parque acuático Dream Island, presentado como el mayor parque acuático cubierto de Ucrania. La zipline paralela al puente peatonal sobre el Dniéper funcionó desde 2012 y cerró varias veces por problemas de seguridad. No se encontró web oficial de ninguno de los dos.",
+      "actividades": []
+    },
+    {
+      "id": "ua-kamianets-podilskyi",
+      "puntaje": 2,
+      "justificacion": "Desde 2009 se hace rope jumping desde el puente Strimka Lan, de 54 m, sobre el cañón del Smotrych, junto al casco antiguo. No se encontró web de un operador, y el dato es de prensa anterior a la guerra.",
+      "actividades": []
+    },
+    {
+      "id": "ua-leopolis",
+      "puntaje": 2,
+      "justificacion": "La ciudad tiene el parque acuático Pliazh. Las estaciones de esquí de los Cárpatos (Slavske) quedan a unos 100 km, fuera del radio.",
+      "actividades": []
+    },
+    {
+      "id": "ua-odesa",
+      "puntaje": 2,
+      "justificacion": "Hay parques acuáticos de verano en la zona de playas de Arcadia, que pudieron cambiar por la guerra. La ciudad sufre ataques aéreos.",
+      "actividades": []
+    },
+    { "id": "ua-chernobil", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km; la zona está cerrada al turismo desde 2022.", "actividades": [] },
+    { "id": "ua-jotyn", "puntaje": 1, "justificacion": "El rope jumping de Kamianets-Podilskyi, a 20 km, no tiene web de un operador, así que no hay oferta verificable a 60 km.", "actividades": [] },
+    { "id": "ua-chernivtsi", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km; Bukovel queda a unos 115 km.", "actividades": [] },
+    { "id": "ua-uzhhorod", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ua-mukachevo", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ua-pochaiv", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ua-lutsk", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ua-uman-sofiyivka", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ua-ternopil", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "ua-lagos-shatsk", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km; los lagos se usan para baño y kayak tranquilo.", "actividades": [] },
+    { "id": "ua-delta-danubio", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km; la reserva se visita en barca.", "actividades": [] },
+
+    {
+      "id": "by-minsk",
+      "puntaje": 2,
+      "justificacion": "En el distrito de Logoisk hay dos estaciones pequeñas. Silichy (36 km) tiene unas diez pistas, el mayor desnivel del país (unos 100 m), telesillas, snowpark, iluminación nocturna y nieve artificial. Logoisk (40 km), la primera estación de Bielorrusia (2004), tiene cinco pistas iluminadas, 82 m de desnivel, snowpark y boardercross, y anuncia que reabre en la temporada 2026/27. Son estaciones de nivel local.",
+      "actividades": [
+        { "nombre": "Centro de esquí Silichy", "tipo": "esqui", "km": 36, "lat": 54.2130, "lng": 27.6830, "temporada": "dic–mar", "url": "https://silichy.by/" },
+        { "nombre": "Complejo de esquí Logoisk", "tipo": "esqui", "km": 40, "lat": 54.2200, "lng": 27.8250, "temporada": "dic–mar", "url": "https://logoisk.by/" }
+      ]
+    },
+    {
+      "id": "by-jatyn",
+      "puntaje": 2,
+      "justificacion": "Las estaciones de esquí de Logoisk (15 km) y Silichy (22 km) están cerca. Por ser un memorial, el puntaje tiene tope de 2.",
+      "actividades": [
+        { "nombre": "Complejo de esquí Logoisk", "tipo": "esqui", "km": 15, "lat": 54.2200, "lng": 27.8250, "temporada": "dic–mar", "url": "https://logoisk.by/" },
+        { "nombre": "Centro de esquí Silichy", "tipo": "esqui", "km": 22, "lat": 54.2130, "lng": 27.6830, "temporada": "dic–mar", "url": "https://silichy.by/" }
+      ]
+    },
+    {
+      "id": "by-brest",
+      "puntaje": 2,
+      "justificacion": "La ciudad tiene un parque acuático cubierto.",
+      "actividades": []
+    },
+    { "id": "by-mir", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "by-nesvizh", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "by-belavezhskaya-pushcha", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km; el bosque se recorre a pie y en bicicleta.", "actividades": [] },
+    { "id": "by-dudutki", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km: Silichy queda a unos 62 km.", "actividades": [] },
+    { "id": "by-grodno", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "by-vitebsk", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "by-polotsk", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+
+    {
+      "id": "md-chisinau",
+      "puntaje": 2,
+      "justificacion": "En el parque del Valle de las Rosas, a 3 km del centro, está la primera tirolesa profesional de Moldavia. Los parques acuáticos Vara Vara AquaCity y Aqua Magic (Sociteni, a unos 10 km) solo aparecen en blogs, y el parque de atracciones Aventura Park está en proceso de cierre.",
+      "actividades": [
+        { "nombre": "Tirolesa del Valle de las Rosas", "tipo": "tirolesa", "km": 3, "lat": 47.0050, "lng": 28.8520, "temporada": "may–sep", "url": "https://visit.chisinau.md/en/activitati/tiroliana/" }
+      ]
+    },
+    {
+      "id": "md-cricova",
+      "puntaje": 2,
+      "justificacion": "La tirolesa del Valle de las Rosas, en Chisináu, queda a 15 km. Es oferta menor.",
+      "actividades": [
+        { "nombre": "Tirolesa del Valle de las Rosas", "tipo": "tirolesa", "km": 15, "lat": 47.0050, "lng": 28.8520, "temporada": "may–sep", "url": "https://visit.chisinau.md/en/activitati/tiroliana/" }
+      ]
+    },
+    {
+      "id": "md-milestii-mici",
+      "puntaje": 2,
+      "justificacion": "La tirolesa del Valle de las Rosas, en Chisináu, queda a 12 km. Es oferta menor.",
+      "actividades": [
+        { "nombre": "Tirolesa del Valle de las Rosas", "tipo": "tirolesa", "km": 12, "lat": 47.0050, "lng": 28.8520, "temporada": "may–sep", "url": "https://visit.chisinau.md/en/activitati/tiroliana/" }
+      ]
+    },
+    { "id": "md-orheiul-vechi", "puntaje": 1, "justificacion": "La única oferta del radio es la tirolesa urbana del Valle de las Rosas, en Chisináu, a 33 km.", "actividades": [] },
+    { "id": "md-capriana", "puntaje": 1, "justificacion": "La única oferta del radio es la tirolesa urbana del Valle de las Rosas, en Chisináu, a 27 km.", "actividades": [] },
+    { "id": "md-transnistria-tiraspol", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km; Chisináu queda a unos 65 km.", "actividades": [] },
+    { "id": "md-saharna-tipova", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "md-soroca", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] },
+    { "id": "md-purcari", "puntaje": 1, "justificacion": "No se encontró oferta de adrenalina verificable a 60 km.", "actividades": [] }
+  ],
+  "nuevos": [
+    {
+      "id": "ru-skypark-sochi",
+      "nombre": "Skypark AJ Hackett Sochi (Bungy 207)",
+      "pais_iso": "RU",
+      "region": "Costa del mar Negro (Krasnodar)",
+      "lat": 43.5150,
+      "lng": 39.9940,
+      "tipo": "bungee",
+      "destino_propio": true,
+      "puntaje": 5,
+      "justificacion": "Parque de aventura de la red AJ Hackett en el desfiladero de Ajshtyr, en el distrito de Adler, a 23 km de Sochi y a 25 km de Krasnaya Polyana. Su Bungy 207, desde el centro del puente colgante Skybridge, es el puenting más alto de Rusia y uno de los más altos de Europa; tiene además el columpio SochiSwing, el Megatroll y una zipline. Abre todo el año, aunque el Bungy 207 cierra del 1 al 17 de diciembre de 2026 por mantenimiento y exige 18 años.",
+      "fuentes": [
+        { "guia": "Sitio oficial", "url": "https://skypark.ru/activities/bungy-207/" },
+        { "guia": "Sitio oficial", "url": "https://skypark.ru/activities/" }
+      ]
+    },
+    {
+      "id": "ru-sochi-park",
+      "nombre": "Sochi Park (Parque Olímpico de Adler)",
+      "pais_iso": "RU",
+      "region": "Costa del mar Negro (Krasnodar)",
+      "lat": 43.4040,
+      "lng": 39.9560,
+      "tipo": "parque_diversiones",
+      "destino_propio": true,
+      "puntaje": 4,
+      "justificacion": "El mayor parque temático de Rusia, junto al Parque Olímpico de 2014 en la llanura de Imeretinskaya, a 28 km de Sochi. RCDB lista cuatro montañas rusas en funcionamiento: Serpent Dragon (Mack, lanzada, igual que Blue Fire de Europa-Park), Quantum Leap (Vekoma, boomerang invertido gigante), Sharolet (Mack Wilde Maus) y Drifter (giratoria).",
+      "fuentes": [
+        { "guia": "RCDB", "url": "https://rcdb.com/10836.htm" }
+      ]
+    }
+  ]
+}

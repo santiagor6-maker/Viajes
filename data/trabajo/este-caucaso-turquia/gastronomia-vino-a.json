@@ -1,0 +1,576 @@
+{
+  "agente": "gastronomia-vino",
+  "subregion": "este-caucaso-turquia",
+  "grupo": "a",
+  "ronda": 1,
+  "paises": ["RU", "UA", "BY", "MD"],
+  "estado": "en curso",
+  "notas": "Borrador guardado tras el corte por límite de uso; puntuados los 62 candidatos y 5 nuevos. Pendiente: última búsqueda (Kvint, Tiraspol).",
+  "puntajes": [
+    {
+      "id": "ru-moscu",
+      "puntaje": 4,
+      "justificacion": "Tiene la escena de alta cocina más reconocida del grupo. La primera Guía Michelin de Moscú (octubre de 2021) dio dos estrellas a dos restaurantes y una estrella a otros siete, y en la lista World's 50 Best de 2021 entraron White Rabbit (puesto 25) y Twins Garden (puesto 30). Michelin suspendió toda su actividad en Rusia en marzo de 2022 y no ha vuelto a publicar la selección, y World's 50 Best dejó de incluir a Rusia en 2022, así que no hay ninguna guía vigente en 2026 y por la regla del grupo queda en 4.",
+      "platos": ["Borsch y pelmeni", "Bliní con caviar o salmón", "Beef Stroganoff", "Kvas"],
+      "fuentes": [
+        {"guia": "The Moscow Times (9 restaurantes con estrella Michelin, 2021)", "url": "https://www.themoscowtimes.com/2021/10/14/9-moscow-restaurants-awarded-coveted-michelin-stars-a75298/pdf"},
+        {"guia": "The Moscow Times (restaurantes rusos en World's 50 Best 2021)", "url": "https://www.themoscowtimes.com/2021/10/06/russian-restaurants-make-worlds-50-best-list-a75228"},
+        {"guia": "Hospitality Ireland (Michelin suspende sus recomendaciones en Rusia)", "url": "https://hospitalityireland.com/restaurant/michelin-guide-suspends-restaurant-recommendations-in-russia-166101"},
+        {"guia": "Bar & Restaurant (World's 50 Best no reconocerá a Rusia en 2022)", "url": "https://www.barandrestaurant.com/food-beverage/worlds-50-best-will-not-recognize-russia-2022"}
+      ]
+    },
+    {
+      "id": "ru-san-petersburgo",
+      "puntaje": 4,
+      "justificacion": "La Agencia Federal de Turismo de Rusia la presenta como la capital gastronómica del país, con la calle Rubinstein como eje de restaurantes y la isla de Nueva Holanda como espacio gastronómico; Harvest llegó a entrar en la lista World's 50 Best. Su producto propio es la koriushka (eperlano) que se pesca en el Nevá en primavera y se fríe en abril. La guía Michelin de San Petersburgo, anunciada para 2022, nunca se publicó.",
+      "platos": ["Koriushka frita (eperlano del Nevá)", "Pirozhkí", "Pyshki (rosquillas de la calle Bolshaya Koniúshennaya)", "Rassolnik"],
+      "fuentes": [
+        {"guia": "Agencia Federal de Turismo de Rusia (Google Arts & Culture)", "url": "https://artsandculture.google.com/story/DQUxazMsLztq7w"},
+        {"guia": "Visit Petersburg (turismo oficial, restaurante Koriushka)", "url": "https://visit-petersburg.ru/en/leisure/restorany/tp-193732-restoran-koryushka/"},
+        {"guia": "Hospitality Ireland (Michelin suspende sus recomendaciones en Rusia)", "url": "https://hospitalityireland.com/restaurant/michelin-guide-suspends-restaurant-recommendations-in-russia-166101"}
+      ]
+    },
+    {
+      "id": "ru-peterhof",
+      "puntaje": 1,
+      "justificacion": "Palacio y parque con cafeterías y restaurantes para visitantes; se come en San Petersburgo, a 29 km.",
+      "platos": ["Pirozhkí", "Té del samovar"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-tsarskoye-selo",
+      "puntaje": 1,
+      "justificacion": "Restaurantes de visita alrededor del Palacio de Catalina, sin cocina propia; la oferta está en San Petersburgo.",
+      "platos": ["Bliní", "Té del samovar"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-suzdal",
+      "puntaje": 2,
+      "justificacion": "Es conocido por su medovuja (hidromiel) de las bodegas locales, que se cata en el pueblo, y por la fiesta del pepino de julio; las tabernas sirven cocina rusa tradicional en las casas de madera.",
+      "platos": ["Medovuja (hidromiel)", "Pepinos encurtidos", "Shchi (sopa de col)"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-vladimir",
+      "puntaje": 1,
+      "justificacion": "Cocina rusa de paso en el centro histórico; la oferta gastronómica de la zona está en Súzdal, a 26 km.",
+      "platos": ["Shchi", "Pelmeni"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-sergiev-posad",
+      "puntaje": 1,
+      "justificacion": "Restaurantes y cafeterías para peregrinos y visitantes junto a la Lavra, sin cocina propia destacada.",
+      "platos": ["Pirozhkí", "Kvas del monasterio"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-rostov-veliki",
+      "puntaje": 1,
+      "justificacion": "Pocas casas de comida junto al kremlin y el lago Nero.",
+      "platos": ["Pescado del lago Nero", "Pirozhkí"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-yaroslavl",
+      "puntaje": 1,
+      "justificacion": "Restaurantes de cocina rusa en el malecón del Volga, sin producto propio destacado.",
+      "platos": ["Ujá (sopa de pescado del Volga)", "Pelmeni"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-pereslavl-zalesski",
+      "puntaje": 2,
+      "justificacion": "La riápushka (corégono) del lago Pleshchéyevo, ahumada, es el producto de la ciudad y figura en su escudo; se vende en el mercado y en la orilla.",
+      "platos": ["Riápushka ahumada", "Ujá"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-plyos",
+      "puntaje": 1,
+      "justificacion": "Pueblo de veraneo con algunos restaurantes junto al Volga.",
+      "platos": ["Pescado del Volga", "Bliní"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-nueva-jerusalen",
+      "puntaje": 1,
+      "justificacion": "Monasterio con refectorio y tienda de productos monásticos; sin oferta gastronómica propia.",
+      "platos": ["Pan y kvas monásticos"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-kazan",
+      "puntaje": 4,
+      "justificacion": "Es la capital de la cocina tártara del Volga, la más característica de la Rusia europea fuera de las dos capitales: echpochmak (empanada triangular a la que se añade caldo al final del horneado), gubadia, belish y chak-chak. Restaurantes como Tatarskaya Usadba y las casas de té del centro la sirven, y The Moscow Times le dedica una guía de sus mejores sitios para comer.",
+      "platos": ["Echpochmak", "Chak-chak", "Gubadia", "Belish"],
+      "fuentes": [
+        {"guia": "The Moscow Times (9 de los mejores sitios para comer en Kazán)", "url": "https://themoscowtimes.com/2024/07/27/9-of-kazans-best-eats"},
+        {"guia": "Culture Trip (dónde probar cocina tártara en Kazán)", "url": "https://theculturetrip.com/europe/russia/articles/7-places-to-try-tatar-cuisine-in-kazan"}
+      ]
+    },
+    {
+      "id": "ru-kizhi",
+      "puntaje": 1,
+      "justificacion": "Isla museo con un café; las kalitki carelias (tartaletas de centeno) se comen en Petrozavodsk.",
+      "platos": ["Kalitki carelias", "Trucha del Onega"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-solovetski",
+      "puntaje": 1,
+      "justificacion": "Islas remotas con pocas casas de comida; arenque y algas del mar Blanco.",
+      "platos": ["Arenque de Solovkí", "Ujá"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-veliki-novgorod",
+      "puntaje": 1,
+      "justificacion": "Restaurantes de cocina rusa histórica en el centro, sin producto propio destacado.",
+      "platos": ["Medovuja", "Shchi"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-pskov",
+      "puntaje": 1,
+      "justificacion": "El snetok, pequeño pescado seco del lago Peipus, es el producto local que se vende en el mercado.",
+      "platos": ["Snetok seco", "Ujá del Peipus"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-kaliningrado",
+      "puntaje": 2,
+      "justificacion": "Pescado ahumado del Báltico, mazapán de tradición de Königsberg y restaurantes en la Aldea de los Pescadores junto al Prególia.",
+      "platos": ["Mazapán de Königsberg", "Anguila y espadín ahumados", "Klopse (albóndigas de Königsberg)"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-istmo-curonio",
+      "puntaje": 1,
+      "justificacion": "En Rybachi se vende pescado ahumado del lagoon; poca oferta de restaurantes.",
+      "platos": ["Pescado ahumado del lagoon"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-sochi",
+      "puntaje": 2,
+      "justificacion": "En Dagomys, dentro del municipio, se cultiva el té de Krasnodar, el más septentrional del mundo, con casas de té para catas; la ciudad tiene cocina caucásica y de mar Negro. Las bodegas del Kubán quedan lejos (Abrau-Diúrso, a unos 300 km).",
+      "platos": ["Té de Krasnodar (Dagomys)", "Jachapuri y shashlik", "Pescado del mar Negro"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-krasnaya-polyana",
+      "puntaje": 1,
+      "justificacion": "Restaurantes de estación de esquí; la cocina de la zona está en Sochi.",
+      "platos": ["Shashlik", "Queso de Adiguesia"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-elbrus",
+      "puntaje": 1,
+      "justificacion": "Cafés de montaña en Terskol y Azau con cocina balkar.",
+      "platos": ["Jichin (empanada balkar)", "Airán"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-piatigorsk",
+      "puntaje": 1,
+      "justificacion": "Balneario de aguas minerales; se bebe narzán en las fuentes y se come shashlik caucásico.",
+      "platos": ["Agua de narzán", "Shashlik"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-derbent",
+      "puntaje": 2,
+      "justificacion": "Tiene una fábrica de coñac propia, de las más antiguas del Daguestán, y la cocina daguestana del chudu y el jinkal.",
+      "platos": ["Coñac de Derbent", "Chudu (empanada fina)", "Jinkal"],
+      "fuentes": []
+    },
+    {
+      "id": "ru-perm",
+      "puntaje": 1,
+      "justificacion": "Los posikunchiki, empanadillas fritas de los Urales, son el plato local; poca oferta más allá.",
+      "platos": ["Posikunchiki", "Pelmeni de los Urales"],
+      "fuentes": []
+    },
+
+    {
+      "id": "ua-kiev",
+      "puntaje": 4,
+      "justificacion": "Es la escena culinaria más amplia de Ucrania. La guía oficial de la ciudad propone una ruta gastronómica por Jreshchátyk y el mercado cubierto Besarabski, uno de los más antiguos de Europa, con salo y producto de todo el país. La cultura del borsch ucraniano está inscrita desde 2022 en la lista de patrimonio inmaterial de la UNESCO que requiere salvaguardia urgente. La ciudad sufre ataques aéreos y algunos locales han cambiado desde 2022.",
+      "platos": ["Borsch ucraniano con pampushky", "Pollo a la Kiev", "Varénikí", "Salo del mercado Besarabski"],
+      "fuentes": [
+        {"guia": "Guía oficial de Kiev (ruta gastronómica)", "url": "https://guide.kyivcity.gov.ua/en/trips/turystychnyy-marshrut-hastronomichnyy-kyyiv"},
+        {"guia": "Guía oficial de Kiev (mercado Besarabski)", "url": "https://guide.kyivcity.gov.ua/en/places/bessarabskyy-rynok"},
+        {"guia": "UNESCO (cultura del borsch ucraniano)", "url": "https://ich.unesco.org/en/RL/culture-of-ukrainian-borscht-cooking-01852"}
+      ]
+    },
+    {
+      "id": "ua-leopolis",
+      "puntaje": 4,
+      "justificacion": "El turismo oficial la presenta como la capital del café de Ucrania (el café Leopolis, con agua y mermelada de rosas) y publica guías de su cocina gallega, sus postres y sus restaurantes; Lviv Handmade Chocolate tiene fábrica y tienda en el casco antiguo. Es la ciudad con más restaurantes temáticos y de cocina de Galitzia del país.",
+      "platos": ["Café de Leópolis", "Syrnyk de Leópolis (tarta de queso)", "Chocolate artesano", "Banosh"],
+      "fuentes": [
+        {"guia": "Turismo de Leópolis (qué comer)", "url": "https://lviv.travel/en/news/lviv-food-guide-what-to-eat-in-lviv"},
+        {"guia": "Turismo de Leópolis (cafés)", "url": "https://lviv.travel/en/news/kaviarni-lvova"},
+        {"guia": "Turismo de Leópolis (cocina gallega)", "url": "https://lviv.travel/en/news/galitska-kukhnia-de-yiyi-shukati-i-shcho-smakuie-naikrashche"}
+      ]
+    },
+    {
+      "id": "ua-odesa",
+      "puntaje": 4,
+      "justificacion": "La cocina de Odesa es propia de la ciudad, mezcla judía, griega, búlgara y del mar Negro: forshmak de arenque, pescado relleno, caviar de berenjena y la tiulka. El mercado Privoz, el mayor de la ciudad, es el centro de esa cocina con su pescadería del mar Negro. La región de Odesa es además la principal zona vinícola del país (Shabo, a 75 km). Alerta: la ciudad sufre ataques con misiles.",
+      "platos": ["Forshmak", "Bychki y tiulka fritas", "Caviar de berenjena", "Pescado relleno (fárshirovannaya ryba)"],
+      "fuentes": [
+        {"guia": "Visit Ukraine (guía de comida de Odesa)", "url": "https://visitukraine.today/blog/6951/odessa-food-guide-discover-the-best-dishes-to-try-in-odessa"},
+        {"guia": "Afar (mercado Privoz)", "url": "https://www.afar.com/places/privoz-market-odessa"}
+      ]
+    },
+    {
+      "id": "ua-chernobil",
+      "puntaje": 0,
+      "justificacion": "Zona de exclusión cerrada al turismo desde 2022, sin oferta gastronómica.",
+      "platos": [],
+      "fuentes": []
+    },
+    {
+      "id": "ua-kamianets-podilskyi",
+      "puntaje": 2,
+      "justificacion": "Restaurantes de cocina de Podolia en el casco antiguo, con vareniki, kulish y vinos y licores de la zona del Dniéster.",
+      "platos": ["Kulish (gachas de mijo)", "Varénikí", "Nalyvka (licor de frutas)"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-jotyn",
+      "puntaje": 1,
+      "justificacion": "Fortaleza con algún café junto al aparcamiento; se come en Kamianets-Podilskyi.",
+      "platos": ["Varénikí"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-chernivtsi",
+      "puntaje": 2,
+      "justificacion": "Cafés de tradición vienesa y cocina de Bucovina, con influencias rumanas y judías.",
+      "platos": ["Mamalyga (polenta) con brynza", "Holubtsi bucovinos", "Strudel"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-carpatos-yaremche",
+      "puntaje": 2,
+      "justificacion": "Cocina hutsul en las kolybas de Yaremche: banosh con brynza y chicharrones, setas del bosque y trucha.",
+      "platos": ["Banosh", "Brynza (queso de oveja)", "Sopa de setas (hrybna yushka)", "Trucha"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-bukovel",
+      "puntaje": 2,
+      "justificacion": "Kolybas y restaurantes de pista con cocina hutsul y vino caliente.",
+      "platos": ["Banosh", "Brynza", "Vino caliente"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-kolomyia",
+      "puntaje": 2,
+      "justificacion": "Capital hutsul con mercado de brynza y productos de la montaña.",
+      "platos": ["Brynza", "Banosh", "Bureshnyk (mermelada de remolacha)"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-uzhhorod",
+      "puntaje": 3,
+      "justificacion": "Capital de Transcarpatia, la región vinícola del oeste de Ucrania, con tradición húngara: una ruta del vino de unos 165 km une Úzhgorod, Sérednie (bodegas del siglo XVI), Mukácheve, Berehove y Vynohradiv. La cocina mezcla húngaro y eslovaco, con bográch y quesos de la región.",
+      "platos": ["Bográch (guiso húngaro)", "Vino de Transcarpatia", "Quesos de Transcarpatia"],
+      "fuentes": [
+        {"guia": "WineTourism (región vinícola de Transcarpatia)", "url": "https://www.winetourism.com/wine-regions/ukraine/transcarpathia-wine-region/"},
+        {"guia": "Karpaty.info (ruta del vino de Transcarpatia)", "url": "https://www.karpaty.info/en/recreation/tourservice/routes/vine"}
+      ]
+    },
+    {
+      "id": "ua-mukachevo",
+      "puntaje": 3,
+      "justificacion": "Desde 1996 celebra cada año, en la Nochevieja ortodoxa de enero, el festival Chervene Vyno (Vino Tinto), con concurso de los mejores vinicultores de Transcarpatia; es parada de la ruta del vino de la región y queda a 30 km de las bodegas de Berehove.",
+      "platos": ["Vino tinto de Transcarpatia", "Bográch", "Kürtőskalács"],
+      "fuentes": [
+        {"guia": "Karpaty.info (ruta del vino de Transcarpatia)", "url": "https://www.karpaty.info/en/recreation/tourservice/routes/vine"},
+        {"guia": "Ukrinform (Mala Hora y el vino de Transcarpatia)", "url": "https://www.ukrinform.ua/rubric-regions/2795507-mala-gora-i-vidrodzenna-brendu-zakarpatske-vino.html"}
+      ]
+    },
+    {
+      "id": "ua-pochaiv",
+      "puntaje": 1,
+      "justificacion": "Lugar de peregrinación con refectorio y pocos restaurantes.",
+      "platos": ["Varénikí"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-lutsk",
+      "puntaje": 1,
+      "justificacion": "Restaurantes junto al castillo de Lubart con cocina de Volinia, sin producto propio destacado.",
+      "platos": ["Borsch", "Varénikí"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-uman-sofiyivka",
+      "puntaje": 1,
+      "justificacion": "Restaurantes junto al parque y cocina kosher para los peregrinos de Rosh Hashaná.",
+      "platos": ["Varénikí", "Borsch"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-ternopil",
+      "puntaje": 1,
+      "justificacion": "Cafés y restaurantes junto al lago, sin oferta propia destacada.",
+      "platos": ["Varénikí"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-lagos-shatsk",
+      "puntaje": 1,
+      "justificacion": "Casas de verano con pescado de lago y arándanos de Polesia.",
+      "platos": ["Pescado ahumado del Svitiaz", "Arándanos de Polesia"],
+      "fuentes": []
+    },
+    {
+      "id": "ua-delta-danubio",
+      "puntaje": 2,
+      "justificacion": "Vylkove es conocido por el arenque del Danubio y por la cocina de los lipovanos (viejos creyentes) en sus casas a orillas de los canales; la zona del Bajo Danubio también hace vino.",
+      "platos": ["Arenque del Danubio (dunaiskyi oseledets)", "Ujá del Danubio", "Vino de Besarabia"],
+      "fuentes": []
+    },
+
+    {
+      "id": "by-minsk",
+      "puntaje": 3,
+      "justificacion": "El portal oficial de Bielorrusia sitúa en Minsk los restaurantes de cocina nacional de referencia (Kamianitsa, Grunwald, Vasilki, Bulbashy), que sirven draniki, kalduny, machanka y vereshchaka. El mercado Komarovski es el gran mercado de la ciudad. Guías y datos anteriores a 2022.",
+      "platos": ["Draniki (tortitas de patata)", "Machanka con bliny", "Kalduny", "Kvas o krambambula"],
+      "fuentes": [
+        {"guia": "Portal oficial de Bielorrusia (turismo gastronómico)", "url": "https://www.belarus.by/en/travel/culinary-tourism"},
+        {"guia": "Portal oficial de Bielorrusia (cocina)", "url": "https://belarus.by/en/about-belarus/cuisine"}
+      ]
+    },
+    {
+      "id": "by-mir",
+      "puntaje": 1,
+      "justificacion": "Restaurante y cafetería en el recinto del castillo, sin oferta propia destacada.",
+      "platos": ["Draniki", "Kalduny"],
+      "fuentes": []
+    },
+    {
+      "id": "by-nesvizh",
+      "puntaje": 1,
+      "justificacion": "Restaurantes de cocina bielorrusa junto al palacio.",
+      "platos": ["Draniki", "Machanka"],
+      "fuentes": []
+    },
+    {
+      "id": "by-brest",
+      "puntaje": 1,
+      "justificacion": "Restaurantes en la calle Sovétskaya, sin producto propio destacado.",
+      "platos": ["Draniki", "Kalduny"],
+      "fuentes": []
+    },
+    {
+      "id": "by-belavezhskaya-pushcha",
+      "puntaje": 1,
+      "justificacion": "Restaurantes del parque en Kamianiuki con cocina de caza y miel del bosque.",
+      "platos": ["Caza del bosque", "Miel de la Pushcha"],
+      "fuentes": []
+    },
+    {
+      "id": "by-jatyn",
+      "puntaje": 0,
+      "justificacion": "Memorial sin oferta gastronómica.",
+      "platos": [],
+      "fuentes": []
+    },
+    {
+      "id": "by-dudutki",
+      "puntaje": 2,
+      "justificacion": "El museo etnográfico tiene destilería de samogón, quesería, panadería y taberna, con catas incluidas en la visita.",
+      "platos": ["Samogón de Dudutki", "Queso y pan de la granja", "Salo"],
+      "fuentes": []
+    },
+    {
+      "id": "by-grodno",
+      "puntaje": 2,
+      "justificacion": "Cocina bielorrusa con influencia polaca y lituana en el casco antiguo.",
+      "platos": ["Kalduny", "Babka de patata", "Sopa zhur"],
+      "fuentes": []
+    },
+    {
+      "id": "by-vitebsk",
+      "puntaje": 1,
+      "justificacion": "Restaurantes de cocina bielorrusa en el centro, sin oferta propia destacada.",
+      "platos": ["Draniki", "Kalduny"],
+      "fuentes": []
+    },
+    {
+      "id": "by-polotsk",
+      "puntaje": 1,
+      "justificacion": "Pocos restaurantes, de cocina bielorrusa sencilla.",
+      "platos": ["Draniki"],
+      "fuentes": []
+    },
+
+    {
+      "id": "md-orheiul-vechi",
+      "puntaje": 3,
+      "justificacion": "Está en la Ruta Nacional del Vino n.º 2 (Stăuceni, Cricova, Orheiul Vechi y Brănești) de la guía oficial de enoturismo de Moldavia, y las casas rurales de Butuceni sirven cocina moldava casera con vino propio.",
+      "platos": ["Plăcinte", "Mămăligă con brânză y smântână", "Vino casero"],
+      "fuentes": [
+        {"guia": "Wine of Moldova (guía oficial de enoturismo)", "url": "https://wineofmoldova.com/wp-content/uploads/2021/02/Ghid-oenoturistic-en.pdf"}
+      ]
+    },
+    {
+      "id": "md-transnistria-tiraspol",
+      "puntaje": 2,
+      "justificacion": "Tiraspol es la sede de Kvint, destilería de divin (brandy) fundada en 1897, con tienda y catas. Alerta: territorio fuera del control del Gobierno.",
+      "platos": ["Divin Kvint", "Plăcinte", "Pescado del Dniéster"],
+      "fuentes": []
+    },
+    {
+      "id": "md-milestii-mici",
+      "puntaje": 4,
+      "justificacion": "Tiene la mayor colección de vinos del mundo según el Guinness, en galerías subterráneas de más de 200 km. El turismo de Chisináu y el de Moldavia la incluyen entre las bodegas de visita obligada, con recorrido en coche por las galerías y cata opcional.",
+      "platos": ["Vinos de colección de Mileștii Mici", "Fetească neagră", "Plăcinte"],
+      "fuentes": [
+        {"guia": "Turismo de Chisináu (Mileștii Mici)", "url": "https://visit.chisinau.md/en/?p=4568"},
+        {"guia": "Turismo de Moldavia (bodegas imprescindibles)", "url": "https://moldova.travel/en/?p=19242"}
+      ]
+    },
+    {
+      "id": "md-saharna-tipova",
+      "puntaje": 1,
+      "justificacion": "Monasterios rurales con pocas casas de comida; algunas pensiones sirven cocina casera.",
+      "platos": ["Plăcinte", "Zeamă"],
+      "fuentes": []
+    },
+    {
+      "id": "md-chisinau",
+      "puntaje": 3,
+      "justificacion": "Es la base para las bodegas y la ciudad con más restaurantes de cocina moldava tradicional; el turismo oficial dedica una guía a su cocina (mămăligă, zeamă, plăcinte) y en restaurantes y vinotecas se bebe vino del país a precios bajos.",
+      "platos": ["Zeamă", "Mămăligă", "Plăcinte", "Sarmale"],
+      "fuentes": [
+        {"guia": "Turismo de Moldavia (cocina local)", "url": "https://moldova.travel/en/moldovas-gastronomic-delights-a-journey-through-local-cuisine/"},
+        {"guia": "In Your Pocket (restaurantes tradicionales de Chisináu)", "url": "https://www.inyourpocket.com/moldova/chisinau/articles/traditional-restaurants"}
+      ]
+    },
+    {
+      "id": "md-cricova",
+      "puntaje": 4,
+      "justificacion": "La ciudad subterránea del vino: unos 120 km de galerías donde se elabora el espumoso de método tradicional y se guarda la colección nacional. El turismo oficial la incluye entre las grandes bodegas del país; las visitas se reservan con antelación.",
+      "platos": ["Espumoso Cricova", "Fetească albă", "Plăcinte"],
+      "fuentes": [
+        {"guia": "Turismo de Moldavia (vacaciones del vino)", "url": "https://moldova.travel/en/wine-holidays/"},
+        {"guia": "Lonely Planet (rutas del vino de Moldavia)", "url": "https://www.lonelyplanet.com/articles/wine-routes-moldova"}
+      ]
+    },
+    {
+      "id": "md-soroca",
+      "puntaje": 1,
+      "justificacion": "Pocos restaurantes junto a la fortaleza, sin producto propio destacado.",
+      "platos": ["Plăcinte", "Pescado del Dniéster"],
+      "fuentes": []
+    },
+    {
+      "id": "md-capriana",
+      "puntaje": 2,
+      "justificacion": "Está en la región vinícola de Codru, la central de Moldavia, con bodegas en los pueblos del entorno.",
+      "platos": ["Vino de Codru", "Mămăligă"],
+      "fuentes": []
+    },
+    {
+      "id": "md-purcari",
+      "puntaje": 4,
+      "justificacion": "Fundada en 1827 como la primera bodega especializada de Besarabia, en el sureste (Ștefan Vodă), es la más prestigiosa del país: el turismo oficial destaca su complejo con hotel, restaurante, visita a las bodegas y cata del Negru de Purcari y el Alb de Purcari.",
+      "platos": ["Negru de Purcari", "Alb de Purcari", "Rară neagră"],
+      "fuentes": [
+        {"guia": "Turismo oficial de Moldavia (Château Purcari)", "url": "https://turism.gov.md/en/obiective_turistice/chateau-purcari"}
+      ]
+    }
+  ],
+  "nuevos": [
+    {
+      "id": "ru-abrau-diurso",
+      "nombre": "Abrau-Diúrso (bodega de espumosos)",
+      "pais_iso": "RU",
+      "region": "Krasnodar (Kubán)",
+      "lat": 44.6993,
+      "lng": 37.5967,
+      "tipo": "pueblo",
+      "puntaje": 4,
+      "justificacion": "Es la bodega de espumosos más antigua de Rusia, fundada en 1870, junto al lago Abrau y a unos 19 km de Novorossiysk. Es el gran centro de enoturismo del Kubán, con visita a las galerías excavadas en la roca, catas, restaurante y escuela de cocina, y una de las pocas bodegas a la que se llega en transporte público.",
+      "platos": ["Espumoso Abrau-Diúrso (método tradicional)", "Vinos tranquilos del Kubán", "Pescado del mar Negro"],
+      "fuentes": [
+        {"guia": "RBC Wine (viaje del vino cerca de Novorossiysk)", "url": "https://www.rbc.ru/wine/news/6a17f4f19a79472220aabd84"},
+        {"guia": "Argumenty i Fakty (las bodegas más bonitas del Kubán)", "url": "https://aif.ru/travel/cenitelyam-enokultury-kak-popast-na-samye-krasivye-vinodelni-kubani"}
+      ]
+    },
+    {
+      "id": "ru-taman-fanagoria",
+      "nombre": "Península de Tamán (Fanagoria)",
+      "pais_iso": "RU",
+      "region": "Krasnodar (Kubán)",
+      "lat": 45.2880,
+      "lng": 36.9930,
+      "tipo": "region",
+      "puntaje": 3,
+      "justificacion": "La península de Tamán es la principal zona vinícola del Kubán: en Sennói está Fanagoria, uno de los mayores productores de Rusia, con visita a la bodega y cata de cinco a siete vinos, y en Tamán el centro enológico Château Tamán. En enero de 2025 se abrió la ruta en coche «Caminos del vino del Kubán», que empieza en Tamán y Golubítskaya.",
+      "platos": ["Vinos de Fanagoria", "Vinos de Château Tamán", "Pescado del mar de Azov"],
+      "fuentes": [
+        {"guia": "Tonkosti (bodega Fanagoria)", "url": "https://tonkosti.ru/%D0%97%D0%B0%D0%B2%D0%BE%D0%B4_%C2%AB%D0%A4%D0%B0%D0%BD%D0%B0%D0%B3%D0%BE%D1%80%D0%B8%D1%8F%C2%BB"},
+        {"guia": "Tonkosti (ruta por las bodegas del Kubán)", "url": "https://tonkosti.ru/Журнал/Маршрут_по_кубанским_винодельням"}
+      ]
+    },
+    {
+      "id": "ua-shabo",
+      "nombre": "Shabo (Centro de Cultura del Vino)",
+      "pais_iso": "UA",
+      "region": "Besarabia (Odesa)",
+      "lat": 46.1317,
+      "lng": 30.3792,
+      "tipo": "pueblo",
+      "puntaje": 4,
+      "justificacion": "Pueblo vinícola fundado en 1822 por colonos suizos, a 11 km de Bílhorod-Dnistrovski y unos 75 km de Odesa. El Centro de Cultura del Vino Shabo enseña la bodega real de hace más de 200 años, la bodega de jerez y las grandes bodegas subterráneas, con catas; Lonely Planet le dedica ficha. Alerta: la zona de Bílhorod-Dnistrovski ha sufrido ataques aéreos.",
+      "platos": ["Vinos de Shabo", "Espumoso de Shabo", "Brandy de Shabo"],
+      "fuentes": [
+        {"guia": "Lonely Planet (Shabo Winery)", "url": "https://www.lonelyplanet.com/points-of-interest/shabo-winery/1441264"},
+        {"guia": "Discover.ua (Centro de Cultura Shabo)", "url": "https://discover.ua/locations/centr-culture-shabo"}
+      ]
+    },
+    {
+      "id": "ua-berehove",
+      "nombre": "Berehove y las bodegas de Transcarpatia",
+      "pais_iso": "UA",
+      "region": "Transcarpatia",
+      "lat": 48.2056,
+      "lng": 22.6439,
+      "tipo": "pueblo",
+      "puntaje": 3,
+      "justificacion": "Ciudad de mayoría húngara y centro vinícola de Transcarpatia. Château Chizay, fundada en 1995 en el paraje de Chizay, tiene 272 ha de viñedo y ofrece visitas y catas, y organiza una carrera anual entre las viñas de Mala Hora. Es parada de la ruta del vino de la región con festival propio.",
+      "platos": ["Vinos de Chizay", "Bográch", "Lángos"],
+      "fuentes": [
+        {"guia": "Château Chizay (web de la bodega)", "url": "https://chizay.com/en/?p=615"},
+        {"guia": "WineTourism (región vinícola de Transcarpatia)", "url": "https://www.winetourism.com/wine-regions/ukraine/transcarpathia-wine-region/"},
+        {"guia": "Kyiv Post (vino y queso en el extremo oeste de Ucrania)", "url": "https://archive.kyivpost.com/lifestyle/wine-cheese-old-hungarian-culture-await-visitors-ukraines-far-west.html"}
+      ]
+    },
+    {
+      "id": "md-castel-mimi",
+      "nombre": "Castel Mimi (Bulboaca)",
+      "pais_iso": "MD",
+      "region": "Centro (Anenii Noi)",
+      "lat": 46.8890,
+      "lng": 29.3010,
+      "tipo": "monumento",
+      "puntaje": 4,
+      "justificacion": "Bodega y monumento arquitectónico de finales del siglo XIX, el único castillo del país, a unos 35 km de Chisináu. Restaurada, ofrece visitas, catas de más de 80 vinos y licores, restaurante y alojamiento, y figura entre las bodegas de la ruta oficial de enoturismo de Moldavia. Acogió en 2023 la cumbre de la Comunidad Política Europea.",
+      "platos": ["Vinos de Castel Mimi (rară neagră, fetească)", "Cocina moldava de restaurante", "Plăcinte"],
+      "fuentes": [
+        {"guia": "Wine of Moldova (Castel Mimi)", "url": "https://wineofmoldova.com/castel-mimi-winery"},
+        {"guia": "Castel Mimi (web de la bodega)", "url": "https://castelmimi.md/en/the-story-of-the-only-castle-in-the-republic-of-moldova-castle-mimi/"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "agente": "gastronomia-vino",
+  "subregion": "este-caucaso-turquia",
+  "grupo": "b",
+  "ronda": 1,
+  "paises": ["GE", "AM", "AZ", "TR"],
+  "estado": "en curso",
+  "notas": "Borrador: GE, AM y AZ completos (39 candidatos); TR en curso. Regla de alta cocina del grupo con la Guía Michelin Türkiye 2026 (4 de diciembre de 2025): 2 dos estrellas (TURK Fatih Tutak en Estambul y Vino Locale en Urla), 15 una estrella, ninguna con tres. La selección nacional 2027 se presenta el 3 de diciembre de 2026 y sus resultados aún no estaban publicados. Michelin no cubre GE, AM ni AZ. Búsquedas usadas hasta ahora: 17 de 22.",
+  "puntajes": [
+    {
+      "id": "ge-tbilisi",
+      "puntaje": 4,
+      "justificacion": "Es la capital de la cocina georgiana: el turismo oficial le dedica sus guías de platos imprescindibles (khachapuri, khinkali, churchkhela) y el bazar Dezerter es el gran mercado de la ciudad, con nueces, fenogreco seco y encurtidos. Hay bares de vino natural de qvevri de todas las regiones. No hay guía Michelin en el país.",
+      "platos": ["Khinkali", "Khachapuri imeretiano", "Badrijani nigvzit (berenjena con nuez)", "Churchkhela"],
+      "fuentes": [
+        {"guia": "Turismo de Georgia (8 platos que probar en Tiflis)", "url": "https://georgia.travel/en_US/article/8-must-try-georgian-dishes-to-eat-in-tbilisi"},
+        {"guia": "Turismo de Georgia (comida georgiana en Tiflis)", "url": "https://georgia.travel/georgian-foods-that-you-should-try-in-tbilisi"},
+        {"guia": "Lonely Planet (guía de la comida georgiana)", "url": "https://www.lonelyplanet.com/articles/best-food-guide-georgia"}
+      ]
+    },
+    {
+      "id": "ge-mestia",
+      "puntaje": 2,
+      "justificacion": "Svanetia tiene cocina propia de montaña: el kubdari (pan relleno de carne picada con especias), la sal svana con ajo y hierbas y el tashmijabi (puré de patata con queso fundido).",
+      "platos": ["Kubdari", "Sal svana", "Tashmijabi"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-ushguli",
+      "puntaje": 2,
+      "justificacion": "Las casas de huéspedes sirven cocina svana con producto propio: kubdari, queso y la sal svana que se elabora en el valle.",
+      "platos": ["Kubdari", "Sal svana", "Queso svano"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-kazbegi",
+      "puntaje": 2,
+      "justificacion": "La carretera Militar georgiana es tierra de khinkali de montaña (los de Pasanauri, en la misma ruta, son los más famosos) y de quesos de los pastores de Khevi.",
+      "platos": ["Khinkali de montaña", "Queso de Khevi", "Khachapuri"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-mtskheta",
+      "puntaje": 2,
+      "justificacion": "Restaurantes de cocina georgiana junto a la catedral, puestos de churchkhela y vino casero; las bodegas de Mukhrani, en Kartli, quedan a unos 15 km.",
+      "platos": ["Churchkhela", "Lobiani (pan relleno de alubias)", "Vino de Kartli"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-kakheti",
+      "puntaje": 5,
+      "justificacion": "Es la gran región del vino de Georgia, cuna de la elaboración en qvevri, ánforas de barro enterradas donde fermentan mosto, hollejos y raspones durante cinco o seis meses, método inscrito en la Lista Representativa del Patrimonio Inmaterial de la UNESCO en 2013. Kakheti reúne unas tres cuartas partes del viñedo del país y 15 de sus 20 denominaciones de origen (Tsinandali, Mukuzani, Kindzmarauli, Napareuli, Gurjaani...), con bodegas visitables en Telavi, Tsinandali (finca de los Chavchavadze con enoteca histórica) y Kvareli. Cumple la regla de 5 por región vinícola de referencia mundial.",
+      "platos": ["Saperavi en qvevri", "Rkatsiteli ambarino (vino naranja)", "Mtsvadi (brocheta a la brasa de sarmiento)", "Pan shoti del horno tone"],
+      "fuentes": [
+        {"guia": "UNESCO (Patrimonio Inmaterial: elaboración tradicional del vino en qvevri)", "url": "https://ich.unesco.org/en/RL/ancient-georgian-traditional-qvevri-wine-making-method-00870"},
+        {"guia": "Turismo de Georgia (el vino georgiano)", "url": "https://georgia.travel/georgian-wine"},
+        {"guia": "WineTourism (región vinícola de Kakheti)", "url": "https://www.winetourism.com/wine-region/kakheti/"}
+      ]
+    },
+    {
+      "id": "ge-sighnaghi",
+      "puntaje": 4,
+      "justificacion": "Pueblo vinícola de Kakheti sobre el valle del Alazani, con bodegas de qvevri y bares de vino en el casco y la zona de Mukuzani y Gurjaani en el entorno. El método de qvevri es Patrimonio Inmaterial de la UNESCO y el turismo oficial recomienda los vinos de Kakheti (rkatsiteli, saperavi, kisi).",
+      "platos": ["Saperavi", "Kisi en qvevri", "Churchkhela", "Chacha"],
+      "fuentes": [
+        {"guia": "Turismo de Georgia (el vino georgiano)", "url": "https://georgia.travel/georgian-wine"},
+        {"guia": "UNESCO (Patrimonio Inmaterial: elaboración tradicional del vino en qvevri)", "url": "https://ich.unesco.org/en/RL/ancient-georgian-traditional-qvevri-wine-making-method-00870"}
+      ]
+    },
+    {
+      "id": "ge-davit-gareja",
+      "puntaje": 1,
+      "justificacion": "Monasterio en el semidesierto, con un único café-restaurante en el pueblo de Udabno.",
+      "platos": ["Khachapuri", "Vino de Kakheti"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-vardzia",
+      "puntaje": 2,
+      "justificacion": "Meskheti recupera sus viñedos en terrazas históricas junto al Kura, y en la zona se come cocina meskhetiana con queso de Javakheti.",
+      "platos": ["Tutmaji (sopa de yogur y fideos)", "Queso de Javakheti", "Vino de Meskheti"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-borjomi",
+      "puntaje": 2,
+      "justificacion": "Es el origen del agua mineral Borjomi, la más famosa del Cáucaso, que se bebe en las fuentes del parque del balneario.",
+      "platos": ["Agua mineral de Borjomi", "Khachapuri"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-akhaltsikhe",
+      "puntaje": 2,
+      "justificacion": "Restaurantes en la fortaleza restaurada de Rabati y cocina meskhetiana con queso de la meseta de Javakheti.",
+      "platos": ["Tutmaji", "Queso de Javakheti"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-kutaisi",
+      "puntaje": 2,
+      "justificacion": "Capital de Imereti, cuna del khachapuri imeretiano, con un Bazar Verde muy surtido y vinos blancos de tsitska y tsolikouri en las bodegas de los alrededores. Puntaje provisional: no quedó búsqueda para citarlo.",
+      "platos": ["Khachapuri imeretiano", "Tsitska y tsolikouri", "Queso imeretiano"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-prometheus",
+      "puntaje": 1,
+      "justificacion": "Cueva con un café de paso en la entrada; Kutaisi queda a 20 km.",
+      "platos": ["Khachapuri imeretiano"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-martvili",
+      "puntaje": 2,
+      "justificacion": "Samegrelo tiene la cocina más picante de Georgia: elarji (polenta con queso sulguni), gebzhalia y khachapuri megreliano, servidos en las casas de comida de Martvili.",
+      "platos": ["Elarji", "Gebzhalia (queso en salsa de menta)", "Khachapuri megreliano", "Ajika"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-batumi",
+      "puntaje": 3,
+      "justificacion": "Es la tierra del khachapuri adjariano, la barca de pan con queso, mantequilla y huevo que National Geographic sitúa en la costa de Adjaria; el mercado de pescado sirve lo que se compra cocinado al momento.",
+      "platos": ["Khachapuri adjariano", "Borano (queso fundido en mantequilla)", "Pescado del mar Negro"],
+      "fuentes": [
+        {"guia": "National Geographic (el khachapuri)", "url": "https://www.nationalgeographic.com/travel/article/rediscovering-khachapuri-georgias-must-try-classic"}
+      ]
+    },
+    {
+      "id": "ge-uplistsikhe",
+      "puntaje": 2,
+      "justificacion": "Shida Kartli es zona de frutales y de vino de Kartli; Ateni, a unos 20 km, da el blanco atenuri, uno de los vinos con nombre propio del país.",
+      "platos": ["Atenuri", "Fruta de Shida Kartli"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-tusheti",
+      "puntaje": 2,
+      "justificacion": "Tusheti es tierra de pastores: queso guda curado en piel de oveja, cordero y khinkali de los pueblos de montaña.",
+      "platos": ["Queso guda", "Khinkali tusheti", "Cordero"],
+      "fuentes": []
+    },
+    {
+      "id": "ge-shatili",
+      "puntaje": 1,
+      "justificacion": "Pueblo remoto con comidas caseras en las casas de huéspedes.",
+      "platos": ["Khinkali", "Cerveza casera de Khevsureti"],
+      "fuentes": []
+    },
+
+    {
+      "id": "am-yerevan",
+      "puntaje": 4,
+      "justificacion": "Es la capital del brandy armenio: la fábrica de Ararat (Yerevan Brandy Company) organiza visitas guiadas con cata de sus brandis en el Museo Ararat. La ciudad suma bares de vino armenio, el mercado Gum y la cocina nacional de khorovats y lavash. No hay guía Michelin en el país.",
+      "platos": ["Brandy Ararat", "Khorovats (barbacoa armenia)", "Lavash", "Tolma"],
+      "fuentes": [
+        {"guia": "Ararat (fábrica y museo de Ereván)", "url": "https://araratbrandy.com/en/factory/"}
+      ]
+    },
+    {
+      "id": "am-echmiadzin",
+      "puntaje": 2,
+      "justificacion": "Está en el valle del Ararat, zona de albaricoques, viñedos y bodegas de Armavir.",
+      "platos": ["Albaricoques del Ararat", "Gata (pan dulce)"],
+      "fuentes": []
+    },
+    {
+      "id": "am-garni-geghard",
+      "puntaje": 2,
+      "justificacion": "En las casas de Garni se ve hornear el lavash en el tonir, el horno de tierra, y se come khorovats junto al templo.",
+      "platos": ["Lavash del tonir", "Khorovats"],
+      "fuentes": []
+    },
+    {
+      "id": "am-khor-virap",
+      "puntaje": 2,
+      "justificacion": "Rodeado de viñedos y huertos del valle del Ararat; las bodegas de Areni quedan a unos 60 km por la misma carretera.",
+      "platos": ["Albaricoques", "Vino del valle del Ararat"],
+      "fuentes": []
+    },
+    {
+      "id": "am-noravank",
+      "puntaje": 4,
+      "justificacion": "Areni, fusionado aquí, es el corazón de la región vinícola de Vayots Dzor y de la uva areni noir. En su cueva Areni-1 se halló la bodega más antigua conocida, de unos 6000 años, que se puede visitar. Cada otoño el pueblo celebra la fiesta del vino con desfile de bodegueros y catas, y hay bodegas visitables como Hin Areni y Trinity Canyon.",
+      "platos": ["Areni noir", "Gata", "Trucha del Arpa"],
+      "fuentes": [
+        {"guia": "My Armenia, Smithsonian (bodegas de Vayots Dzor)", "url": "https://myarmenia.si.edu/en/guide/routes/wineries-vayots-dzor/index.html"},
+        {"guia": "My Armenia, Smithsonian (fiesta del vino de Areni)", "url": "https://myarmenia.si.edu/en/guide/experience/areni-wine-festival/index.html"},
+        {"guia": "Lonely Planet (cueva Areni-1)", "url": "https://www.lonelyplanet.com/points-of-interest/areni-1-cave/1628857"}
+      ]
+    },
+    {
+      "id": "am-tatev",
+      "puntaje": 2,
+      "justificacion": "Goris, la base habitual, es conocido por sus aguardientes de fruta y su cocina de Syunik.",
+      "platos": ["Oghi (aguardiente de fruta)", "Tolma"],
+      "fuentes": []
+    },
+    {
+      "id": "am-jermuk",
+      "puntaje": 2,
+      "justificacion": "Balneario del agua mineral Jermuk, una de las más conocidas de la antigua URSS, que se bebe en la galería de fuentes.",
+      "platos": ["Agua mineral de Jermuk", "Khorovats"],
+      "fuentes": []
+    },
+    {
+      "id": "am-sevan",
+      "puntaje": 2,
+      "justificacion": "Los restaurantes de la orilla sirven pescado del lago, sobre todo el sig (corégono) y cangrejos de río.",
+      "platos": ["Sig del Sevan", "Cangrejos de río", "Ishkhan (trucha del Sevan)"],
+      "fuentes": []
+    },
+    {
+      "id": "am-dilijan",
+      "puntaje": 2,
+      "justificacion": "Cocina de Tavush en restaurantes del bosque y en la calle Sharambeyan; las bodegas de Ijevan quedan a unos 35 km.",
+      "platos": ["Khorovats", "Mermeladas de frutos del bosque"],
+      "fuentes": []
+    },
+    {
+      "id": "am-haghpat-sanahin",
+      "puntaje": 1,
+      "justificacion": "Pocas casas de comida en Alaverdi y Haghpat.",
+      "platos": ["Lavash", "Khorovats"],
+      "fuentes": []
+    },
+    {
+      "id": "am-dsegh",
+      "puntaje": 1,
+      "justificacion": "Pueblo con comidas caseras en casas de huéspedes.",
+      "platos": ["Comida casera de Lori"],
+      "fuentes": []
+    },
+    {
+      "id": "am-gyumri",
+      "puntaje": 2,
+      "justificacion": "Segunda ciudad del país, con la cerveza Gyumri y tabernas tradicionales de la calle Rustaveli.",
+      "platos": ["Cerveza Gyumri", "Khash (sopa invernal)"],
+      "fuentes": []
+    },
+
+    {
+      "id": "az-baku",
+      "puntaje": 4,
+      "justificacion": "Es la capital de la cocina azerí: más de 200 variantes de plov, dolma (inscrita por Azerbaiyán en el Patrimonio Inmaterial de la UNESCO en 2017), dushbara y qutab, con casas de té y restaurantes tradicionales en la Ciudad Vieja. No hay guía Michelin en el país.",
+      "platos": ["Plov", "Dolma", "Dushbara (raviolis en caldo)", "Qutab"],
+      "fuentes": [
+        {"guia": "Culture Trip (platos clásicos y dónde comerlos en Bakú)", "url": "https://theculturetrip.com/asia/azerbaijan/baku/articles/classic-azerbaijani-dishes-and-the-best-places-to-try-them-in-baku"},
+        {"guia": "AZERTAC (qué probar en Azerbaiyán)", "url": "https://azertag.az/en/xeber/what_is_definitely_worth_trying_in_azerbaijan_part_two-1227954"}
+      ]
+    },
+    {
+      "id": "az-absheron",
+      "puntaje": 2,
+      "justificacion": "La península da azafrán, higos, aceitunas y melones de Absherón, y los pueblos de la costa tienen casas de qutab.",
+      "platos": ["Azafrán de Absherón", "Higos", "Qutab"],
+      "fuentes": []
+    },
+    {
+      "id": "az-gobustan",
+      "puntaje": 1,
+      "justificacion": "Reserva arqueológica con un café en el centro de visitantes.",
+      "platos": ["Té con mermelada"],
+      "fuentes": []
+    },
+    {
+      "id": "az-sheki",
+      "puntaje": 3,
+      "justificacion": "Tiene dos platos propios muy conocidos: el piti, guiso de cordero y garbanzos cocido horas en olla de barro, y la halva de Sheki, dulce en capas de harina de arroz, frutos secos y almíbar que solo se hace aquí.",
+      "platos": ["Piti", "Halva de Sheki", "Té con mermelada"],
+      "fuentes": [
+        {"guia": "AZERTAC (cocina de Sheki y Ganja)", "url": "https://azertag.az/en/xeber/A_tasty_journey_through_Azerbaijan_Sheki_and_Ganja_cuisine-1198357"},
+        {"guia": "Culture Trip (los 20 mejores platos de Azerbaiyán)", "url": "https://theculturetrip.com/asia/azerbaijan/articles/the-20-best-dishes-in-azerbaijan"}
+      ]
+    },
+    {
+      "id": "az-quba",
+      "puntaje": 2,
+      "justificacion": "Es la región de las manzanas de Azerbaiyán y tiene cocina de montaña con khingal y quesos de los pueblos del Cáucaso.",
+      "platos": ["Manzanas de Quba", "Khingal", "Pakhlava"],
+      "fuentes": []
+    },
+    {
+      "id": "az-khinaliq",
+      "puntaje": 1,
+      "justificacion": "Pueblo de alta montaña con comida casera en casas de huéspedes.",
+      "platos": ["Queso de oveja", "Khingal"],
+      "fuentes": []
+    },
+    {
+      "id": "az-lahij",
+      "puntaje": 2,
+      "justificacion": "Casas de té y miel de montaña en la calle de los caldereros; Shamakhi y sus bodegas quedan a una hora.",
+      "platos": ["Miel de montaña", "Té con mermelada"],
+      "fuentes": []
+    },
+    {
+      "id": "az-ganja",
+      "puntaje": 3,
+      "justificacion": "A unos 12 km está Göygöl, la antigua colonia alemana de Helenendorf, donde nació en 1860 la primera bodega comercial del país; se cata en su bodega original. Ganja es además la ciudad del shah plov, horneado dentro de una costra de lavash.",
+      "platos": ["Shah plov", "Vino de Göygöl", "Pakhlava de Ganja"],
+      "fuentes": [
+        {"guia": "Turismo de Azerbaiyán (bodega de Göygöl)", "url": "https://azerbaijan.travel/tour-goygol-winery"},
+        {"guia": "National Geographic (la historia del vino azerí y su pasado alemán)", "url": "https://www.nationalgeographic.com/travel/article/discover-the-unexpected-history-of-azerbaijani-wine"},
+        {"guia": "AZERTAC (cocina de Sheki y Ganja)", "url": "https://azertag.az/en/xeber/A_tasty_journey_through_Azerbaijan_Sheki_and_Ganja_cuisine-1198357"}
+      ]
+    },
+    {
+      "id": "az-lankaran",
+      "puntaje": 3,
+      "justificacion": "Es la ciudad del lavangi, pollo o pescado relleno de nuez, cebolla, pasas y ciruela agria y horneado en tandir, plato emblemático del sur. La zona es la región del té y los cítricos del país.",
+      "platos": ["Lavangi", "Té de Lankaran", "Cítricos de Astara"],
+      "fuentes": [
+        {"guia": "Culture Trip (los 20 mejores platos de Azerbaiyán)", "url": "https://theculturetrip.com/asia/azerbaijan/articles/the-20-best-dishes-in-azerbaijan"},
+        {"guia": "AZERTAC (qué probar en Azerbaiyán)", "url": "https://azertag.az/en/xeber/what_is_definitely_worth_trying_in_azerbaijan_part_two-1227954"}
+      ]
+    }
+  ],
+  "nuevos": [
+    {
+      "id": "ge-racha-ambrolauri",
+      "nombre": "Racha: Ambrolauri y el vino de Khvanchkara",
+      "pais_iso": "GE",
+      "region": "Racha-Lechkhumi y Kvemo Svaneti",
+      "lat": 42.5206,
+      "lng": 43.1497,
+      "tipo": "region",
+      "puntaje": 3,
+      "justificacion": "Khvanchkara, tinto semidulce de aleksandrouli y mujuretuli de las laderas de Ambrolauri, es la denominación de origen número 1 del registro georgiano (2007). En Ambrolauri hay bodegas visitables (Gonadze, Japaridze) listadas por el turismo oficial y un monumento al vino en forma de botella en la plaza.",
+      "platos": ["Khvanchkara", "Lobiani de Racha (pan con alubias y jamón)", "Jamón de Racha"],
+      "fuentes": [
+        {"guia": "Turismo de Georgia (monumento al vino Khvanchkara)", "url": "https://georgia.travel/khvanchkara-wine-monument"},
+        {"guia": "Turismo de Georgia (Gonadze Vineyards)", "url": "https://places.georgia.travel/en/establishments/gonadze-vineyards"},
+        {"guia": "Gobierno del Reino Unido (ficha de la DOP Khvanchkara)", "url": "https://assets.publishing.service.gov.uk/media/641462bce90e07769a6ca52f/Khvanchkara_wine.pdf"}
+      ]
+    },
+    {
+      "id": "az-shamakhi",
+      "nombre": "Shamakhi y la ruta del vino de Shirván",
+      "pais_iso": "AZ",
+      "region": "Shamakhi-Ismayilli",
+      "lat": 40.6314,
+      "lng": 48.6411,
+      "tipo": "region",
+      "puntaje": 3,
+      "justificacion": "Shamakhi es la primera etapa de la ruta nacional del vino (Iter Vitis Azerbaijan) desde Bakú. Al oeste de la ciudad está la bodega Meysari, con casa de huéspedes y visitas, y a una hora, en Ismayilli, la bodega Chabiant del Château Monolit, con museo del vino y restaurante. El turismo oficial promueve ambas.",
+      "platos": ["Madrasa (uva tinta autóctona)", "Bayanshira", "Shamakhi qoğal (pan de especias)"],
+      "fuentes": [
+        {"guia": "Turismo de Azerbaiyán (bodega Meysari)", "url": "https://azerbaijan.travel/wineries-main-page/meysari-winery"},
+        {"guia": "Turismo de Azerbaiyán (bodegas del país)", "url": "https://azerbaijan.travel/wineries-main-page"},
+        {"guia": "Lonely Planet (Chabiant Winery)", "url": "https://www.lonelyplanet.com/azerbaijan/ivanovka/attractions/chabiant-winery/a/poi-sig/1627400/1330106"}
+      ]
+    }
+  ]
+}
