@@ -4,8 +4,235 @@
   "ronda": 2,
   "fecha": "2026-12-03",
   "ultima_ronda": true,
-  "estado": "borrador",
-  "nota_alcance": "Borrador: comprobaciones automáticas hechas (fórmula y nivel correctos en los 129; los seis fix1 están propagados al archivo final, con puntajes, fuentes, fuentes_quitar y actividades; 15 lugares siguen con 2 decimales). Búsquedas en curso: 4 de 35.",
-  "agentes": {},
-  "paises": {}
+  "estado": "completo",
+  "busquedas_usadas": 34,
+  "alcance": "Segunda y última ronda de revisión de GR (64 lugares), CY (13), BG (21) y RO (31): 129 lugares en data/lugares/europa.json y sus destacados en app/europa.json. Revisé los seis *-fix1.json de la ronda 4 (solo los ids gr-, cy-, bg- y ro-, más las notas de grupo b) y curador-ajustes.json (notas.ronda4_curador), punto por punto frente a revision-b-r1.json.",
+  "nota_alcance": "WebFetch no funciona en esta sesión: los dominios no resuelven (lo probé con zantewatervillage.gr y via-ferrata.ro). Una URL cuenta como verificada si una WebSearch devolvió esa página o la misma ruta y el extracto respalda el dato. Si la página no aparece, o aparece sin el dato, figura como «no confirmada», no como inventada. Usé 34 de las 35 WebSearch. Comprobaciones automáticas en los 129 lugares: (1) la fórmula global y el nivel son correctos en todos, con redondeo half-up; (2) los puntajes de los seis fix1 coinciden con el archivo final, igual que acceso, alerta, mejor_epoca, días y costo de logística; (3) todas las fuentes nuevas de los fix1 están en el archivo final, y todos los fuentes_quitar están aplicados; (4) todas las actividades nuevas de adrenalina están en adrenalina_cerca; todas las distancias cuadran con las coordenadas (±8 km) y ninguna pasa de 60 km; (5) hay 5 lugares de RO con adrenalina 2 y adrenalina_cerca vacío (ro-bucovina, ro-maramures, ro-retezat, ro-targu-jiu y ro-apuseni); es una decisión explicada del agente, que no encontró la web oficial de las estaciones (ver adrenalina); (6) siguen 15 lugares con 2 decimales en algún eje, los mismos de r1, y 32 con 3. El curador lo declara pendiente. Error mío de r1: dije que el global de gr-santorini no cambiaba (4,9) si gastronomía bajaba a 4. Es falso: con guías 5, mejor temático 4 y logística 4 da 4,4. El curador lo calculó bien; gastronomía repitió mi cifra en sus notas. Santorini sigue siendo imprescindible y destacado (15.º de GR).",
+  "verificacion_urls": {
+    "guias-expertas": {
+      "comprobadas": 10,
+      "verificadas": 6,
+      "no_confirmadas": [
+        "https://www.lonelyplanet.com/articles/top-things-to-do-in-northern-greece, como prueba de que Mount Athos está en la lista. El extracto solo muestra la entrada y el primer punto (Vergina); una segunda búsqueda limitada a lonelyplanet.com solo dio fichas de monasterios (Megistis Lavras, Iviron, Zygou). El 5 de gr-monte-athos depende de esa lista.",
+        "https://www.fodors.com/news/photos/22-ultimate-things-to-do-in-greece, para Tinos (Evangelistria) y el Pelión (Damouchari). La página existe y es la correcta (titulada «29 Ultimate Things to Do in Greece»), pero el extracto muestra Santorini, Cnosos, Skopelos, el Olimpo, Salónica y Folegandros, no Tinos ni Damouchari.",
+        "https://www.roughguides.com/articles/romania-things-not-to-miss/, para Timișoara. Es el segundo intento sin que Timișoara aparezca en la lista. Rough Guides sí tiene página propia: https://www.roughguides.com/romania/the-banat-and-crisana/timisoara/.",
+        "Ficha de ViaMichelin de Madara (★★): la búsqueda no devolvió nada de Madara."
+      ],
+      "nota": "Verificadas: la ficha ★★★ («Worth the trip») de la necrópolis de Sveshtari (viamichelin.pl/.../svestari-_-83c2e2a2e81c) y el Top Choice de LP (points-of-interest/thracian-tomb-of-sveshtari/1542389); roughguides.com/greece/things-to-do-crete/ («17 best things to do in Crete», con Samaria), que resuelve la duda de r1; el ★★ del castillo de Corvino (viamichelin.pl/.../hunedoara-_-ac92221135a3); el ★★★ del Museo Arqueológico Nacional de Atenas (viamichelin.pl/.../athina-10682-a0d55bf5ebf1); y el Top Choice de LP y el ★★★ de Hosios Loukas. Hallazgos extra: LP marca el castillo de Corvino como Top Choice (https://www.lonelyplanet.com/points-of-interest/corvin-castle/1289862), y la ficha nueva de ViaMichelin de la Torre del Reloj de Sighișoara (★★) es https://www.viamichelin.pl/maps/tourist-attractions/poi/sighisoara-_-991ff1f2e310."
+    },
+    "cultura-historia": {
+      "comprobadas": 6,
+      "verificadas": 5,
+      "nota": "Verificadas: whc.unesco.org/cyprus2009/index-en.html (sale en la búsqueda); la ficha del Patrimonio Inmaterial de la artesanía del mármol de Tinos (ich.unesco.org/en/RL/craftsmanship-of-tinian-marble-01103) y la decisión 10.COM 10.B.17 (2015); y la reapertura del edificio romano del mosaico de Constanța (tvrinfo.ro, 14/11/2025). Las fichas que el agente no encontró existen: whc.unesco.org/en/list/848 (Choirokoitia; salen /documents/, /maps/ y las versiones en otros idiomas) y la ficha indicativa del monasterio de Bachkovo, https://whc.unesco.org/en/tentativelists/49 (1984, criterios i, iv y vi). La de Pafos (/en/list/79) no salió directamente, aunque la enlaza la página neerlandesa de la UNESCO. Para Plovdiv sale /en/tentativelists/1948, pero no queda claro si es la Plovdiv antigua o la basílica episcopal (lista indicativa de 2018): no la propongo sin confirmarla."
+    },
+    "naturaleza": {
+      "comprobadas": 4,
+      "verificadas": 1,
+      "no_confirmadas": [
+        "https://rilanationalpark.bg/the-park/abiota/water/lakes-2.html y /news/the-seven-rila-lakes-are-under-threat/: no salió nada del dominio. Sí sale la presión turística sobre los lagos (BTA, BNR), así que el dato es correcto.",
+        "https://www.pindosnationalpark.gr/en/the-protected-area/ y /information-centers-pindos-park/: no salió el dominio. Fuentes secundarias y la NECCA confirman que Valia Calda es zona núcleo y que hay centro de información en Metsovo.",
+        "https://www.visitgreece.gr/en/experiences/nature/mountains/mount-zas-and-the-cave-of-zeus (gr-naxos): la página existe, pero en la ruta /en/experiences/culture/museums/mount-zas-and-the-cave-of-zeus. La de naxos.gr que sale es /mount-zas/?lang=en, no la del sendero 2."
+      ],
+      "nota": "En r1 se verificó retezat.ro. Los datos de las cuatro entradas comprobadas son correctos (Zas, la cumbre de las Cícladas, con unos 1004 m; Valia Calda, zona núcleo; presión turística en los Siete Lagos). Lo que falla es la ruta concreta o que el dominio no salió."
+    },
+    "gastronomia-vino": {
+      "comprobadas": 4,
+      "verificadas": 4,
+      "nota": "Verificadas: limassol.org.cy/en/wine-festival (fiesta desde 1961 en los Jardines Municipales; la organizó la Cámara de Comercio de 1961 a 1965 y el Ayuntamiento desde 1978, así que «organizada por el Ayuntamiento» vale para hoy); la noticia de BTA sobre la casa Kordopulov («la bodega más grande y antigua de Melnik», unos 270 años, según su gerente) y la de Villa Melnik; y visitnicosia.com.cy/nicosia-food-guide/. Búsqueda adicional sobre el mercado de Chania: cerrado por restauración desde 2022, con reapertura prevista para el 4 de diciembre de 2026 según la prensa local (argophilia.com); no hay anuncio municipal en los resultados (ver curador)."
+    },
+    "adrenalina": {
+      "comprobadas": 6,
+      "verificadas": 3,
+      "no_confirmadas": [
+        "https://zantewatervillage.gr/: el dominio no salió. El parque existe en Sarakinado y es uno de los mayores de Grecia; las fuentes secundarias lo sitúan a unos 6 km de la ciudad, no a 4.",
+        "https://www.borovets-bg.com/en/the-resort/ski-zone-borovets: el dominio no salió. Los 58 km de pistas en tres zonas y la telecabina del Yastrebets sí se confirman.",
+        "https://www.visitncy.com/discover/paragliding/: sale visitncy.com/?p=5744, con los dos despegues al oeste de San Hilarión, pero no esa ruta. Highline Air Tours (desde 2003) sale en un artículo de Direct Traveller, no en su web."
+      ],
+      "nota": "Verificadas: visitoradea.com/en/top-10-oradea/aquapark-nymphaea y oradea.ro/en/?p=158711 (límite diario de 900 plazas); y albena.bg/news-articles/aquamania-albena-opens-2026 (apertura el 16/06/2026). Además, albena.bg/aquapark-aquamania da 30.000 m² y la presenta entre los 25 mejores parques acuáticos de Europa (ver coherencia). Búsquedas de Straja y Vatra Dornei: solo salen prensa y directorios, como decía el agente. Pero Straja tiene unos 26 km y 12 pistas, con una bajada de 8,2 km, no «unos 8 km de pistas»."
+    },
+    "logistica-temporada": {
+      "comprobadas": 5,
+      "verificadas": 3,
+      "no_confirmadas": [
+        "https://www.efl-airport.gr/en/category-detailed/ctg_id-133/nd_id-665 (bus del aeropuerto de Cefalonia): solo salen agregadores. El bus KTEL a Argostoli existe, pero según un agregador no circula en invierno, y la ficha no lo dice.",
+        "https://www.ktelargolida.gr/en/author/manager: es la página de autor de WordPress, no un horario. La página de horarios del operador es https://www.ktelargolida.gr/en/3226-2/."
+      ],
+      "nota": "Verificadas: romania-insider.com/peles-castle-visitors-limit-june-2025 (2000 visitantes al día en Peleș y 1500 en Pelișor, con franjas horarias; el gerente del museo lo matizó en la prensa rumana), visitzarnesti.ro/en/switchlang/en/muzee y ghidulmuzeelor.cimec.ro/idEN.asp?k=2044 (centro de visitantes de Piatra Craiului en la carretera de Plaiul Foii, abierto en 2016)."
+    },
+    "curador": {
+      "comprobadas": 1,
+      "verificadas": 1,
+      "nota": "Comprobado el estado del mercado municipal de Chania (ver comentarios). La fórmula y la propagación se comprobaron de forma automática."
+    }
+  },
+  "agentes": {
+    "guias-expertas": {
+      "nota": 9.0,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 1.5,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "RESUELTO. (1) Rutas: la URL de Fodor's se cambia en los 12 lugares por fodors.com/news/photos/22-ultimate-things-to-do-in-greece, y la de Rough Guides por /articles/greece-things-not-to-miss en Meteora y Mistrás. (2) gr-samaria cita roughguides.com/greece/things-to-do-crete/ («17 best things to do in Crete»): verificada, resuelve la duda de r1. (3) Se cuentan los ★★★ de ViaMichelin: gr-olimpia, gr-vergina, gr-lindos, gr-monte-athos, gr-festos, gr-hosios-loukas y bg-sveshtari pasan a 5, con el top pick que pide la regla (el de Sveshtari y Hosios Loukas, verificados). (4) gr-spinalonga-elounda pasa a 3, ro-timisoara a 3, ro-castillo-corvino a 4 (★★ verificado) y ro-horezu a 1. (5) ViaMichelin cita ahora fichas de POI: el Museo Arqueológico Nacional en gr-atenas (★★★, verificado), el de Heraclión en gr-heraklion-knossos y Festos; en Santorini y Rodas se quita el listado del país. (6) cy-kyrenia baja a 4 sin el artículo de playas de Frommer's. (7) Se limpian las justificaciones de notas de proceso. Todo está propagado al archivo final.",
+        "[INVESTIGACIÓN] gr-monte-athos (5) se apoya en el ★★★ y en que LP lo incluye en sus mejores cosas que hacer del norte de Grecia. En dos búsquedas no se confirmó que Athos esté en esa lista: solo salen la entrada (Vergina en el n.º 1) y fichas de monasterios. Sin ese top pick quedan el ★★★, la sección propia de Rough Guides y la guía de Frommer's, que suman 4. El global bajaría de 4,1 a 3,7, de imprescindible a muy recomendado. Lo mismo pasa con gr-tinos (3) y gr-pelion (3): su segunda guía es una entrada de los 29 de Fodor's (la Evangelistria y Damouchari) que el extracto no muestra. Con 2 en guías, Tinos bajaría de 3,2 a 2,8 y el Pelión de 3,0 a 2,6.",
+        "[INVESTIGACIÓN] Coherencia con la regla que el propio agente fija en sus notas («4 = tres guías con al menos dos que lo destacan»). gr-sounion (4) tiene un solo top pick (Top Choice de LP); Frommer's y Time Out solo tienen ficha. bg-bachkovo (4) tiene un solo top pick (la selección de monasterios de Bradt); Rough Guides, Time Out y Frommer's lo recomiendan como excursión. Con la regla, los dos quedan en 3 y el global de ambos baja de 4,0 a 3,6. Hay que buscar un segundo top pick o bajarlos. En cambio, ro-castillo-corvino tiene un top pick más del que cita: LP lo marca Top Choice (https://www.lonelyplanet.com/points-of-interest/corvin-castle/1289862).",
+        "[A MANO] ro-sighisoara: cambiar la URL antigua de ViaMichelin (viamichelin.com/web/Tourist-Attraction/Sighisoara-_-Stundturm-13p7lo429) por https://www.viamichelin.pl/maps/tourist-attractions/poi/sighisoara-_-991ff1f2e310 (Torre del Reloj, ★★; sale en la búsqueda). ro-timisoara: la justificación dice que Rough Guides la incluye en sus 29 imprescindibles, y en dos rondas no aparece en esa lista. Cambia la URL /articles/romania-things-not-to-miss/ por https://www.roughguides.com/romania/the-banat-and-crisana/timisoara/ y quita la frase. El 3 se sostiene con Frommer's y LP. ro-castillo-corvino: añadir el Top Choice de LP de arriba.",
+        "Pendientes declarados y aceptados: gr-kalymnos sigue con la copia municipal del artículo de LP (verifiqué que el original no aparece en las búsquedas: es una limitación real); Nesebar no se buscó en ViaMichelin; y Santorini y Rodas no tienen ficha propia de ViaMichelin, lo que no cambia su 5."
+      ]
+    },
+    "cultura-historia": {
+      "nota": 9.0,
+      "desglose": {
+        "fuentes": 1.0,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "RESUELTO. (1) Los 7 provisionales en 2 pasan a 3, todos con fuente: ro-cluj-napoca, ro-iasi y ro-constanta-mar-negro (LP, romaniatourism.com y la reapertura del mosaico romano, verificada en tvrinfo), gr-ioannina (Visit Greece, PIOP y LP), gr-naxos (Visit Greece y Eforía de las Cícladas), gr-tinos (Patrimonio Inmaterial de 2015, verificado) y bg-sozopol (Ministerio de Turismo y LP). Cluj, Iași y Constanța quedan ya al nivel de Oradea, Alba Iulia y Timișoara, e Ioánina al de Rétimno. (2) Coherencia UNESCO: bg-madara y bg-sveshtari pasan a 4, y gr-mistras a 5. (3) ro-rosia-montana dice que está en la lista en peligro desde su inscripción en 2021, y el curador corrigió el por_que. (4) cy-troodos cita /en/list/351 y bg-melnik /en/tentativelists/50.",
+        "[A MANO] Siguen sin fuente propia, por falta de cupo y con explicación: ro-bucarest (4), ro-brasov (4), ro-oradea (3), ro-alba-iulia (3) y ro-timisoara (3), con romania.travel/en/page/city-break-en como única fuente de cultura. Esa página no apareció en ninguna de las dos rondas. Son 5 puntajes de 3 o más sin URL verificable, lo que la rúbrica no permite. Cita la ficha de LP o la web del monumento: en Brașov, la Iglesia Negra; en Bucarest, el Ateneo o el Museo del Pueblo; en Oradea, el palacio del Águila Negra; en Alba Iulia, Alba Carolina; en Timișoara, la catedral o la plaza de la Unión. ro-sinaia-peles: cambiar la revista Brukenthalia por la web del museo (peles.ro/en/anunturi/ sale en la búsqueda) o por el Top Choice de LP (https://www.lonelyplanet.com/points-of-interest/peles-castle/477172, también sale). gr-monemvasia: cambiar las tres páginas generales del Peloponeso de Visit Greece por una ficha propia del lugar.",
+        "[A MANO] Fichas UNESCO que existen. cy-choirokoitia: añadir https://whc.unesco.org/en/list/848 (salen sus subpáginas /documents/ y /maps/). cy-pafos y cy-petra-tou-romiou: https://whc.unesco.org/en/list/79; no salió directamente, pero es la ficha del bien. cyprus2009 se puede mantener como apoyo. bg-bachkovo: cambiar la lista indicativa del país por https://whc.unesco.org/en/tentativelists/49 (sale en la búsqueda; presentada en 1984). bg-madara: cambiar /en/list/43/assistance/ por /en/list/43. bg-plovdiv queda con la lista del país: su ficha indicativa no se pudo identificar con seguridad."
+      ]
+    },
+    "naturaleza": {
+      "nota": 9.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": true,
+      "comentarios": [
+        "RESUELTO. (1) Fuente oficial en los 7 lugares de 4 y 5: ro-retezat (retezat.ro), bg-siete-lagos-rila (rilanationalpark.bg y bulgariatravel.org), ro-transfagarasan (romaniatourism.com), bg-belogradchik (bulgariatravel.org y el Ministerio de Medio Ambiente; se corrige además la distancia a Magura, 17 km), gr-santorini y gr-milos (visitgreece.gr) y gr-zante-navagio (estudio de la AEMA, porque nmp-zak.org no salió). (2) Los 6 provisionales tienen fuente: gr-metsovo, gr-halkidiki, gr-naxos, gr-corfu y cy-kyrenia pasan a 3, y gr-monte-athos a 4 con unesco=true. Athos es un bien mixto y la UNESCO cita su bosque entre los valores naturales; queda un punto por debajo de Meteora por la restricción de acceso, y está bien explicado. (3) Se quitan de las justificaciones «Puntaje provisional», la nota de Zagori y la frase de las coordenadas del delta. La escala sigue siendo coherente entre parques.",
+        "[A MANO] gr-naxos: cambiar https://www.visitgreece.gr/en/experiences/nature/mountains/mount-zas-and-the-cave-of-zeus por https://www.visitgreece.gr/en/experiences/culture/museums/mount-zas-and-the-cave-of-zeus, que es la ruta que sale en la búsqueda. La página de naxos.gr que sale es https://www.naxos.gr/mount-zas/?lang=en; la del sendero 2 no se confirmó. Fuentes débiles pero explicadas: cy-kyrenia (3) se apoya en un PDF de muestra de LP y en un PDF de excursión de la Universidad de Hohenheim, porque no hay turismo oficial del norte en las búsquedas; se acepta. rilanationalpark.bg y pindosnationalpark.gr no salieron en mis búsquedas, pero los datos que sostienen se confirman por otras fuentes."
+      ]
+    },
+    "gastronomia-vino": {
+      "nota": 9.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": true,
+      "comentarios": [
+        "RESUELTO. (1) Regla única sin excepciones: gr-santorini baja a 4 (un dos estrellas y tres DOP) y la regla de vino lleva a 4 como máximo, igual en Nemea, Naoussa y Samos. (2) gr-chania baja a 3 con la DOP de aceite de Kolymvari (WIPO Lex) y queda igual que gr-rethymno. (3) Provisionales: gr-mykonos-delos (kopanisti DOP), gr-rethymno (rethymno.gr) y cy-nicosia (Visit Nicosia, verificada) pasan a 3. (4) Fuentes: EUR-Lex en gr-halkidiki, BTA y Frommer's en bg-melnik (verificadas), la web del Ayuntamiento de Limasol y visitcyprus.com en cy-limasol-kourion (verificadas), y Gault&Millau y National Geographic en ro-bucarest. (5) Se quitan las coletillas en los 10 lugares señalados y en 11 más. Los lugares de 1 nombran ya el producto concreto (pitaroudia, krasotyri, kürtőskalács, varză à la Cluj). Nota: el «global 4,9» de Santorini que repiten tus notas era un error mío de r1; el global correcto es 4,4.",
+        "Pendientes declarados: gr-prespa (registro británico; no salieron EUR-Lex ni eAmbrosia), bg-sofia (Culture Trip) y travel.gr para Porto Carras en gr-halkidiki. [A MANO, opcional] ro-bucarest (3) se apoya en los resultados de Gault&Millau Rumanía de 2019, que tienen siete años: añade una fuente actual de la guía (la edición vigente) o del turismo de Bucarest. En gr-chania, la frase del mercado (cerrado por obras desde 2022) está bien en tu justificación, pero no en el por_que del curador (ver curador)."
+      ]
+    },
+    "adrenalina": {
+      "nota": 9.0,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 1.5,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "RESUELTO. (1) Las actividades que señaló r1 se encontraron, con fuente oficial: ro-oradea (Nymphaea, verificada), gr-zante-navagio (Zante Water Village), ro-turda y ro-cluj-napoca (vía ferrata Sky Fly), gr-mykonos-delos (kitesurf en Korfos, centro IKO), gr-pelion (Agriolefkes), gr-monte-olimpo (Elatochori), ro-transfagarasan (Bâlea) y cy-kyrenia (parapente de San Hilarión), todos de 2 a 3. Borovets se añade a bg-monasterio-rila, bg-siete-lagos-rila y bg-sofia. Las actividades nuevas se propagan bien por el radio (gr-tinos, gr-skiathos, ro-alba-iulia, ro-rosia-montana, cy-nicosia, bg-kaliakra). Los que quedan al otro lado del mar se dejan en 2, como pide tu escala. (2) gr-patmos baja a 2 tras buscar oferta propia. (3) Therme se cita con therme.ro. (4) Se corrige el radio de ro-maramures: Borșa está a 65 km. Todas las distancias cuadran con las coordenadas.",
+        "[A MANO] Coherencia: bg-varna queda en 2 porque «no salió el tamaño» de Aquamania. Pero albena.bg/aquapark-aquamania da 30.000 m² y la presenta entre los 25 mejores parques acuáticos de Europa (sale en la búsqueda). Zante Water Village, con unos 40.000 m², da 3 a gr-zante-navagio. Sube bg-varna a 3 citando https://albena.bg/aquapark-aquamania. El global no cambia (3,8, por cultura 4). bg-kaliakra, a 31 km, puede subir también a 3, el máximo de los espacios naturales (global 2,6 sin cambio).",
+        "[INVESTIGACIÓN, cerrado sin más rondas] Quedan en 2, con adrenalina_cerca vacío, ro-retezat (Straja), ro-targu-jiu (Rânca), ro-apuseni (Vârtop), ro-bucovina (Gura Humorului y Vatra Dornei) y ro-maramures (Cavnic y Șuior). Mis búsquedas de Straja y Vatra Dornei solo dan prensa y directorios, así que la explicación es honesta. Pero el dato de Straja está desfasado: tiene unos 26 km y 12 pistas, con una bajada continua de 8,2 km desde 2025, no «unos 8 km de pistas» (g4media y puterea.ro). Con una web oficial, Straja daría 3, el máximo de los espacios naturales. ro-transfagarasan (3) se apoya en la telecabina, que es transporte, y en el esquí de travesía por los circos sin operador. Es la más débil de las nuevas: un operador de travesía o guía de montaña la reforzaría. Además, zantewatervillage.gr no salió en mi búsqueda y las fuentes secundarias sitúan el parque a unos 6 km de la ciudad, no a 4."
+      ]
+    },
+    "logistica-temporada": {
+      "nota": 8.5,
+      "desglose": {
+        "fuentes": 1.0,
+        "exactitud": 2.0,
+        "criterio": 1.5,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "RESUELTO. (1) 7 de las 9 islas de Fraport citan la web de su aeropuerto: Corfú (folleto con el bus 15), Cefalonia, Zante, Aktion-Préveza para Léucade, Mitilene y Samos; Skopelos cita SeaJets. (2) ro-retezat cita retezat.ro y romaniatourism.com; ro-piatra-craiului, el turismo de Zărnești y la guía de museos del CIMEC (verificados). (3) gr-nafplio cita KTEL Argolida. (4) ro-sinaia-peles añade el cupo diario de Peleș y Pelișor (verificado) y quita la página de city-break. Las alertas nuevas son útiles y correctas.",
+        "[INVESTIGACIÓN, sin resolver y declarado] Diez lugares de RO siguen con la portada de cfrcalatori.ro como única fuente de tren: ro-brasov, ro-sinaia-peles, ro-prejmer, ro-castillo-corvino, ro-alba-iulia, ro-oradea, ro-constanta-mar-negro, ro-targu-jiu, ro-maramures y ro-cazanele-dunarii. Otros nueve no tienen fuente propia del tramo final: ro-apuseni, ro-garganta-bicaz, ro-biertan, ro-viscri, ro-horezu, ro-sarmizegetusa-regia, ro-rosia-montana, ro-dealu-mare y ro-cotnari. En GR siguen sin naviera gr-milos, gr-sifnos, gr-serifos y gr-amorgos (con el mapa de puertas de Blue Star, que no las nombra), y sin KTEL regional gr-monemvasia, gr-mani, gr-ioannina, gr-metsovo, gr-pelion, gr-nemea, gr-naoussa y gr-citera. Es la misma lección de centroeuropa: más de 25 accesos de este grupo se apoyan en portadas nacionales.",
+        "[A MANO] (1) gr-nafplio: cambiar https://www.ktelargolida.gr/en/author/manager (página de autor de WordPress) por https://www.ktelargolida.gr/en/3226-2/ (horarios). (2) El comentario [A MANO] de r1 no se tocó: bg-bachkovo, bg-rodopes y bg-kaliakra citan horarios de BDZ de otro tramo, y bg-belogradchik, bg-troyan y bg-rodopes la página de patrimonio UNESCO de bulgariatravel.org en alemán, que no trata el acceso. gr-sounion sigue con el directorio de GTP y odigostoupoliti.eu: cita ktelattikis.gr. ro-transfagarasan, sin la nota de CNAIR. (3) gr-cefalonia: el bus del aeropuerto a Argostoli es de temporada según los agregadores. Si la página de efl-airport.gr no dice que circula todo el año, añade «en temporada» al acceso."
+      ]
+    },
+    "curador": {
+      "nota": 8.5,
+      "desglose": {
+        "fuentes": 2.0,
+        "exactitud": 1.5,
+        "criterio": 2.0,
+        "coherencia": 1.5,
+        "descripcion": 1.5
+      },
+      "aprobado": false,
+      "comentarios": [
+        "RESUELTO. (1) Propagación completa de los seis fix1: puntajes, fuentes, fuentes_quitar y actividades. Los globales y niveles son correctos, incluido gr-santorini en 4,4 (el 4,9 de r1 era un error mío). (2) El por_que de ro-rosia-montana dice «desde su inscripción en 2021» y el de gr-naoussa separa el bosque de plátanos, junto al pueblo, de la estación de 3-5 Pigadia, a 7 km. (3) Las regiones de Hunedoara se unifican en «Transilvania (Hunedoara)». (4) Los por_que de los lugares que cambian (Santorini sin «referencia mundial», Lindos, Festos, Sveshtari, Kyrenia, Nicosia, Mykonos con kopanisti y louza) son concretos y coherentes con los puntajes nuevos.",
+        "[A MANO] Destacados de RO: regionBase() de construir-app.mjs quita lo que va entre paréntesis, así que «Transilvania (Hunedoara)» cuenta como «Transilvania». El castillo de Corvino (4,0, imprescindible, guías 4) queda fuera porque Sighișoara, Sibiu y Turda ya llenan el tope de Transilvania (Turda gana el empate por guías 5). En cambio, entran ro-prejmer (3,2, guías 2), ro-oradea, ro-constanta-mar-negro y ro-timisoara (3,2-3,3). Mi propuesta de r1 de unificar las regiones no tuvo en cuenta que se quita el paréntesis. Solución: una región base propia para Hunedoara (por ejemplo, «Hunedoara (Transilvania)» para ro-castillo-corvino, ro-sarmizegetusa-regia y ro-retezat). Simulado: entran ro-castillo-corvino (4,0) y ro-retezat (3,5), y salen ro-prejmer (3,2) y ro-oradea (3,2). Si no, explica en notas por qué un imprescindible queda fuera.",
+        "[A MANO] Destacados de GR: gr-olimpia (4,9, guías 5, ★★★ y cultura 5) queda fuera porque el Peloponeso ya tiene Epidauro, Micenas y Mistrás, con el mismo global, las mismas guías y el mismo temático. El empate lo decide el orden del archivo. Olimpia está en la unidad regional de Élide, de la región administrativa de Grecia Occidental, no en la región del Peloponeso. Con la región «Grecia Occidental (Élide)», Olimpia entra y sale el 15.º, gr-santorini (4,4). Es una decisión editorial: si se prefiere mantener Santorini, documenta en notas que el empate del Peloponeso deja fuera a Olimpia.",
+        "[A MANO] por_que de gr-chania: dice que «su mercado municipal de 1913 es el gran mercado de Creta», como si se pudiera visitar. Está cerrado por restauración desde 2022; la prensa local da como fecha prevista de reapertura el 4 de diciembre de 2026, sin anuncio municipal en los resultados. Pon «el mercado municipal de 1913, en restauración desde 2022 (reapertura prevista a finales de 2026)», o quita la frase. gr-monte-athos (4,1, imprescindible) depende de una lista de LP no confirmada (ver guías).",
+        "[A MANO] Coordenadas: siguen los 15 lugares con 2 decimales de r1 (cy-akamas-lara 35/32.33, cy-karpaz, gr-olimpia, gr-balos-gramvousa, gr-skiathos, gr-pelion, gr-paros, gr-citera, ro-retezat, ro-garganta-bicaz, ro-apuseni, ro-piatra-craiului, ro-alba-iulia, ro-cazanele-dunarii y ro-rosia-montana). Las notas lo reconocen («pendiente sin geocodificador»), y en r1 se comprobó que los puntos están en el lugar correcto. Puntos de referencia, de r1: Lara, Dipkarpaz, Makrinitsa, Hora de Citera, Cârnic, Padiș, Zărnești, Dubova y Cătălina-Monulești. Las URL [A MANO] de los demás agentes (Sighișoara, KTEL Argolida, fichas UNESCO de Chipre y Bachkovo, Naxos) tampoco se aplicaron en curador-ajustes."
+      ]
+    }
+  },
+  "paises": {
+    "GR": {
+      "nota": 9.1,
+      "revision_pendiente": true,
+      "comentario": "Guías 9.0 (★★★ contados, Samaria verificada; Athos 5 depende de una lista de LP no confirmada; Tinos y Pelión con la entrada de Fodor's sin confirmar; Sunión 4 con un solo top pick), cultura 9.5 (provisionales resueltos; Monemvasía con la página general del Peloponeso), naturaleza 9.5 (ruta de Visit Greece de Naxos), gastronomía 9.5 (Santorini 4 y Chania 3 con la regla única), adrenalina 9.5 (Patmos 2, Mykonos, Pelión, Olimpo y Zante resueltos), logística 8.5 (islas de Fraport resueltas; Cícladas sin naviera y 8 accesos KTEL sin operador; Sunión con GTP) y curador 8.5 (Olimpia fuera de los destacados por el empate del Peloponeso; mercado de Chania en restauración; 7 lugares con 2 decimales)."
+    },
+    "CY": {
+      "nota": 9.4,
+      "revision_pendiente": true,
+      "comentario": "Guías 9.5 (Kyrenia baja a 4 sin el artículo de Frommer's), cultura 9.0 (Pafos, Petra tou Romiou y Choirokoitia con la página cyprus2009 en lugar de las fichas 79 y 848), naturaleza 9.5 (Kyrenia en 3 con PDF de LP y de una universidad, explicado), gastronomía 10 (Nicosia y Limasol con fuentes municipales verificadas), adrenalina 9.5 (parapente de San Hilarión; la ruta de visitncy.com no se confirmó), logística 9.5 y curador 9.0 (Akamas y Karpaz con 2 decimales). Le falta poco para aprobar: el arreglo a mano de las fichas UNESCO y de dos coordenadas."
+    },
+    "BG": {
+      "nota": 9.1,
+      "revision_pendiente": true,
+      "comentario": "Guías 9.0 (Sveshtari 5 verificado; Bachkovo 4 con un solo top pick; Nesebar sin buscar en ViaMichelin), cultura 9.0 (Bachkovo y Plovdiv con la lista indicativa del país, aunque /en/tentativelists/49 existe; Madara con /assistance/), naturaleza 9.5 (Rila y Belogradchik con fuente oficial), gastronomía 9.5 (Melnik con BTA verificado; Sofía con Culture Trip), adrenalina 9.0 (Borovets añadido; Varna en 2 con Aquamania de 30.000 m²), logística 8.5 (horarios de BDZ de otro tramo y la página UNESCO en alemán, sin tocar) y curador 9.5 (destacados correctos)."
+    },
+    "RO": {
+      "nota": 8.8,
+      "revision_pendiente": true,
+      "comentario": "Guías 9.0 (Corvino 4, Timișoara 3; URL antigua de ViaMichelin en Sighișoara; Timișoara en los 29 de Rough Guides sin confirmar), cultura 8.5 (Bucarest, Brașov, Oradea, Alba Iulia y Timișoara sostienen cultura de 3-4 solo con una página de romania.travel no confirmada; Peleș con Brukenthalia), naturaleza 9.5, gastronomía 9.0 (Bucarest con Gault&Millau de 2019), adrenalina 9.0 (Oradea, Turda, Cluj y Transfăgărășan resueltos; 5 lugares en 2 sin actividad listada; dato de Straja desfasado), logística 8.0 (10 accesos con la portada de CFR y 9 sin fuente del tramo final) y curador 8.5 (el castillo de Corvino, imprescindible, queda fuera de los destacados porque regionBase quita «(Hunedoara)», mientras Prejmer, con 3,2, entra; 7 lugares con 2 decimales)."
+    }
+  },
+  "pendientes": {
+    "arreglables_a_mano_en_curador_ajustes": [
+      "Destacados RO: región base propia para Hunedoara (p. ej. «Hunedoara (Transilvania)» en ro-castillo-corvino, ro-sarmizegetusa-regia y ro-retezat), para que entren ro-castillo-corvino (4,0) y ro-retezat (3,5) en lugar de ro-prejmer y ro-oradea (3,2) (simulado), o nota que lo explique.",
+      "Destacados GR: región «Grecia Occidental (Élide)» para gr-olimpia (entra Olimpia y sale gr-santorini, 4,4), o nota que explique el empate del Peloponeso.",
+      "por_que de gr-chania: mercado municipal en restauración desde 2022, con reapertura prevista a finales de 2026.",
+      "URL: ro-sighisoara, https://www.viamichelin.pl/maps/tourist-attractions/poi/sighisoara-_-991ff1f2e310 en lugar de la ruta /web/; ro-timisoara, https://www.roughguides.com/romania/the-banat-and-crisana/timisoara/ en lugar de /articles/romania-things-not-to-miss/; ro-castillo-corvino, añadir https://www.lonelyplanet.com/points-of-interest/corvin-castle/1289862; ro-sinaia-peles, https://www.lonelyplanet.com/points-of-interest/peles-castle/477172 o peles.ro en lugar de Brukenthalia; cy-choirokoitia, https://whc.unesco.org/en/list/848; cy-pafos y cy-petra-tou-romiou, https://whc.unesco.org/en/list/79; bg-bachkovo, https://whc.unesco.org/en/tentativelists/49 en lugar de la lista del país; bg-madara, /en/list/43 en lugar de /en/list/43/assistance/; gr-naxos, https://www.visitgreece.gr/en/experiences/culture/museums/mount-zas-and-the-cave-of-zeus y https://www.naxos.gr/mount-zas/?lang=en; gr-nafplio, https://www.ktelargolida.gr/en/3226-2/ en lugar de /en/author/manager; bg-varna, https://albena.bg/aquapark-aquamania.",
+      "Adrenalina bg-varna 2 → 3 (Aquamania, 30.000 m²; global sin cambio) y, si se quiere, bg-kaliakra 2 → 3 (máximo de espacio natural; global sin cambio).",
+      "Coordenadas con 4 decimales en los 15 lugares con 2 decimales (lista en curador).",
+      "Fuentes de acceso de BG (BDZ de otro tramo, página UNESCO en alemán), gr-sounion (ktelattikis.gr) y ro-transfagarasan (CNAIR), el comentario [A MANO] de r1 que nadie tocó."
+    ],
+    "requieren_investigacion": [
+      "Guías: confirmar Mount Athos en la lista de LP del norte de Grecia (si no, gr-monte-athos a 4 y global 3,7); confirmar Tinos y Damouchari en los 29 de Fodor's (si no, gr-tinos y gr-pelion a 2); un segundo top pick para gr-sounion y bg-bachkovo o bajarlos a 3 (global 3,6).",
+      "Cultura: fuente propia de cultura para ro-bucarest, ro-brasov, ro-oradea, ro-alba-iulia y ro-timisoara (LP o la web del monumento); ficha propia de gr-monemvasia.",
+      "Logística: horario de CFR del tramo en 10 lugares de RO y turismo del condado o del parque en otros 9; navieras de gr-milos, gr-sifnos, gr-serifos y gr-amorgos; KTEL regionales de 8 lugares de GR.",
+      "Adrenalina: web oficial de Straja (unos 26 km de pistas; daría 3 a ro-retezat), Rânca, Vârtop, Vatra Dornei y Cavnic; operador de esquí de travesía o guía en Bâlea para ro-transfagarasan."
+    ]
+  },
+  "cobertura": "No se califica. Los destacados de este grupo están en el cupo (GR 15, RO 15, BG 10 y CY 7) y todos tienen nivel muy recomendado o superior. Hay dos casos del mismo tipo que el de Bled en centroeuropa: Olimpia (GR) y el castillo de Corvino (RO), imprescindibles que se quedan fuera por el tope de región. El de RO se debe a que regionBase quita el paréntesis. En CY, los 7 destacados se reparten entre la República (5) y el norte (2). En BG, entran los 10 imprescindibles mejor puntuados y Bachkovo (4,0) queda 11.º por desempate.",
+  "resumen": {
+    "aprobados": [
+      "naturaleza",
+      "gastronomia-vino"
+    ],
+    "rechazados_sin_reenvio": [
+      "guias-expertas",
+      "cultura-historia",
+      "adrenalina",
+      "logistica-temporada",
+      "curador"
+    ],
+    "busquedas_usadas": 34
+  }
 }

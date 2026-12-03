@@ -1,8 +1,8 @@
 {
   "pausado": false,
-  "subregion": "balcanes-grecia",
-  "paso": "revisor",
-  "ronda": 2,
+  "subregion": "este-caucaso-turquia",
+  "paso": "guias",
+  "ronda": 1,
   "orden_subregiones": [
     "iberica-italia",
     "francia-alpes",
@@ -15,7 +15,8 @@
     "iberica-italia",
     "francia-alpes",
     "britanicas-nordicos",
-    "centroeuropa"
+    "centroeuropa",
+    "balcanes-grecia"
   ],
   "notas": "centroeuropa: grupo a = DE, PL; grupo b = CZ, SK, HU, SI. Aplicar las lecciones de ORQUESTADOR.md desde la primera ronda. El mapa muestra solo los destacados por país; importa la calidad y el reparto regional, no inflar la cantidad.",
   "historial": [
@@ -342,6 +343,12 @@
       "subregion": "balcanes-grecia",
       "paso": "correcciones",
       "resultado": "fix1 de los 6 especialistas (adrenalina cortado por el límite pero con archivo completo) y ajustes a mano del curador. Suben a imprescindible Trogir, Poreč, Durmitor, Lindos, Festos, Hosios Loukas, Monte Athos, Sveshtari y el castillo de Corvino; bajan Prizren, Kyrenia y Santorini (gastronomía). Destacados: entran Mistrás, Sveshtari, Kravice, Poreč y Timișoara. Siguiente: revisor r2 (final)."
+    },
+    {
+      "fecha": "2026-12-03",
+      "subregion": "balcanes-grecia",
+      "paso": "publicar",
+      "resultado": "Revisor r2 (final): HR 8,8, BA 8,8, RS 9, ME 9,2, XK 9, AL 9,1, MK 8,8, GR 9,1, CY 9,4, BG 9,1, RO 8,8; todos con revision_pendiente. Aprueban guías, cultura, naturaleza y gastronomía en el grupo a; naturaleza y gastronomía en el b. Correcciones posteriores a mano aplicadas. 240 lugares. Subregión cerrada; sigue este-caucaso-turquia (guías). La publicación del artifact sigue pendiente de la confirmación del usuario."
     }
   ],
   "ronda_revisor": 0,
