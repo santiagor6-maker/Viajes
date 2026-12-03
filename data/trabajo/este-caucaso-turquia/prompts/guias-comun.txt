@@ -1,0 +1,20 @@
+Paso `guias` (ronda 1) de la subregión `este-caucaso-turquia`. Repo: /home/user/Viajes.
+
+Lee primero tu definición de agente, `data/criterios.json` (criterios `guias` y `destacados`), `README.md` y las lecciones de `ORQUESTADOR.md`. Como modelo de formato y nivel de detalle, usa `data/trabajo/balcanes-grecia/guias-expertas-a.json`.
+
+Objetivo de candidatos: 15+ por país mediano o pequeño y 20–30 en Turquía, Rusia y Ucrania. Cubre todas las regiones del país (costas e interior), no solo la capital. El mapa muestra solo los destacados de cada país, así que importa sobre todo que los mejores estén bien puntuados y repartidos.
+
+Reglas (lecciones de las subregiones anteriores):
+- Escala de guías de `criterios.json` tal cual: 5 = top pick en 4+ guías, o ★★★ Michelin («Worth the trip» de ViaMichelin) + top pick en otra; 4 = destacado en 3; 3 = en 2; 2 = en 1. No bajes el umbral si falta una guía: búscala.
+- Antes de dejar un lugar en 0 o 2, busca Frommer's, Fodor's y la ficha de ViaMichelin. Cita la página concreta del lugar, no listas genéricas.
+- Toda URL tiene que haber salido en tus resultados de WebSearch. Nada de foros, blogs, revendedores, Wikipedia, servidores de desarrollo ni copias espejo (nonprod/imagizer de Lonely Planet, cdn.fodors.com): usa www.lonelyplanet.com y www.fodors.com.
+- Coordenadas WGS84 con 4 decimales en el centro del lugar.
+- `id` = `<iso2 en minúsculas>-<slug-ascii>`. Kosovo no está en esta subregión.
+- Un monumento a menos de 15 km de una ciudad candidata se fusiona con ella.
+- WebFetch casi no funciona en esta sesión porque muchos dominios no están permitidos; apóyate en WebSearch.
+
+Guarda temprano: escribe el archivo con lo que tengas después de cada país y ve completándolo, porque los cortes por límite de uso son frecuentes. Pon `"estado": "en curso"` hasta terminar y luego `"completo"`. Anota en `notas` las búsquedas usadas y las guías que no encontraste por país.
+
+No edites otros archivos. Devuelve un resumen corto: candidatos por país, guías consultadas y búsquedas usadas.
+
+Contexto de seguridad: Ucrania (guerra), Rusia y Bielorrusia tienen avisos de «no viajar» de EE. UU., Reino Unido y Canadá en todo o casi todo su territorio, y hay zonas con avisos fuertes en Georgia (Abjasia, Osetia del Sur), Armenia y Azerbaiyán (frontera), Moldavia (Transnistria) y Turquía (frontera con Siria). Igualmente investiga los lugares que las guías recomiendan: el atlas es a largo plazo y la logística pondrá el aviso y el puntaje de viabilidad. No incluyas lugares dentro de zonas en combate activo ni territorios ocupados. Las guías se han publicado mayormente antes de 2022: si una guía es antigua para Ucrania, Rusia o Bielorrusia, anótalo.
