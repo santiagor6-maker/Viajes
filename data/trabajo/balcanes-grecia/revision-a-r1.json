@@ -3,9 +3,170 @@
   "grupo": "a",
   "ronda": 1,
   "fecha": "2026-12-02",
-  "estado": "borrador",
-  "busquedas_usadas": 0,
-  "nota_alcance": "Borrador: revisión de HR (33), BA (15), RS (17), ME (12), XK (9), AL (15) y MK (10) = 111 lugares finales en data/lugares/europa.json. En curso.",
-  "agentes": {},
-  "paises": {}
+  "estado": "completo",
+  "busquedas_usadas": 32,
+  "nota_alcance": "Revisión de HR (33 lugares), BA (15), RS (17), ME (12), XK (9), AL (15) y MK (10): 111 lugares finales en data/lugares/europa.json (el pedido hablaba de 113; curador.json cuenta 111 tras 5 fusiones y 3 descartes del grupo). Revisé guias-expertas-a y -r3, cultura-historia-a, -r2 y -r3, naturaleza-a, -r2 y -r3, gastronomia-vino-a y -r2, adrenalina-a, -r2 y -r3, logistica-temporada-a y -r3 (solo ids hr-, ba-, rs-, me-, xk-, al- y mk-), curador.json, curador-ajustes.json (fusiones, guías, lugares, playa, ciudad y notas del grupo a), cobertura.json y el campo destacado de app/europa.json. WebFetch no se usó: una URL cuenta como verificada si WebSearch muestra esa página o la misma ruta. Usé 32 de las 40 WebSearch: 2 antes de un corte por límite de uso, 1 que el corte rechazó y 29 al reanudar. No llegué a 8 URL por agente; la muestra fue de 4 a 8 por agente, priorizando los puntajes dudosos. Comprobaciones automáticas en los 111 lugares: la fórmula global y el nivel están bien en todos (las diferencias de 0,1 son redondeos de .x5). Los km de adrenalina_cerca coinciden con las coordenadas (diferencia < 1 km); solo el parapente de Kruševo para mk-prespa sale a 60,3 km. Spot-check de coordenadas correcto en hr-zagorje (Veliki Tabor, 46.1547, 15.6503; las fuentes dan 46.154, 15.651), hr-dubrovnik, me-ostrog, al-theth-valbona (Theth), mk-prespa (Golem Grad), rs-djerdap (Lepenski Vir), hr-kornati (dentro de la isla de Kornat) y hr-mljet (lago Grande). Pero 52 de los 111 lugares tienen coordenadas de menos de 4 decimales; 14 de ellos tienen 2 o menos (ver curador). Destacados: HR 10, BA 10, RS 10, ME 7, AL 7, MK 7 y XK 7. Todos son de nivel muy recomendado o más, salvo 3 de XK, que tiene la excepción aprobada. Cobertura: se aplicaron sus pedidos de grupo a (Mirusha nuevo; guías de Pula, Krka y Gjakova; lago Koman en Theth-Valbona; región de Sharr).",
+  "criterio_fuentes_cruzadas": "Igual que en centroeuropa: una URL de otro agente vale solo si respalda el dato concreto de ese campo. Un aviso de viaje (FCDO, EE. UU., Canadá) respalda la alerta, no el acceso. La portada de croatia.hr, la ficha UNESCO de la región de Ohrid o la página del aeropuerto de Skopje no respaldan el acceso a Šibenik, Galičica o Matka. La página de producto de una guía Bradt prueba que el libro existe, no que el lugar sea un top pick.",
+  "agentes": {
+    "guias-expertas": {
+      "nota": 7.0,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 1.5,
+        "criterio": 1.0,
+        "coherencia": 1.5,
+        "descripcion": 1.5
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: guias-expertas-a.json (97 candidatos del grupo a) y guias-expertas-r3.json (hr-pula, hr-krka, xk-gjakova y xk-mirusha). Se buscaron 10 URL o lugares. Confirmadas: fodors.com/world/europe/croatia/experiences/news/photos/croatias-top-12-experiences (incluye Dubrovnik, Split, Hvar, Plitvice, Zagreb, Zlatni Rat y Rovinj); lonelyplanet.com/articles/best-places-to-visit-in-montenegro (Kotor, Ostrog y Durmitor); lonelyplanet.com/kosovo/prizren/attractions; nationalgeographic.com/travel/article/weekend-southern-kosovo-europe-newest-adventure-scene; roughguides.com/articles/best-things-to-do-in-albania/; timeout.com/europe/travel/albania-best-places-to-visit (Gjirokastër 4.º; Berat no aparece en el fragmento); lonelyplanet.com/macedonia/western-macedonia/mavrovo-national-park. La ficha ViaMichelin de Dubrovnik sí tiene «Worth the trip». No se encontró Bradt para Mavrovo ni Fodor's para Durmitor.",
+        "[INVESTIGACIÓN] Puntajes bajos que se corrigen con una búsqueda sencilla. Es la lección de centroeuropa: buscar antes de dejar un lugar en 2. (1) hr-trogir (guías 2, solo una galería de Fodor's). Las notas dicen «Trogir no apareció en LP, Rick Steves ni Rough Guides», pero tiene ficha Top Choice de Lonely Planet (lonelyplanet.com/croatia/dalmatia/trogir/attractions/st-lawrence-s-cathedral/a/poi-sig/1065671/358790), página de sitios de Fodor's (fodors.com/world/europe/croatia/central-dalmatia/places/trogir/things-to-do/sights), guía de Frommer's (frommers.com/destinations/trogir/) y ficha de Time Out (timeout.com/croatia/things-to-do/trogir-overview). Con 3 destacados, guías 4 y global 3,4 → 4,2. (2) hr-porec (guías 2, solo Time Out). Fodor's marca la basílica Eufrasiana como Fodor's Choice (fodors.com/world/europe/croatia/istria/places/porec/things-to-do/sights). Tiene además ficha de Lonely Planet (lonelyplanet.com/croatia/porec/attractions/euphrasian-basilica/a/poi-sig/477386/358797) y un artículo propio de National Geographic (nationalgeographic.com/travel/article/why-porec-is-croatias-most-underrated-adriatic-escape). Con guías 4, global 3,2 → 4,0. (3) me-durmitor (guías 3: LP y Rough Guides). National Geographic tiene página del parque (nationalgeographic.com/travel/article/durmitor-montenegro), y Rough Guides y Lonely Planet tienen ficha propia. Con 4, global 3,9 → 4,3, imprescindible.",
+        "[INVESTIGACIÓN] Puntajes altos con prueba débil. Tus notas dicen que las páginas de producto de Bradt «nunca sostienen solos un puntaje de 4 o 5», pero sostienen la tercera o cuarta guía de varios. xk-prizren tiene 5 con la lista de atracciones de LP, la página de producto de Bradt, un fin de semana de National Geographic y el «nine things to know» de Rough Guides. Ninguna de las cuatro es un top pick explícito; con la escala, le corresponde 4 salvo que encuentres la ficha Top Choice o el capítulo de Bradt. También dependen de la página de producto de Bradt mk-skopje (4), mk-mavrovo (4, con roughguides.com/macedonia, que tú mismo describes como casi vacía), xk-peja-rugova (4) y rs-studenica, rs-tara y rs-zlatibor (3). Los lugares de BA con 3 se apoyan en el PDF de muestra media.lonelyplanet.com/shop/pdfs/europe-2-bosnia-hercegovina-preview.pdf (ba-kravice, ba-jajce, ba-trebinje) o en lonelyplanet.com/bosnia-and-hercegovina/attractions?page=2 (ba-una-bihac). Cita la ficha POI de cada lugar o recalcula.",
+        "[A MANO] URL a cambiar. ba-sarajevo cita como Rick Steves el blog de Cameron Hewitt (blog.ricksteves.com/cameron/...); existe ricksteves.com/europe/bosnia-herzegovina/sarajevo. hr-dubrovnik cita la página de atracciones de Zaton; usa la ficha POI de las murallas, que lleva «Worth the trip»: viamichelin.ie/maps/tourist-attractions/poi/dubrovnik-20000-cc4d5b1e0960. hr-split cita ViaMichelin en fuentes, pero no la cuenta en guias_que_lo_recomiendan.",
+        "Coherencia: Trogir (2) queda por debajo de Šibenik (3) y de los pueblos de Istria (4), y Durmitor (3) por debajo de Ostrog (4), cuando LP pone a ambos en la misma lista de imprescindibles de Montenegro. al-berat (3) y al-gjirokaster (4) son el mismo bien UNESCO: busca Time Out o National Geographic para Berat antes de dejar la diferencia. Texto: frases como «No llega a 5: la marca de top pick explícita solo aparece en...» (hr-pula, hr-krka) explican el proceso. Van en notas."
+      ]
+    },
+    "cultura-historia": {
+      "nota": 8.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 1.5,
+        "coherencia": 1.5,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: cultura-historia-a.json (97 puntajes y 5 nuevos del grupo a), las entradas del grupo a en -r2.json (16 nuevos de otros agentes y 6 provisionales subidos) y xk-mirusha en -r3. Lo bueno: fichas UNESCO para los grandes sitios (Mostar 946, Kotor 125, Ohrid 99, Stari Ras 96, Kosovo 724, Višegrad 1260), turismo oficial y museos para los demás, y datos correctos y concretos (Radimlja, Sopoćani, Felix Romuliana, Ston). Se buscaron 3 URL y se confirmaron las 3: whc.unesco.org/fr/listesindicatives/5282/ (Stolac, lista indicativa desde 2007, mixto), whc.unesco.org/en/list/570 (Butrint) y macedonia-timeless.com/eng/about/about/did-you-know/church-sveti-spas (iconostasio de 1824).",
+        "[A MANO] Siguen citadas con la página del país (whc.unesco.org/en/statesparties/...) en vez de la ficha del bien, como reconoces en r2: hr-trogir → whc.unesco.org/en/list/810; hr-sibenik (catedral) → /en/list/963; hr-hvar (Stari Grad) → /en/list/1240; rs-studenica → /en/list/389; al-butrint-ksamil → /en/list/570 (confirmada). La URL de al-gjirokaster (list/569/multiple=1&unique_number=1590) debe ser whc.unesco.org/en/list/569. ba-pocitelj cita una búsqueda de la lista indicativa; cita su ficha propia.",
+        "[INVESTIGACIÓN] Seis puntajes quedaron en 2 sin buscar, y en r2 se les quitó la marca «provisional» sin añadir fuente: ba-trebinje, ba-konjic, xk-gjakova, xk-novo-brdo, mk-mavrovo (Sveti Jovan Bigorski) y mk-prilep-treskavec. Búscalos (Bigorski y Treskavec tienen ficha en el turismo oficial de Macedonia del Norte; Novo Brdo, en el de Kosovo) y súbelos o confirma el 2. Dos de 3 se apoyan en páginas generales de croatia.hr: hr-rovinj (regions/istria) y hr-korcula (culture-and-heritage). Cita la página del lugar en istra.hr o en visitkorcula.eu.",
+        "Coherencia: al-butrint-ksamil tiene 4, igual que ba-stolac, ba-visegrad, hr-trogir o hr-porec. Butrint es el gran yacimiento del país, ocupado durante más de 2500 años, con teatro, santuario de Asclepio y baptisterio. En el grupo b, Delfos, Epidauro, Micenas y Olimpia tienen 5, y Mistrás y Pafos, 4. Súbelo a 5 o justifica la diferencia con Mostar y Kotor (5). xk-gjakova (2) frente a al-korce (3) también pide revisión al buscar."
+      ]
+    },
+    "naturaleza": {
+      "nota": 8.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 2.0,
+        "criterio": 2.0,
+        "coherencia": 1.5,
+        "descripcion": 1.5
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: naturaleza-a.json (97 puntajes y 3 nuevos), las entradas del grupo a de -r2.json (33 provisionales subidos y 16 nuevos de otros agentes) y -r3 (xk-mirusha y al-theth-valbona con el lago Koman). Lo bueno: casi todo se cita con webs de parques (np-plitvicka-jezera.hr, npkrka.hr, parkovihrvatske.hr, pp-biokovo.hr, npdjerdap.rs), ficha UNESCO (Durmitor 100, Ohrid 99), Ramsar, Parks Dinarides y turismo oficial. Los datos se confirmaron: Durmitor inscrito por los criterios vii, viii y x, Ohrid natural en 1979 y cultural en 1980, ampliado a Albania en 2019, Mirusha con 12 cascadas y 16 lagos. Se buscaron 2 fuentes alternativas, ambas confirmadas: parkovihrvatske.hr/en/park-prirode-lastovsko-otocje-v2 (46 islas e islotes, parque natural desde 2006) y montenegro.travel/en/unique-montenegro/national-parks-of-montenegro/national-park-biogradska-gora.",
+        "[A MANO] Fuentes que no son del lugar. Una noticia de nparkovi.me sobre tendencias del turismo (news/106) sostiene tres 4: me-lake-skadar, me-cetinje-lovcen y me-biogradska-gora. Cámbiala por la ficha de cada parque en montenegro.travel o parksdinarides.org (Biogradska: parksdinarides.org/en/national-park-biogradska-gora/). El folleto «Parks of Croatia» de pp-ucka.hr sostiene hr-lastovo (4), hr-kornati/Telašćica (4), hr-pula (3) y hr-opatija (3). Para Lastovo cita parkovihrvatske.hr/en/park-prirode-lastovsko-otocje-v2; para Telašćica, la ficha de Telašćica en parkovihrvatske.hr. me-kotor (5) cita la ficha UNESCO cultural y la portada de nparkovi.me.",
+        "Coherencia: me-kotor tiene naturaleza 5, igual que Plitvice, Durmitor, Theth-Valbona y Ohrid, aunque tú mismo dices que el bien UNESCO es cultural, y el Lovćen, que da a la bahía sus paredes, tiene 4. [INVESTIGACIÓN] Bájalo a 4 o cita una fuente natural de la bahía (zona protegida o Natura) que sostenga el 5.",
+        "Texto: hay notas internas en las justificaciones. Por ejemplo, me-kotor («por eso no se marca como Patrimonio Natural»), al-butrint-ksamil («El yacimiento es Patrimonio Mundial cultural, no natural»), hr-vis («no es Patrimonio Mundial») y rs-djerdap («no es Patrimonio Mundial»). Es la lección de britanicas-nordicos y centroeuropa: van en notas."
+      ]
+    },
+    "gastronomia-vino": {
+      "nota": 6.5,
+      "desglose": {
+        "fuentes": 1.0,
+        "exactitud": 1.0,
+        "criterio": 1.5,
+        "coherencia": 1.5,
+        "descripcion": 1.5
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: gastronomia-vino-a.json (97 puntajes y 8 nuevos) y las entradas del grupo a de -r2.json (16 nuevos de otros agentes y 6 provisionales subidos). Lo bueno: la regla de alta cocina está escrita en las notas (tres estrellas a 15 km o menos = 5; dos estrellas o dos estrellados = 4; una estrella = 3), y se usan la DOP del queso de Pag y la IGP del soparnik en eur-lex, World's 50 Best para Mullixhiu y turismo oficial para Hvar y Split. Se buscaron 4 datos. Confirmados: la guía Croacia 2026 tiene 1 dos estrellas (Agli Amici) y 13 de una, y Pelegrini, Boškinac, LD y Harry's Piccolo mantienen o ganan estrella. Nebo (Rijeka) figura con una estrella en su ficha de guide.michelin.com, pero no salió en ninguna fuente de la guía 2026; tus propias notas de r1 dicen que no se pudo confirmar.",
+        "[A MANO] Error de dato en rs-belgrade (gastronomía 4): la guía Belgrado 2026 tiene dos estrellados, pero el segundo, Fleur de Sel, está en Novi Slankamen, a unos 60 km de la capital (guide.michelin.com/en/article/michelin-guide-ceremony/michelin-guide-belgrade-2026-celebrates-growth-and-culinary-excellence). En Belgrado solo está Langouste: con tu regla le corresponde 3. El global no cambia, porque Belgrado tiene cultura 4. Corrige también el por_que («mantiene dos restaurantes con estrella»).",
+        "[INVESTIGACIÓN] Coherencia con la regla única. ba-sarajevo tiene 4 sin estrellas Michelin ni región vinícola, y se cita con Culture Trip y Khaleej Times. Mostar (3), que abre la Ruta del Vino de Herzegovina, y Tirana (3), con Mullixhiu en World's 50 Best Discovery, quedan por debajo. Bájalo a 3 o cita una fuente de nivel (turismo oficial visitsarajevo.ba o TasteAtlas para el ćevapi de Sarajevo) y explica por qué supera a Tirana. Confirma la estrella 2026 de Nebo: de ella dependen hr-rijeka (3) y hr-opatija (3).",
+        "Fuentes que no son de consejo regulador ni de turismo oficial: mk-tikves (4) con inyourpocket.com y winetourism.com (cita tikves.com.mk o la web de la bodega); mk-stobi y al-gjirokaster con inyourpocket.com; me-cetinje-lovcen con foodandtravel.com; xk-rahovec con rferl.org; al-mrizi-i-zanave con balcanicaucaso.org; hr-peljesac-ston con croatiaweek.com. Para la guía Michelin, cita guide.michelin.com y no la página corporativa de michelin.com.",
+        "Texto: varios 1 son coletillas sin producto, como «sin producto propio destacado» (ba-visegrad), «sin oferta gastronómica propia» (ba-konjic, xk-novo-brdo), «poca oferta de restaurantes alrededor» (me-ostrog) o «pocos restaurantes» (rs-studenica). Es la lección de centroeuropa: di el producto o deja la frase descriptiva. Siguen en 2 sin buscar, como provisionales de r1, hr-vis, rs-subotica, ba-banja-luka, xk-prizren y al-permet."
+      ]
+    },
+    "adrenalina": {
+      "nota": 6.5,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 1.0,
+        "criterio": 1.0,
+        "coherencia": 1.5,
+        "descripcion": 1.5
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: adrenalina-a.json (97 puntajes y 8 nuevos), las entradas del grupo a de -r2.json (16 nuevos y los provisionales subidos) y xk-mirusha en -r3. Lo bueno: las 181 actividades de adrenalina_cerca tienen URL y casi todas son de turismo oficial u operador (montenegro.travel, kolasin.me, pejatourism.org, una-aquarius.com, platak.hr, sljeme.hr). Las distancias coinciden con las coordenadas. Se buscaron 3 datos: dos confirmaron oferta que falta (ver abajo, Dubrovnik y Belgrado); raftingneretva.ba, que sostiene el 4 de ba-konjic y la actividad de Mostar, Sarajevo, Lukomir y Međugorje, no salió (solo revendedores como Manawa o Booking). [INVESTIGACIÓN] Confirma ese dominio o cita el turismo de Herzegovina (hercegovina.ba) o de Konjic.",
+        "[INVESTIGACIÓN] «No se encontró oferta» sin buscar, contra la lección de centroeuropa. (1) hr-dubrovnik (1): el turismo oficial de Dubrovnik (visitdubrovnik.hr/activities/zipline/) lista dos tirolinas, Panorama Zipline en el monte Srđ y DU the Wire, de 900 m sobre el Adriático, a unos 4 km del casco. Sube a 3 o 4 y lístalas. (2) rs-belgrade (2, sin actividad): la web oficial de Ada Ciganlija (adaciganlija.rs/en/?p=1987) ofrece puenting desde una grúa de 55 m, de mayo a septiembre. Sube a 3 y lístalo. (3) al-riviera-himare (2) sigue provisional con el parapente de Llogara sin buscar.",
+        "[A MANO] al-butrint-ksamil tiene adrenalina 2 sin ninguna actividad en adrenalina_cerca. El 2 viene de la fusión con al-sarande (rafting del Vjosa a 50 km de Sarandë), pero desde el punto de Butrint el Vjosa queda a 61 km, fuera del radio. Déjalo en 1 o cita una actividad a 60 km del punto.",
+        "Coherencia con el tope de espacios naturales: me-biogradska-gora tiene 4 por Kolašin 1600, a 7 km y fuera del parque, mientras ba-lukomir-rakitnica (Babin Do a 11 km), hr-plitvice y hr-krka tienen el tope de 3. Aplica el tope de 3 o explica qué actividad está dentro del parque. mk-prilep-treskavec decía en r1 «tope de 2 por el monasterio» y en r2 sube a 4 sin comentarlo; el lugar incluye la ciudad, así que el 4 puede valer, pero la justificación debe decir por qué no aplica el tope.",
+        "Texto: «Tiene tope de 3 por ser un espacio natural» o «Tiene tope de 2 por ser un monasterio» se repite en una veintena de justificaciones (hr-plitvice, hr-krka, hr-kornati, ba-sutjeska, me-ostrog, rs-studenica, mk-pelister...). Va en notas; la justificación describe la oferta."
+      ]
+    },
+    "logistica-temporada": {
+      "nota": 7.0,
+      "desglose": {
+        "fuentes": 0.5,
+        "exactitud": 1.0,
+        "criterio": 1.5,
+        "coherencia": 2.0,
+        "descripcion": 2.0
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: logistica-temporada-a.json (120 entradas y 22 avisos de país) y -r3 (xk-mirusha, al-theth-valbona y avisos). Lo bueno: todos los campos completos; alertas útiles y concretas (minas por zona en BA, Eslavonia y Zadar; franja horaria de Plitvice; prohibición de baño en Skradinski buk; sello de entrada entre Kosovo y Serbia; incendios en Albania); meses sensatos (Kopaonik y Jahorina con invierno, Zagreb con el Adviento, Rijeka con el carnaval); puntajes coherentes (Theth-Valbona 2, Lukomir 2, Durmitor 3). Se buscaron 4 datos. Confirmado: komanilakeferry.com/timetables-and-prices/ (pasajero 8,8 € en línea y 10 € en efectivo). No confirmado: la reanudación del Talgo de ŽFBH el 15-oct-2026 (solo salieron Everyrail, agosto de 2026, y la nota de N1 de noviembre de 2025).",
+        "[INVESTIGACIÓN] Error probable en el aviso de Kosovo. Dices que el FCDO «retiró en junio de 2026 el consejo de evitar viajes no esenciales» a los cuatro municipios del norte. Pero gov.uk/foreign-travel-advice/kosovo/regional-risks sigue desaconsejando todo viaje salvo esencial a Zvečan, Zubin Potok, Leposavić y Mitrovica al norte del Ibar, y pide evitar los pasos de Jarinjë y Brnjak. Además, cobertura.json usa ese aviso en la excepción de Kosovo. Confirma la fecha de la página. Si no hay retirada, corrige el aviso de XK en -a y -r3 y la alerta de xk-pristina.",
+        "Fuentes de acceso. Lección de francia-alpes y centroeuropa: el acceso se cita con el operador o el turismo oficial. Hay 41 entradas con acceso «por conocimiento general», y muchas solo citan un aviso de viaje: ba-trebinje, ba-banja-luka, ba-visegrad, ba-stolac, ba-medjugorje, xk-prizren, xk-gjakova, xk-novo-brdo, xk-gadime, rs-kopaonik, rs-novi-pazar, rs-djavolja-varos, mk-prespa, mk-prilep-treskavec y mk-tikves. Otras citan páginas que no tratan el acceso: mk-galicica (ficha UNESCO de Ohrid), mk-matka (aeropuerto de Skopje) y hr-trogir, hr-sibenik, hr-opatija, hr-rijeka y hr-ilok (portada de croatia.hr). [A MANO] Para Trogir sirve la página oficial visitsplit.com/en/5759/public-bus-transport (línea 37 de Promet Split, Split–aeropuerto–Trogir). [INVESTIGACIÓN] Para el resto, busca el turismo de la ciudad (trebinjeturizam, banjaluka.rs.ba, prizren, kopaonik.rs, tikves...) o el operador.",
+        "Avisos incompletos: los del FCDO de Montenegro y Macedonia del Norte dicen «su texto no salió en las búsquedas». Resume su página de seguridad. Añade también a xk-prizren una alerta de acceso a la iglesia de Ljeviš: Lonely Planet la describe cerrada y vallada (lonelyplanet.com/points-of-interest/church-of-our-lady-of-ljevis/1506725)."
+      ]
+    },
+    "curador": {
+      "nota": 7.0,
+      "desglose": {
+        "fuentes": 1.5,
+        "exactitud": 1.0,
+        "criterio": 1.5,
+        "coherencia": 1.5,
+        "descripcion": 1.5
+      },
+      "aprobado": false,
+      "comentarios": [
+        "Alcance: los 111 lugares del grupo a en data/lugares/europa.json, curador.json, curador-ajustes.json (fusiones, guías de los 23 nuevos, lugares, playa, ciudad y por_que) y los destacados de app/europa.json. La fórmula global y el nivel son correctos en los 111. Lo bueno: las guías de los nuevos se buscaron (hr-paklenica 4, hr-ilok 3, rs-gamzigrad-romuliana 3) y los 0 que quedan se buscaron; las fusiones están bien razonadas (Matka en Skopje, Stobi en Tikveš, Telašćica en Kornati, Sarandë en Butrint); los avisos de minas e incendios están en los por_que; el lago Koman se integró en Theth-Valbona; las coordenadas corregidas caen en su sitio (Veliki Tabor, confirmado).",
+        "[A MANO] Coordenadas: tus notas solo reconocen 5 lugares de «precisión baja», pero 52 de 111 tienen menos de 4 decimales. Tienen 2 o menos: hr-kornati (43.82, 15.3), mk-pelister (41, 21.2), xk-gadime (42.479, 21.2), ba-jajce (44.342, 17.27), ba-sutjeska (43.35, 18.69), hr-paklenica (lng 15.46), hr-mljet (lng 17.37), me-budva-sveti-stefan (lng 18.84), mk-mavrovo (41.65, 20.73), mk-galicica (40.95, 20.83), rs-kopaonik (lng 20.81), rs-fruska-gora (lng 19.71), rs-uvac (lng 19.92) y rs-smederevo (lng 20.93). Varias las escribiste tú en curador-ajustes con 3 decimales (hr-kopacki-rit 45.602, 18.786; rs-tara 43.917, 19.433; mk-prespa 40.867, 20.983). Pon 4 decimales a todas, como pide la lección de centroeuropa.",
+        "[A MANO] Errores heredados en la ficha final. al-butrint-ksamil tiene adrenalina 2 sin actividades (ver adrenalina) y cita la página del país de la UNESCO en vez de whc.unesco.org/en/list/570. rs-belgrade dice en el por_que que «mantiene dos restaurantes con estrella», pero el segundo está a 60 km. hr-rijeka afirma la estrella de Nebo sin confirmación de 2026. hr-split repite el soparnik en platos («Soparnik (Poljički soparnik)» y «Poljički soparnik (IGP)»). xk-mirusha no tiene platos. En me-kotor, «Ladder of Kotor» debe ir en español («la escalera de Kotor»). En xk-prizren, el por_que presenta la iglesia de Ljeviš como visita, y LP la da por cerrada. Hay 56 lugares con alerta vacía; donde un aviso aplica (minas en Kosovo, protestas en Pristina), cópialo.",
+        "Coherencia y destacados. Las correcciones de guías de Trogir (4,2), Poreč (4,0) y Durmitor (4,3) cambian el reparto. En HR, Trogir quedaría fuera por el tope de Dalmacia Central (Split y Hvar), y Poreč empataría a 4,0 con Rovinj en Istria. Vuelve a simular. Paklenica (4,0, imprescindible) ya queda fuera por el empate con Krka en Dalmacia del Norte; decide el desempate de forma explícita. En BA, pasar ba-stolac a «Herzegovina Oriental» es dudoso: Stolac está en el cantón de Herzegovina-Neretva, y la Herzegovina Oriental suele referirse a Trebinje, Bileća, Gacko y Ljubinje. El cambio mete a Stolac (3,1) por delante de Konjic y Jahorina (3,2). Es aceptable como precedente de reparto, pero justifícalo en notas o usa un nombre neutro («Herzegovina del Sur»).",
+        "Notas desfasadas: curador.json (grupo_a.destacados) sigue diciendo que HR lleva a Paklenica y a los pueblos de Istria, y que XK tiene 8 lugares con 4 «si hay tiempo». Tras la ronda de huecos, en el mapa están Krka y Pula, y XK tiene 9 lugares con 3 «si hay tiempo». Actualízalas al re-curar."
+      ]
+    }
+  },
+  "paises": {
+    "HR": {
+      "nota": 7.1,
+      "revision_pendiente": false,
+      "comentario": "Promedio de los 7 agentes: 7,3. Baja un poco porque HR concentra varios fallos de guías y adrenalina. Trogir tiene guías 2 aunque tiene ficha Top Choice de LP, Fodor's, Frommer's y Time Out, y las notas dicen que no está en LP. Poreč tiene guías 2 con la basílica Eufrasiana como Fodor's Choice. Dubrovnik tiene adrenalina 1 con dos tirolinas del turismo oficial. La estrella 2026 de Nebo no está confirmada, y de ella dependen Rijeka y Opatija. Lastovo y Telašćica se citan con el folleto del Parque de Učka. Además, hay accesos citados con la portada de croatia.hr (Trogir, Šibenik, Opatija, Rijeka, Ilok), 12 coordenadas de 3 decimales o menos y el desempate Paklenica/Krka sin explicar. Lo fuerte: fichas oficiales de parques, Michelin 2026, avisos de minas y Jadrolinija."
+    },
+    "BA": {
+      "nota": 7.0,
+      "revision_pendiente": false,
+      "comentario": "Promedio de los agentes: 7,2. Sarajevo tiene gastronomía 4 sin regla que lo sostenga (Culture Trip y Khaleej Times), y como Rick Steves se cita un blog de su equipo cuando existe la página oficial. Las guías de 3 de Kravice, Jajce, Trebinje y Una se apoyan en el PDF de muestra de LP o en la página de producto de Bradt. Trebinje y Konjic tienen cultura 2 sin buscar. Hay cinco accesos citados solo con el FCDO (Trebinje, Banja Luka, Višegrad, Stolac, Međugorje), y la web de raftingneretva.ba no se pudo confirmar. La región «Herzegovina Oriental» de Stolac es dudosa. Lo fuerte: alertas de minas precisas, Ruta del Vino de Herzegovina, Vrbas y Una con operador."
+    },
+    "RS": {
+      "nota": 7.2,
+      "revision_pendiente": false,
+      "comentario": "Promedio de los agentes: 7,3. Belgrado tiene gastronomía 4 contando Fleur de Sel, que está a 60 km (le corresponde 3), y adrenalina 2 provisional, cuando Ada Ciganlija tiene puenting de 55 m en su web oficial (3). Studenica se cita con la página del país en la UNESCO, y Tara, Zlatibor y Studenica dependen de la página de producto de Bradt para el 3 de guías. Kopaonik, Studenica, Novi Pazar, Gamzigrad y Viminacium tienen el acceso por conocimiento general. Lo fuerte: serbia.travel, npdjerdap.rs, la ruta del vino de Fruška Gora y un reparto de destacados con todos los sitios UNESCO."
+    },
+    "ME": {
+      "nota": 7.4,
+      "revision_pendiente": false,
+      "comentario": "Promedio de los agentes: 7,3. Sube un poco porque los datos y las alertas son buenos. Durmitor tiene guías 3 aunque tiene LP, Rough Guides y National Geographic (4; global 3,9 → 4,3). Kotor tiene naturaleza 5 con fuentes culturales, por encima del Lovćen. Biogradska Gora tiene adrenalina 4 sin el tope de espacios naturales. Skadar, Lovćen y Biogradska se citan con una noticia de nparkovi.me. Falta el resumen del FCDO. Lo fuerte: la ficha UNESCO de Durmitor, Kolašin y el Tara con operador, y montenegro.travel."
+    },
+    "XK": {
+      "nota": 6.8,
+      "revision_pendiente": false,
+      "comentario": "Promedio de los agentes: 7,1. Baja porque el aviso clave del país es dudoso: logística dice que el FCDO retiró en junio de 2026 su consejo sobre el norte, pero gov.uk sigue desaconsejando todo viaje salvo esencial a Zvečan, Zubin Potok, Leposavić y Mitrovica Norte, y cobertura usa ese aviso en la excepción. Prizren tiene guías 5 sin ningún top pick explícito (4 por la escala). Gjakova y Novo Brdo tienen cultura 2 sin buscar. Prizren, Gjakova, Novo Brdo y Gadime tienen el acceso citado con avisos de viaje. Ljeviš figura como visita aunque LP la da por cerrada. Lo fuerte: Mirusha bien documentada, Peja con fuentes oficiales y National Geographic confirmado."
+    },
+    "AL": {
+      "nota": 7.2,
+      "revision_pendiente": false,
+      "comentario": "Promedio de los agentes: 7,3. Butrint tiene adrenalina 2 sin actividad (el Vjosa queda a 61 km), cita la página del país en la UNESCO y tiene cultura 4, por debajo de los grandes yacimientos griegos (5). Berat tiene guías 3 frente a Gjirokastër (4), siendo el mismo bien. La Riviera sigue con adrenalina 2 provisional. Hay accesos por conocimiento general (Gjirokastër, Berat, Krujë, Durrës, Sarandë). Lo fuerte: akt.gov.al como fuente oficial casi en todo, el lago Koman integrado con el horario del operador (confirmado), Mullixhiu en World's 50 Best y las alertas de incendios."
+    },
+    "MK": {
+      "nota": 7.0,
+      "revision_pendiente": false,
+      "comentario": "Promedio de los agentes: 7,2. Skopje y Mavrovo tienen guías 4 apoyados en la página de producto de Bradt y en una página casi vacía de Rough Guides. Tikveš tiene gastronomía 4 citada con In Your Pocket y winetourism.com. Mavrovo (Bigorski) y Treskavec tienen cultura 2 sin buscar. Galičica, Matka, Prespa, Prilep y Tikveš tienen el acceso citado con páginas que no tratan el acceso o con el aviso de Canadá. Pelister (41, 21.2), Mavrovo y Galičica tienen coordenadas de 0 a 2 decimales. Lo fuerte: la ficha UNESCO de Ohrid, Parks Dinarides, el parapente de Kruševo y Galičica con turismo oficial, y el reparto de destacados."
+    }
+  }
 }
