@@ -1,0 +1,16 @@
+{
+  "agente": "logistica-temporada",
+  "subregion": "este-caucaso-turquia",
+  "grupo": "b",
+  "ronda": 1,
+  "estado": "en curso",
+  "paises": ["GE", "AM", "AZ", "TR"],
+  "fecha_consulta": "2026-12-03",
+  "avisos_pais": [
+    { "pais_iso": "GE", "emisor": "EE. UU.", "nivel": "Level 1 - Exercise normal precautions (reemitido 13-mar-2025); Level 4 - Do not travel a Abjasia y Osetia del Sur (delincuencia, disturbios, minas; sin asistencia consular); el personal de la embajada no puede acercarse a menos de 5 km de las líneas administrativas", "url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/georgia-travel-advisory.html" },
+    { "pais_iso": "GE", "emisor": "Reino Unido (FCDO)", "nivel": "Desaconseja todo viaje a Abjasia y Osetia del Sur (ocupadas por Rusia) y todo viaje salvo esencial a las zonas junto a las líneas administrativas, que no están señalizadas; cruzarlas puede acabar en detención; sin asistencia consular en esas regiones", "url": "https://gov.uk/foreign-travel-advice/georgia/regional-risks" },
+    { "pais_iso": "GE", "emisor": "Canadá", "nivel": "Avoid all travel a Abjasia, Osetia del Sur y la franja de 5 km junto a sus líneas administrativas, salvo la autopista E60", "url": "https://travel.gc.ca/destinations/georgia" }
+  ],
+  "logistica": [],
+  "notas": "En curso."
+}
