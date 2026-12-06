@@ -1,7 +1,7 @@
 {
   "pausado": false,
   "subregion": "este-caucaso-turquia",
-  "paso": "logistica",
+  "paso": "curador",
   "ronda": 2,
   "orden_subregiones": [
     "iberica-italia",
@@ -367,6 +367,12 @@
       "subregion": "este-caucaso-turquia",
       "paso": "especialistas",
       "resultado": "8 especialistas completos (cortados una vez por el límite de uso y retomados). 54 nuevos, 52 tras fusionar Tufandag con Gabala y Amberd con Aragats. Se lanzan logística a y b y el cruce de los 4 especialistas (157 búsquedas). Logística: avisos de no viajar → puntaje 0 en UA, RU, BY."
+    },
+    {
+      "fecha": "2026-12-06",
+      "subregion": "este-caucaso-turquia",
+      "paso": "logistica",
+      "resultado": "Tras 3 días parados por el límite semanal, se completan logística a (84) y b (108) y el cruce de los 4 especialistas. Logística 0 en RU, BY, Transnistria y 10 lugares de UA; 1 en el oeste de Ucrania. Prueba en seco: 157 lugares, 31 descartados (muchos por guías 0 y logística 0). Se lanzan curador a y b (70 búsquedas)."
     }
   ],
   "ronda_revisor": 0,
