@@ -1,0 +1,598 @@
+{
+  "fusiones": [
+    {
+      "destino": "ge-kutaisi",
+      "origenes": [
+        "ge-prometheus"
+      ],
+      "nombre": "Kutaisi, Gelati y la cueva de Prometeo"
+    },
+    {
+      "destino": "az-baku",
+      "origenes": [
+        "az-absheron"
+      ],
+      "nombre": "Bakú, su Ciudad Vieja y la península de Absherón"
+    },
+    {
+      "destino": "tr-patara",
+      "origenes": [
+        "tr-kalkan"
+      ],
+      "nombre": "Patara, Xanthos y Kalkan"
+    }
+  ],
+  "guias": {
+    "tr-hattusa": {
+      "puntaje": 4,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://lonelyplanet.com/turkey/central-anatolia/attractions/hattusa/a/poi-sig/1539720/360878"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/best-ancient-sites-turkey"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://roughguides.com/destinations/europe/turkey/north-central-anatolia/east-ankara/hittite-sites/hattusa"
+        },
+        {
+          "guia": "Frommer's",
+          "url": "https://www.frommers.com/destinations/hattusas/"
+        },
+        {
+          "guia": "ViaMichelin",
+          "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/hattusa-_-17ab4aeed54e"
+        }
+      ]
+    },
+    "tr-catalhoyuk": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/best-ancient-sites-turkey"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/turkey/cappadocia-and-central-turkey/places/konya/things-to-do/sights"
+        }
+      ]
+    },
+    "tr-aspendos": {
+      "puntaje": 4,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://lonelyplanet.com/turkey/attractions/aspendos/a/poi-sig/1282126/360857"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/turkey/the-turquoise-coast/things-to-do/sights?pois=702203"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/turkey/things-to-do/"
+        },
+        {
+          "guia": "Frommer's",
+          "url": "https://www.frommers.com/destinations/antalya/things-to-do/"
+        },
+        {
+          "guia": "ViaMichelin",
+          "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/Buyukbelkis-_-Aspentos-dab4ed260b22"
+        }
+      ]
+    },
+    "tr-divrigi": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/turkey/divrigi/attractions/ulu-cami-daruessifasi/a/poi-sig/1543573/1319773"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/turkey/divrigi/top-things-to-do"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/turkey/north-central-anatolia/east-ankara/"
+        }
+      ]
+    },
+    "tr-diyarbakir": {
+      "puntaje": 4,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/diyarbakir-castle/1020383"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://roughguides.com/destinations/europe/turkey/euphrates-tigris-basin/diyarbakir"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/turkey/the-far-east-and-black-sea-coast/places/diyarbakir"
+        }
+      ]
+    },
+    "tr-amasya": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/turkey/amasya/top-things-to-do/a/poi/360879"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/turkey/north-central-anatolia/east-ankara/"
+        }
+      ]
+    },
+    "tr-gordion": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/turkey/gordion/attractions/midas-tumulus/a/poi-sig/1248091/1319758"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://lonelyplanet.com/turkey/gordion/attractions/gordion-museum/a/poi-sig/1543572/1319758"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://roughguides.com/destinations/europe/turkey/north-central-anatolia/west-ankara/myths-legends-gordion"
+        }
+      ]
+    },
+    "tr-arslantepe": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/turkey/malatya/attractions/arslantepe-hoeyuegue/a/poi-sig/1262812/1004551"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/destinations/europe/turkey/euphrates-tigris-basin/malatya-around/aslantepe/"
+        }
+      ]
+    },
+    "tr-hatay-antakya": {
+      "puntaje": 4,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/turkey/antakya/attractions/hatay-archaeology-museum/a/poi-sig/1006677/1004555"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://roughguides.com/turkey/mediterranean-coast-hatay/hatay/"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/turkey/the-turquoise-coast/places/antakya-antioch"
+        }
+      ]
+    },
+    "tr-afyonkarahisar": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://lonelyplanet.com/turkey/attractions/afyon-castle/a/poi-sig/1248627/360857"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/turkey/afyon/attractions/old-town/a/poi-sig/1248659/1319701"
+        }
+      ]
+    },
+    "tr-urla": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "National Geographic",
+          "url": "https://www.nationalgeographic.com/travel/article/urla-turkey-farm-to-table-fine-dining"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/slow-travel-cycling-izmir-province-turkey"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/things-to-do-in-izmir"
+        },
+        {
+          "guia": "Fodor's",
+          "url": "https://www.fodors.com/world/europe/turkey/the-central-and-southern-aegean-coast/restaurants?pois=701971"
+        }
+      ]
+    },
+    "tr-nemrut-caldera": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/nemrut-dagi-mt-nemrut/1627936"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/turkey/lake-van-southeast/lake-van/"
+        }
+      ]
+    },
+    "tr-koprulu-kanyon": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/best-hikes-in-turkey"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/turkey/how-to-plan-a-trip/"
+        }
+      ]
+    },
+    "tr-saklikent": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Frommer's",
+          "url": "https://www.frommers.com/destinations/fethiye-and-oludeniz/active-pursuits/"
+        },
+        {
+          "guia": "ViaMichelin",
+          "url": "https://www.viamichelin.com/maps/tourist-attractions/poi/fethiye-_-33e4f5dbcc54"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/turkey/travel-with-children/"
+        }
+      ]
+    },
+    "tr-erciyes": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/turkey/erciyes-dagi/activities/erciyes-dagi-ski-resort/a/poi-act/1280997/1341272"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-cappadocia"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/destinations/europe/turkey/sports-outdoor-activities/"
+        }
+      ]
+    },
+    "tr-land-of-legends": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Time Out",
+          "url": "https://www.timeout.com/turkiye/attractions/top-antalya-attractions"
+        }
+      ]
+    },
+    "ge-ananuri": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/georgia/great-caucasus/attractions/ananuri-fortress/a/poi-sig/1522581/1330493"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/articles/6-best-things-to-do-in-georgia/"
+        }
+      ]
+    },
+    "ge-gudauri": {
+      "puntaje": 4,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/caucasus-seasons-georgia-round-year"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/georgia/gudauri/activities/heliksir/a/poi-act/1467508/1315972"
+        },
+        {
+          "guia": "National Geographic",
+          "url": "https://www.nationalgeographic.com/travel/article/best-european-ski-destinations-beyond-the-alps"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/article/why-georgia-is-the-ultimate-adventure-travel-destination/"
+        }
+      ]
+    },
+    "ge-racha-ambrolauri": {
+      "puntaje": 1,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/first-time-guide-to-georgia"
+        },
+        {
+          "guia": "National Geographic",
+          "url": "https://www.nationalgeographic.com/travel/article/breaking-bread-experiencing-supra-true-georgian"
+        }
+      ]
+    },
+    "ge-vashlovani": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/georgia/vashlovani-protected-areas/attractions/vashlovani-protected-areas/a/poi-sig/1523181/1340731"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://lonelyplanet.com/georgia/vashlovani-protected-areas/attractions/eagles-canyon/a/poi-sig/1523185/1340731"
+        }
+      ]
+    },
+    "am-tsaghkadzor": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/best-time-to-visit-armenia"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://lonelyplanet.com/armenia/tsaghkadzor/attractions/kecharis-monastery/a/poi-sig/1616190/358573"
+        }
+      ]
+    },
+    "am-yell-extreme-park": {
+      "puntaje": 1,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/armenia/narratives/practical-information/directory"
+        }
+      ]
+    },
+    "am-zorats-karer": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-armenia"
+        },
+        {
+          "guia": "National Geographic",
+          "url": "https://www.nationalgeographic.com/travel/article/top-ancient-sites-stargazing"
+        }
+      ]
+    },
+    "am-aragats": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/armenia/western-armenia/attractions/mt-aragats/a/poi-sig/1616130/1342765"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://lonelyplanet.com/armenia/attractions/amberd-fortress/a/poi-sig/1523554/1313894"
+        },
+        {
+          "guia": "Rough Guides",
+          "url": "https://www.roughguides.com/articles/armenias-top-sights/"
+        },
+        {
+          "guia": "National Geographic",
+          "url": "https://www.nationalgeographic.com/photography/article/mount-aragats-armenia-smith"
+        }
+      ]
+    },
+    "az-shamakhi": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/cueme-mosque/1487231"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/azerbaijan/northwestern-azerbaijan/samaxi/attractions/demirci-arxeologiya-muzeyi/a/poi-sig/1627408/358690"
+        }
+      ]
+    },
+    "az-gabala-antigua": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://lonelyplanet.com/azerbaijan/northwestern-azerbaijan/qebele/attractions/old-gabala-site/a/poi-sig/1467235/358688"
+        }
+      ]
+    },
+    "az-nakhchivan": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/azerbaijan/naxcivan-city/attractions/moemine-xatun/a/poi-sig/1465815/1342764"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/g-miqaya/1627380"
+        }
+      ]
+    },
+    "az-gabala": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/best-places-to-visit-in-azerbaijan"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/azerbaijan/northwestern-azerbaijan/qebele/attractions/seven-beauties-waterfall/a/poi-sig/1629556/358688"
+        }
+      ]
+    },
+    "az-shahdag": {
+      "puntaje": 2,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/azerbaijan/laza/activities/shahdag-mountain-resort/a/poi-act/1514675/1002686"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/articles/best-time-to-visit-azerbaijan"
+        }
+      ]
+    },
+    "az-goygol": {
+      "puntaje": 3,
+      "fuentes": [
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/points-of-interest/goygol/1521368"
+        },
+        {
+          "guia": "Lonely Planet",
+          "url": "https://www.lonelyplanet.com/azerbaijan/central-azerbaijan/gence/attractions/lake-goey-goel/a/poi-sig/1628047/358677"
+        },
+        {
+          "guia": "National Geographic",
+          "url": "https://www.nationalgeographic.com/travel/article/discover-the-unexpected-history-of-azerbaijani-wine"
+        }
+      ]
+    }
+  },
+  "lugares": {
+    "ge-gudauri": {
+      "lat": 42.4778,
+      "lng": 44.4797
+    },
+    "ge-martvili": {
+      "region": "Samegrelo-Zemo Svaneti"
+    },
+    "am-garni-geghard": {
+      "lat": 40.1124,
+      "lng": 44.7303
+    },
+    "am-tsaghkadzor": {
+      "lat": 40.5325,
+      "lng": 44.72
+    },
+    "am-yell-extreme-park": {
+      "lat": 40.9136,
+      "lng": 45.0994
+    },
+    "az-gabala-antigua": {
+      "region": "Sheki-Zaqatala"
+    },
+    "az-shahdag": {
+      "region": "Quba-Khachmaz"
+    },
+    "az-shamakhi": {
+      "region": "Shirván Montañoso"
+    },
+    "az-lahij": {
+      "region": "Shirván Montañoso"
+    },
+    "tr-galipoli": {
+      "lat": 40.2433,
+      "lng": 26.2778
+    },
+    "tr-patara": {
+      "lat": 36.2617,
+      "lng": 29.3153
+    }
+  },
+  "playa": [
+    "tr-bozcaada",
+    "tr-antalya"
+  ],
+  "ciudad": [
+    "ge-uplistsikhe",
+    "ge-sighnaghi",
+    "ge-batumi",
+    "am-tsaghkadzor",
+    "am-dilijan",
+    "am-echmiadzin",
+    "az-gabala",
+    "tr-bodrum",
+    "tr-safranbolu",
+    "tr-kas",
+    "tr-fethiye",
+    "tr-ayvalik",
+    "tr-alacati",
+    "tr-urla",
+    "tr-ani"
+  ],
+  "por_que": {
+    "am-yerevan": "El Matenadaran guarda una de las mayores colecciones de manuscritos medievales del mundo, y la ciudad suma el Museo de Historia, el memorial del Genocidio de Tsitsernakaberd y la fortaleza urartea de Erebuni, del 782 a. C. Es también la capital del brandy armenio: la fábrica de Ararat abre sus bodegas con cata, y desde la Cascada se ve el monte Ararat sobre la ciudad. Tsaghkadzor, con su telesilla hasta 2819 m, queda a 43 km.",
+    "am-tatev": "Monasterio de los siglos IX al XIII, sede de una universidad medieval, al que se llega cruzando la garganta del Vorotan, de unos 500 m de hondo, en las Alas de Tatev, un teleférico de 5,7 km. Desde el monasterio baja una ruta de unos 4,6 km al Puente del Diablo, un arco natural de lava con fuentes termales y pozas donde bañarse, y al fondo del cañón queda la Gran Ermita de Tatev. Syunik limita con Azerbaiyán: EE. UU. y el FCDO desaconsejan la franja fronteriza, así que conviene no salir de la M2 al este de Goris.",
+    "am-garni-geghard": "Garni conserva el único templo grecorromano en pie del Cáucaso, del siglo I, y a 8 km el monasterio de Geghard, Patrimonio Mundial, tiene iglesias y tumbas excavadas en la roca a la entrada del valle del Azat. Bajo el templo, el desfiladero del Azat esconde la «Sinfonía de Piedras», paredes de columnas de basalto, y junto a él empieza la reserva forestal de Khosrov, que solo se visita con guía. En las casas de Garni se ve hornear el lavash en el tonir.",
+    "am-noravank": "Monasterio del siglo XIII con los relieves del escultor Momik y una iglesia de dos pisos, al fondo del desfiladero del Amaghu, entre acantilados rojos donde se ven cabras montesas. A 8 km, en Areni, la cueva Areni-1 guarda la bodega más antigua conocida, de unos 6000 años, y el pueblo es el centro del vino areni noir, con bodegas visitables y fiesta de la vendimia cada otoño.",
+    "am-sevan": "Lago de montaña a unos 1900 m, el mayor del Cáucaso Sur, con el monasterio de Sevanavank, fundado en 874, sobre su península y el campo de jachkares de Noratus, el mayor del país, en la orilla oeste. En los restaurantes de la orilla se come sig y trucha del lago, y la estación de Tsaghkadzor queda a 25 km. La orilla oriental se acerca a la frontera con Azerbaiyán: mejor quedarse en la occidental, como pide el FCDO.",
+    "am-dilijan": "El Parque Nacional de Dilijan cubre unos 240 km² de bosque, con la ruta del lago Parz al monasterio de Goshavank y el paso del Transcaucasian Trail; por eso se la llama la «Suiza de Armenia». A 13 km, Haghartsin (siglos X al XIII) se esconde en un valle boscoso, y en Goshavank Mkhitar Gosh redactó el primer código legal armenio. La tirolesa sobre el cañón del Yell Extreme Park está a 29 km.",
+    "am-haghpat-sanahin": "Haghpat y Sanahin, monasterios de los siglos X al XIII con bibliotecas, refectorios y jachkares, son Patrimonio Mundial y para la UNESCO la cima de la arquitectura religiosa armenia. Están en las mesetas sobre el cañón del Debed, unidos por el sendero más conocido de Lori, y Alaverdi, con parada del tren nocturno Ereván-Tiflis, sirve de base.",
+    "am-aragats": "La montaña más alta de Armenia (4090 m) es un volcán de cuatro cumbres alrededor de un cráter; la carretera sube hasta el lago glaciar de Kari, a unos 3200 m, de donde parten las subidas, y la cumbre sur es asequible sin experiencia entre julio y septiembre. En la misma ladera, a 2300 m, la fortaleza de Amberd, la mayor en pie del país, conserva muros de los siglos X al XIII y la iglesia de Vahramashen, de 1026.",
+    "am-echmiadzin": "La catedral madre de Echmiadzin, levantada en 301-303 y sede del catolicós, se considera el templo cristiano más antiguo de Armenia, y a 4 km están las ruinas de la catedral circular de Zvartnots, del siglo VII; ambas son Patrimonio Mundial. Se llega en media hora de minibús desde Ereván, en pleno valle de albaricoques y viñedos del Ararat.",
+    "am-khor-virap": "Monasterio levantado sobre el pozo donde estuvo preso Gregorio el Iluminador antes de convertir al rey Tiridates III, origen del cristianismo de Estado en Armenia; se puede bajar a la celda. Desde su colina se tiene la vista más famosa del monte Ararat, mejor por la mañana en días claros. Está junto a la frontera cerrada con Turquía, en zona militar: no se fotografían las instalaciones.",
+    "am-zorats-karer": "Campo prehistórico de más de 200 monolitos de basalto, unos 80 de ellos perforados, a 3 km de Sisian; se lo llama el «Stonehenge armenio», aunque la interpretación más aceptada es la de una necrópolis. Queda junto a la M2, de camino a Tatev. Syunik es región fronteriza con Azerbaiyán: no conviene salir de la M2 hacia el este.",
+    "am-gyumri": "El barrio de Kumayri es un museo al aire libre con más de mil edificios de los siglos XIX y XX en toba negra y roja, restaurado tras el terremoto de 1988, y la ciudad se tiene por el centro artístico del país. Hay trenes desde Ereván y tabernas donde probar la cerveza Gyumri y, en invierno, el khash.",
+    "am-tsaghkadzor": "La principal estación de esquí de Armenia: un telesilla de cinco tramos sube por el monte Teghenis de 1966 a 2819 m, con vistas al lago Sevan, y funciona todo el año. En el pueblo está el monasterio de Kecharis, de los siglos XI al XIII, y Ereván queda a una hora.",
+    "am-dsegh": "Pueblo natal del poeta Hovhannes Tumanyan, con su casa museo, asomado al borde del cañón del Debed frente al monasterio de Sanahin. A pie se baja al monasterio de Bardzrakash, y en las casas de huéspedes se come cocina casera de Lori.",
+    "am-jermuk": "Balneario de época soviética sobre la garganta del Arpa, famoso por su agua mineral, que se bebe en la galería de fuentes; a media hora a pie cae la cascada de unos 70 m. Tiene un telesilla que funciona todo el año y unos 3 km de pistas. Está a pocos kilómetros de la frontera con Azerbaiyán y sus alrededores fueron bombardeados en 2022: EE. UU. y el FCDO desaconsejan la zona fronteriza, así que hay que consultar el aviso vigente.",
+    "am-yell-extreme-park": "Parque de aventura en el cañón boscoso de Yenokavan, a unos 10 km de Ijevan, que el turismo oficial presenta como el centro de la tirolesa en Armenia: una línea larga sobre la garganta, parapente, parque de cuerdas y todoterreno. Las bodegas de Ijevan están al lado. Tavush limita con Azerbaiyán y el parque queda a unos 10-15 km de la frontera: no hay que seguir hacia el este.",
+    "az-baku": "La Ciudad Vieja amurallada, con el Palacio de los Shirvanshah y la Torre de la Doncella, es Patrimonio Mundial, y fuera de las murallas están el Centro Heydar Aliyev de Zaha Hadid y el Museo de la Alfombra. Es la capital de la cocina azerí, con más de 200 variantes de plov, dolma y qutab, y a unos 25 km la península de Absherón suma el templo del fuego de Ateshgah, en la lista indicativa de la UNESCO, y Yanar Dag, una ladera donde arde el gas que sale del suelo. EE. UU. mantiene el nivel 3 en todo Azerbaiyán por terrorismo y por la amenaza de drones y misiles iraníes.",
+    "az-gobustan": "Más de 6000 grabados rupestres de entre 5000 y 40 000 años, con cazadores, barcas y danzas, forman un paisaje cultural Patrimonio Mundial con museo de interpretación, a unos 65 km de Bakú. A 10 km por pista está la mayor concentración de volcanes de lodo del mundo, conos que burbujean barro frío en un paisaje lunar; tras la lluvia la pista no se puede recorrer.",
+    "az-sheki": "El Palacio de los Kanes, del siglo XVIII, con frescos y vidrieras shebeke, las casas de los mercaderes de la seda y los caravasares forman un centro histórico Patrimonio Mundial, y a 5 km está la iglesia albana de Kish. Aquí se come el piti, guiso de cordero y garbanzos en olla de barro, y la halva de Sheki, que solo se hace en la ciudad; el tren nocturno desde Bakú para en ella.",
+    "az-goygol": "El lago Göygöl, «lago azul», nació de un deslizamiento del monte Kapaz y es el centro de un parque nacional de bosques del Cáucaso Menor; la ruta clásica sigue hasta el lago Maralgöl, unos 7 km más arriba. En la ciudad de Göygöl, la antigua colonia alemana de Helenendorf, se cata en la bodega fundada en 1860, la primera comercial del país. El parque linda con el distrito de Kalbajar, con minas: no hay que salir de las rutas autorizadas.",
+    "az-shahdag": "La mayor estación de esquí de Azerbaiyán, abierta en 2012 al pie del Shahdag (4243 m), con pistas entre 1435 y 2525 m de mediados de diciembre a principios de abril. En verano hay tirolesas, parapente y una montaña rusa alpina, y desde el pueblo de Laza salen rutas guiadas por el Parque Nacional de Shahdag, el mayor del país.",
+    "az-lankaran": "Ciudad del té y los cítricos junto al Caspio, al lado del Parque Nacional de Hirkan, cuyos bosques hircanos relictos son el primer sitio natural de Azerbaiyán en la Lista del Patrimonio Mundial. Es la cuna del lavangi, pollo o pescado relleno de nuez, cebolla y ciruela agria horneado en tandir. Está a unos 40 km de la frontera con Irán, y EE. UU. desaconseja la región fronteriza del sur por el conflicto armado con ese país.",
+    "az-quba": "Ciudad de huertos de manzanas al pie del Gran Cáucaso; al otro lado del río está Qırmızı Qəsəbə, el único pueblo enteramente judío de montaña fuera de Israel, con sus sinagogas. Es la base para Khinaliq y los pueblos de montaña, y la estación de Shahdag queda a 31 km.",
+    "az-lahij": "Aldea de caldereros con calles empedradas, talleres de cobre y un alcantarillado medieval; su artesanía del cobre está en la Lista del Patrimonio Inmaterial de la UNESCO desde 2015. Se llega por el desfiladero del Girdimanchay, entre los bosques de Ismayilli, a unas tres horas de Bakú, y las casas de té sirven miel de montaña.",
+    "az-ganja": "La tercera ciudad del país guarda el mausoleo del poeta Nizami Ganjavi, la mezquita de Shah Abbas, del siglo XVII, y el complejo de Javad Khan, y es la ciudad del shah plov, arroz horneado dentro de una costra de lavash. Es la puerta al lago Göygöl y a las bodegas de la antigua colonia alemana de Helenendorf. Está a unos 40 km de la frontera con Armenia (fue bombardeada en 2020): el FCDO desaconseja la franja de 5 km.",
+    "az-shamakhi": "Antigua capital de los Shirvanshah, con la mezquita Juma, fundada en 743, la primera del país, y el mausoleo de Yeddi Gumbaz en las afueras. Es la primera etapa de la ruta del vino desde Bakú: al oeste de la ciudad está la bodega Meysari, y a una hora la de Chabiant, con museo del vino.",
+    "az-gabala-antigua": "Restos de la capital de la Albania caucásica, citada por Plinio el Viejo y destruida por Nader Shah en el siglo XVIII, con murallas, calles y conducciones de agua excavadas desde 2005; está en la lista indicativa de la UNESCO desde 2024. Queda en Chukhur Gabala, a unos 20 km de la ciudad, con el Gran Cáucaso al fondo.",
+    "az-gabala": "Ciudad en la ladera sur del Gran Cáucaso, con tren desde Bakú y Ganja: a menos de 15 km están el lago Nohur, rodeado de bosque, con barcas y rutas a pie y a caballo, y la cascada de Yeddi Gözel. La estación de Tufandag sube en telecabina para esquiar en invierno y, en verano, tiene quads y un columpio gigante de montaña.",
+    "az-khinaliq": "Pueblo de piedra a unos 2300 m con lengua propia, núcleo del paisaje cultural de Jinalug y la ruta trashumante Köç Yolu, Patrimonio Mundial desde 2023. Está entre el Shahdag y el Bazardüzü (4466 m), y la ruta señalizada a Galakhudat, de unos 8 km, no necesita permiso. Se sube en taxi Niva desde Quba por una carretera de montaña con nieve y desprendimientos.",
+    "az-nakhchivan": "El mausoleo de Momine Khatun, una torre decagonal de 1186 cubierta de ladrillo vidriado, es la obra cumbre de la arquitectura de época selyúcida en el Cáucaso y está en la lista indicativa de la UNESCO. El exclave tiene aguas minerales conocidas en todo el país, como la de Badamli, y en días muy claros se ve el Ararat. Solo se llega en avión desde Bakú, y la ciudad está a 10-15 km de la frontera con Irán, región que EE. UU. desaconseja por el conflicto armado.",
+    "ge-tbilisi": "El casco antiguo, con la fortaleza de Narikala, los baños de azufre de Abanotubani y las casas de balcones de madera de Sololaki, está en la lista indicativa de la UNESCO, y el Museo Nacional guarda el oro de la Cólquide. Es la capital de la cocina georgiana: khinkali y khachapuri, el bazar Dezerter y bares de vino natural de qvevri de todas las regiones. Conviene evitar las manifestaciones políticas de la avenida Rustaveli, como aconseja el FCDO.",
+    "ge-kakheti": "La gran región del vino de Georgia y cuna del qvevri, ánforas de barro enterradas donde el vino fermenta con hollejos durante meses, un método que es Patrimonio Inmaterial de la UNESCO. Reúne unas tres cuartas partes del viñedo y 15 de las 20 denominaciones del país, con bodegas visitables en Telavi, Tsinandali y Kvareli. A unos 20 km de Telavi están la catedral de Alaverdi, del siglo XI, y el conjunto real de Gremi, ambos en la lista indicativa de la UNESCO.",
+    "ge-mestia": "Las torres defensivas svanas de los siglos IX al XII y un museo con iconos y manuscritos medievales abren la Alta Svanetia, bajo cumbres de más de 4000 m como el Ushba. De aquí salen la ruta fácil al glaciar de Chalaadi y el trek clásico a Ushguli, de unos 57 km en 4 o 5 días, y en invierno se esquía en Hatsvali, unida al centro por telesilla, y en Tetnuldi, famosa por su freeride. Se llega en avioneta desde Tiflis o por una carretera de montaña de 3-4 horas desde Zugdidi.",
+    "ge-kazbegi": "La iglesia de la Trinidad de Gergeti, del siglo XIV, se alza sola a 2170 m bajo el Kazbek (5047 m), en el parque nacional de Kazbegi. Desde Stepantsminda salen rutas al valle del Truso, al paso de Chaukhi por Juta y al glaciar de Gergeti, y Gudauri, a 24 km, ofrece esquí, heliesquí y parapente. En invierno la Carretera Militar se cierra a menudo por aludes, y el valle del Truso llega a la línea de Osetia del Sur: no hay que pasar del último pueblo.",
+    "ge-gudauri": "La mayor estación de esquí de Georgia, a unos 2200 m en la Carretera Militar, con más de 70 km de pistas, nieve polvo, heliesquí y el principal lugar del país para el parapente. La temporada va de finales de diciembre a mediados de abril, y Kazbegi queda a 24 km. Fuera de pista solo se esquía con guía por el riesgo de aludes.",
+    "ge-mtskheta": "Antigua capital del reino de Iberia y centro de la Iglesia georgiana desde el siglo IV: la catedral de Svetitskhoveli, el monasterio de Jvari sobre la confluencia del Aragvi y el Kurá y el convento de Samtavro son Patrimonio Mundial. Está a media hora de marshrutka de Tiflis y basta medio día para verla.",
+    "ge-kutaisi": "A 8 km de la ciudad, el monasterio de Gelati, fundado en 1106 por David IV el Constructor, guarda el mayor conjunto de pintura bizantina media y tardía de Georgia y es Patrimonio Mundial. Kutaisi es la capital de Imereti, con el Bazar Verde, el khachapuri imeretiano y los blancos de tsitska y tsolikouri criados en qvevri. A unos 20 km, la cueva de Prometeo se recorre por 1,4 km de salas iluminadas y termina en barca por un río subterráneo.",
+    "ge-ushguli": "Chazhashi, en Ushguli, es el núcleo del sitio Patrimonio Mundial de Alta Svanetia: un pueblo medieval de casas torre casi intacto, a unos 2100 m, con la iglesia de Lamaria al pie del Shkhara, la cumbre más alta de Georgia. Es el final del trek desde Mestia, y las casas de huéspedes sirven kubdari y la sal svana del valle. La carretera desde Mestia, de 2-3 horas, se corta a menudo con la nieve.",
+    "ge-sighnaghi": "Pueblo amurallado de Kakheti, con 4 km de murallas del siglo XVIII y 23 torres, asomado al valle del Alazani y al Gran Cáucaso. Tiene bodegas de qvevri y bares de vino en el casco, y a 2 km el monasterio de Bodbe guarda la tumba de santa Nino, la evangelizadora de Georgia.",
+    "ge-borjomi": "Balneario del siglo XIX ligado a los Romanov y origen del agua mineral más famosa del Cáucaso, que se bebe en las fuentes del parque. Es la puerta del Parque Nacional Borjomi-Kharagauli, con 12 senderos señalizados de bosques de abeto y haya, y a 16 km, en tren de vía estrecha, está Bakuriani, la estación de esquí más antigua de Georgia, con telecabina y montaña rusa alpina.",
+    "ge-vardzia": "Ciudad monasterio excavada en el acantilado en los siglos XII y XIII bajo la reina Tamar, con cientos de estancias en varios niveles y la iglesia de la Asunción con su fresco real; está en la lista indicativa de la UNESCO. Se combina en coche con Borjomi y la fortaleza de Rabati, en Akhaltsikhe.",
+    "ge-tusheti": "Parque nacional de alta montaña en la vertiente norte del Gran Cáucaso, de pueblos de torres de piedra como Dartlo y pastores que curan el queso guda en piel de oveja. De Omalo sale la travesía a Shatili por el paso de Atsunta, de 4 a 6 días. Solo se llega en verano, en 4x4 con conductor local por el paso de Abano, una de las pistas más peligrosas del país.",
+    "ge-batumi": "Ciudad del mar Negro con edificios de la Belle Époque y arquitectura extravagante a lo largo del bulevar, playa de guijarros y un jardín botánico en el cabo Verde. Es la tierra del khachapuri adjariano, y a 12 km está la fortaleza romana y bizantina de Gonio-Apsaros. Hay aeropuerto internacional y tren desde Tiflis, pero de septiembre a noviembre llueve mucho.",
+    "ge-uplistsikhe": "Ciudad rupestre sobre el Kurá habitada desde la Edad del Hierro, con un teatro, salas y una basílica excavados en la roca, en la lista indicativa de la UNESCO. A 10 km, en Gori, el Museo Stalin es una cápsula intacta de la museografía soviética. Gori está a pocos kilómetros de la línea de Osetia del Sur, sin señalizar: no hay que salir de las carreteras principales hacia el norte.",
+    "ge-ananuri": "Conjunto fortificado de los siglos XVI y XVII de los duques del Aragvi, con dos iglesias de fachadas esculpidas y torres sobre el embalse de Zhinvali, en la lista indicativa de la UNESCO. Es la parada clásica de la Carretera Militar camino de Kazbegi, y unos 20 km al norte, en Pasanauri, se comen los khinkali más famosos de Georgia.",
+    "ge-martvili": "Cañón de pozas turquesa, antiguo lugar de baño de los Dadiani, que se recorre por pasarelas y en barca; a unos 14 km, el cañón de Okatse tiene una pasarela colgada sobre el vacío. Samegrelo tiene la cocina más picante de Georgia, con elarji y gebzhalia. Las barcas se suspenden tras lluvias fuertes.",
+    "ge-davit-gareja": "Complejo de monasterios rupestres fundado en el siglo VI en el semidesierto de colinas rayadas de Gareja, con frescos medievales en las celdas de Udabno; está en la lista indicativa de la UNESCO. No hay transporte público ni servicios, y parte de Udabno queda sobre la frontera con Azerbaiyán, que la disputa: los guardas pueden cerrar el sendero de las cuevas.",
+    "ge-vashlovani": "Reserva y parque nacional en el extremo sureste de Georgia: semidesierto, sabana de pistachos, cañones de arcilla y volcanes de lodo junto al río Alazani, con buitres en el cañón de las Águilas. Solo se entra en 4x4 desde Dedoplistskaro, con registro previo, agua y combustible propios. Las pistas llegan hasta la frontera con Azerbaiyán.",
+    "ge-akhaltsikhe": "La fortaleza de Rabati, restaurada en 2012, reúne en su recinto una mezquita otomana, una iglesia, una sinagoga y el museo regional. Es la parada clásica entre Borjomi y Vardzia, y la estación de Goderdzi, de buena nieve, queda a 38 km.",
+    "ge-shatili": "Aldea fortificada medieval de Jevsuretia, con torres y casas unidas por pasadizos en un solo bloque defensivo, y cerca la aldea de torres de Mutso. Aquí acaba la travesía desde Tusheti por los pasos de Atsunta o Borbalo. Solo se llega en 4x4 por el paso de Datvisjvari, cerrado por nieve gran parte del año, y hay que llevar pasaporte por la cercanía de la frontera con Chechenia.",
+    "ge-racha-ambrolauri": "Khvanchkara, el tinto semidulce de aleksandrouli y mujuretuli de las laderas de Ambrolauri, es la denominación de origen número 1 de Georgia, y en el pueblo hay bodegas visitables. A unos 15 km, la catedral de Nikortsminda (1010-1014) tiene fachadas esculpidas y frescos. Se llega en avioneta desde Tiflis o en unas 2 horas desde Kutaisi."
+  },
+  "notas": {},
+  "estado": "en curso"
+}
